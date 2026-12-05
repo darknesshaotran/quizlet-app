@@ -132,11 +132,145 @@
     <button class="header-restore-btn" id="btn-show-header" type="button" title="Hiện lại thanh menu" aria-label="Hiện lại thanh menu" style="display:none;">☰</button>
 
     <% if (typeof isHome !== 'undefined' && isHome) { %>
-    <!-- Chỉ hiện ở trang chủ: file này còn được include làm thanh menu cho các trang khác -->
-    <div class="container">
-        <!-- <h1>HỌC ĐÊ LÊ HỒNG!</h1> -->
-        <p>Hãy chọn mục học trên Thanh Menu để bắt đầu.</p>
-    </div>
+    <!-- TRANG CHỦ (chỉ hiện ở "/": file này còn được include làm thanh menu cho các trang khác) -->
+    <main class="home">
+        <section class="home-hero">
+            <h1 class="home-title">Học JLPT mỗi ngày</h1>
+            <p class="home-sub" id="home-sub">Chọn một cấp độ bên dưới để bắt đầu.</p>
+
+            <!-- "Tiếp tục học": đọc localStorage 'lastStudy' do trang học ghi lại -->
+            <a class="continue-card" id="continue-card" href="#" hidden>
+                <span class="continue-icon" aria-hidden="true">▶</span>
+                <span class="continue-body">
+                    <span class="continue-label" id="continue-label">Tiếp tục học</span>
+                    <span class="continue-title" id="continue-title"></span>
+                    <span class="continue-meta" id="continue-meta"></span>
+                    <span class="continue-bar"><span class="continue-bar-fill" id="continue-bar-fill"></span></span>
+                </span>
+            </a>
+        </section>
+
+        <section class="level-grid" aria-label="Các cấp độ JLPT">
+            <% ['n5','n4','n3','n2','n1'].forEach(function (level) { %>
+            <div class="level-card" id="home-level-<%= level %>">
+                <div class="level-card-head">
+                    <span class="level-badge"><%= level.toUpperCase() %></span>
+                    <span class="level-soon">Sắp có</span>
+                </div>
+                <% [['tu-vung','Từ vựng'],['ngu-phap','Ngữ pháp']].forEach(function (t) { var type = t[0]; %>
+                <div class="level-row">
+                    <a class="level-row-main" href="/quizlet/<%= type %>/<%= level %>">
+                        <span class="level-row-top">
+                            <span class="level-row-name"><%= t[1] %></span>
+                            <span class="level-row-pct" id="home-pct-<%= type %>-<%= level %>"></span>
+                        </span>
+                        <span class="level-bar"><span class="level-bar-fill" id="home-bar-<%= type %>-<%= level %>"></span></span>
+                        <span class="level-row-meta" id="home-meta-<%= type %>-<%= level %>">&nbsp;</span>
+                    </a>
+                    <div class="level-row-actions">
+                        <a class="level-chip level-chip-warn" id="home-unl-<%= type %>-<%= level %>" href="/quizlet/<%= type %>/<%= level %>?mode=unlearned" title="Ôn các từ chưa thuộc" hidden></a>
+                        <a class="level-chip" href="/quiz/<%= type %>/<%= level %>" title="Quiz trắc nghiệm" aria-label="Quiz <%= t[1] %> <%= level.toUpperCase() %>">🎯</a>
+                    </div>
+                </div>
+                <% }); %>
+            </div>
+            <% }); %>
+        </section>
+    </main>
+
+    <script>
+    (function () {
+        var LOGGED_IN = <%= isLoggedIn %>;
+        var TYPES = { 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp' };
+        var LEVELS = ['n1', 'n2', 'n3', 'n4', 'n5'];
+
+        // ---- Nút "Tiếp tục học" ----
+        function renderContinue() {
+            var last = null;
+            try { last = JSON.parse(localStorage.getItem('lastStudy') || 'null'); } catch (e) {}
+            if (!last || !TYPES[last.type] || LEVELS.indexOf(last.level) < 0 || !last.total) return;
+
+            var url = '/quizlet/' + last.type + '/' + last.level + (last.mode && last.mode !== 'normal' ? '?mode=' + last.mode : '');
+            var modeLabel = last.mode === 'unlearned' ? ' · ôn chưa thuộc' : (last.mode === 'learned' ? ' · xem lại đã thuộc' : '');
+            var card = document.getElementById('continue-card');
+            card.href = url;
+            document.getElementById('continue-title').textContent = TYPES[last.type] + ' ' + last.level.toUpperCase() + modeLabel;
+            if (last.done) {
+                document.getElementById('continue-label').textContent = 'Lần trước bạn đã học xong 🎉';
+                document.getElementById('continue-meta').textContent = 'Bấm để học tiếp hoặc ôn lại';
+            } else {
+                document.getElementById('continue-meta').textContent = 'Thẻ ' + (last.index + 1) + ' / ' + last.total;
+            }
+            var pct = Math.min(100, Math.round(((last.done ? last.total : last.index) / last.total) * 100));
+            document.getElementById('continue-bar-fill').style.width = pct + '%';
+            card.hidden = false;
+            document.getElementById('home-sub').textContent = 'Học tiếp chỗ đang dở, hoặc chọn cấp độ khác bên dưới.';
+        }
+
+        // ---- Tiến độ từng cấp ----
+        // Khách: đọc tiến độ lưu trên thiết bị (cùng key với trang học)
+        function guestSummary() {
+            var out = {};
+            Object.keys(TYPES).forEach(function (type) {
+                out[type] = {};
+                LEVELS.forEach(function (level) {
+                    var learned = 0, unlearned = 0, map = {};
+                    try { map = JSON.parse(localStorage.getItem('guestProgress_' + type + '_' + level) || '{}'); } catch (e) {}
+                    Object.keys(map).forEach(function (id) {
+                        if (map[id] === 'learned') learned++;
+                        else if (map[id] === 'unlearned') unlearned++;
+                    });
+                    out[type][level] = { learned: learned, unlearned: unlearned };
+                });
+            });
+            return out;
+        }
+
+        function paintLevels(counts, summary) {
+            // Cấp chưa có dữ liệu: làm mờ + dồn xuống cuối, để cấp học được nằm trên cùng
+            var grid = document.querySelector('.level-grid');
+            LEVELS.slice().reverse().forEach(function (level) { // giữ thứ tự N5 -> N1 trong mỗi nhóm
+                var empty = Object.keys(TYPES).every(function (type) { return !(counts[type] && counts[type][level]); });
+                var card = document.getElementById('home-level-' + level);
+                card.classList.toggle('is-empty', empty);
+                if (empty) grid.appendChild(card);
+            });
+            Object.keys(TYPES).forEach(function (type) {
+                LEVELS.forEach(function (level) {
+                    var total = (counts[type] && counts[type][level]) || 0;
+                    var s = (summary && summary[type] && summary[type][level]) || { learned: 0, unlearned: 0 };
+                    var pct = total ? Math.round((s.learned / total) * 100) : 0;
+                    document.getElementById('home-bar-' + type + '-' + level).style.width = pct + '%';
+                    document.getElementById('home-pct-' + type + '-' + level).textContent = s.learned ? pct + '%' : '';
+                    document.getElementById('home-meta-' + type + '-' + level).textContent = total
+                        ? (s.learned ? s.learned + ' / ' + total + ' đã thuộc' : total + ' thẻ')
+                        : 'Chưa có dữ liệu';
+                    var unl = document.getElementById('home-unl-' + type + '-' + level);
+                    if (s.unlearned > 0) {
+                        unl.textContent = '⚠ ' + s.unlearned;
+                        unl.setAttribute('aria-label', 'Ôn ' + s.unlearned + ' từ chưa thuộc');
+                        unl.hidden = false;
+                    } else {
+                        unl.hidden = true;
+                    }
+                });
+            });
+        }
+
+        renderContinue();
+
+        var countsReq = fetch('/api/counts').then(function (r) { return r.json(); });
+        var summaryReq = LOGGED_IN
+            ? fetch('/api/progress-summary?detail=1', { credentials: 'same-origin' })
+                .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+                .catch(function () { return null; })
+            : Promise.resolve(guestSummary());
+
+        Promise.all([countsReq, summaryReq])
+            .then(function (r) { paintLevels(r[0], r[1]); })
+            .catch(function (e) { console.warn('Không tải được tiến độ trang chủ:', e); });
+    })();
+    </script>
     <% } %>
 
     <script>

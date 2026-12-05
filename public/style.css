@@ -1274,3 +1274,336 @@ h1, h2, h3 {
 .container a:not(.btn):hover { color: var(--gold); }
 /* Ô chọn, ô file... mặc định của trình duyệt cũng chuyển tối theo */
 :root[data-theme="dark"] { color-scheme: dark; }
+
+/* =========================================================
+   MÀN HỌC: thanh tiến độ, chồng thẻ, đổi màu khi vuốt
+   ========================================================= */
+.study-progress {
+    height: 5px;
+    margin: 0 auto 4px;
+    max-width: 420px;
+    border-radius: 999px;
+    background: var(--border);
+    overflow: hidden;
+}
+.study-progress-fill {
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--gold), var(--emerald-soft));
+    transition: width 0.3s ease;
+}
+
+/* Chồng thẻ: thẻ kế tiếp nằm phía sau, hơi nhỏ và thấp hơn */
+.card-stack {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.card-stack .card-scene { position: relative; z-index: 1; }
+.card-behind {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--paper-alt);
+    box-shadow: var(--shadow-sm);
+    color: var(--ink-strong);
+    transform: translate3d(0, 10px, 0) scale(0.94);
+    transform-origin: center bottom;
+    transition: transform 0.18s ease-out;
+    pointer-events: none;
+}
+.card-behind.is-empty { visibility: hidden; }
+.card-behind h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: clamp(24px, 7vw, 40px);
+    margin: 0 0 10px;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+.card-behind p { margin: 0; font-size: 17px; color: var(--ink-soft); }
+
+/* Lớp phủ xanh/đỏ khi kéo thẻ (độ đậm do JS chỉnh theo khoảng kéo) */
+.swipe-tint {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    border-radius: var(--radius-md);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.count-badge { display: none; }
+
+/* Thiết bị cảm ứng: không có bàn phím -> ẩn gợi ý phím tắt */
+@media (hover: none) {
+    .kbd-hint, .hint-row { display: none; }
+}
+
+/* =========================================================
+   MÀN HỌC TRÊN ĐIỆN THOẠI: thẻ to theo màn hình, nút trong tầm ngón cái
+   ========================================================= */
+@media (max-width: 600px) {
+    /* .container có animation riseIn giữ lại transform -> phần tử fixed bên trong sẽ không bám
+       theo màn hình. Tắt riêng ở màn học để thanh nút đáy dính đúng đáy. */
+    .page-study .container {
+        animation: none;
+        margin: 8px auto;
+        padding: 14px 12px 18px;
+    }
+    .page-study { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+    .page-study .container h2 { margin: 0 0 6px; font-size: 1.05rem; }
+    .page-study .guest-note { font-size: 12px; line-height: 1.45; padding: 7px 10px; margin-bottom: 8px; }
+    /* Thanh công cụ gọn 1 hàng */
+    .page-study .toolbar { margin: 8px 0 4px; gap: 6px; flex-wrap: nowrap; }
+    .page-study .toolbar .btn-tool { padding: 8px 11px; font-size: 12.5px; white-space: nowrap; }
+    .page-study .tool-state { display: none; }
+    .page-study .kbd-hint { display: none; }
+    .page-study .hint-row { display: none; }
+
+    /* Thẻ chiếm hết bề ngang và phần lớn chiều cao còn lại */
+    .page-study .card-nav-wrapper { margin: 10px 0 6px; gap: 0; }
+    .page-study .card-scene {
+        height: max(260px, min(560px, calc(100vh - 375px)));
+        height: max(260px, min(560px, calc(100dvh - 375px)));
+    }
+
+    /* Thanh nút đáy */
+    .page-study #action-btns,
+    .page-study #srs-btns {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
+        margin: 0;
+        gap: 8px;
+        padding: 10px 62px calc(10px + env(safe-area-inset-bottom));
+        background: var(--paper-alt);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -6px 20px rgba(13, 20, 36, 0.08);
+    }
+    .page-study #action-btns .btn,
+    .page-study #srs-btns .btn-srs {
+        min-height: 48px;
+        padding: 10px 4px;
+        font-size: 0.95rem;
+    }
+
+    /* Mũi tên ‹ › hai bên thanh nút đáy (cùng hàng, trong tầm ngón cái) */
+    .page-study .nav-arrow {
+        position: fixed;
+        z-index: 41;
+        bottom: calc(14px + env(safe-area-inset-bottom));
+        width: 42px;
+        height: 42px;
+    }
+    .page-study .nav-arrow-left { left: 10px; }
+    .page-study .nav-arrow-right { right: 10px; }
+
+    /* Hàng đếm ẩn trên điện thoại: số đã hiện trên 2 nút ở thanh đáy */
+    .page-study #counter-stats { display: none !important; }
+    /* Số đếm là bong bóng nhỏ ở góc nút -> không chiếm chỗ, chữ nút không bị xuống dòng */
+    .page-study #action-btns .btn { position: relative; white-space: nowrap; }
+    .page-study .count-badge {
+        display: inline-block;
+        position: absolute;
+        top: -7px;
+        right: -2px;
+        min-width: 22px;
+        padding: 1px 6px;
+        box-sizing: border-box;
+        border-radius: 999px;
+        background: var(--paper-alt);
+        border: 1px solid currentColor;
+        font-size: 11.5px;
+        font-weight: 800;
+        line-height: 16px;
+        text-align: center;
+    }
+    .page-study #btn-mark-unknown .count-badge { color: var(--ruby); }
+    .page-study #btn-mark-known .count-badge { color: var(--emerald); }
+
+    /* Thông báo nổi không bị thanh nút đáy che */
+    .page-study .session-expired-bar,
+    .page-study #sync-toast { bottom: calc(92px + env(safe-area-inset-bottom)) !important; }
+}
+
+/* =========================================================
+   TRANG CHỦ: Tiếp tục học + lưới cấp độ
+   ========================================================= */
+.home {
+    max-width: 760px;
+    margin: 36px auto 48px;
+    padding: 0 16px;
+    animation: riseIn 0.45s ease-out;
+}
+.home-hero { text-align: center; margin-bottom: 22px; }
+.home-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+    color: var(--ink-strong);
+    margin: 0 0 6px;
+}
+.home-sub { margin: 0 0 18px; color: var(--ink-soft); font-size: 15px; }
+
+.continue-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 16px 18px;
+    text-align: left;
+    text-decoration: none;
+    color: var(--gold-soft);
+    border-radius: var(--radius-md);
+    background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+    box-shadow: var(--shadow-md);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.continue-card[hidden] { display: none; }
+.continue-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.continue-card:active { transform: scale(0.98); }
+.continue-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 3px; /* tam giác ▶ trông cân giữa */
+    box-sizing: border-box;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 18px;
+}
+.continue-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.continue-label { font-size: 12px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; opacity: 0.8; }
+.continue-title { font-size: 18px; font-weight: 800; color: #f6f1e4; }
+.continue-meta { font-size: 13px; opacity: 0.85; }
+.continue-bar {
+    display: block;
+    height: 5px;
+    margin-top: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+}
+.continue-bar-fill {
+    display: block;
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: var(--gold);
+    transition: width 0.4s ease;
+}
+
+.level-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+}
+.level-card {
+    padding: 14px 14px 8px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--paper-alt);
+    box-shadow: var(--shadow-sm);
+}
+.level-card-head { margin-bottom: 6px; }
+.level-badge {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: var(--navy);
+    color: var(--gold-soft);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+.level-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid var(--border);
+}
+.level-row:first-of-type { border-top: none; }
+.level-row-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 4px;
+    text-decoration: none;
+    color: var(--ink);
+    border-radius: 10px;
+}
+.level-row-main:active { background: rgba(201, 162, 77, 0.10); }
+.level-row-top { display: flex; justify-content: space-between; align-items: baseline; }
+.level-row-name { font-weight: 800; font-size: 15.5px; color: var(--ink-strong); }
+.level-row-pct { font-weight: 800; font-size: 13px; color: var(--emerald-soft); }
+.level-bar {
+    display: block;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--border);
+    overflow: hidden;
+}
+.level-bar-fill {
+    display: block;
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--gold), var(--emerald-soft));
+    transition: width 0.5s ease;
+}
+.level-row-meta { font-size: 12.5px; color: var(--ink-soft); }
+.level-row-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.level-chip {
+    min-width: 44px; /* vùng chạm >= 44px */
+    height: 40px;
+    padding: 0 10px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--paper);
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+}
+.level-chip[hidden] { display: none; }
+.level-chip:hover { border-color: var(--gold); }
+.level-chip-warn { color: var(--ruby-soft); border-color: rgba(143, 59, 70, 0.35); }
+
+@media (max-width: 600px) {
+    .home { margin: 4px auto 32px; padding: 0 12px; }
+    .level-grid { grid-template-columns: 1fr; gap: 12px; }
+    .continue-card { padding: 14px; gap: 12px; }
+    .continue-title { font-size: 16.5px; }
+}
+
+/* Cấp chưa có dữ liệu: mờ, không bấm được, nằm cuối lưới */
+.level-soon { display: none; margin-left: 8px; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+.level-card.is-empty { opacity: 0.55; }
+.level-card.is-empty .level-soon { display: inline; }
+.level-card.is-empty .level-row-main,
+.level-card.is-empty .level-chip { pointer-events: none; }
+.level-card.is-empty .level-bar,
+.level-card.is-empty .level-row-actions { display: none; }

@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <script>
         // Áp dụng theme (sáng/tối) đã lưu NGAY LẬP TỨC, trước khi trang vẽ ra,
         // để tránh bị nháy sáng 1 khoảnh khắc rồi mới chuyển tối.
@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="/style.css">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1/dist/confetti.browser.min.js"></script>
 </head>
-<body>
+<body class="page-study">
     <%- include('index.ejs') %>
 
     <div class="container" id="app">
@@ -36,6 +36,7 @@
         <% } %>
 
         <div id="stats" style="font-weight: 700; color: var(--ink-soft); margin-bottom: 6px; letter-spacing: 0.3px;"></div>
+        <div class="study-progress" aria-hidden="true"><div class="study-progress-fill" id="study-progress-fill"></div></div>
 
         <!-- Thanh công cụ: nút dùng thường xuyên để ngoài; các nút làm thay đổi/mất lượt học
              (Trộn thẻ / SRS / Học lại / Xoá tiến độ) gom vào menu "Tuỳ chọn" để tránh bấm nhầm -->
@@ -58,13 +59,18 @@
         <div class="card-nav-wrapper" id="card-nav-wrapper">
             <button class="nav-arrow nav-arrow-left" id="btn-prev" onclick="prevCard()" title="Thẻ trước (←)" aria-label="Thẻ trước">&#8249;</button>
 
-            <div class="card-scene" id="card-scene" onclick="handleCardClick()">
-                <div class="card-inner" id="card-inner">
-                    <div class="card-front" id="card-front"></div>
-                    <div class="card-back" id="card-back"></div>
+            <div class="card-stack">
+                <!-- Thẻ KẾ TIẾP nằm sẵn phía sau (chỉ mặt trước), vuốt thẻ trên đi là thấy ngay -->
+                <div class="card-behind" id="card-behind" aria-hidden="true"></div>
+                <div class="card-scene" id="card-scene" onclick="handleCardClick()">
+                    <div class="card-inner" id="card-inner">
+                        <div class="card-front" id="card-front"></div>
+                        <div class="card-back" id="card-back"></div>
+                    </div>
+                    <div class="swipe-tint" id="swipe-tint" aria-hidden="true"></div>
+                    <div class="swipe-hint swipe-hint-left" id="swipe-hint-left">CHƯA THUỘC</div>
+                    <div class="swipe-hint swipe-hint-right" id="swipe-hint-right">ĐÃ THUỘC</div>
                 </div>
-                <div class="swipe-hint swipe-hint-left" id="swipe-hint-left">CHƯA THUỘC</div>
-                <div class="swipe-hint swipe-hint-right" id="swipe-hint-right">ĐÃ THUỘC</div>
             </div>
 
             <button class="nav-arrow nav-arrow-right" id="btn-next" onclick="nextCard()" title="Thẻ tiếp theo (→)" aria-label="Thẻ tiếp theo">&#8250;</button>
@@ -73,8 +79,8 @@
         <div class="hint-row">Space/Enter: lật thẻ · ←/→: chuyển thẻ · 1/2: đánh dấu · vuốt trái/phải trên di động · đánh dấu lại một thẻ sẽ luôn thay thế lượt trước đó</div>
 
         <div class="btn-group" id="action-btns">
-            <button class="btn btn-danger" id="btn-mark-unknown" onclick="markCard(false)">Chưa thuộc <span class="kbd-hint">1</span></button>
-            <button class="btn btn-success" id="btn-mark-known" onclick="markCard(true)">Đã thuộc <span class="kbd-hint">2</span></button>
+            <button class="btn btn-danger" id="btn-mark-unknown" onclick="markCard(false)">Chưa thuộc <span class="kbd-hint">1</span><span class="count-badge" id="badge-unknown"></span></button>
+            <button class="btn btn-success" id="btn-mark-known" onclick="markCard(true)">Đã thuộc <span class="kbd-hint">2</span><span class="count-badge" id="badge-known"></span></button>
         </div>
 
         <div class="btn-group srs-btn-group" id="srs-btns" style="display:none;">
@@ -330,7 +336,9 @@ function updateFuriganaToggleUI() {
     const btn = document.getElementById('btn-toggle-furigana');
     if (!btn) return;
     const on = isFuriganaVisible();
-    btn.innerText = on ? 'あ Phiên âm: HIỆN' : 'あ Phiên âm: ẨN';
+    // Trên điện thoại ẩn phần ": HIỆN/ẨN" cho gọn (trạng thái vẫn thấy qua màu nút: tô đậm = đang hiện)
+    btn.innerHTML = 'あ Phiên âm<span class="tool-state">: ' + (on ? 'HIỆN' : 'ẨN') + '</span>';
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     btn.classList.toggle('btn-tool-active', on);
 }
 
@@ -558,6 +566,9 @@ function updateCounters() {
     const { known, unknown } = computeCounts();
     document.getElementById('count-known').innerText = known;
     document.getElementById('count-unknown').innerText = unknown;
+    // Trên điện thoại hàng đếm bên dưới được ẩn, số hiện ngay trên 2 nút ở thanh đáy
+    document.getElementById('badge-known').innerText = known;
+    document.getElementById('badge-unknown').innerText = unknown;
 }
 
 function updateUndoButton() {
@@ -571,6 +582,44 @@ function updateSrsToggleUI() {
     btn.classList.toggle('btn-tool-active', on);
     document.getElementById('action-btns').style.display = on ? 'none' : 'flex';
     document.getElementById('srs-btns').style.display = on ? 'flex' : 'none';
+}
+
+// ==== Thanh tiến độ + thẻ phía sau + "đang học dở" cho nút Tiếp tục ở trang chủ ====
+function setStudyProgress(done, total) {
+    const pct = total > 0 ? Math.min(100, Math.round((done / total) * 100)) : 0;
+    document.getElementById('study-progress-fill').style.width = pct + '%';
+}
+
+// Thẻ kế tiếp hiện mờ phía sau (chỉ mặt trước). Không có thẻ kế tiếp thì ẩn.
+function renderBehindCard() {
+    const behind = document.getElementById('card-behind');
+    const next = currentQueue[currentIndex + 1];
+    resetBehindCard();
+    if (!next) { behind.classList.add('is-empty'); behind.innerHTML = ''; return; }
+    behind.classList.remove('is-empty');
+    const front = next.kanji || next.structure || '';
+    const reading = (next.kanji && next.furigana && isFuriganaVisible()) ? `<p>(${next.furigana})</p>` : '';
+    behind.innerHTML = `<h3>${front}</h3>${reading}`;
+}
+function resetBehindCard() {
+    const behind = document.getElementById('card-behind');
+    behind.style.transition = 'none';
+    behind.style.transform = '';
+    void behind.offsetWidth;
+    behind.style.transition = '';
+}
+
+// Trang chủ đọc key này để hiện nút "Tiếp tục học" (lưu trên thiết bị, dùng cho cả khách lẫn tài khoản)
+function saveLastStudy(done) {
+    try {
+        localStorage.setItem('lastStudy', JSON.stringify({
+            type: typeKey, level: levelKey, mode: modeKey,
+            index: done ? currentQueue.length : currentIndex,
+            total: currentQueue.length,
+            done: !!done,
+            ts: Date.now()
+        }));
+    } catch (e) {}
 }
 
 function renderCard() {
@@ -595,6 +644,8 @@ function renderCard() {
         if (currentQueue && currentQueue.length > 0) {
             document.getElementById('stats').innerText = ''; // bỏ dòng "Thẻ N / N" cũ
             document.getElementById('complete-screen').style.display = 'block';
+            setStudyProgress(1, 1);
+            saveLastStudy(true);
         } else {
             document.getElementById('stats').innerText = "Chưa có từ nào trong danh mục này.";
         }
@@ -605,6 +656,9 @@ function renderCard() {
     document.getElementById('card-scene').classList.remove('is-flipped');
     const card = currentQueue[currentIndex];
     document.getElementById('stats').innerText = `Thẻ ${currentIndex + 1} / ${currentQueue.length}`;
+    setStudyProgress(currentIndex, currentQueue.length);
+    renderBehindCard();
+    saveLastStudy(false);
 
     document.getElementById('btn-prev').disabled = currentIndex === 0;
     document.getElementById('btn-next').disabled = currentIndex >= currentQueue.length - 1;
@@ -973,6 +1027,14 @@ const cardInner = document.getElementById('card-inner');
 // (card-inner đang dùng transform: rotateY(180deg) để lật thẻ -> ghi đè sẽ làm thẻ bật về mặt trước).
 const hintLeft = document.getElementById('swipe-hint-left');
 const hintRight = document.getElementById('swipe-hint-right');
+const swipeTint = document.getElementById('swipe-tint');
+const cardBehind = document.getElementById('card-behind');
+let crossedThreshold = false; // đã vượt ngưỡng trong cử chỉ này chưa (để rung 1 lần)
+
+// Rung nhẹ (Android; iPhone không hỗ trợ rung từ web -> bỏ qua êm)
+function haptic(ms) {
+    try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {}
+}
 let touchStartX = 0, touchStartY = 0, touchDX = 0, isDragging = false, justSwiped = false;
 let swipeAxis = null;      // null = chưa xác định, 'x' = đang vuốt ngang, 'y' = người dùng đang cuộn dọc
 let swipeAnimating = false; // đang chạy hiệu ứng bay ra -> bỏ qua cử chỉ mới
@@ -983,9 +1045,15 @@ const FLY_OUT_MS = 220;
 
 function setSceneTransform(dx) {
     const rot = Math.max(-15, Math.min(15, dx / 12));
+    const p = Math.min(1, Math.abs(dx) / SWIPE_THRESHOLD); // 0 -> 1 khi tới ngưỡng
     scene.style.transform = dx ? `translate3d(${dx}px,0,0) rotate(${rot}deg)` : '';
-    hintLeft.style.opacity = dx < -20 ? Math.min(1, -dx / SWIPE_THRESHOLD) : 0;
-    hintRight.style.opacity = dx > 20 ? Math.min(1, dx / SWIPE_THRESHOLD) : 0;
+    hintLeft.style.opacity = dx < -20 ? p : 0;
+    hintRight.style.opacity = dx > 20 ? p : 0;
+    // Thẻ ngả dần sang xanh (Đã thuộc) / đỏ (Chưa thuộc) theo hướng kéo
+    swipeTint.style.background = dx > 0 ? 'var(--emerald)' : 'var(--ruby)';
+    swipeTint.style.opacity = dx ? (p * 0.32).toFixed(3) : 0;
+    // Thẻ phía sau phóng dần lên chỗ thẻ trên
+    cardBehind.style.transform = dx ? `translate3d(0,${(10 * (1 - p)).toFixed(1)}px,0) scale(${(0.94 + 0.06 * p).toFixed(3)})` : '';
 }
 
 function resetSwipeState() {
@@ -1002,8 +1070,10 @@ scene.addEventListener('touchstart', (e) => {
     touchDX = 0;
     swipeAxis = null;
     isDragging = true;
+    crossedThreshold = false;
     justSwiped = false; // chạm mới -> không được nuốt cú chạm lật thẻ kế tiếp
     scene.style.transition = 'none';
+    cardBehind.style.transition = 'none';
 }, { passive: true });
 
 scene.addEventListener('touchmove', (e) => {
@@ -1019,6 +1089,10 @@ scene.addEventListener('touchmove', (e) => {
     if (swipeAxis !== 'x') return;
 
     touchDX = dx;
+    // Rung 1 lần khi vừa kéo qua ngưỡng: báo "thả tay là đánh dấu"
+    const over = Math.abs(dx) >= SWIPE_THRESHOLD;
+    if (over && !crossedThreshold) haptic(8);
+    crossedThreshold = over;
     cancelAnimationFrame(rafId);
     rafId = requestAnimationFrame(() => setSceneTransform(touchDX));
 }, { passive: true });
@@ -1028,6 +1102,7 @@ function finishSwipe() {
     const dx = touchDX;
     const wasHorizontal = swipeAxis === 'x';
     resetSwipeState();
+    cardBehind.style.transition = '';
     if (!wasHorizontal) { setSceneTransform(0); return; }
 
     if (Math.abs(dx) >= SWIPE_THRESHOLD) {
@@ -1039,6 +1114,11 @@ function finishSwipe() {
         scene.style.transform = `translate3d(${known ? out : -out}px,0,0) rotate(${known ? 20 : -20}deg)`;
         hintLeft.style.opacity = 0;
         hintRight.style.opacity = 0;
+        swipeTint.style.opacity = 0;
+        // Thẻ phía sau tiến hẳn lên đúng vị trí thẻ trên, để lúc đổi thẻ trông liền mạch
+        cardBehind.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
+        cardBehind.style.transform = 'translate3d(0,0,0) scale(1)';
+        haptic(15);
 
         setTimeout(() => {
             // Đổi sang thẻ mới khi thẻ cũ đã bay hẳn ra ngoài: tắt transition để thẻ mới
@@ -1049,16 +1129,12 @@ function finishSwipe() {
             if (isSrsEnabled()) gradeCard(known ? 2 : 0, { instant: true });
             else markCard(known, { instant: true });
 
-            // Thẻ mới xuất hiện tại chỗ: hơi nhỏ + mờ rồi phóng về bình thường
+            // Thẻ phía sau đã nằm đúng chỗ và hiện đúng mặt trước của thẻ mới -> đặt thẻ trên về giữa
+            // ngay lập tức (không hiệu ứng) là liền mạch; renderCard() đã đưa thẻ sau mới về chỗ chờ.
             setSceneTransform(0);
-            scene.style.opacity = '0';
-            scene.style.transform = 'scale(0.94)';
-            void scene.offsetWidth; // ép trình duyệt áp trạng thái ban đầu trước khi bật transition
+            void scene.offsetWidth; // ép trình duyệt áp vị trí mới trước khi bật lại transition
             cardInner.style.transition = '';
-            scene.style.transition = 'transform 200ms ease-out, opacity 200ms ease-out';
-            scene.style.opacity = '';
-            scene.style.transform = '';
-            setTimeout(() => { scene.style.transition = ''; }, 220);
+            scene.style.transition = '';
             swipeAnimating = false;
             setTimeout(() => { justSwiped = false; }, 350); // phòng khi trình duyệt không bắn click sau khi vuốt
         }, FLY_OUT_MS);
@@ -1074,6 +1150,7 @@ scene.addEventListener('touchend', finishSwipe);
 scene.addEventListener('touchcancel', () => {
     if (!isDragging) return;
     resetSwipeState();
+    cardBehind.style.transition = '';
     scene.style.transition = 'transform 180ms ease-out';
     setSceneTransform(0);
 });

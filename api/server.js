@@ -239,28 +239,35 @@ app.delete('/api/progress/:type/:level/:cardId', requireAuth, async (req, res) =
 
 // API: Số thẻ ĐÃ THUỘC theo từng type+level của tài khoản đang đăng nhập
 // -> { 'tu-vung': { n1: 12, ... }, 'ngu-phap': { ... } }  (dùng cho Dashboard + thanh % ở navbar)
+// ?detail=1 -> { 'tu-vung': { n1: { learned: 12, unlearned: 3 }, ... } } cho trang chủ.
 app.get('/api/progress-summary', requireAuth, async (req, res) => {
     const types = ['tu-vung', 'ngu-phap'];
     const levels = ['n1', 'n2', 'n3', 'n4', 'n5'];
+    const detail = req.query.detail === '1';
+    const statuses = detail ? ['learned', 'unlearned'] : ['learned']; // phải khớp STATUS_* trong quizlet.ejs
     const result = {};
     const jobs = [];
 
     types.forEach(type => {
         result[type] = {};
         levels.forEach(level => {
-            jobs.push(
-                supabaseAdmin
-                    .from('user_progress')
-                    .select('card_id', { count: 'exact', head: true })
-                    .eq('user_id', req.user.id)
-                    .eq('type', type)
-                    .eq('level', level)
-                    .eq('status', 'learned') // phải khớp STATUS_LEARNED trong quizlet.ejs
-                    .then(({ count, error }) => {
-                        if (error) throw error;
-                        result[type][level] = count || 0;
-                    })
-            );
+            if (detail) result[type][level] = { learned: 0, unlearned: 0 };
+            statuses.forEach(status => {
+                jobs.push(
+                    supabaseAdmin
+                        .from('user_progress')
+                        .select('card_id', { count: 'exact', head: true })
+                        .eq('user_id', req.user.id)
+                        .eq('type', type)
+                        .eq('level', level)
+                        .eq('status', status)
+                        .then(({ count, error }) => {
+                            if (error) throw error;
+                            if (detail) result[type][level][status] = count || 0;
+                            else result[type][level] = count || 0;
+                        })
+                );
+            });
         });
     });
 
