@@ -17,7 +17,6 @@
             }
         } catch (e) {}
     </script>
-    <title>JLPT Quizlet App</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -26,6 +25,7 @@
 <body>
 
     <% var isLoggedIn = (typeof user !== 'undefined' && user) ? true : false; %>
+    <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && currentUrl !== '/') ? '?next=' + encodeURIComponent(currentUrl) : ''); %>
     <nav class="navbar">
         <div class="nav-item">
             <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank">textBook</a>
@@ -118,7 +118,7 @@
                     </form>
                 </div>
             <% } else { %>
-                <a href="/login">Đăng nhập</a>
+                <a href="<%= loginHref %>">Đăng nhập</a>
             <% } %>
         </div>
 
@@ -131,10 +131,13 @@
     <!-- Nút nổi để hiện lại thanh menu khi đang ẩn -->
     <button class="header-restore-btn" id="btn-show-header" type="button" title="Hiện lại thanh menu" aria-label="Hiện lại thanh menu" style="display:none;">☰</button>
 
+    <% if (typeof isHome !== 'undefined' && isHome) { %>
+    <!-- Chỉ hiện ở trang chủ: file này còn được include làm thanh menu cho các trang khác -->
     <div class="container">
         <!-- <h1>HỌC ĐÊ LÊ HỒNG!</h1> -->
         <p>Hãy chọn mục học trên Thanh Menu để bắt đầu.</p>
     </div>
+    <% } %>
 
     <script>
     (function () {

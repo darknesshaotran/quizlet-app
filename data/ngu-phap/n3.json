@@ -9,7 +9,7 @@
   {
     "id": "2",
     "kanji": "~ようなら",
-    "furigana": "Thể thường (Aな -> な/であれば, N -> の/であれば) ＋ ようなら",
+    "furigana": "Thể thường (Aな -> な/である, N -> の/である) ＋ ようなら",
     "example": "1. 忙しいようなら、無理に参加しなくてもいいですよ。(Nếu bạn bận thì không cần miễn cưỡng tham gia đâu.)\n2. 仕事が早く終わるようなら、ぜひ忘年会に参加してください。(Nếu công việc xong sớm thì cậu nhất định phải tham gia tiệc tất niên đấy nhé!)\n3. 明日天気がいいようなら、サッカーをしましょう。(Nếu ngày mai thời tiết đẹp thì chúng mình chơi bóng đá nhé!)",
     "meaning": "Ý nghĩa: Nếu như... (giả sử xảy ra một tình huống nào đó)\nCách dùng: Dùng để giả định tình huống có thể xảy ra trong tương lai, từ đó đưa ra hướng xử lý, hành động hoặc lời khuyên ở vế sau. Sắc thái mềm mại, lịch sự, tôn trọng quyết định của người nghe."
   },
@@ -380,7 +380,7 @@
   {
     "id": "55",
     "kanji": "~だけでなく",
-    "furigana": "Thể thường (Aな/N không có だ) ＋ だけでなく",
+    "furigana": "Thể thường (Aな -> な, N bỏ だ) ＋ だけでなく",
     "example": "1. この木は、日本にだけでなく、中国や韓国にもある。(Cây này không chỉ có ở Nhật Bản mà còn có ở Trung Quốc và Hàn Quốc.)\n2. 彼は仕事が早いだけでなく、丁寧だ。(Anh ấy không chỉ làm việc nhanh mà còn rất tỉ mỉ.)\n3. 試合に負けただけでなく、けがもしてしまった。(Tôi không chỉ thua trận đấu mà còn bị chấn thương nữa.)",
     "meaning": "Ý nghĩa: Không chỉ... mà còn...\nCách dùng: Diễn tả ý nghĩa không chỉ riêng sự việc/đối tượng đó mà còn có cái khác nữa (vế sau thường đi với も)."
   },
@@ -554,7 +554,7 @@
   },
   {
     "id": "80",
-    "kanji": "~こともある / ~ thư thoảng",
+    "kanji": "~こともある / ~ことがある",
     "furigana": "Vる・Vない ＋ こともある / ことがある",
     "example": "1. たまに quan trọng 朝ご飯を食べないこともある。(Thỉnh thoảng cũng có lúc tôi không ăn sáng.)\n2. 優しい quan trọng 彼女も、 quan trọng 怒ることがある。(Ngay cả người hiền lành như cô ấy cũng có lúc nổi giận.)\n3. バスが quan trọng 遅れることがあるので、 quan trọng 電車で行きます。(Vì đôi khi xe buýt cũng bị trễ nên tôi sẽ đi bằng tàu điện.)",
     "meaning": "Ý nghĩa: Cũng có lúc... / Đôi khi...\nCách dùng: Diễn tả một việc thỉnh thoảng mới xảy ra, không thường xuyên."
@@ -637,7 +637,7 @@
   },
   {
     "id": "92",
-    "kanji": "~はもちろ〜んも",
+    "kanji": "~はもちろん~も",
     "furigana": "N1 ＋ はもちろん ＋ N2 ＋ も",
     "example": "1. 彼は日本語はもちろん、英語もペラペラだ。(Anh ấy thì tiếng Nhật là đương nhiên rồi, ngay cả tiếng Anh cũng nói rất lưu khoát.)\n2. このレストランは味はもちろん、サービスも素晴らしい。(Nhà hàng này hương vị là đương nhiên rồi, cả dịch vụ cũng tuyệt vời.)\n3. 大人はもちろん、子どもも楽しめる。(Người lớn là đương nhiên rồi, ngay cả trẻ em cũng có thể vui chơi.)",
     "meaning": "Ý nghĩa: Không chỉ N1 mà ngay cả N2 cũng...\nCách dùng: Đưa N1 ra làm điều đương nhiên, sau đó bổ sung thêm N2 để nhấn mạnh quy mô hoặc phạm vi rộng hơn."
@@ -666,7 +666,7 @@
   {
     "id": "96",
     "kanji": "~代わりに (2)",
-    "furigana": "Vる・Aい・Aな・Nの ＋ 代わりに (thay cho ~)",
+    "furigana": "Vる・Aい・Aな・Nの ＋ 代わりに (bù lại/đổi lại ~)",
     "example": "1. この部屋は狭い代わりに、家賃が安い。(Căn phòng này hẹp nhưng bù lại giá thuê rẻ.)\n2. 日本語を教えてあげる代わりに、英語を教えてください。(Tôi sẽ dạy tiếng Nhật cho bạn, bù lại hãy dạy tiếng Anh cho tôi nhé.)\n3. 日曜日に働いた代わりに、月曜日に休んだ。(Tôi đã làm việc vào Chủ nhật, đổi lại tôi đã nghỉ vào thứ Hai.)",
     "meaning": "Ý nghĩa: Thay cho... / Bù lại... / Đổi lại...\nCách dùng: Diễn tả sự bù trừ giữa hai mặt, vế trước có nhược điểm/tác động thì vế sau bù lại lợi ích hoặc ngược lại."
   },
@@ -743,7 +743,7 @@
   {
     "id": "107",
     "kanji": "~たって / ~だって",
-    "furigana": "Vた / Aかった / Aな・N ＋ だって",
+    "furigana": "Vた / Aかった ＋ って ; Aな・N ＋ だって",
     "example": "1. 今から走ったって間に合わない。(Dù bây giờ có chạy thì cũng không kịp đâu.)\n2. 高かったって、欲しいものは買う。(Dù có đắt thì món đồ mình thích mình vẫn sẽ mua.)\n3. 誰だって失敗することはある。(Dù là ai đi nữa thì cũng có lúc thất bại.)",
     "meaning": "Ý nghĩa: Dù... đi nữa / Cho dù...\nCách dùng: Hình thức giao tiếp thân mật trong văn nói của ~ても / ~でも."
   },
@@ -1036,8 +1036,8 @@
   },
   {
     "id": "149",
-    "kanji": "~に違いにない",
-    "furigana": "Thể thường (Aな/N bỏ だ) ＋ に違いにない",
+    "kanji": "~に違いない",
+    "furigana": "Thể thường (Aな/N bỏ だ) ＋ に違いない",
     "example": "1. 犯人は彼に違いない。(Thủ phạm chắc chắn là hắn ta.)\n2. これだけ練習したのだから、 thành công (成功するに違いない)。(Đã luyện tập đến mức này thì chắc chắn sẽ thành công.)\n3. 彼は疲れているに違いない。(Chắc chắn là anh ấy đang rất mệt.)",
     "meaning": "Ý nghĩa: Chắc chắn là... / Không thể sai được\nCách dùng: Thể hiện phán đoán suy luận có tính phỏng đoán căn cứ mạnh mẽ của người nói."
   },
@@ -1088,7 +1088,7 @@
     "kanji": "~かのように / ~かのような / ~かのようだ",
     "furigana": "Thể thường (Aな/N là である) ＋ かのようだ / かのように / かのような",
     "example": "1. 彼はまるですべてを知っているかのように話す。(Anh ta nói chuyện cứ như thể là biết hết mọi thứ vậy.)\n2. まだ春ではないのに、 sakura (桜が咲いているかのように見えた)。(Dù chưa phải mùa xuân nhưng trông cứ như hoa anh đào đang nở vậy.)\n3. まるで夢であるかのような thời gian (時間だった)。(Đó là khoảng thời gian giống hệt như một giấc mơ vậy.)",
-    "meaning": "Ý nghĩa: Cứ như thể là... / Trông giống như là...\nCách dùng: So sánh giả định một sự việc không có thật nhưng thực tế lại diễn ra giống hệt như vậy."
+    "meaning": "Ý nghĩa: Cứ như thể là... / Trông giống như là...\nCách dùng: Ví von, so sánh như thể là một sự việc nào đó, dù thực tế không phải như vậy."
   },
   {
     "id": "157",

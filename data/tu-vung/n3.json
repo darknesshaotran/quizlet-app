@@ -597,7 +597,7 @@
     "furigana": "べつ",
     "hanviet": "BIỆT",
     "example": "",
-    "meaning": "Đặc biệt, khác biệt"
+    "meaning": "Khác, riêng biệt"
   },
   {
     "id": "76",
@@ -693,7 +693,7 @@
     "furigana": "ふる",
     "hanviet": "CHẤN",
     "example": "",
-    "meaning": "Vẫy, chỉ định, sa thải"
+    "meaning": "Vẫy, lắc, rắc, phân công, đá (người yêu)"
   },
   {
     "id": "88",
@@ -965,7 +965,7 @@
     "furigana": "なるべく",
     "hanviet": "",
     "example": "",
-    "meaning": "Càng... càng..., cố gắng hết sức"
+    "meaning": "Càng... càng tốt, cố gắng hết mức có thể"
   },
   {
     "id": "122",
@@ -1141,7 +1141,7 @@
     "furigana": "きょうつう",
     "hanviet": "CỘNG THÔNG",
     "example": "",
-    "meaning": "Thông thường, điểm chung"
+    "meaning": "Chung, điểm chung"
   },
   {
     "id": "144",
@@ -1413,7 +1413,7 @@
     "furigana": "いったい",
     "hanviet": "ĐỒNG NHẤT",
     "example": "□ Ittai doko ni iru no? - 一体どこにいるの？ - Rốt cuộc là anh đang ở đâu vậy? □ Ittai nani ga atta no? - 一体何があったの？ - Rốt cuộc đã xảy ra chuyện gì vậy?",
-    "meaning": "Rốt cuộc là, hẳn là"
+    "meaning": "Rốt cuộc là, (cái gì) vậy chứ"
   },
   {
     "id": "178",
@@ -1757,7 +1757,7 @@
     "furigana": "おしゃべり",
     "hanviet": "",
     "example": "□ Tomodachi to oshaberi suru - 友達とおしゃべりする - Tám chuyện với bạn bè. □ Kanojo wa oshaberi da - 彼女はおしゃべりだ - Cô ấy nói nhiều/tám chuyện.",
-    "meaning": "Nói chuyện, tán hét"
+    "meaning": "Nói chuyện, tán gẫu, người nói nhiều"
   },
   {
     "id": "221",
@@ -2453,7 +2453,7 @@
     "furigana": "であう",
     "hanviet": "XUẤT HỘI",
     "example": "□ Machi de tomodachi ni deau - 街で友達に出出会う - Tình cờ gặp bạn trên phố. □ II hon ni deau - いい本に出出会う - Tình cờ gặp/tìm được cuốn sách hay.",
-    "meaning": "Gặp tình cờ, chạm chán"
+    "meaning": "Gặp tình cờ, chạm trán"
   },
   {
     "id": "308",
@@ -4205,7 +4205,7 @@
     "furigana": "つめる",
     "hanviet": "CẬT",
     "example": "□ Nimodzu o bako ni tsumeru - 荷物を箱に詰める - Đóng nhét hành lý vào hộp. □ Kankaku o tsumeru - 間隔を詰める - Thu hẹp khoảng cách.",
-    "meaning": "Đóng nhét, thu hẹp, chôn"
+    "meaning": "Nhồi, nhét, thu hẹp (khoảng cách)"
   },
   {
     "id": "527",

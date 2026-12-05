@@ -39,7 +39,7 @@
     "kanji": "~最中だ",
     "furigana": "Nの・ Vている ＋ 最中だ",
     "example": "1. スピーチの最中に、突然電気が消えた。(Đúng lúc đang phát biểu thì đột nhiên điện bị tắt.)\n2. 重要な会議をしている最中に、携帯電話が鳴ってしまった。(Đúng lúc đang họp quan trọng thì điện thoại lại reo lên mất.)",
-    "meaning": "Ý nghĩa: Đúng lúc đang thực hiện một hành động.\nCách dùng: Được sử dụng với những từ thể hiện hành động trong thời gian ngắn (phát biểu, viết, ăn...). Vế phía sau là một sự việc có tính bất ngờ xảy ra, gây cảm giác cản trở, làm phiền hành động đang thực hiện ở đằng trước."
+    "meaning": "Ý nghĩa: Đúng lúc đang thực hiện một hành động.\nCách dùng: Được sử dụng với những từ thể hiện hành động kéo dài trong một khoảng thời gian nhất định (phát biểu, viết, ăn...). Vế phía sau là một sự việc có tính bất ngờ xảy ra, gây cảm giác cản trở, làm phiền hành động đang thực hiện ở đằng trước."
   },
   {
     "id": "7",
@@ -67,7 +67,7 @@
     "kanji": "~つつ",
     "furigana": "Vます(bỏ ます) ＋ つつ",
     "example": "1. あの空き地をどうするかについては、住民と話し合いつつ、計画を立てていきたい。(Về việc sẽ làm gì với khu đất trống đó, chúng tôi muốn vừa thảo luận với người dân vừa lập kế hoạch.)\n2. 体に良くないと知りつつも、つい夜遅くに食べてしまう。(Dù biết là không tốt cho sức khỏe nhưng tôi vẫn lỡ ăn vào lúc đêm muộn.)",
-    "meaning": "Ý nghĩa: Vừa thực hiện hành động này, vừa thực hiện hành động kia. Mẫu này có ý nghĩa giống với ながら nhưng là cách nói cứng hơn.\nCách dùng: Đi với những động từ chỉ hành động kéo dài trong thời gian ngắt quãng. Phía trước và phía sau つつ phải cùng chủ ngữ."
+    "meaning": "Ý nghĩa: Vừa thực hiện hành động này, vừa thực hiện hành động kia. Mẫu này có ý nghĩa giống với ながら nhưng là cách nói cứng hơn.\nCách dùng: Đi với những động từ chỉ hành động kéo dài liên tục trong một khoảng thời gian. Phía trước và phía sau つつ phải cùng chủ ngữ."
   },
   {
     "id": "11",
@@ -330,10 +330,10 @@
   },
   {
     "id": "48",
-    "kanji": "~にしても~にしても・~にしろ~にしろ・~にしよ~にしよ",
-    "furigana": "N・ Vる・ Vない ＋ にしても・にしろ・にしよ",
+    "kanji": "~にしても~にしても・~にしろ~にしろ・~にせよ~にせよ",
+    "furigana": "N・ Vる・ Vない ＋ にしても・にしろ・にせよ",
     "example": "1. 野菜にしても魚にしても、料理の材料は新鮮さが第一です。(Dù là rau hay là cá thì độ tươi ngon vẫn là quan trọng nhất đối với nguyên liệu nấu ăn.)\n2. đi にしろ đi không にしろ、sớm に liên lạc してください。(Dù có đi hay không đi thì cũng xin hãy liên lạc sớm nhé.)",
-    "meaning": "Ý nghĩa: Dù với ví dụ này hay với ví dụ khác thì đều có thể nói cùng một điều.\nCách dùng: Đưa ra hai ví dụ cùng loại, hoặc có ý nghĩa đối lập. Vế sau thường là câu thể hiện phán đoán của người nói. にしよ~にしよ là cách nói mềm hơn."
+    "meaning": "Ý nghĩa: Dù với ví dụ này hay với ví dụ khác thì đều có thể nói cùng một điều.\nCách dùng: Đưa ra hai ví dụ cùng loại, hoặc có ý nghĩa đối lập. Vế sau thường là câu thể hiện phán đoán của người nói. にしろ~にしろ・にせよ~にせよ là cách nói cứng hơn."
   },
   {
     "id": "49",
@@ -422,9 +422,9 @@
   {
     "id": "61",
     "kanji": "~といえば",
-    "furigana": "Từ đã được đưa ra ở trước ＋ とえば / Thể thông thường (N・Naだ) ＋ とえば",
+    "furigana": "Từ đã được đưa ra ở trước ＋ といえば / Thể thông thường (N・Naだ) ＋ といえば",
     "example": "1. (Nghĩa a - Gợi liên tưởng): このコーヒー、ハワイのお土産ですか。ハワイといえば、Aさんが来月ハワイで結婚式をするんだそうです。(Cà phê này là quà du lịch Hawaii à? Nhắc đến Hawaii mới nhớ, nghe nói tháng sau anh A cũng tổ chức đám cưới ở Hawaii đấy.)\n2. (Nghĩa b - Chấp nhận vế trước để nói ý vế sau): この rạp phim は tiện lợi と言えば tiện lợi だが、tiền vé が đắt。(Rạp phim này nói là tiện thì đúng là tiện thật, nhưng giá vé lại đắt.)",
-    "meaning": "Ý nghĩa: ~といえば được dùng với hai ý nghĩa:\na) Từ một chủ đề được đưa ra, gợi liên tưởng đến một câu chuyện liên quan.\nb) Chấp nhận với ý kiến ở vế trước, rồi đưa ra điều muốn nói thực sự ở vế sau.\nCách dùng:\na) Gợi liên tưởng tới chủ đề đã được đưa ra, đi liền trực tiếp với từ thể hiện chủ đề.\nb) Dùng để chấp nhận quan điểm của người khác, nhưng điều muốn nói thực sự thì khác, từ đứng trước và sau とえば được lặp lại giống nhau, thường đi với ~が、けれど."
+    "meaning": "Ý nghĩa: ~といえば được dùng với hai ý nghĩa:\na) Từ một chủ đề được đưa ra, gợi liên tưởng đến một câu chuyện liên quan.\nb) Chấp nhận với ý kiến ở vế trước, rồi đưa ra điều muốn nói thực sự ở vế sau.\nCách dùng:\na) Gợi liên tưởng tới chủ đề đã được đưa ra, đi liền trực tiếp với từ thể hiện chủ đề.\nb) Dùng để chấp nhận quan điểm của người khác, nhưng điều muốn nói thực sự thì khác, từ đứng trước và sau といえば được lặp lại giống nhau, thường đi với ~が、けれど."
   },
   {
     "id": "62",
@@ -905,7 +905,7 @@
   {
     "id": "130",
     "kanji": "~ないではいられない・~ずにはいられない",
-    "furigana": "Vない ＋ ではいられない / Vない ＋ ずにはいられない (する => せずに)",
+    "furigana": "Vない ＋ ではいられない / Vない(bỏ ない) ＋ ずにはいられない (する => せずに)",
     "example": "1. この曲が聞こえてくると、体を動かさないではいられない。(Cứ hễ nghe thấy giai điệu này vang lên là tôi lại không kìm nổi lòng mà nhún nhảy cơ thể.)\n2. 笑わずにはいられない。(Tôi không thể nào kìm được nụ cười.)",
     "meaning": "Ý nghĩa: Không kìm nén được.\nCách dùng: Biểu hiện những hành động, cảm giác mang tính cá nhân xuất hiện tự nhiên. Chủ ngữ ngôi thứ 3 cần đi kèm ようだ、らしい."
   },

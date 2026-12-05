@@ -41,7 +41,7 @@
             <p id="quiz-result-text" style="font-size: 1.1rem; font-weight: 700;"></p>
             <div class="btn-group">
                 <button class="btn btn-primary" id="btn-quiz-restart">Làm lại</button>
-                <a class="btn btn-danger" href="/quizlet/<%= type %>/<%= level %>" style="text-decoration:none; display:inline-flex; align-items:center;">Về học Flashcard</a>
+                <a class="btn btn-danger" href="/quizlet/<%= type %>/<%= level %>" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;">Về học Flashcard</a>
             </div>
         </div>
 
@@ -118,6 +118,7 @@
             const btn = document.createElement('button');
             btn.className = 'quiz-option-btn';
             btn.innerText = labelOf(opt);
+            btn.dataset.id = String(opt.id);
             btn.addEventListener('click', () => selectAnswer(btn, opt.id === card.id));
             optionsBox.appendChild(btn);
         });
@@ -138,7 +139,7 @@
             btn.classList.add('quiz-option-wrong');
             document.getElementById('quiz-feedback').innerText = '❌ Chưa đúng.';
             document.getElementById('quiz-feedback').className = 'quiz-feedback quiz-feedback-wrong';
-            buttons.forEach(b => { if (b.innerText === labelOf(queue[qIndex])) b.classList.add('quiz-option-correct'); });
+            buttons.forEach(b => { if (b.dataset.id === String(queue[qIndex].id)) b.classList.add('quiz-option-correct'); });
         }
         document.getElementById('quiz-next-wrap').style.display = 'flex';
         renderStats();

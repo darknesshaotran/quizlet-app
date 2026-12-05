@@ -17,29 +17,41 @@
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <div class="container" style="max-width: 420px;">
+    <% var nextUrl = (typeof next !== 'undefined' && next) ? next : ''; %>
+    <% var guestUrl = (nextUrl && nextUrl.indexOf('/dashboard') !== 0) ? nextUrl : ''; /* dashboard bắt buộc đăng nhập -> khách về trang chủ */ %>
+    <div class="container auth-container">
+        <div class="auth-back-links">
+            <a href="<%= guestUrl || '/' %>">&larr; <%= guestUrl ? 'Quay lại trang đang học' : 'Về trang chủ' %></a>
+            <% if (guestUrl) { %><a href="/">Trang chủ</a><% } %>
+        </div>
         <h2>Đăng nhập</h2>
 
+        <% if (typeof notice !== 'undefined' && notice) { %>
+            <p style="color: var(--emerald); font-weight: 600;"><%= notice %></p>
+        <% } %>
         <% if (error) { %>
             <p style="color: var(--ruby, #c0392b); font-weight: 600;"><%= error %></p>
         <% } %>
 
-        <form method="POST" action="/login" style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+        <form method="POST" action="/login" class="auth-form">
+            <input type="hidden" name="next" value="<%= nextUrl %>">
             <label>
                 Email
-                <input type="email" name="email" required autofocus
-                    style="width: 100%; padding: 10px; margin-top: 4px; border-radius: 8px; border: 1px solid #ccc;">
+                <input type="email" name="email" required autofocus class="auth-input">
             </label>
             <label>
                 Mật khẩu
-                <input type="password" name="password" required
-                    style="width: 100%; padding: 10px; margin-top: 4px; border-radius: 8px; border: 1px solid #ccc;">
+                <input type="password" name="password" required class="auth-input">
             </label>
             <button type="submit" class="btn btn-primary" style="margin-top: 8px;">Đăng nhập</button>
         </form>
 
         <p style="margin-top: 16px;">
-            Chưa có tài khoản? <a href="/register">Đăng ký ngay</a>
+            Chưa có tài khoản? <a href="/register<%= nextUrl ? '?next=' + encodeURIComponent(nextUrl) : '' %>">Đăng ký ngay</a>
+        </p>
+        <p class="auth-guest-note">
+            Không cần tài khoản vẫn học được: tiến độ sẽ lưu trên thiết bị này.
+            <a href="<%= guestUrl || '/' %>">Học không cần đăng nhập &rarr;</a>
         </p>
     </div>
 </body>

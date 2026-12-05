@@ -31,20 +31,27 @@
         <% if (!(typeof user !== 'undefined' && user)) { %>
         <div class="guest-note">
             Bạn đang học ở chế độ khách: tiến độ chỉ lưu trên thiết bị này.
-            <a href="/login">Đăng nhập</a> để lưu lên tài khoản và đồng bộ giữa các thiết bị.
+            <a href="/login?next=<%= encodeURIComponent(typeof currentUrl !== 'undefined' ? currentUrl : '/') %>">Đăng nhập</a> để lưu lên tài khoản và đồng bộ giữa các thiết bị.
         </div>
         <% } %>
 
         <div id="stats" style="font-weight: 700; color: var(--ink-soft); margin-bottom: 6px; letter-spacing: 0.3px;"></div>
 
-        <!-- Thanh công cụ: Trộn thẻ / Hoàn tác / SRS / Phiên âm / Học lại từ đầu -->
+        <!-- Thanh công cụ: nút dùng thường xuyên để ngoài; các nút làm thay đổi/mất lượt học
+             (Trộn thẻ / SRS / Học lại / Xoá tiến độ) gom vào menu "Tuỳ chọn" để tránh bấm nhầm -->
         <div class="toolbar" id="toolbar">
-            <button class="btn-tool" id="btn-shuffle" title="Trộn ngẫu nhiên các thẻ chưa xem">🔀 Trộn thẻ</button>
             <button class="btn-tool" id="btn-undo" title="Hoàn tác thao tác vừa rồi" disabled>↩️ Hoàn tác</button>
-            <button class="btn-tool" id="btn-srs-toggle" title="Bật/tắt chế độ Spaced Repetition (SM-2)">🧠 SRS: TẮT</button>
             <button class="btn-tool" id="btn-toggle-furigana" title="Ẩn/hiện phiên âm ở mặt trước thẻ">あ Phiên âm: HIỆN</button>
-            <button class="btn-tool btn-tool-ghost" id="btn-reset-session" title="Xoá tiến trình phiên này và học lại từ đầu">↺ Học lại từ đầu</button>
-            <button class="btn-tool btn-tool-danger" id="btn-clear-all" title="Xoá vĩnh viễn toàn bộ Đã thuộc / Chưa thuộc / lịch SRS của mục này">🗑️ Xoá tiến độ</button>
+            <div class="tool-menu" id="tool-menu">
+                <button class="btn-tool" id="btn-tool-menu" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tool-menu-list">⚙️ Tuỳ chọn ▾</button>
+                <div class="tool-menu-list" id="tool-menu-list" role="menu" hidden>
+                    <button class="tool-menu-item" id="btn-shuffle" role="menuitem" title="Trộn ngẫu nhiên các thẻ chưa xem">🔀 Trộn thẻ</button>
+                    <button class="tool-menu-item" id="btn-srs-toggle" role="menuitem" title="Bật/tắt chế độ Spaced Repetition (SM-2)">🧠 SRS: TẮT</button>
+                    <button class="tool-menu-item" id="btn-reset-session" role="menuitem" title="Xoá tiến trình phiên này và học lại từ đầu">↺ Học lại từ đầu</button>
+                    <div class="tool-menu-sep" role="separator"></div>
+                    <button class="tool-menu-item tool-menu-danger" id="btn-clear-all" role="menuitem" title="Xoá vĩnh viễn toàn bộ Đã thuộc / Chưa thuộc / lịch SRS của mục này">🗑️ Xoá tiến độ</button>
+                </div>
+            </div>
         </div>
 
         <!-- Khung 3D Flashcard + Nút điều hướng Trước / Sau -->
@@ -138,10 +145,13 @@ async function api(method, url, body, extra) {
         headers: body ? { 'Content-Type': 'application/json' } : {},
         body: body ? JSON.stringify(body) : undefined
     }, extra || {}));
-    // Hết phiên đăng nhập: requireAuth trả 401 hoặc redirect về /login
+    // Hết phiên đăng nhập: KHÔNG tự chuyển trang (mất nhịp học, trên điện thoại khó quay lại)
+    // -> chỉ hiện thông báo kèm link đăng nhập lại, đăng nhập xong quay về đúng trang này.
     if (res.status === 401 || (res.redirected && /\/login/.test(res.url))) {
-        window.location.href = '/login';
-        throw new Error('Chưa đăng nhập');
+        showSessionExpired();
+        const err = new Error('Phiên đăng nhập đã hết hạn');
+        err.sessionExpired = true;
+        throw err;
     }
     if (!res.ok) {
         // Lấy lý do thật từ server (route trả { error: '...' }) để biết vì sao lưu lỗi
@@ -171,9 +181,22 @@ function showSyncError(msg) {
 
 // Hàng đợi ghi tuần tự: các thao tác chạy đúng thứ tự bấm, tránh request đến sai thứ tự
 // làm DB lưu trạng thái cũ (VD: bấm Đã thuộc rồi Hoàn tác thật nhanh).
+let sessionExpiredShown = false;
+function showSessionExpired() {
+    if (sessionExpiredShown) return;
+    sessionExpiredShown = true;
+    const bar = document.createElement('div');
+    bar.className = 'session-expired-bar';
+    const next = encodeURIComponent(location.pathname + location.search);
+    bar.innerHTML = 'Phiên đăng nhập đã hết hạn, tiến độ mới chưa được lưu lên tài khoản. ' +
+        `<a href="/login?next=${next}">Đăng nhập lại</a>`;
+    document.body.appendChild(bar);
+}
+
 let writeChain = Promise.resolve();
 function enqueue(task) {
     writeChain = writeChain.then(task).catch(err => {
+        if (err && err.sessionExpired) return; // đã có thanh thông báo riêng, không spam toast lỗi
         console.error('Lỗi đồng bộ:', err);
         showSyncError('Không lưu được lên máy chủ: ' + (err && err.message ? err.message : err));
     });
@@ -570,6 +593,7 @@ function renderCard() {
         document.getElementById('counter-stats').style.display = 'none';
 
         if (currentQueue && currentQueue.length > 0) {
+            document.getElementById('stats').innerText = ''; // bỏ dòng "Thẻ N / N" cũ
             document.getElementById('complete-screen').style.display = 'block';
         } else {
             document.getElementById('stats').innerText = "Chưa có từ nào trong danh mục này.";
@@ -651,11 +675,16 @@ function checkLevelCompleteConfetti() {
 // ==== Đánh dấu thẻ: chế độ thường (2 trạng thái) ====
 // Đánh dấu lại một thẻ đã có verdict trước đó (VD: bấm ← quay lại rồi đổi ý) sẽ THAY THẾ
 // verdict cũ chứ không cộng dồn, nhờ sessionVerdict[id] chỉ giữ giá trị mới nhất.
-function markCard(isKnown) {
+// opts.instant: đổi thẻ ngay, không chạy animation slide-next (dùng khi vuốt: thẻ đã tự bay ra rồi)
+// Chặn bấm đúp: trong 180ms chờ chuyển thẻ, lần bấm thứ 2 sẽ đánh dấu nhầm + nhảy cóc 1 thẻ
+let advancing = false;
+function markCard(isKnown, opts = {}) {
+    if (advancing) return;
     const currentCard = currentQueue[currentIndex];
     if (!currentCard) return;
+    advancing = true;
     const scene = document.getElementById('card-scene');
-    scene.classList.add('slide-next');
+    if (!opts.instant) scene.classList.add('slide-next');
 
     const entry = {
         index: currentIndex,
@@ -680,16 +709,19 @@ function markCard(isKnown) {
     updateCounters();
     checkLevelCompleteConfetti();
 
-    setTimeout(() => { currentIndex++; renderCard(); }, 180);
+    if (opts.instant) { currentIndex++; advancing = false; renderCard(); return; }
+    setTimeout(() => { currentIndex++; advancing = false; renderCard(); }, 180);
     setTimeout(() => { scene.classList.remove('slide-next'); }, 350);
 }
 
 // ==== Đánh giá thẻ: chế độ SRS (4 mức độ kiểu Anki) ====
-function gradeCard(grade) {
+function gradeCard(grade, opts = {}) {
+    if (advancing) return;
     const currentCard = currentQueue[currentIndex];
     if (!currentCard) return;
+    advancing = true;
     const scene = document.getElementById('card-scene');
-    scene.classList.add('slide-next');
+    if (!opts.instant) scene.classList.add('slide-next');
 
     const isKnown = grade >= 2;
     const entry = {
@@ -717,7 +749,8 @@ function gradeCard(grade) {
     updateCounters();
     checkLevelCompleteConfetti();
 
-    setTimeout(() => { currentIndex++; renderCard(); }, 180);
+    if (opts.instant) { currentIndex++; advancing = false; renderCard(); return; }
+    setTimeout(() => { currentIndex++; advancing = false; renderCard(); }, 180);
     setTimeout(() => { scene.classList.remove('slide-next'); }, 350);
 }
 
@@ -789,10 +822,16 @@ function toggleSrs(forceValue) {
 
 function restart(onlyUnlearned) {
     if (onlyUnlearned) {
-        currentQueue = Object.keys(sessionVerdict)
+        const unknownCards = Object.keys(sessionVerdict)
             .filter(id => sessionVerdict[id] === 'unknown')
             .map(id => cardsById[id])
             .filter(Boolean);
+        // Không còn từ chưa thuộc trong lượt này -> giữ nguyên màn hoàn thành thay vì rơi vào trang trống
+        if (unknownCards.length === 0) {
+            document.getElementById('stats').innerText = '👍 Lượt này không có từ nào CHƯA THUỘC.';
+            return;
+        }
+        currentQueue = unknownCards;
     } else {
         currentQueue = buildInitialQueue();
     }
@@ -812,15 +851,52 @@ function restart(onlyUnlearned) {
     renderCard();
 }
 
-document.getElementById('btn-shuffle').addEventListener('click', shuffleRemaining);
+// ==== Menu "Tuỳ chọn" (gom các nút dễ bấm nhầm) ====
+const toolMenuBtn = document.getElementById('btn-tool-menu');
+const toolMenuList = document.getElementById('tool-menu-list');
+function setToolMenu(open) {
+    toolMenuList.hidden = !open;
+    toolMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toolMenuBtn.classList.toggle('btn-tool-active', open);
+}
+toolMenuBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setToolMenu(toolMenuList.hidden);
+});
+// Bấm 1 mục thì đóng menu; bấm ra ngoài / Esc cũng đóng
+toolMenuList.addEventListener('click', (e) => { if (e.target.closest('.tool-menu-item')) setToolMenu(false); });
+document.addEventListener('click', (e) => {
+    if (!toolMenuList.hidden && !e.target.closest('#tool-menu')) setToolMenu(false);
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !toolMenuList.hidden) setToolMenu(false); });
+
+// Đang học dở (đã đi qua thẻ nào hoặc đã đánh dấu) thì mới cần hỏi lại, chưa học gì thì làm luôn
+function hasSessionProgress() {
+    return currentIndex > 0 || actionHistory.length > 0 || Object.keys(sessionVerdict).length > 0;
+}
+function confirmIfProgress(message) {
+    return !hasSessionProgress() || window.confirm(message);
+}
+
+document.getElementById('btn-shuffle').addEventListener('click', () => {
+    if (!confirmIfProgress('Trộn lại thứ tự các thẻ CHƯA xem?\nCác thẻ đã học trong lượt này giữ nguyên.')) return;
+    shuffleRemaining();
+});
 document.getElementById('btn-undo').addEventListener('click', undoLast);
-document.getElementById('btn-srs-toggle').addEventListener('click', () => toggleSrs());
+document.getElementById('btn-srs-toggle').addEventListener('click', () => {
+    const msg = isSrsEnabled()
+        ? 'Tắt SRS và học toàn bộ thẻ?\nLượt học hiện tại sẽ bắt đầu lại từ thẻ đầu tiên (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).'
+        : 'Bật SRS (chỉ ôn các thẻ đến hạn)?\nLượt học hiện tại sẽ bắt đầu lại từ thẻ đầu tiên (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).';
+    if (!confirmIfProgress(msg)) return;
+    toggleSrs();
+});
 document.getElementById('btn-toggle-furigana').addEventListener('click', () => {
     setFuriganaVisible(!isFuriganaVisible());
     updateFuriganaToggleUI();
     renderCard(); // vẽ lại thẻ hiện tại ngay để thấy hiệu quả tức thì
 });
 document.getElementById('btn-reset-session').addEventListener('click', () => {
+    if (!confirmIfProgress('Học lại từ đầu?\nVị trí đang học của lượt này sẽ bị xoá (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).')) return;
     clearSession();
     restart(false);
 });
@@ -864,7 +940,12 @@ document.getElementById('btn-clear-all').addEventListener('click', clearAllProgr
 // ==== Phím tắt bàn phím ====
 document.addEventListener('keydown', (e) => {
     const tag = (document.activeElement && document.activeElement.tagName) || '';
-    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return; // không chặn phím tắt của trình duyệt
+    // Đang mở menu Tuỳ chọn / dropdown thanh menu -> phím thuộc về menu, không đánh dấu thẻ
+    if (!toolMenuList.hidden || document.querySelector('.navbar .is-open, .navbar.is-open')) return;
+    // Enter/Space trên link hoặc nút ngoài thẻ (thanh menu, Tuỳ chọn, Hoàn tác...) phải bấm được nút đó
+    if ((e.key === 'Enter' || e.code === 'Space') && e.target.closest && e.target.closest('a, .navbar, .toolbar')) return;
     if (document.getElementById('card-nav-wrapper').style.display === 'none') return;
 
     if (e.code === 'Space' || e.key === 'Enter') {
@@ -888,51 +969,113 @@ document.addEventListener('keydown', (e) => {
 // ==== Vuốt trên mobile (swipe kiểu Tinder) ====
 const scene = document.getElementById('card-scene');
 const cardInner = document.getElementById('card-inner');
+// Lưu ý: vuốt dịch chuyển cả #card-scene, KHÔNG đụng transform của #card-inner
+// (card-inner đang dùng transform: rotateY(180deg) để lật thẻ -> ghi đè sẽ làm thẻ bật về mặt trước).
+const hintLeft = document.getElementById('swipe-hint-left');
+const hintRight = document.getElementById('swipe-hint-right');
 let touchStartX = 0, touchStartY = 0, touchDX = 0, isDragging = false, justSwiped = false;
+let swipeAxis = null;      // null = chưa xác định, 'x' = đang vuốt ngang, 'y' = người dùng đang cuộn dọc
+let swipeAnimating = false; // đang chạy hiệu ứng bay ra -> bỏ qua cử chỉ mới
+let rafId = 0;
 const SWIPE_THRESHOLD = 80;
+const AXIS_LOCK_DISTANCE = 8;
+const FLY_OUT_MS = 220;
+
+function setSceneTransform(dx) {
+    const rot = Math.max(-15, Math.min(15, dx / 12));
+    scene.style.transform = dx ? `translate3d(${dx}px,0,0) rotate(${rot}deg)` : '';
+    hintLeft.style.opacity = dx < -20 ? Math.min(1, -dx / SWIPE_THRESHOLD) : 0;
+    hintRight.style.opacity = dx > 20 ? Math.min(1, dx / SWIPE_THRESHOLD) : 0;
+}
+
+function resetSwipeState() {
+    isDragging = false;
+    swipeAxis = null;
+    touchDX = 0;
+    cancelAnimationFrame(rafId);
+}
 
 scene.addEventListener('touchstart', (e) => {
-    if (!e.touches || e.touches.length !== 1) return;
+    if (swipeAnimating || !e.touches || e.touches.length !== 1) return;
     touchStartX = e.touches[0].clientX;
     touchStartY = e.touches[0].clientY;
     touchDX = 0;
+    swipeAxis = null;
     isDragging = true;
-    cardInner.style.transition = 'none';
+    justSwiped = false; // chạm mới -> không được nuốt cú chạm lật thẻ kế tiếp
+    scene.style.transition = 'none';
 }, { passive: true });
 
 scene.addEventListener('touchmove', (e) => {
     if (!isDragging || !e.touches || e.touches.length !== 1) return;
     const dx = e.touches[0].clientX - touchStartX;
     const dy = e.touches[0].clientY - touchStartY;
-    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 10) {
-        touchDX = dx;
-        const rot = Math.max(-15, Math.min(15, dx / 10));
-        cardInner.style.transform = `translateX(${dx}px) rotate(${rot}deg)`;
-        document.getElementById('swipe-hint-left').style.opacity = dx < -20 ? Math.min(1, -dx / SWIPE_THRESHOLD) : 0;
-        document.getElementById('swipe-hint-right').style.opacity = dx > 20 ? Math.min(1, dx / SWIPE_THRESHOLD) : 0;
+
+    // Khoá trục 1 lần ở đầu cử chỉ, tránh thẻ lúc chạy lúc đứng khi ngón tay hơi lệch dọc
+    if (!swipeAxis) {
+        if (Math.abs(dx) < AXIS_LOCK_DISTANCE && Math.abs(dy) < AXIS_LOCK_DISTANCE) return;
+        swipeAxis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
     }
+    if (swipeAxis !== 'x') return;
+
+    touchDX = dx;
+    cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(() => setSceneTransform(touchDX));
 }, { passive: true });
 
-scene.addEventListener('touchend', () => {
+function finishSwipe() {
     if (!isDragging) return;
-    isDragging = false;
-    cardInner.style.transition = '';
-    document.getElementById('swipe-hint-left').style.opacity = 0;
-    document.getElementById('swipe-hint-right').style.opacity = 0;
+    const dx = touchDX;
+    const wasHorizontal = swipeAxis === 'x';
+    resetSwipeState();
+    if (!wasHorizontal) { setSceneTransform(0); return; }
 
-    if (Math.abs(touchDX) >= SWIPE_THRESHOLD) {
+    if (Math.abs(dx) >= SWIPE_THRESHOLD) {
         justSwiped = true;
-        const known = touchDX > 0;
-        cardInner.style.transform = `translateX(${known ? 600 : -600}px) rotate(${known ? 20 : -20}deg)`;
+        swipeAnimating = true;
+        const known = dx > 0;
+        const out = (window.innerWidth || 600) + 100;
+        scene.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
+        scene.style.transform = `translate3d(${known ? out : -out}px,0,0) rotate(${known ? 20 : -20}deg)`;
+        hintLeft.style.opacity = 0;
+        hintRight.style.opacity = 0;
+
         setTimeout(() => {
-            cardInner.style.transform = '';
-            if (isSrsEnabled()) gradeCard(known ? 2 : 0);
-            else markCard(known);
-        }, 150);
+            // Đổi sang thẻ mới khi thẻ cũ đã bay hẳn ra ngoài: tắt transition để thẻ mới
+            // hiện ngay giữa (không trượt ngược về) và không lộ mặt sau khi bỏ trạng thái lật.
+            scene.style.transition = 'none';
+            cardInner.style.transition = 'none';
+            scene.classList.remove('slide-next');
+            if (isSrsEnabled()) gradeCard(known ? 2 : 0, { instant: true });
+            else markCard(known, { instant: true });
+
+            // Thẻ mới xuất hiện tại chỗ: hơi nhỏ + mờ rồi phóng về bình thường
+            setSceneTransform(0);
+            scene.style.opacity = '0';
+            scene.style.transform = 'scale(0.94)';
+            void scene.offsetWidth; // ép trình duyệt áp trạng thái ban đầu trước khi bật transition
+            cardInner.style.transition = '';
+            scene.style.transition = 'transform 200ms ease-out, opacity 200ms ease-out';
+            scene.style.opacity = '';
+            scene.style.transform = '';
+            setTimeout(() => { scene.style.transition = ''; }, 220);
+            swipeAnimating = false;
+            setTimeout(() => { justSwiped = false; }, 350); // phòng khi trình duyệt không bắn click sau khi vuốt
+        }, FLY_OUT_MS);
     } else {
-        cardInner.style.transform = '';
+        // Chưa đủ ngưỡng -> trượt êm về giữa
+        scene.style.transition = 'transform 180ms ease-out';
+        setSceneTransform(0);
     }
-    touchDX = 0;
+}
+
+scene.addEventListener('touchend', finishSwipe);
+// Trình duyệt giành cử chỉ (cuộn trang, vuốt back...) -> phải trả thẻ về chỗ cũ, không để kẹt
+scene.addEventListener('touchcancel', () => {
+    if (!isDragging) return;
+    resetSwipeState();
+    scene.style.transition = 'transform 180ms ease-out';
+    setSceneTransform(0);
 });
 
 // ==== Khởi chạy: tải tiến trình + vị trí đang học từ DB rồi mới vẽ thẻ ====

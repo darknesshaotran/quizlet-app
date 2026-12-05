@@ -109,7 +109,7 @@
     "furigana": "ひっしゃ",
     "hanviet": "BÚT GIẢ",
     "example": "",
-    "meaning": "(danh từ) ●Nhà văn"
+    "meaning": "(danh từ) ●Người viết, tác giả (của bài viết, cuốn sách đang nói tới)."
   },
   {
     "id": "15",
@@ -189,7 +189,7 @@
     "furigana": "どうさ",
     "hanviet": "ĐỘNG TÁC",
     "example": "□ Kare wa dousa ga nibui     - 彼は動作がにぷい    - Ông ta có cử chỉ chậm chạp.",
-    "meaning": "(danh từ) ●Lối, cách, bộ dạng, thái độ, cử chỉ."
+    "meaning": "(danh từ) ●Động tác, cử động, cử chỉ, điệu bộ."
   },
   {
     "id": "23",
@@ -323,9 +323,9 @@
     "id": "38",
     "kanji": "しわ",
     "furigana": "しわ",
-    "hanviet": "□ Roujin no kao wa shiwa darake datta    - 老人の顔はしわだらけだった    - Khuôn mặt của ông già phủ đầy những nếp nhăn.        □ Kare wa hitai ni shiwa o yoseta    - 彼は額にしわを寄せた    - Ông ta cau vầng trán lại.    □ Kanojo wa airon de zubon no shiwa o nobashita    - 彼女はアイロンでズボンのしわを伸ばした    - Cô ấy đã là thẳng các vết nhăn trên chiếc quần.        □ Shiwa ni natta kami o nobashita    - しわになった紙を伸ばした    - Tôi đã vuốt thẳng các nếp gấp trên tờ giấy.",
-    "example": "(danh từ) ●1. Vết nhăn, nếp gấp. ●2. Nếp nhăn, nếp gấp.",
-    "meaning": ""
+    "hanviet": "",
+    "example": "□ Roujin no kao wa shiwa darake datta    - 老人の顔はしわだらけだった    - Khuôn mặt của ông già phủ đầy những nếp nhăn.        □ Kare wa hitai ni shiwa o yoseta    - 彼は額にしわを寄せた    - Ông ta cau vầng trán lại.    □ Kanojo wa airon de zubon no shiwa o nobashita    - 彼女はアイロンでズボンのしわを伸ばした    - Cô ấy đã là thẳng các vết nhăn trên chiếc quần.        □ Shiwa ni natta kami o nobashita    - しわになった紙を伸ばした    - Tôi đã vuốt thẳng các nếp gấp trên tờ giấy.",
+    "meaning": "(danh từ) ●1. Nếp nhăn (trên da). ●2. Vết nhăn, nếp gấp (trên vải, giấy)."
   },
   {
     "id": "39",
@@ -413,7 +413,7 @@
     "furigana": "いし",
     "hanviet": "Ý TƯ",
     "example": "□ Jibun no ishi o noberu    - 自分の意思を述べる    - Trình bày ý định của mình.        □ Soko e iku ishi wa arimasen    - そこへ行く意思はありません    - Tôi không có ý định đi tới đó.        □ Otagai no ishi ga tsuujita    - お互いの意思が通じた    - Chúng tôi đã hiểu ý lẫn nhau.",
-    "meaning": "(danh từ) ●Ý tưởng, ý định."
+    "meaning": "(danh từ) ●Ý định, ý muốn, ý nguyện."
   },
   {
     "id": "50",
@@ -445,7 +445,7 @@
     "furigana": "いし",
     "hanviet": "THẠCH",
     "example": "□ Kare-ra wa keikan ni ishi o nageta    - 彼らは警官に石を投げた    - Họ đã ném đá vào cảnh sát.        □ Ishi ni kajiritsutemo    - ～にかじりついても    - Bằng mọi giá.        □ Ishi ni kajiritsuite mo kono kei kaku wa yaritogemasu    - 石にかじりついてもこの計画はやりとげます    - Bằng mọi giá tôi phải hoàn thành kế hoạch này.",
-    "meaning": "(danh từ) ●Đá cuội, sỏi."
+    "meaning": "(danh từ) ●Đá, hòn đá, đá cuội, sỏi."
   },
   {
     "id": "53",
@@ -573,15 +573,15 @@
     "furigana": "まとぐち",
     "hanviet": "SONG KHẨU",
     "example": "□ Kono madoguchi no kakari wa dare desu ka    - この窓口の係りはだれですか    - Ai là người phụ trách ở cửa này?        □ Sanban no madoguchi de shiharatte kudasai    - 三番の窓口で支払ってください    - Vui lòng thanh toán tiền ở ô cửa thứ 3.",
-    "meaning": "(danh từ) ●1. Cửa sổ, cửa nhỏ, cửa bán vé."
+    "meaning": "(danh từ) ●1. Quầy giao dịch, quầy tiếp nhận, quầy bán vé. ●2. Đầu mối liên lạc, người phụ trách tiếp nhận."
   },
   {
     "id": "68 手続き",
-    "kanji": "てつづき",
-    "furigana": "THỦ TỤC",
-    "hanviet": "□ Rikon no tetsuzuki o toru    - 離婚の手続きをとる    - Làm thủ tục ly hôn.        □ Mou nyuugaku no tetsuzuki wa sumimashita ka    - もう入学の手続きは済みましたか    - Bạn đã hoàn tất thủ tục nhập học chưa?        □ Kuukou de nyuukoku no tetsuzuki o shita    - 空港で入国の手続きをした    - Tôi đã qua thủ tục nhập cảnh tại sân bay.",
-    "example": "(danh từ) ●Thủ tục.",
-    "meaning": ""
+    "kanji": "手続き",
+    "furigana": "てつづき",
+    "hanviet": "THỦ TỤC",
+    "example": "□ Rikon no tetsuzuki o toru    - 離婚の手続きをとる    - Làm thủ tục ly hôn.        □ Mou nyuugaku no tetsuzuki wa sumimashita ka    - もう入学の手続きは済みましたか    - Bạn đã hoàn tất thủ tục nhập học chưa?        □ Kuukou de nyuukoku no tetsuzuki o shita    - 空港で入国の手続きをした    - Tôi đã qua thủ tục nhập cảnh tại sân bay.",
+    "meaning": "(danh từ) ●Thủ tục."
   },
   {
     "id": "69",
@@ -596,7 +596,7 @@
     "kanji": "駐車",
     "furigana": "ちゅうしゃ",
     "hanviet": "TRÚ XA",
-    "example": "□ Koko ni chuusha dekimasu ka    - ここに駐車できますか    - Tôi có thể đậu xe ở đây được không?        □ Koko wa chuusha kinshi desu    - ここは駐車禁止です    - Ở đây cấm đậu xe.        □ Chuusha ihan de bakkin o torareta    - 駐車違反で罰金をとられた    - Tôi bị phạt tiền v́ vi phạm việc đậu xe.   □ Chuusha suru basho o sagashite iru tokoro desu    - 駐車する場所を探しているところです    - Tôi đang t́m một nơi đỗ xe.",
+    "example": "□ Koko ni chuusha dekimasu ka    - ここに駐車できますか    - Tôi có thể đậu xe ở đây được không?        □ Koko wa chuusha kinshi desu    - ここは駐車禁止です    - Ở đây cấm đậu xe.        □ Chuusha ihan de bakkin o torareta    - 駐車違反で罰金をとられた    - Tôi bị phạt tiền vì vi phạm việc đậu xe.   □ Chuusha suru basho o sagashite iru tokoro desu    - 駐車する場所を探しているところです    - Tôi đang tìm một nơi đỗ xe.",
     "meaning": "(danh từ) ●Việc đỗ xe, đậu xe.  □ Chuusha suru    - ～する    - Đậu xe, đỗ xe."
   },
   {
@@ -781,7 +781,7 @@
     "furigana": "けいひ",
     "hanviet": "KINH PHÍ",
     "example": "□ Keihi o kiritsumeru    - 経費を切り詰める    - Cắt giảm chi phí.        □ Sono keihi wa kaisha ga haraimasu    - その経費は絵社が払います    - Công ty sẽ chi trả kinh phí.        □ Kuruma no keihi wa kanari kakaru    - 車の経費はかなりかかる    - Các phí tổn bảo dưỡng cho chiếc ôtô khá là tốn.        □ Hitsuyou keihi    - 必要経費    - Các chi phí cần thiết.",
-    "meaning": "(danh từ) ●Phí, phí tổn bảo dưỡng."
+    "meaning": "(danh từ) ●Kinh phí, chi phí, phí tổn."
   },
   {
     "id": "94",
@@ -917,7 +917,7 @@
     "furigana": "がっかり",
     "hanviet": "",
     "example": "□ lchi-do kurai no shippai de sonna ni gakkari suru koto wa arimasen    - 一度くらいの失敗でそんなにがっかりすることはありません    - Chỉ thất bại có một lần mà thất vọng như thế thì tôi chưa từng.        □ Shiai ga ame de chuushi ni nari, gakkari shita    - 試合が雨で中止になり、がっかりした    - Buổi thi đấu đã bị ngưng nửa chừng do trời mưa, thật là chán quá.",
-    "meaning": "(trạng từ) ●Tuyệt vọng, chán nản, mất lòng tin."
+    "meaning": "(trạng từ) ●Thất vọng, chán nản, nản lòng."
   },
   {
     "id": "111",
@@ -956,8 +956,8 @@
     "kanji": "怒鳴る",
     "furigana": "どなる",
     "hanviet": "NỘ MINH",
-    "example": "□ Sonna ni ookina koe de donaranakute mo chanto kikoemasu    - そんなに大きな声でどならなくてもちゃんと聞こえます    - Không cần phải thét to như thế vẫn nghe được mà.        □ Tooku ni iru hito ni (mukatte) tasukete kure to donatta    - 遠くにいる人に（向かって）助けてくれとどなった    - Tôi đã la to lên để cầu cứu những người ở đằng xa.    □ Shukudai o wasurete, sensei ni donarareru    - 宿題を忘れて、先生にどなられる    - Bị cô giáo la mắng v́ đã để quên bài tập ở nhà.        □ Kare wa ki ni iranai to sugu (ni) donaru    - 彼は気に入らないとすぐ（に）どなる    - Anh ta cứ luôn rền rĩ lên mỗi khi không hài ḷng.",
-    "meaning": "(nội động từ) ●1. Ca hát, ḥ hét. ●2. Rền rĩ, la mắng."
+    "example": "□ Sonna ni ookina koe de donaranakute mo chanto kikoemasu    - そんなに大きな声でどならなくてもちゃんと聞こえます    - Không cần phải thét to như thế vẫn nghe được mà.        □ Tooku ni iru hito ni (mukatte) tasukete kure to donatta    - 遠くにいる人に（向かって）助けてくれとどなった    - Tôi đã la to lên để cầu cứu những người ở đằng xa.    □ Shukudai o wasurete, sensei ni donarareru    - 宿題を忘れて、先生にどなられる    - Bị cô giáo la mắng vì đã để quên bài tập ở nhà.        □ Kare wa ki ni iranai to sugu (ni) donaru    - 彼は気に入らないとすぐ（に）どなる    - Anh ta cứ luôn rền rĩ lên mỗi khi không hài lòng.",
+    "meaning": "(nội động từ) ●Quát tháo, hét lên, la mắng."
   },
   {
     "id": "116",
@@ -1437,7 +1437,7 @@
     "furigana": "かたむける",
     "hanviet": "KHUYNH",
     "example": "□ Kare wa karada o katamukete bouru o yoketa    - 彼は体を傾けて、ボールをよけた    - Anh ta đã ngã nghiêng người sang một bên để né trái bóng.       □ Watashi wa sono shigoto ni zenryoku o katamuketa    - 私はその仕事に全力を傾けた    - Tôi đã dốc toàn bộ sức lực cho công việc ấy.",
-    "meaning": "(nội động từ) ●1. Khiến cho có chiều hướng, ngã (người)   ●2. Dồn vào, tập trung vào."
+    "meaning": "(ngoại động từ) ●1. Làm nghiêng, nghiêng (đầu, ly, thân mình...).   ●2. Dồn vào, tập trung vào (sức lực, tâm trí); lắng nghe (耳を～)."
   },
   {
     "id": "176",
@@ -1452,7 +1452,7 @@
     "kanji": "散らかる",
     "furigana": "ちらかる",
     "hanviet": "TÁN",
-    "example": "□ Kare no heya wa chirakatte ita    - 彼の部屋は散らかっていた    - Pḥng của anh ta thật bừa bộn.",
+    "example": "□ Kare no heya wa chirakatte ita    - 彼の部屋は散らかっていた    - Phòng của anh ta thật bừa bộn.",
     "meaning": "(nội động từ) ●Bừa bộn, lộn xộn."
   },
   {
@@ -1460,7 +1460,7 @@
     "kanji": "散らかす",
     "furigana": "ちらかす",
     "hanviet": "TÁN",
-    "example": "□ Gomi o chirakasanai de kudasai    - ごみを散らかさないでください    - Đừng có vất rác bừa băi.     ●Xem mocha o chirakashita mama asobi ni itte wa ikemasen    - おもちゃを散らかしたまま遊びに行ってはいけません    - Con không được để đồ chơi vất tung toé mà lại ḅ ra ngoài chơi.",
+    "example": "□ Gomi o chirakasanai de kudasai    - ごみを散らかさないでください    - Đừng có vất rác bừa băi.     ●Xem mocha o chirakashita mama asobi ni itte wa ikemasen    - おもちゃを散らかしたまま遊びに行ってはいけません    - Con không được để đồ chơi vất tung toé mà lại bò ra ngoài chơi.",
     "meaning": "(ngoại động từ) ●Bày bừa lên, tung (rải) khắp nơi."
   },
   {
@@ -1469,7 +1469,7 @@
     "furigana": "ちらばる",
     "hanviet": "TÁN",
     "example": "□ Zenkoku ni chirabatte ita doukyuusei ga Toukyou ni atsumatta    - 全国に散らばっていた同級生が東京に集まった    - Các cựu sinh viên từ khắp Nhật Bản tập trung về Tokyo.        □ Akikan ga hiroba ni takusan chirabatte iru    - 空き缶が広場にたくさん散らばっている    - Nhiều lon không rơi văi khắp hội trường.",
-    "meaning": "(ngoại động từ) ●Rải rác, gieo, văi."
+    "meaning": "(nội động từ) ●Bị rải rác, vương vãi, tản mát khắp nơi."
   },
   {
     "id": "180",
@@ -1557,7 +1557,7 @@
     "furigana": "いたむ",
     "hanviet": "THƯƠNG",
     "example": "長引く戦争で（生活・産業などが）傷む (Cuộc sống/ngành sản xuất) chịu nhiều thương tổn do chiến tranh kéo dài. 酸によってその物質が傷むことは決してない。Vật liệu này hoàn toàn không chịu tác dụng của axit. .",
-    "meaning": "◆ Bị thương tích; thương tổn   (v5m) to be damaged-to go bad-(p)"
+    "meaning": "◆ Bị hư hỏng, hỏng; (thực phẩm) bị thiu, bị ôi ◆ Bị thương tổn"
   },
   {
     "id": "191",
@@ -2125,7 +2125,7 @@
     "furigana": "あらい",
     "hanviet": "HOANG",
     "example": "□ Kyou wa nami ga arai    - きょうは波が荒い    - Hôm nay biển động.        □ Kare wa kishou ga arai    - 彼は気性が荒い    - Anh ta là một người thô lỗ.",
-    "meaning": "(tính từ) ●Thô lỗ, thô sơ, dữ dội."
+    "meaning": "(tính từ) ●Dữ dội, mạnh bạo, thô bạo, hung hăng (sóng, tính khí, hơi thở...); hoang phí (tiêu tiền ～)."
   },
   {
     "id": "262",
@@ -2141,7 +2141,7 @@
     "furigana": "かって",
     "hanviet": "THẮNG THỦ",
     "example": "□ Haha wa o katte de yuuhan o junbi o shite imasu    - 母はお勝手で夕飯準備をしています    - Mẹ tôi đang chuẩn bị bữa cơm tối trong nhà bếp.        □ Katte guchi    - 勝手口    - Cửa nhà bếp.       □ Kono apaato wa katte ga warui    - このアパートは勝手が悪い    - Các tiện nghi trong căn hộ rất tồi tệ.    □ Kono atari wa katte ga wakarimasen    - この辺りは勝手がわかりません    - Tôi là một người lạ nước lạ cái tại khu này.     □ Sonna katte wa yurusenai    - そんな勝手は許せない    - Không thể cho phép tính ích kỷ đó.        □ Ano hito wa zuibun katte na hito da    - あの人はずいぶん勝手な人だ    - Người đó là một người cực kỳ ích kỷ.        □ Kare wa nan de mo katte ni yaritagaru    - 披は何でも勝手にやりたがる    - Anh ta luôn làm bất cứ việc gì chỉ theo ý mình.        □ Katte ni shi nasai    - 勝手にしなさい    - Hãy làm theo cái thói ích kỷ của mày đi.        □ Katte ni jitensha o tsukatte, sumimasen deshita    - 勝手に自転車を使って、すみませんでした    - Xin lỗi vì tôi đã dùng chiếc xe đạp mà chưa được phép.        □ Kono heya ni katte ni haitte wa komarimasu    - この部屋に勝手に入っては困ります    - Vào phòng tự nhiên như vậy phiền lắm.",
-    "meaning": "\"(danh từ) ●1. Nhà bếp. Luôn đi với \"\"o\"\".   ●2. Các tiện nghi.   (danh từ) ●Tính ích kỷ.\""
+    "meaning": "(tính từ) ●Tự tiện, tùy tiện, tùy ý, ích kỷ.   (danh từ) ●1. Sự tiện dụng (使い～).   ●2. Nhà bếp (thường là お勝手)."
   },
   {
     "id": "264",
@@ -2164,7 +2164,7 @@
     "kanji": "過剰",
     "furigana": "かじょう",
     "hanviet": "QUÁ THẶNG",
-    "example": "過剰な人口 dân số vượt trội  自信過剰な人 người tự tin thái qua  彼女は親切過剰である。 Cô ấy có thừa lòng tốt.́",
+    "example": "過剰な人口 dân số vượt trội  自信過剰な人 người tự tin thái qua  彼女は親切過剰である。 Cô ấy có thừa lòng tốt.",
     "meaning": "多すぎること。適当な数量や程度を超えていること。 quá nhiều; thừa; vượt mức; vượt trội; thặng dư"
   },
   {
@@ -2197,7 +2197,7 @@
     "furigana": "あんい",
     "hanviet": "AN DỊ/DỊCH",
     "example": "□ Ani na seikatsu    - 安易な生活    - Một cuộc sống thoải mái.        □ Tanaka-san no shigoto ni taisuru kangaekata wa ani da    - 田中さんの仕事に対する考えガは安易だ    - Anh Tanaka đã có suy nghĩ quá hời hợt về công việc của mình.        □ Sono mondai ni ani ni torikumu to shippai shimasu yo    - その問題に安易に取り組むと失敗しますよ    - Anh sẽ thất bại nếu coi thường vấn đề đó.",
-    "meaning": "(tính từ) ●(Dạng trang trọng) dễ dàng, thoải mái, vô tư lự."
+    "meaning": "(tính từ) ●Dễ dàng, đơn giản; dễ dãi, hời hợt, thiếu suy nghĩ kỹ."
   },
   {
     "id": "271",
@@ -2297,11 +2297,11 @@
   },
   {
     "id": "283",
-    "kanji": "ほんき",
-    "furigana": "",
+    "kanji": "本気",
+    "furigana": "ほんき",
     "hanviet": "BẢN/BỔN KHÍ",
     "example": "□ Tanaka san wa joudan o honki ni shita    - 田中さんは冗談を本気にした    - Tanaka đã cho câu nói đùa là thật.       □ Honki desu ka    - 本気ですか    - Thật đấy chứ?        □ Shiken ga chikai no de ani wa honki de benkyou shite iru    - 試験が近いので兄は本気で勉強している    - Vì kỳ thi đã đến gần nên anh tôi đang học hành một cách nghiêm túc.        □ Kare ra wa honki ni natte, chousa o hajimeta    - 彼らは本気になって、調査を始めた    - Họ nghiêm túc lại và bắt đầu điều tra.",
-    "meaning": "(danh từ) ●Tính đứng đắn, tính nghiêm chỉnh.      (nội động từ) ●Đứng đắn, nghiêm túc."
+    "meaning": "(danh từ, tính từ đuôi な) ●Sự nghiêm túc, thật lòng; nghiêm túc, thật sự."
   },
   {
     "id": "284",
@@ -2325,7 +2325,7 @@
     "furigana": "どうじょう",
     "hanviet": "ĐỒNG TÌNH",
     "example": "□ Doujou hiku (shimesu)    - 同情をひく（示す）    - Khơi dậy (thể hiện) sự cảm thông.       □ Dare mo kare ni doujou shinakatta    - だれも彼に同情しなかった    - Chẳng ai thông cảm với anh ta cả.",
-    "meaning": "(danh từ) ●Sự đồng t́nh, sự cảm thông.      □ (ni) doujou suru    - （に）～する    (ngoại động từ) ●Thông cảm (với)."
+    "meaning": "(danh từ) ●Sự đồng tình, sự cảm thông.      □ (ni) doujou suru    - （に）～する    (ngoại động từ) ●Thông cảm (với)."
   },
   {
     "id": "287",
@@ -2348,14 +2348,14 @@
     "kanji": "同感",
     "furigana": "どうかん",
     "hanviet": "ĐỒNG CẢM",
-    "example": "□ Watashimo kare no iken ni dou kan da    - 私も彼の意見に同感だ    - Tôi cũng đồng t́nh với quan điểm của anh ta.        □ Kare wa sono keikaku o yameru beki da to iu ga, watashi mo doukan desu    - 彼はその計画をやめるべきだと言うが私も同感です    - Anh ta nói rằng chúng tôi nên thôi kế hoạch ấy đi và tôi cũng đồng ư như vậy.       □ Kare no iken ni wa ooi ni doukan shita    - 彼の意見には大いに同感した    - Tôi hoàn toàn đồng ư với ư kiến anh ta.",
-    "meaning": "(danh từ) ●Sự đồng cảm, sự đồng t́nh.      □ Doukan suru    - ～する    (nội động từ) ●Đồng t́nh, đồng cảm."
+    "example": "□ Watashimo kare no iken ni dou kan da    - 私も彼の意見に同感だ    - Tôi cũng đồng tình với quan điểm của anh ta.        □ Kare wa sono keikaku o yameru beki da to iu ga, watashi mo doukan desu    - 彼はその計画をやめるべきだと言うが私も同感です    - Anh ta nói rằng chúng tôi nên thôi kế hoạch ấy đi và tôi cũng đồng ư như vậy.       □ Kare no iken ni wa ooi ni doukan shita    - 彼の意見には大いに同感した    - Tôi hoàn toàn đồng ư với ư kiến anh ta.",
+    "meaning": "(danh từ) ●Sự đồng cảm, sự đồng tình.      □ Doukan suru    - ～する    (nội động từ) ●Đồng tình, đồng cảm."
   },
   {
     "id": "290",
-    "kanji": "ようきゅう",
-    "furigana": "YẾU CẦU",
-    "hanviet": "",
+    "kanji": "要求",
+    "furigana": "ようきゅう",
+    "hanviet": "YẾU CẦU",
     "example": "□ Youkyuu o mitasu    - 要求を満たす    - Thoả mãn nhu cầu.        □ Kare wa wareware no youkyuu ni oujita    - 彼はわれわれの要求に応じた    - Anh ta đã đáp ứng yêu cầu của chúng tôi.       □ Kumiai wa chingin no neage o youkyuu shite iru    - 組合は賃金の値上げを要求している    - Công đoàn đã yêu cầu tăng lương.        □ Watashi tachi wa sono shitsumon ni taisuru kaitou o youkyuu shita    - 私たちはその質問に対する回答を要求した    - Chúng tôi đã yêu cầu trả lời cho câu hỏi đó.",
     "meaning": "(danh từ) ●Nhu cầu, yêu cầu, sự thỉnh cầu.      □ Youkyuu suru    - ～する    (ngoại động từ) ●Yêu cầu, đòi hỏi, thỉnh cầu.   ●Xem motomeru"
   },
@@ -2397,7 +2397,7 @@
     "furigana": "いきおい",
     "hanviet": "THẾ",
     "example": "□ Ikioi, sono yaku o hikiukeru koto ni natte shimatta    - 勢い、その役を引き受けることになってしまった    - Do tình thế bắt buộc tôi phải nhận vai trò ấy.",
-    "meaning": "(trạng từ) ●Do hoàn cảnh bắt buộc, vì vậy cho nên."
+    "meaning": "(danh từ) ●Sức mạnh, khí thế, đà, sức đẩy.      (trạng từ) ●Do hoàn cảnh bắt buộc, vì vậy cho nên."
   },
   {
     "id": "296",
@@ -2476,7 +2476,7 @@
     "kanji": "援助",
     "furigana": "えんじょ",
     "hanviet": "VIỆN/VIÊN TRỢ",
-    "example": "□ Enjo o ukeru    - 援助を受ける    - Nhận viện trợ.        □ Enjo o ataeru    - 援助を与える    - Viện trợ cho.        □ Enjo o uchi kiru    - 援助を打ち切る    - Cắt viện trợ.        □ Watashi wa kare ni enjo o motometa    - 私は彼に援助を求めた    - Tôi đã yêu cầu sự giúp đỡ của ông ta.        □ Zaisei-teki enjo ga hitsuyou da    - 財政的援助が必要だ    - Chúng tôi cần sự giúp đỡ về mặt tài chính.        □ Anata no go-enjo o kansha shimasu    - あなたのご援助を感謝します    - Tôi xin cảm ơn sự giúp đỡ của ông.       □ Sono kuni no keizai-fukkou o enjo suru    - その国の経済復興をを援助する    - Giúp cho sự khôi phục nền kinh tế của đất nước đó.        □ Kanojo wa paato de hataraite, kakei o enjo shite iru    - 彼女はパートで働いて、家計を援助している    - Cô ta làm việc bán thời gian để phụ giúp vào chi tiêu trong gia đ́nh.",
+    "example": "□ Enjo o ukeru    - 援助を受ける    - Nhận viện trợ.        □ Enjo o ataeru    - 援助を与える    - Viện trợ cho.        □ Enjo o uchi kiru    - 援助を打ち切る    - Cắt viện trợ.        □ Watashi wa kare ni enjo o motometa    - 私は彼に援助を求めた    - Tôi đã yêu cầu sự giúp đỡ của ông ta.        □ Zaisei-teki enjo ga hitsuyou da    - 財政的援助が必要だ    - Chúng tôi cần sự giúp đỡ về mặt tài chính.        □ Anata no go-enjo o kansha shimasu    - あなたのご援助を感謝します    - Tôi xin cảm ơn sự giúp đỡ của ông.       □ Sono kuni no keizai-fukkou o enjo suru    - その国の経済復興をを援助する    - Giúp cho sự khôi phục nền kinh tế của đất nước đó.        □ Kanojo wa paato de hataraite, kakei o enjo shite iru    - 彼女はパートで働いて、家計を援助している    - Cô ta làm việc bán thời gian để phụ giúp vào chi tiêu trong gia đình.",
     "meaning": "(danh từ) ●Sự viện trợ, ủng hộ, giúp đỡ.      □ Enjo suru    - ～する    (ngoại động từ) ●Giúp đỡ, viện trợ, ủng hộ."
   },
   {
@@ -2541,7 +2541,7 @@
     "furigana": "くべつ",
     "hanviet": "KHU BIỆT",
     "example": "□ Kodomo ni zenaku no kubetsu o oshieru koto wa taisetsu desu    - 子どもに善悪の区別を教えることは大切です    - Việc dạy cho trẻ biết phân biệt tốt xấu là rất quan trọng.        □ Kono e wa hon mono ka nisemono ka kubetsu ga tsukanai    - この絵は本物か偽物か区別がつかない    - Tôi không thể phân biệt được bức tranh này là giả hay thật.       □ Moeru gomi to moenai gomi o kubetsu shite kudasai    - 燃えるごみと燃えないごみを区別してください    - Hãy phân loại rác cháy được và loại không cháy được ra.",
-    "meaning": "(danh từ) ●Sự khác biệt, điểm khác nhau.      □ Kubetsu suru    - ～する    (ngoại động từ) ●Phân ra, nhận ra."
+    "meaning": "(danh từ) ●Sự phân biệt, sự khác biệt.      □ Kubetsu suru    - ～する    (ngoại động từ) ●Phân biệt, phân ra, nhận ra."
   },
   {
     "id": "314",
@@ -2741,7 +2741,7 @@
     "furigana": "はいけい",
     "hanviet": "BỐI CẢNH",
     "example": "□ Shiro o haikei ni shashin o totte moratta    - 城を背景に写真を撮ってもらった    - Tôi đã nhờ chụp kiểu ảnh với tòa lâu đài làm nền phía sau.        □ Keisatsu wa sono jiken no haikei o shirabete iru    - 警察はその事件の背景を調べている    - Cảnh sát đang điều tra những thông tin đằng sau sự kiện đó.       □ Sono monogatari no haikei wa Yokohama desu    - その物語の背景は横浜です    - Bối cảnh của câu chuyện là tại Yokohama.",
-    "meaning": "(danh từ) ●1. Phía sau, nền, quá trình học hành đào tạo.   ●2. Phông (kịch), sự dàn cảnh một vở kịch."
+    "meaning": "(danh từ) ●1. Bối cảnh, hậu cảnh, nền, phía sau; thế lực hậu thuẫn.   ●2. Phông (kịch), sự dàn cảnh một vở kịch."
   },
   {
     "id": "339",
@@ -2821,7 +2821,7 @@
     "furigana": "ぎょうじ",
     "hanviet": "HÀNH SỰ",
     "example": "□ Hina-matsuri wa haru no omo-na gyouji no hitotsu desu    - ひな祭は春の主な行事の一つです    - Lễ hội búp bê là một dịp lễ chính yếu vào mùa xuân.        □ Sono gyouji wa yotei douri okonawareta    - その行事は予定どおり行われた    - Buổi họp đã được tiển hành theo như lịch trình.",
-    "meaning": "(danh từ) ●Biến cố, buổi lễ, buổi họp."
+    "meaning": "(danh từ) ●Sự kiện, lễ hội, hoạt động (tổ chức định kỳ), nghi lễ."
   },
   {
     "id": "349",
@@ -2909,7 +2909,7 @@
     "furigana": "とういつ",
     "hanviet": "Hán Việt: THỐNG NHẤT",
     "example": "□ Kokka o touitsu suru    - 国家を統一する    - Thống nhất đất nước.        □ Iken o touitsu suru    - 意見を統一する    - Thống nhất ý kiến.        □ Touzai Doitsu wa sen kyuuhyaku kyuujuu nen ni touitsu shita    - 東西ドイツは１９９０年に統一した    - Đông Đức và Tây Đức hợp nhất vào năm 1990.",
-    "meaning": "(danh từ) ●Tính đơn nhất, sự duy nhất, sự hợp nhất, sự tiêu chuẩn hóa."
+    "meaning": "(danh từ) ●Sự thống nhất, sự hợp nhất, sự tiêu chuẩn hóa."
   },
   {
     "id": "360",
@@ -3005,7 +3005,7 @@
     "furigana": "たちあがる",
     "hanviet": "LẬP THƯỢNG",
     "example": "(nội động từ) ●1. Đứng dậy.   ●2. Vùng lên, vùng dậy.",
-    "meaning": "□ Kare wa isu kara tachiagatta    - 彼はいすから立ち上がった    - Ông ta đứng dậy khỏi ghế.      □ Kokumin wa dokusai seiji ni tai-shite tachiagatta    - 国民は独裁政治に対して立ち上がった    - Nhân dân đã vùng lên chống lại chế độ độc tài."
+    "meaning": "(nội động từ) ●1. Đứng dậy, đứng lên. ●2. Vùng lên, nổi dậy. ●3. Bắt tay vào, khởi động (máy tính).      □ Kare wa isu kara tachiagatta    - 彼はいすから立ち上がった    - Ông ta đứng dậy khỏi ghế.      □ Kokumin wa dokusai seiji ni tai-shite tachiagatta    - 国民は独裁政治に対して立ち上がった    - Nhân dân đã vùng lên chống lại chế độ độc tài."
   },
   {
     "id": "372",
@@ -3045,7 +3045,7 @@
     "furigana": "もりあがる",
     "hanviet": "THỊNH THƯỢNG",
     "example": "〜への関心が大きく盛り上がること Làm tăng sự quan tâm phấn khích về~ （人）の意見をめぐって大いに盛り上がる Mọi người nhảy dựng lên vì ý kiến của ai đó. .",
-    "meaning": "◆ Tăng lên"
+    "meaning": "◆ Nhô lên, phồng lên, chất cao lên; trở nên sôi nổi, náo nhiệt (không khí, cảm xúc)"
   },
   {
     "id": "377",
@@ -3053,7 +3053,7 @@
     "furigana": "わきあがる",
     "hanviet": "PHÍ/PHẤT",
     "example": "",
-    "meaning": "◆ xuất hiện, nảy sinh ra, xảy ra, phát sinh do; do bởi, sống lạ..."
+    "meaning": "◆ Sôi lên, sục sôi (nước); dâng trào (cảm xúc); vang lên, nổi lên (tiếng reo hò, vỗ tay)"
   },
   {
     "id": "378",
@@ -3092,16 +3092,16 @@
     "kanji": "出来上がる",
     "furigana": "できあがる",
     "hanviet": "XUẤT LAI THƯỢNG",
-    "example": "□ Kono apaato wa dekiagaru made ni dono-kurai kakarimasu ka?    - このアパートはでき上がるまでにどのくらいかかりますか    - Phải mất khoảng bao nhiêu thời gian để xây xong căn hộ này?        □ Genkou wa getsumatsu made ni wa dekiagarimasu    - 原稿は月末までにはでき上がります    - Bản thảo sẽ được hoàn tất vào cuối tháng.        □ Seitaa ga yatto dekiagatta    - セーターがやっとでき上がった    - Cuối cùng thì chiếc áo len cũng được làm xong.        □ Ryouri ga dekiagarimashita    - 料理ができ上がりました    - Thức ăn đã chuẩn bị xong rồi.        □ Sentakuya kara sentakumono ga dekiagatte kita    - 洗濯屋から洗濯物ができ上がって来た    - Quần áo đã được đưa ra từ pḥng giặt là.",
-    "meaning": "(ngoại động từ) ●Được hoàn tất, được chấm dứt."
+    "example": "□ Kono apaato wa dekiagaru made ni dono-kurai kakarimasu ka?    - このアパートはでき上がるまでにどのくらいかかりますか    - Phải mất khoảng bao nhiêu thời gian để xây xong căn hộ này?        □ Genkou wa getsumatsu made ni wa dekiagarimasu    - 原稿は月末までにはでき上がります    - Bản thảo sẽ được hoàn tất vào cuối tháng.        □ Seitaa ga yatto dekiagatta    - セーターがやっとでき上がった    - Cuối cùng thì chiếc áo len cũng được làm xong.        □ Ryouri ga dekiagarimashita    - 料理ができ上がりました    - Thức ăn đã chuẩn bị xong rồi.        □ Sentakuya kara sentakumono ga dekiagatte kita    - 洗濯屋から洗濯物ができ上がって来た    - Quần áo đã được đưa ra từ phòng giặt là.",
+    "meaning": "(nội động từ) ●Được hoàn thành, làm xong, xong xuôi."
   },
   {
     "id": "382.1",
     "kanji": "出来上がり",
     "furigana": "できあがり",
-    "hanviet": "□ Dekiagari wa itsu desu ka?    - 出来上がりはいつですか    - Khi nào nó được hoàn tất?        □ Dekiagari wa joujou da    - 出来上がりは上々だ    - Kỹ năng đã tới mức điêu luyện.",
-    "example": "",
-    "meaning": "(danh từ) ●Sự hoàn tất, kỹ năng."
+    "hanviet": "XUẤT LAI THƯỢNG",
+    "example": "□ Dekiagari wa itsu desu ka?    - 出来上がりはいつですか    - Khi nào thì xong?        □ Dekiagari wa joujou da    - 出来上がりは上々だ    - Thành phẩm rất tốt.",
+    "meaning": "(danh từ) ●Sự hoàn thành; thành phẩm, kết quả (mức độ hoàn thiện)."
   },
   {
     "id": "383",
@@ -3172,7 +3172,7 @@
     "kanji": "鍛え上げる",
     "furigana": "きたえあげる",
     "hanviet": "ĐOÀN/ĐOÁN THƯỢNG",
-    "example": "鍛え上げた筋肉̉ cơ bắp được rèn luyện tốt",
+    "example": "鍛え上げた筋肉 cơ bắp được rèn luyện tốt",
     "meaning": "rèn luyện tốt; trau dồi đầy đu"
   },
   {
@@ -3549,7 +3549,7 @@
     "furigana": "みつめあう",
     "hanviet": "KIẾN HỢP",
     "example": "二人は mỉm cười (微笑みながら) 見つめ合った。",
-    "meaning": "Nhìn chằm chằm vào mắt nhau, nhìn nhau âu ếm"
+    "meaning": "Nhìn chằm chằm vào mắt nhau, nhìn nhau âu yếm"
   },
   {
     "id": "439",
@@ -3621,7 +3621,7 @@
     "furigana": "つめあわせる",
     "hanviet": "",
     "example": "赤と白のワインを詰め合わせる cho vang đỏ và trắng lẫn chung nhau",
-    "meaning": "いろいろな品物を、一つの入れ物に一緒に入れる。 bỏ lẫn lộn; cho lẫn chung"
+    "meaning": "いろいろな品物を、一つの入れ物に一緒に入れる。 đóng gói chung nhiều loại vào một hộp; xếp nhiều thứ vào cùng một hộp"
   },
   {
     "id": "448",
@@ -3644,7 +3644,7 @@
     "kanji": "乗り合わせる",
     "furigana": "のりあわせる",
     "hanviet": "",
-    "example": "旧友と同じ電車に乗り合わせる tình cờ đi cùng xe điện với bạn cu  乗り合わせた人々̃ những người đi cùng xe ",
+    "example": "旧友と同じ電車に乗り合わせる tình cờ đi cùng xe điện với bạn cu  乗り合わせた人々 những người đi cùng xe ",
     "meaning": " 偶然同じ乗り物に一緒に乗る。たまたま他の人と一緒に一つの乗物に乗る。乗り合わす。 tình cờ ngồi chung xe; ngẫu nhiên đi cùng; tình cờ đi chung; tình cờ đi cùng; (một chuyến tàu, xe,...)"
   },
   {
@@ -3805,7 +3805,7 @@
     "kanji": "出来る丈",
     "furigana": "できるだけ",
     "hanviet": "",
-    "example": "□ Dekiru dake hayaku kite kudasai    - できるだけ早く来てください    - hãy đến càng sớm càng tốt.        □ Yasai wa dekiru dake shinsen na mono o katta hou ga yoi    - 野菜はできるだけ新鮮なものを買ったほうがよい    - Nếu có thể được bạn nên mua các loại rau c̣n tươi.        □ Dekiru dake heya o kirei ni shite mimasu    - できるだけ部屋をきれいにしてみます    - Tôi sẽ làm hết sức để dọn căn pḥng sạch đẹp.        □ Dekiru dake no koto wa yatte mimasu    - できるだけのことはやってみます    - Tôi sẽ làm những việc trong khả năng của mình.",
+    "example": "□ Dekiru dake hayaku kite kudasai    - できるだけ早く来てください    - hãy đến càng sớm càng tốt.        □ Yasai wa dekiru dake shinsen na mono o katta hou ga yoi    - 野菜はできるだけ新鮮なものを買ったほうがよい    - Nếu có thể được bạn nên mua các loại rau còn tươi.        □ Dekiru dake heya o kirei ni shite mimasu    - できるだけ部屋をきれいにしてみます    - Tôi sẽ làm hết sức để dọn căn phòng sạch đẹp.        □ Dekiru dake no koto wa yatte mimasu    - できるだけのことはやってみます    - Tôi sẽ làm những việc trong khả năng của mình.",
     "meaning": "(trạng từ) ●Nếu có thể được, với tất cả khả năng."
 
   },
@@ -3893,9 +3893,9 @@
     "id": "532",
     "kanji": "今後",
     "furigana": "こんご",
-    "hanviet": "今後の予'92・ kế hoạch sau này  今後はもっと気をつけます từ nay về sau sẽ thận trọng hơn nữa",
-    "example": "名  今からのち。この後。以後。副詞的にも用いる。 từ giờ về sau; từ giờ trở đi; từ nay trở đi; từ nay về sau; sau này",
-    "meaning": ""
+    "hanviet": "KIM HẬU",
+    "example": "今後の予定 - Kế hoạch sau này.\n今後はもっと気をつけます - Từ nay về sau tôi sẽ cẩn thận hơn.",
+    "meaning": "(danh từ, phó từ) ●Từ nay về sau, từ giờ trở đi, sau này."
   },
   {
     "id": "533",
@@ -3959,7 +3959,7 @@
     "furigana": "すでに",
     "hanviet": "",
     "example": "すでに遅い : Đã muộn rồi.\n会議はすでに始まりました。 :Cuộc họp đã bắt đầu rồi.\n note : すでに: Dùng nhiều trong báo chí, văn bản công việc, báo cáo, email lịch sự.\n もう: Dùng chủ yếu trong hội thoại hàng ngày (ví dụ: もう食べた？ - Ăn chưa?).",
-    "meaning": "đã, đã... rồ"
+    "meaning": "đã, đã... rồi"
   },
   {
     "id": "541",
@@ -3974,7 +3974,7 @@
     "kanji": "当日",
     "furigana": "とうじつ",
     "hanviet": "",
-    "example": "詳細は当日知らせる。 Về chi tiết thì đến ngày đó tôi sẽ thông báo sau.́",
+    "example": "詳細は当日知らせる。 Về chi tiết thì đến ngày đó tôi sẽ thông báo sau.",
     "meaning": "物事の行われるその日。 ngày đó; hôm đó; bữa đo"
   },
   {
@@ -3999,7 +3999,7 @@
     "furigana": "いちじ",
     "hanviet": "",
     "example": "この個性は一時流行した- Phong cách này từng rộ lên một thời.\n 一時停止 - Tạm dừng",
-    "meaning": "Tạm thời"
+    "meaning": "Một thời, một lúc, nhất thời; tạm thời; một giờ (1時)"
   },
   {
     "id": "545",
@@ -4095,7 +4095,7 @@
     "furigana": "にやにや",
     "hanviet": "",
     "example": "□ Kare wa sono manga o mite, niyaniya (to) waratte ita    - 彼はその漫画を見て、にやにや（と）笑っていた    - Anh ta đã ngoác cả miệng ra cười khi xem cuốn truyện tranh đó.        □ Kare wa niyaniya (to) shinagara kanojo o mite ita    - 彼はにやにや（と）しながら彼女を見ていた    - Anh ta vừa nhìn cô ta vừa cười toe toét.",
-    "meaning": "(trạng từ) ●Kiểu cười toe toét."
+    "meaning": "(trạng từ) ●Cười nhăn nhở, cười tủm tỉm một mình, cười khẩy (có ẩn ý)."
   },
   {
     "id": "558",
@@ -4159,7 +4159,7 @@
     "furigana": "ぶらぶら",
     "hanviet": "",
     "example": "街をぶらぶらする (Machi wo burabura suru): Đi dạo quanh phố xá.\n 足をぶらぶらさせる (Ashi wo burabura saseru): Đung đưa chân",
-    "meaning": "1 Đi dạo thong dong / Thắt thỏm, đi quanh quanh không mục đích\n 2 Đung đưa / Đung đuổi (Vật thể)"
+    "meaning": "1 Đi dạo thong thả, đi lang thang không mục đích\n 2 Đung đưa, lủng lẳng (vật thể)\n 3 Ăn không ngồi rồi, sống nhàn rỗi"
   },
   {
     "id": "566",
@@ -4198,7 +4198,7 @@
     "kanji": "すると",
     "furigana": "すると",
     "hanviet": "",
-    "example": "すると突然まっ暗になった́ rồi thì, bỗng nhiên tối hui すると、もう知っていたのか vậy là anh đã biết rồi?",
+    "example": "すると突然まっ暗になった rồi thì, bỗng nhiên tối hui すると、もう知っていたのか vậy là anh đã biết rồi?",
     "meaning": "１． rồi; rồi thì; và rồi; sau đo   ２．vậy; vậy thì; vậy là; thế thì"
   },
   {
@@ -4214,7 +4214,7 @@
     "kanji": "だって",
     "furigana": "だって",
     "hanviet": "",
-    "example": "\"□ \"\"Dou-shite okureta no?\"\" \"\"Datte basu ga okuretan da mono\"\"    - 「どうして遅れたの。」「だってバスが遅れたんだもの    - \"\"Sao đi trễ vậy?\"\" \"\"V́ xe buưt tới trễ.\"\"        □ \"\"Hayaku oki nasai\"\" \"\"Datte nemui n da mono\"\"    - 「早く起きなさい。」「だって眠いんだもの」    - \"\"Thức dậy mau lên.\"\" \"\"Nhưng mà c̣n buồn ngủ lắm.\"\"\"",
+    "example": "\"□ \"\"Dou-shite okureta no?\"\" \"\"Datte basu ga okuretan da mono\"\"    - 「どうして遅れたの。」「だってバスが遅れたんだもの    - \"\"Sao đi trễ vậy?\"\" \"\"Vì xe buýt tới trễ.\"\"        □ \"\"Hayaku oki nasai\"\" \"\"Datte nemui n da mono\"\"    - 「早く起きなさい。」「だって眠いんだもの」    - \"\"Thức dậy mau lên.\"\" \"\"Nhưng mà còn buồn ngủ lắm.\"\"\"",
     "meaning": "(Dạng thân mật) bởi vì, nhưng mà. Được dùng ở đầu cầu câu."
   },
   {
@@ -4238,7 +4238,7 @@
     "kanji": "或いは",
     "furigana": "あるいは",
     "hanviet": "",
-    "example": "黒あるいは青のインクで書く Viết bằng mực đen hoặc mực xanh.  或いは山へ、或いは海へと出かける̀ nào là lên núi nào là ra biển",
+    "example": "黒あるいは青のインクで書く Viết bằng mực đen hoặc mực xanh.  或いは山へ、或いは海へと出かける nào là lên núi nào là ra biển",
     "meaning": "１．または。もしくは。 hoặc; hay; hay là; hoặc là   ２．（「あるいは～、あるいは～」の形で）～とか、～とか。 nào là; hoặc là; như la"
   },
   {
@@ -4375,7 +4375,7 @@
     "furigana": "べん",
     "hanviet": "BẬN",
     "example": "□ Kare no uchi wa koutsuu no ben ga yoi    - 彼の家は交通の便が良い    - Nhŕ của anh ta rất dễ đi tới.        □ Hoteru made basu no ben ga arimasu    - ホテルまでバスの便があります    - Có dịch vụ xe buýt đưa tới khách sạn",
-    "meaning": "(danh từ) ●1. Sự tiện nghi, các tiện ích, dịch vụ. ●2. Phân, chất thải của cơ thể. ●3. Chuyến bay, chuyến tàu, chuyến xe."
+    "meaning": "(danh từ) ●1. Sự tiện lợi, sự thuận tiện. ●2. Phân, chất thải của cơ thể."
   },
   {
     "id": "593",
@@ -4502,7 +4502,7 @@
     "kanji": "代理",
     "furigana": "だいり",
     "hanviet": "ĐẠI DIỆN",
-    "example": "□ Watashi ga kare no dairi to shite kai ni shusseki shimashita    - 私が彼の代理として会に出席しました    - Tôi đã đại diện cho anh ta tham dự buổi họp.        □ Kachou ga shutchou no aida, watashi ga dairi o tsutomemashita    - 課長が出張の間、私が代理をつとめました    - Tôi đã thế chỗ của ông trưởng pḥng khi ông ấy đi công tác.",
+    "example": "□ Watashi ga kare no dairi to shite kai ni shusseki shimashita    - 私が彼の代理として会に出席しました    - Tôi đã đại diện cho anh ta tham dự buổi họp.        □ Kachou ga shutchou no aida, watashi ga dairi o tsutomemashita    - 課長が出張の間、私が代理をつとめました    - Tôi đã thế chỗ của ông trưởng phòng khi ông ấy đi công tác.",
     "meaning": "(danh từ) ●Người đại diện, người được ủy nhiệm."
   },
   {
@@ -4646,7 +4646,7 @@
     "kanji": "批評",
     "furigana": "ひひょう",
     "hanviet": "PHÊ BÌNH",
-    "example": "作品を批評する́ phê bình tác phẩm   □ Kare wa zasshi ni eiga no hihyou o kaita    - 彼は雑誌に映画の批評を書いた    - Anh ta đã viết một bài bình luận phim trên cuốn tạp chí.        □ Hihyou-ka    - 批評家    - Nhà phê bình - bình luận.        □ Kono sakuhin o douzo jiyuu ni hihyou shite kudasai    - この作品をどうぞ事由に批評してください    - Xin cứ thẳng thắn phê bình tác phẩm này.",
+    "example": "作品を批評する phê bình tác phẩm   □ Kare wa zasshi ni eiga no hihyou o kaita    - 彼は雑誌に映画の批評を書いた    - Anh ta đã viết một bài bình luận phim trên cuốn tạp chí.        □ Hihyou-ka    - 批評家    - Nhà phê bình - bình luận.        □ Kono sakuhin o douzo jiyuu ni hihyou shite kudasai    - この作品をどうぞ事由に批評してください    - Xin cứ thẳng thắn phê bình tác phẩm này.",
     "meaning": "名(スル)  物事の是非・善悪・正邪などを指摘して、自分の評価を述べること。 phê bình; bình luận; nhận xét; đánh gia"
   },
   {
@@ -4782,8 +4782,8 @@
     "kanji": "中断",
     "furigana": "ちゅうだん",
     "hanviet": "TRUNG ĐOẠN/ĐOÁN",
-    "example": "□ Shiai wa ame de chuudan sareta    - 試合は雨で中断された    - Cuộc thi đấu đã bị gián đoạn v́ cơn mưa",
-    "meaning": "(về mặt luật pháp) (hiệu lực) bị mất   (danh từ) ●Sự đ́nh chỉ, sự gián đoạn.    □ Chuudan suru    - ～する    (nội động từ) ●Ngừng, bỏ, thôi, gián đoạn."
+    "example": "□ Shiai wa ame de chuudan sareta    - 試合は雨で中断された    - Cuộc thi đấu đã bị gián đoạn vì cơn mưa",
+    "meaning": "(về mặt luật pháp) (hiệu lực) bị mất   (danh từ) ●Sự đình chỉ, sự gián đoạn.    □ Chuudan suru    - ～する    (nội động từ) ●Ngừng, bỏ, thôi, gián đoạn."
   },
   {
     "id": "644",
@@ -4791,7 +4791,7 @@
     "furigana": "あんてい",
     "hanviet": "AN ĐỊNH",
     "example": "□ Kono isu wa antei ga ii (warui)    - このいすは安定がいい（悪い）    - Cái ghế này chắc chắn (bị lung lay).        □ Bouto wa antei o ushinai, tenpuku shita    - ボートは安定を失い、転覆した    - Con tàu mất thăng bằng bị lật úp xuống.        □ Antei suru    - ～する    - Trở nên chắc chắn, được ổn định.        □ Seikyoku wa antei shite iru    - 政局は安定している    - Cục diện chính trị đã được ổn định.        □ Bukka ga antei shita    - 物価が安定した    - Vật giá đã ổn định.        □ Kare-ra wa antei shita seikatsu o nozonde iru    - 彼は安定した生活を望んでいる    - Họ mong muốn có một cuộc sống ổn định.",
-    "meaning": "(danh từ) ●Chắc chắn, bền vững, thăng bằng."
+    "meaning": "(danh từ) ●Sự ổn định, sự vững chắc, sự cân bằng."
   },
   {
     "id": "645",
@@ -4822,8 +4822,8 @@
     "kanji": "事情",
     "furigana": "じじょう",
     "hanviet": "TÌNH TRẠNG",
-    "example": "事情があって欠席した vì có lý do nên đã vắng mặt  ２．その事に関する細かいようす sự tình; tình hình; hoàn cảnh  中南米諸国の事情に明るい làm rõ tình hình các nước Trung Nam My  政界の事情に通じている thông thạo về tình hình của giới chính trị̃  家庭の事情でやむなく退学しなければならなかった。 Phải nghỉ học vì hoàn cảnh bất đắc dĩ của gia đình.",
-    "meaning": "１．物事がある状態になった訳や原因。 lý do; nguyên nhân; nguyên cớ"
+    "example": "事情があって欠席した vì có lý do nên đã vắng mặt  ２．その事に関する細かいようす sự tình; tình hình; hoàn cảnh  中南米諸国の事情に明るい làm rõ tình hình các nước Trung Nam My  政界の事情に通じている thông thạo về tình hình của giới chính trị  家庭の事情でやむなく退学しなければならなかった。 Phải nghỉ học vì hoàn cảnh bất đắc dĩ của gia đình.",
+    "meaning": "１．物事がある状態になった訳や原因。 lý do; nguyên nhân; nguyên cớ  ２． tình hình; hoàn cảnh; tình trạng; sự tình"
   },
   {
     "id": "649",
@@ -4839,7 +4839,7 @@
     "furigana": "しょうがい",
     "hanviet": "CHƯỚNG HẠI",
     "example": "□ Shougai ni butsukaru    - 障害にぶつかる    - Gặp phải trở ngại.        □ Kotoba no shougai o torinozoku    - 言葉の障害を取り除く    - Xoá bỏ sự cản trở về ngôn từ.        □ Futari wa ouku no shougai o norikoete, kekkon shita    - 二人は多くの障害を乗り越えて、結婚した    - Hai người đã vượt mọi trở ngại và kết hôn với nhau.     □ Kare wa gengo shougai ga aru    - 彼は言語障害がある    - Anh ta bị nhược điểm về ngôn ngữ.",
-    "meaning": "(danh từ) ●1. Vật chướng ngại, sự cản trở, sự gây trở ngại.   ●2. Nhược điểm, tật xấu."
+    "meaning": "(danh từ) ●1. Vật chướng ngại, sự cản trở, sự gây trở ngại.   ●2. Khuyết tật (thể chất, tinh thần), rối loạn; sự cố, trục trặc (máy móc)."
   },
   {
     "id": "651",
@@ -4975,7 +4975,7 @@
     "furigana": "かいほう",
     "hanviet": "KHAI PHÓNG",
     "example": "",
-    "meaning": "1. Mở cửa, mở rộng (mở cửa trường học, mở cửa thư viện, mở cửa bảo tàng) \n 2. Giải phóng, phóng thích (giải phóng con tin, giải phóng dân tộc, giải phóng bản thân khỏi áp lực) "
+    "meaning": "1. Mở cửa, mở rộng (mở cửa trường học, thư viện, bảo tàng cho công chúng) \n 2. Để ngỏ, mở toang (cửa) "
   },
   {
     "id": "668",
@@ -5055,7 +5055,7 @@
     "furigana": "いっぽう",
     "hanviet": "NHẤT PHÍA",
     "example": "□ Kono enpitsu wa ippou ga aka de mou ippou ga ao desu    - この鉛筆は一方が赤でもう一方が青です    - Cây bút chì này một đầu xanh một đầu đỏ.        □ Bouto ga ippou ni ookiku katamuita    - ボートが一方に大きく傾いた    - Con tàu bị nghiêng hẳn về một bên.       □ Ippou-tsuukou    - 一方通行    - Giao thông một chiều.       □ Tochi no nedan wa agaru ippou desu    - 土地の値段は上がる一方です    - Giá đất vẫn tiếp tục tăng.",
-    "meaning": "(danh từ) đơn phương/ 1 chiều"
+    "meaning": "(danh từ) ●1. Một phía, một bên; đơn phương, một chiều. ●2. (liên từ) Mặt khác, trong khi đó. ●3. (～一方だ) Ngày càng, cứ thế mà..."
   },
   {
     "id": "678",
@@ -5071,7 +5071,7 @@
     "furigana": "いちにんまえ",
     "hanviet": "NHẤT NHÂN TRƯỚC",
     "example": "□ Kono hito wa ichinin mae no shokunin desu    - この人は一人前の職人です    - Người này là thợ thủ công bậc nhất.        □ Ichi-nin mae no koto    - 一人前のこと    - Việc làm một người có trình độ cao.",
-    "meaning": "(danh từ) ● 1 suất ăn/ 1 phần ăn."
+    "meaning": "(danh từ) ●1. Trưởng thành, ra dáng người lớn; đủ năng lực, thành thạo (nghề). ●2. Một suất ăn, một phần ăn."
   },
   {
     "id": "680",
@@ -5109,17 +5109,17 @@
     "id": "685",
     "kanji": "浮かぶ",
     "furigana": "うかぶ",
-    "hanviet": "□ Mizuumi ni wa bouto ga nan sou ka ukande ita    - 湖にはボートが何そうか浮かんでいた    - Những con tàu trôi bồng bềnh trên hồ.       □ Meian ga atama ni ukanda    - 名案が頭に浮かんだ    - Một ý tưởng hay đã lóe lên trong đầu tôi.      □ Kanojo no me ni namida ga ukanda    - 彼女の目に涙が浮かんだ    - Những giọt nước mắt đã ứa ra trên mắt bà ta.        □ Sore o kiite, kare no kao ni hotto shita hyoujou ga ukanda    - それを聞いて、彼の顔にほっとした表情が浮かんだ    - Khi nghe điều ấy vẻ mặt ông ấy chợt biến đổi.",
-    "example": "(ngoại động từ) ●1. Nổi, trôi lềnh bềnh, lơ lửng. 2. (Ý tưởng) lóe lên. ●3. (Nước mắt, vẻ mặt) hiện ra, tỏ rõ.",
-    "meaning": ""
+    "hanviet": "PHÙ",
+    "example": "□ Mizuumi ni wa booto ga nan sou ka ukande ita    - 湖にはボートが何そうか浮かんでいた    - Mấy chiếc thuyền đang trôi bồng bềnh trên hồ.       □ Meian ga atama ni ukanda    - 名案が頭に浮かんだ    - Một ý tưởng hay đã lóe lên trong đầu tôi.      □ Kanojo no me ni namida ga ukanda    - 彼女の目に涙が浮かんだ    - Nước mắt đã ứa ra trên mắt cô ấy.        □ Sore o kiite, kare no kao ni hotto shita hyoujou ga ukanda    - それを聞いて、彼の顔にほっとした表情が浮かんだ    - Nghe điều đó, trên mặt anh ấy hiện lên vẻ nhẹ nhõm.",
+    "meaning": "(nội động từ) ●1. Nổi, trôi lềnh bềnh, lơ lửng. ●2. (Ý tưởng) lóe lên, nảy ra. ●3. (Nước mắt, vẻ mặt) hiện ra, lộ ra."
   },
   {
     "id": "686",
     "kanji": "浮かべる",
     "furigana": "うかべる",
-    "hanviet": "□ Kodomo tachi wa ikada o kawa ni ukabeta    - 子どもたちはいかだを川に浮かべた    - Bọn trẻ đã thả một cái bè trôi trên sông.     □ Sore o kiite, kare wa fuman no iro o kao ni ukabeta    - それを聞いて、彼は不満の色を顔に浮かべた    - Khi nghe điều đó, anh ta đã tỏ vẻ bất mãn.        □ Onna no ko wa emi o ukabete, sono okurimono o uketotta    - 女の子は笑みを浮かべて、その贈り物を受け取った    - Cô bé đã cười tươi nhận lấy món quà.        □ Watashi wa koukou jidai no tanoshikatta omoide o atama ni ukabeta     - 私は高校時代の楽しかった思い出を頭に浮かべた    - Tôi đã hồi tưởng lại những kỷ niệm vui vẻ thuở còn học cấp 3.",
-    "example": "(ngoại động từ) ●1. Thả trôi, làm nổi lên. ●2. Bày tỏ (tình cảm), diễn tả. ●3. Hồi tưởng, nhớ lại (một kỷ niệm).",
-    "meaning": ""
+    "hanviet": "PHÙ",
+    "example": "□ Kodomo tachi wa ikada o kawa ni ukabeta    - 子どもたちはいかだを川に浮かべた    - Bọn trẻ đã thả một cái bè trôi trên sông.     □ Sore o kiite, kare wa fuman no iro o kao ni ukabeta    - それを聞いて、彼は不満の色を顔に浮かべた    - Khi nghe điều đó, anh ta đã tỏ vẻ bất mãn.        □ Onna no ko wa emi o ukabete, sono okurimono o uketotta    - 女の子は笑みを浮かべて、その贈り物を受け取った    - Cô bé đã cười tươi nhận lấy món quà.        □ Watashi wa koukou jidai no tanoshikatta omoide o atama ni ukabeta     - 私は高校時代の楽しかった思い出を頭に浮かべた    - Tôi đã hồi tưởng lại những kỷ niệm vui vẻ thuở còn học cấp 3.",
+    "meaning": "(ngoại động từ) ●1. Thả trôi, làm nổi lên. ●2. Để lộ ra, biểu lộ (nét mặt, nụ cười, nước mắt). ●3. Hồi tưởng, nghĩ đến, hình dung."
   },
   {
     "id": "687",
@@ -5414,7 +5414,7 @@
     "kanji": "しまう",
     "furigana": "しまう",
     "hanviet": "THU",
-    "meaning": "Cất vào, để lại đúng nơi",
+    "meaning": "Cất vào, cất đi (đúng chỗ); kết thúc, đóng cửa (cửa hàng)",
     "example": "道具をしまう - Cất dụng cụ đi."
   },
   {
@@ -5926,7 +5926,7 @@
     "kanji": "羨む",
     "furigana": "うらやむ",
     "hanviet": "TIỆN",
-    "meaning": "Ghen tị, đố đố, thèm muốn (thành công của người khác)",
+    "meaning": "Ghen tị, đố kỵ, thèm muốn (thành công của người khác)",
     "example": "人の幸運を羨む - Ghen tị với may mắn của người khác."
   },
   {
@@ -6382,7 +6382,7 @@
     "kanji": "純粋",
     "furigana": "じゅんすい",
     "hanviet": "THUẦN TÚY",
-    "meaning": "Inh khiết, thuần túy, trong sáng",
+    "meaning": "Tinh khiết, thuần túy, trong sáng",
     "example": "純粋な水 - Nước tinh khiết.\n純粋な khát vọng - 気持ち - Tình cảm trong sáng."
   },
   {
@@ -6398,7 +6398,7 @@
     "kanji": "爽やか",
     "furigana": "さわやか",
     "hanviet": "SẢNG",
-    "meaning": "Dễ chịu, sảng khoái, tươi rối (ngoại hình/tính cách)",
+    "meaning": "Dễ chịu, sảng khoái, tươi tắn (ngoại hình/tính cách)",
     "example": "爽やかな gió - 風 - Làn gió dễ chịu sảng khoái.\n爽やかな thanh niên - 青年 - Chàng thanh niên có nụ cười rạng rỡ."
   },
   {
@@ -6454,7 +6454,7 @@
     "kanji": "穏やか",
     "furigana": "おだやか",
     "hanviet": "ỔN",
-    "meaning": "Iêm đềm, ôn hòa, điềm tĩnh",
+    "meaning": "Êm đềm, ôn hòa, điềm tĩnh",
     "example": "穏やかな biển - 海 - Biển êm đềm.\n穏やかな tính cách - 性格 - Tính cách ôn hòa."
   },
   {
@@ -6534,7 +6534,7 @@
     "kanji": "妙",
     "furigana": "みょう",
     "hanviet": "DIỆU",
-    "meaning": "Kỳ lạ, kỳ diệu, tò mò",
+    "meaning": "Kỳ lạ, kỳ diệu, tài tình/khéo léo",
     "example": "妙な cảm giác - 感じ - Cảm giác kỳ lạ."
   },
   {
@@ -6870,7 +6870,7 @@
     "kanji": "動機",
     "furigana": "どうき",
     "hanviet": "ĐỘNG CƠ",
-    "meaning": "Động cơ, lý do (hành động/범죄)",
+    "meaning": "Động cơ, lý do (hành động/phạm tội)",
     "example": "Động cơ phạm tội - 犯罪の動機.\nĐộng cơ học tập - 勉強の動機."
   },
   {
@@ -7094,7 +7094,7 @@
     "kanji": "災難",
     "furigana": "さいなん",
     "hanviet": "TAI NẠN",
-    "meaning": "Tai họa, xui xẻo, tai ường",
+    "meaning": "Tai họa, xui xẻo, tai ương",
     "example": "災難に遭う - Gặp tai họa / xui xẻo.\n災難を免れる - Thoát khỏi tai họa."
   },
   {
@@ -7646,7 +7646,7 @@
     "kanji": "抱える",
     "furigana": "かかえる",
     "hanviet": "BÃO",
-    "meaning": "Om/xách bằng hai tay, gánh vác (vấn đề, nợ nần, gia đình)",
+    "meaning": "Ôm/xách bằng hai tay, gánh vác (vấn đề, nợ nần, gia đình)",
     "example": "大きな荷物を抱える - Khấp khởi ôm/gánh món đồ lớn.\n難しい問題を抱えている - Đang phải gánh vác/gặp phải vấn đề khó khăn."
   },
   {
@@ -8094,7 +8094,7 @@
     "kanji": "練る",
     "furigana": "ねる",
     "hanviet": "LUYỆN",
-    "meaning": "Nhào lộn (bột), trau chuốt (văn bản), vạch ra/rèn luyện (kế hoạch)",
+    "meaning": "Nhào trộn (bột), trau chuốt (văn bản), vạch ra/rèn luyện (kế hoạch)",
     "example": "小麦粉の生地を練る - Nhào bột mì.\n計画を練る - Vạch ra kế hoạch tỉ mỉ.\n文章を練る - Trau chuốt câu văn."
   },
   {
@@ -8246,7 +8246,7 @@
     "kanji": "異なる",
     "furigana": "ことなる",
     "hanviet": "DỊ",
-    "meaning": "Khác biệt, thay đổi (lịch sự hơn 違う)",
+    "meaning": "Khác, khác biệt (lịch sự hơn 違う)",
     "example": "考え方が異なっている - Cách suy nghĩ khác nhau.\n日によって異なる - Thay đổi/khác nhau tùy theo từng ngày."
   },
   {
@@ -8358,7 +8358,7 @@
     "kanji": "悔やむ",
     "furigana": "くやむ",
     "hanviet": "HỐI",
-    "meaning": "Hối hận, tiếc nuối, chia buồn (đám hối)",
+    "meaning": "Hối hận, tiếc nuối, chia buồn (đám tang)",
     "example": "過去の過ちを悔やむ - Hối hận về sai lầm trong quá khứ.\nお悔やみ申し上げます - Xin gửi lời chia buồn sâu sắc."
   },
   {
@@ -8390,7 +8390,7 @@
     "kanji": "すっきり",
     "furigana": "すっきり",
     "hanviet": "SẢNG",
-    "meaning": "Thoải mái, nhẹ nhõm (đầu óc/tâm trạng), gọn gàng/nắp nếp",
+    "meaning": "Thoải mái, nhẹ nhõm (đầu óc/tâm trạng), gọn gàng/ngăn nắp",
     "example": "悩み解消してすっきりした - Giải tỏa được phiền não nên tâm trạng rất nhẹ nhõm.\n部屋がすっきりした - Căn phòng trở nên vô cùng gọn gàng."
   },
   {
@@ -8686,7 +8686,7 @@
     "kanji": "ふと",
     "furigana": "ふと",
     "hanviet": "",
-    "meaning": "Tột nhiên, tình cờ, đột nhiên nghĩ ra",
+    "meaning": "Bỗng nhiên, tình cờ, đột nhiên nghĩ ra",
     "example": "Sanpo no途中 de futo ii aidea ga ukanda\n- 散歩の途中でふといいアイデアが浮かんだ\n- Một ý tưởng hay chợt đến khi đang đi dạo.\n\nFuto miru to kare no kuruma ga soko ni atta\n- ふと見ると彼の車がそこにあった\n- Chợt nhìn lại thì chiếc xe của anh ta đã ở đó rồi.\n\nFuto shita koto kara kare to tomodachi ni natta\n- ふとしたことから彼と友だちになった\n- Tôi đã kết bạn với anh ta một cách tình cờ."
   },
   {
@@ -8806,7 +8806,7 @@
     "kanji": "かえって",
     "furigana": "かえって",
     "hanviet": "",
-    "meaning": "Ngược lại, ngờ đâu, ai dè",
+    "meaning": "Ngược lại, ngờ đâu, ai dè",
     "example": "Shinsetsu no tsumori de shita koto ga, kaette kanojo no meiwaku ni natte shimatta\n- 親切のつもりでしたことが、かえって彼女の迷惑になってしまった\n- Tôi làm vì có ý tốt nhưng ngược lại đã gây phiền phức cho cô ấy.\n\nKuruma yori aruita hou ga, kaette hayai koto ga arimasu\n- 車より歩いたほうが、かえって早いことがあります\n- So với đi xe thì đi bộ đôi khi lại nhanh hơn.\n\nUndou no shisugi wa, kaette karada ni warui toki ga arimasu\n- 運動のし過ぎは、かえって体に悪いときがあります\n- Vận động quá sức đôi khi lại có hại cho cơ thể.\n\nAa iu ketteng ga aru kara, kaette kare ga suki desu\n- ああいう欠点があるから、かえって彼が好きです\n- Vì có những khuyết điểm như thế nên ngược lại tôi lại thích anh ấy."
   },
   {

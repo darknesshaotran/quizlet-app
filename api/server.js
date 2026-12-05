@@ -7,7 +7,7 @@ const cookieParser = require('cookie-parser');
 
 const supabase = require('./config/supabaseClient');
 const supabaseAdmin = require('./config/supabaseAdmin');
-const { attachUser, requireAuth, setSessionCookies, clearSessionCookies } = require('./middleware/auth');
+const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext } = require('./middleware/auth');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
@@ -21,6 +21,9 @@ app.use(cookieParser());
 // việc chặn cụ thể do requireAuth đảm nhận ở từng route bên dưới).
 app.use(attachUser);
 
+// Đường dẫn trang hiện tại -> link "Đăng nhập" trên mọi trang mang theo ?next= để đăng nhập xong quay lại đúng chỗ
+app.use((req, res, next) => { res.locals.currentUrl = req.originalUrl; next(); });
+
 // Cấu hình View Engine và Thư mục chứa file HTML/EJS (Đi ra ngoài thư mục api)
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, '../views'));
@@ -28,51 +31,65 @@ app.set('views', path.join(__dirname, '../views'));
 // Cấu hình thư mục chứa file tĩnh (CSS, Images, JS Client)
 app.use(express.static(path.join(__dirname, '../public')));
 // Trang chủ
-app.get('/', (req, res) => res.render('index'));
+app.get('/', (req, res) => res.render('index', { isHome: true }));
 
 // Trang Import TXT
 app.get('/import', (req, res) => res.render('import'));
 
 // ==== Đăng ký / Đăng nhập / Đăng xuất ====
+// `next`: trang cần quay lại sau khi đăng nhập (VD: đang học dở thì bị hỏi đăng nhập).
+// Luôn qua safeNext() để chỉ chấp nhận đường dẫn nội bộ.
 app.get('/register', (req, res) => {
-    if (req.user) return res.redirect('/dashboard');
-    res.render('register', { error: null });
+    const next = safeNext(req.query.next);
+    if (req.user) return res.redirect(next || '/dashboard');
+    res.render('register', { error: null, next });
 });
 
 app.post('/register', async (req, res) => {
     const { email, password } = req.body;
+    const next = safeNext(req.body.next);
     const { data, error } = await supabase.auth.signUp({ email, password });
 
-    if (error) return res.render('register', { error: error.message });
+    if (error) {
+        console.error('Register error:', error.status, error.code, error.message);
+        return res.render('register', { error: error.message, next });
+    }
 
     // Nếu project bật "Confirm email" (mặc định), session sẽ null cho tới khi
     // người dùng bấm link xác nhận trong email -> chưa đăng nhập được ngay.
     if (data.session) {
         setSessionCookies(res, data.session);
-        return res.redirect('/dashboard');
+        return res.redirect(next || '/dashboard');
     }
-    res.render('login', { error: 'Đăng ký thành công! Vui lòng kiểm tra email để xác nhận, sau đó đăng nhập.' });
+    res.render('login', { error: null, notice: 'Đăng ký thành công! Vui lòng kiểm tra email để xác nhận, sau đó đăng nhập.', next });
 });
 
 app.get('/login', (req, res) => {
-    if (req.user) return res.redirect('/dashboard');
-    res.render('login', { error: null });
+    const next = safeNext(req.query.next);
+    if (req.user) return res.redirect(next || '/dashboard');
+    res.render('login', { error: null, next });
 });
 
 app.post('/login', async (req, res) => {
     const { email, password } = req.body;
+    const next = safeNext(req.body.next);
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
 
     if (error || !data.session) {
-        return res.render('login', { error: 'Sai email hoặc mật khẩu.' });
+        if (error) console.error('Login error:', error.status, error.code, error.message);
+        // Phân biệt các lỗi hay gặp thay vì luôn báo "sai mật khẩu"
+        let msg = 'Sai email hoặc mật khẩu.';
+        if (error && error.code === 'email_not_confirmed') msg = 'Email chưa được xác nhận. Hãy bấm link xác nhận trong hộp thư rồi đăng nhập lại.';
+        else if (error && !error.status) msg = 'Không kết nối được máy chủ đăng nhập. Vui lòng thử lại sau.';
+        return res.render('login', { error: msg, next });
     }
     setSessionCookies(res, data.session);
-    res.redirect('/dashboard');
+    res.redirect(next || '/dashboard');
 });
 
 app.post('/logout', (req, res) => {
     clearSessionCookies(res);
-    res.redirect('/login');
+    res.redirect('/');
 });
 
 // Trang Học Quizlet (Chung cho cả bài mới lẫn bài Chưa Thuộc)
