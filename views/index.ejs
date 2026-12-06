@@ -400,14 +400,14 @@
         // ==== Điều khiển navbar ====
         // 1) Dropdown mở/đóng bằng CLICK (không dùng hover) -> dùng được trên điện thoại/tablet.
         // 2) Máy tính/tablet: nút ▲ ẩn thanh menu, nút ☰ nổi hiện lại (nhớ lựa chọn trong localStorage).
-        // 3) Điện thoại (<= 600px): header là menu TOÀN MÀN HÌNH, mở bằng ☰, đóng bằng ✕ hoặc nút Back.
+        // 3) Điện thoại (<= 600px) và tablet cảm ứng: header là menu TOÀN MÀN HÌNH, mở bằng ☰, đóng bằng ✕ hoặc nút Back.
         var HEADER_KEY = 'headerHidden';
         var navbar = document.querySelector('.navbar');
         var hideBtn = document.getElementById('btn-hide-header');
         var restoreBtn = document.getElementById('btn-show-header');
         if (!navbar || !hideBtn || !restoreBtn) return;
 
-        var phoneQuery = window.matchMedia('(max-width: 600px)');
+        var phoneQuery = window.matchMedia('(max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px)');
         function isPhone() { return phoneQuery.matches; }
 
         // ---------- Dropdown: bấm để mở/đóng ----------

@@ -729,16 +729,17 @@ function checkLevelCompleteConfetti() {
 // ==== Đánh dấu thẻ: chế độ thường (2 trạng thái) ====
 // Đánh dấu lại một thẻ đã có verdict trước đó (VD: bấm ← quay lại rồi đổi ý) sẽ THAY THẾ
 // verdict cũ chứ không cộng dồn, nhờ sessionVerdict[id] chỉ giữ giá trị mới nhất.
-// opts.instant: đổi thẻ ngay, không chạy animation slide-next (dùng khi vuốt: thẻ đã tự bay ra rồi)
-// Chặn bấm đúp: trong 180ms chờ chuyển thẻ, lần bấm thứ 2 sẽ đánh dấu nhầm + nhảy cóc 1 thẻ
-let advancing = false;
+// Bấm nút / phím tắt: thẻ bay ra giống hệt khi vuốt rồi mới đổi thẻ (flyOutCard).
+// opts.instant: đổi thẻ ngay (flyOutCard gọi lại với instant khi thẻ đã bay hẳn ra ngoài).
+// Bấm đúp trong lúc thẻ đang bay bị chặn bởi swipeAnimating.
 function markCard(isKnown, opts = {}) {
-    if (advancing) return;
     const currentCard = currentQueue[currentIndex];
     if (!currentCard) return;
-    advancing = true;
-    const scene = document.getElementById('card-scene');
-    if (!opts.instant) scene.classList.add('slide-next');
+    if (!opts.instant) {
+        if (swipeAnimating || isDragging) return;
+        flyOutCard(isKnown, () => markCard(isKnown, { instant: true }));
+        return;
+    }
 
     const entry = {
         index: currentIndex,
@@ -763,21 +764,20 @@ function markCard(isKnown, opts = {}) {
     updateCounters();
     checkLevelCompleteConfetti();
 
-    if (opts.instant) { currentIndex++; advancing = false; renderCard(); return; }
-    setTimeout(() => { currentIndex++; advancing = false; renderCard(); }, 180);
-    setTimeout(() => { scene.classList.remove('slide-next'); }, 350);
+    currentIndex++;
+    renderCard();
 }
 
 // ==== Đánh giá thẻ: chế độ SRS (4 mức độ kiểu Anki) ====
 function gradeCard(grade, opts = {}) {
-    if (advancing) return;
     const currentCard = currentQueue[currentIndex];
     if (!currentCard) return;
-    advancing = true;
-    const scene = document.getElementById('card-scene');
-    if (!opts.instant) scene.classList.add('slide-next');
-
     const isKnown = grade >= 2;
+    if (!opts.instant) {
+        if (swipeAnimating || isDragging) return;
+        flyOutCard(isKnown, () => gradeCard(grade, { instant: true }));
+        return;
+    }
     const entry = {
         index: currentIndex,
         card: currentCard,
@@ -803,9 +803,8 @@ function gradeCard(grade, opts = {}) {
     updateCounters();
     checkLevelCompleteConfetti();
 
-    if (opts.instant) { currentIndex++; advancing = false; renderCard(); return; }
-    setTimeout(() => { currentIndex++; advancing = false; renderCard(); }, 180);
-    setTimeout(() => { scene.classList.remove('slide-next'); }, 350);
+    currentIndex++;
+    renderCard();
 }
 
 // ==== Hoàn tác (Undo) ====
@@ -1107,42 +1106,49 @@ function finishSwipe() {
 
     if (Math.abs(dx) >= SWIPE_THRESHOLD) {
         justSwiped = true;
-        swipeAnimating = true;
         const known = dx > 0;
-        const out = (window.innerWidth || 600) + 100;
-        scene.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
-        scene.style.transform = `translate3d(${known ? out : -out}px,0,0) rotate(${known ? 20 : -20}deg)`;
-        hintLeft.style.opacity = 0;
-        hintRight.style.opacity = 0;
-        swipeTint.style.opacity = 0;
-        // Thẻ phía sau tiến hẳn lên đúng vị trí thẻ trên, để lúc đổi thẻ trông liền mạch
-        cardBehind.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
-        cardBehind.style.transform = 'translate3d(0,0,0) scale(1)';
-        haptic(15);
-
-        setTimeout(() => {
-            // Đổi sang thẻ mới khi thẻ cũ đã bay hẳn ra ngoài: tắt transition để thẻ mới
-            // hiện ngay giữa (không trượt ngược về) và không lộ mặt sau khi bỏ trạng thái lật.
-            scene.style.transition = 'none';
-            cardInner.style.transition = 'none';
-            scene.classList.remove('slide-next');
+        flyOutCard(known, () => {
             if (isSrsEnabled()) gradeCard(known ? 2 : 0, { instant: true });
             else markCard(known, { instant: true });
-
-            // Thẻ phía sau đã nằm đúng chỗ và hiện đúng mặt trước của thẻ mới -> đặt thẻ trên về giữa
-            // ngay lập tức (không hiệu ứng) là liền mạch; renderCard() đã đưa thẻ sau mới về chỗ chờ.
-            setSceneTransform(0);
-            void scene.offsetWidth; // ép trình duyệt áp vị trí mới trước khi bật lại transition
-            cardInner.style.transition = '';
-            scene.style.transition = '';
-            swipeAnimating = false;
-            setTimeout(() => { justSwiped = false; }, 350); // phòng khi trình duyệt không bắn click sau khi vuốt
-        }, FLY_OUT_MS);
+        });
+        setTimeout(() => { justSwiped = false; }, FLY_OUT_MS + 350); // phòng khi trình duyệt không bắn click sau khi vuốt
     } else {
         // Chưa đủ ngưỡng -> trượt êm về giữa
         scene.style.transition = 'transform 180ms ease-out';
         setSceneTransform(0);
     }
+}
+
+// Thẻ bay ra trái (chưa thuộc) / phải (đã thuộc), thẻ phía sau tiến lên; khi thẻ cũ đã ra hẳn
+// ngoài màn hình mới gọi commit() để đổi thẻ. Dùng chung cho vuốt (mobile) và nút bấm/phím (máy tính).
+function flyOutCard(known, commit) {
+    swipeAnimating = true;
+    const out = (window.innerWidth || 600) + 100;
+    scene.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
+    scene.style.transform = `translate3d(${known ? out : -out}px,0,0) rotate(${known ? 20 : -20}deg)`;
+    hintLeft.style.opacity = 0;
+    hintRight.style.opacity = 0;
+    swipeTint.style.opacity = 0;
+    // Thẻ phía sau tiến hẳn lên đúng vị trí thẻ trên, để lúc đổi thẻ trông liền mạch
+    cardBehind.style.transition = `transform ${FLY_OUT_MS}ms ease-out`;
+    cardBehind.style.transform = 'translate3d(0,0,0) scale(1)';
+    haptic(15);
+
+    setTimeout(() => {
+        // Đổi sang thẻ mới khi thẻ cũ đã bay hẳn ra ngoài: tắt transition để thẻ mới
+        // hiện ngay giữa (không trượt ngược về) và không lộ mặt sau khi bỏ trạng thái lật.
+        scene.style.transition = 'none';
+        cardInner.style.transition = 'none';
+        commit();
+
+        // Thẻ phía sau đã nằm đúng chỗ và hiện đúng mặt trước của thẻ mới -> đặt thẻ trên về giữa
+        // ngay lập tức (không hiệu ứng) là liền mạch; renderCard() đã đưa thẻ sau mới về chỗ chờ.
+        setSceneTransform(0);
+        void scene.offsetWidth; // ép trình duyệt áp vị trí mới trước khi bật lại transition
+        cardInner.style.transition = '';
+        scene.style.transition = '';
+        swipeAnimating = false;
+    }, FLY_OUT_MS);
 }
 
 scene.addEventListener('touchend', finishSwipe);

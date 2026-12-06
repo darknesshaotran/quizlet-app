@@ -639,18 +639,6 @@ h1, h2, h3 {
 }
 .btn-primary:hover { box-shadow: 0 12px 26px rgba(13,20,36,0.40); }
 
-/* Animation khi chuyển sang thẻ tiếp theo */
-.card-scene.slide-next {
-    animation: slideNext 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@keyframes slideNext {
-    0%   { opacity: 1; transform: translateX(0) scale(1); }
-    50%  { opacity: 0; transform: translateX(-60px) scale(0.92); }
-    51%  { transform: translateX(60px) scale(0.92); }
-    100% { opacity: 1; transform: translateX(0) scale(1); }
-}
-
 /* Counter stats */
 #counter-stats span {
     display: inline-flex;
@@ -1144,7 +1132,7 @@ h1, h2, h3 {
 /* ==========================================
    RESPONSIVE — MOBILE (dưới 600px)
    ========================================== */
-@media (max-width: 600px) {
+@media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
     /* ---- Header thành menu toàn màn hình ----
        Mặc định ẩn hẳn; chỉ hiện khi bấm nút ☰ (class .is-open do JS bật).
        Đóng bằng nút ✕ hoặc nút Back của điện thoại/trình duyệt. */
@@ -1353,7 +1341,7 @@ h1, h2, h3 {
 /* =========================================================
    MÀN HỌC TRÊN ĐIỆN THOẠI: thẻ to theo màn hình, nút trong tầm ngón cái
    ========================================================= */
-@media (max-width: 600px) {
+@media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
     /* .container có animation riseIn giữ lại transform -> phần tử fixed bên trong sẽ không bám
        theo màn hình. Tắt riêng ở màn học để thanh nút đáy dính đúng đáy. */
     .page-study .container {
@@ -1389,6 +1377,9 @@ h1, h2, h3 {
         margin: 0;
         gap: 8px;
         padding: 10px 62px calc(10px + env(safe-area-inset-bottom));
+        /* Tablet (màn rộng): nút không kéo dài hết mép, gom lại giữa rộng tối đa ~560px */
+        padding-left: max(62px, calc(50% - 280px));
+        padding-right: max(62px, calc(50% - 280px));
         background: var(--paper-alt);
         border-top: 1px solid var(--border);
         box-shadow: 0 -6px 20px rgba(13, 20, 36, 0.08);
@@ -1408,8 +1399,9 @@ h1, h2, h3 {
         width: 42px;
         height: 42px;
     }
-    .page-study .nav-arrow-left { left: 10px; }
-    .page-study .nav-arrow-right { right: 10px; }
+    /* Mũi tên luôn nằm sát hai đầu cụm nút (trên tablet cụm nút được gom vào giữa) */
+    .page-study .nav-arrow-left { left: max(10px, calc(50% - 332px)); }
+    .page-study .nav-arrow-right { right: max(10px, calc(50% - 332px)); }
 
     /* Hàng đếm ẩn trên điện thoại: số đã hiện trên 2 nút ở thanh đáy */
     .page-study #counter-stats { display: none !important; }
@@ -1592,7 +1584,7 @@ h1, h2, h3 {
 .level-chip:hover { border-color: var(--gold); }
 .level-chip-warn { color: var(--ruby-soft); border-color: rgba(143, 59, 70, 0.35); }
 
-@media (max-width: 600px) {
+@media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
     .home { margin: 4px auto 32px; padding: 0 12px; }
     .level-grid { grid-template-columns: 1fr; gap: 12px; }
     .continue-card { padding: 14px; gap: 12px; }
