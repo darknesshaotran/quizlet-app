@@ -55,6 +55,7 @@
         <div class="test-bar" id="t-bar" hidden>
             <span class="test-timer" id="t-timer" hidden></span>
             <span class="test-progress" id="t-progress"></span>
+            <button type="button" class="btn-tool test-view-btn" id="t-view-toggle" hidden></button>
             <button type="button" class="btn-tool" id="t-nav-toggle" aria-expanded="false" aria-controls="t-nav"><%= t('test.navigator') %></button>
             <button type="button" class="btn btn-primary test-submit" id="t-submit"><%= t('test.submit') %></button>
         </div>
@@ -67,9 +68,10 @@
         <div class="test-body" id="t-body" hidden></div>
     </main>
 
+    <script src="/test-book.js"></script>
     <script>
     (function () {
-        var TEST = <%- JSON.stringify(test).replace(/</g, '\\u003c') %>;
+        var TEST =<%- JSON.stringify(test).replace(/</g, '\\u003c') %>;
         var API = '/api/thi-thu/' + TEST.level + '/' + TEST.slug;
         var KEY = 'jlptTest:' + TEST.level + '/' + TEST.slug;
 
@@ -251,12 +253,109 @@
             if (navbarEl && getComputedStyle(navbarEl).position !== 'static') top = Math.max(0, navbarEl.getBoundingClientRect().bottom);
             $('t-bar').style.top = (Math.round(top) + 8) + 'px';
             $('q-scroll-pad').textContent = '.tq{scroll-margin-top:' + (Math.round(top) + 90) + 'px}';
+            $('test-app').style.setProperty('--bar-bottom', (Math.round(top) + 8 + ($('t-bar').offsetHeight || 56) + 8) + 'px');
+            return Math.round(top);
         }
         var padStyle = document.createElement('style'); padStyle.id = 'q-scroll-pad'; document.head.appendChild(padStyle);
         window.addEventListener('resize', syncBarTop);
         window.addEventListener('scroll', syncBarTop, { passive: true });
         document.addEventListener('click', function () { setTimeout(syncBarTop, 0); });
         syncBarTop();
+
+        // ---------- Chế độ lật trang (tablet) ----------
+        // Mặc định bật trên tablet (màn cảm ứng, cạnh ngắn >= 600px); người dùng đổi bằng nút trên thanh trạng thái.
+        var book = null;
+        var VIEW_KEY = 'testView';
+        function viewPref() {
+            try { var v = localStorage.getItem(VIEW_KEY); if (v === 'book' || v === 'scroll') return v; } catch (e) {}
+            var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+            return coarse && Math.min(screen.width, screen.height) >= 600 ? 'book' : 'scroll';
+        }
+        function canBook() { return window.innerWidth >= 600 && typeof window.TestBook === 'function'; }
+        function wantBook() { return !!state && !result && canBook() && viewPref() === 'book'; }
+        function paintViewBtn() {
+            var b = $('t-view-toggle');
+            b.hidden = !state || !!result || !canBook();
+            var on = viewPref() === 'book';
+            b.textContent = on ? '📜 ' + T('test.viewScroll') : '📖 ' + T('test.viewBook');
+            b.title = on ? T('test.viewScrollTitle') : T('test.viewBookTitle');
+        }
+        function bookHeight() {
+            var top = syncBarTop();
+            var barH = $('t-bar').offsetHeight || 56;
+            return Math.max(380, window.innerHeight - top - 8 - barH - 14 - 58 - 10);
+        }
+        function waitAssets(root) {
+            var imgs = Array.prototype.slice.call(root.querySelectorAll('img'));
+            var waits = imgs.map(function (img) {
+                img.loading = 'eager';
+                return img.complete ? null : new Promise(function (r) { img.addEventListener('load', r); img.addEventListener('error', r); });
+            }).filter(Boolean);
+            if (document.fonts && document.fonts.ready) waits.push(document.fonts.ready);
+            return Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 2500); })]);
+        }
+        // Câu đang xem (để giữ đúng chỗ khi đổi chế độ / xoay màn hình)
+        function currentAnchor() {
+            if (book) return book.anchorId();
+            var line = syncBarTop() + 90, found = null;
+            Array.prototype.some.call(document.querySelectorAll('#t-body .tq'), function (q) {
+                if (q.getBoundingClientRect().bottom > line) { found = q.getAttribute('data-id'); return true; }
+                return false;
+            });
+            return found;
+        }
+        function scrollToEl(node) {
+            if (!node) return;
+            var y = node.getBoundingClientRect().top + window.pageYOffset - (syncBarTop() + ($('t-bar').offsetHeight || 56) + 24);
+            window.scrollTo(0, Math.max(0, y));
+        }
+        // Vẽ lại đề theo chế độ hiện tại (cuộn / lật trang), giữ vị trí câu anchorId
+        var layoutSeq = 0;
+        function layoutBody(anchorId) {
+            var seq = ++layoutSeq;
+            if (book) { book.destroy(); book = null; }
+            renderBody();
+            paintAll();
+            var on = wantBook();
+            $('test-app').classList.toggle('is-book', on);
+            paintViewBtn();
+            if (!on) {
+                if (anchorId) scrollToEl($('q-' + anchorId));
+                return;
+            }
+            var body = $('t-body');
+            body.classList.add('is-building');
+            waitAssets(body).then(function () {
+                if (seq !== layoutSeq) return;
+                body.classList.remove('is-building');
+                book = new window.TestBook(body, {
+                    prevLabel: T('test.prevPage'), nextLabel: T('test.nextPage'),
+                    pageLabel: function (a, b) { return T('test.page', { a: a, b: b }); }
+                });
+                book.build(bookHeight());
+                if (anchorId && $('q-' + anchorId)) book.goTo(book.pageIndexOf($('q-' + anchorId)), false);
+                scrollToEl(body);
+            });
+        }
+        $('t-view-toggle').addEventListener('click', function () {
+            var anchor = currentAnchor();
+            try { localStorage.setItem(VIEW_KEY, viewPref() === 'book' ? 'scroll' : 'book'); } catch (e) {}
+            layoutBody(anchor);
+        });
+        // Xoay màn hình / đổi kích thước: chia trang lại
+        var lastSize = window.innerWidth + 'x' + window.innerHeight, resizeT = 0;
+        window.addEventListener('resize', function () {
+            clearTimeout(resizeT);
+            resizeT = setTimeout(function () {
+                var w = window.innerWidth, h = window.innerHeight, prev = lastSize.split('x');
+                lastSize = w + 'x' + h;
+                if (!state || result) return;
+                var changed = Math.abs(w - prev[0]) > 2 || Math.abs(h - prev[1]) > 120;
+                if (!changed) return;
+                if (book || wantBook()) layoutBody(currentAnchor());
+                else paintViewBtn();
+            }, 250);
+        });
 
         // ---------- Đồng hồ ----------
         function tick() {
@@ -291,10 +390,9 @@
             $('t-submit').hidden = false;
             $('t-timer').hidden = true;
             document.getElementById('test-app').classList.toggle('is-practice', state.mode === 'practice');
-            renderBody();
-            paintAll();
-            startTimer();
             window.scrollTo(0, 0);
+            layoutBody(null);
+            startTimer();
         }
         function begin(mode) {
             state = { mode: mode, answers: {}, checked: {}, endAt: (mode === 'exam' && TEST.timeLimitMin) ? Date.now() + TEST.timeLimitMin * 60000 : 0 };
@@ -318,6 +416,13 @@
 
         // ---------- Chọn đáp án ----------
         $('t-body').addEventListener('click', function (e) {
+            // Ô trống trong đoạn văn (48)...: ở chế độ lật trang thì mở đúng trang có câu đó
+            var blank = e.target.closest('a.tq-blank');
+            if (blank && book) {
+                e.preventDefault();
+                book.reveal($('q-' + blank.getAttribute('data-blank')));
+                return;
+            }
             var btn = e.target.closest('.tq-opt');
             if (!btn || btn.disabled || !state || result) return;
             var art = btn.closest('.tq');
@@ -350,7 +455,14 @@
             var a = e.target.closest('.tn'); if (!a) return;
             e.preventDefault();
             var el = $('q-' + a.getAttribute('data-id'));
-            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            if (!el) return;
+            if (book) {
+                $('t-nav').hidden = true;
+                $('t-nav-toggle').setAttribute('aria-expanded', 'false');
+                book.reveal(el);
+            } else {
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
         });
 
         function postJSON(url, body) {
@@ -382,6 +494,8 @@
 
         function showResult() {
             var r = result;
+            // Xem lại bài làm luôn ở dạng cuộn (dễ lọc "chỉ câu sai")
+            if (book || $('test-app').classList.contains('is-book')) layoutBody(null);
             var pct = Math.round(r.score / r.scaledMax * 100);
             var anyLow = r.groups.some(function (g) { return g.belowMin; });
             var groupsHtml = r.groups.length > 1 ? '<div class="tr-groups">' + r.groups.map(function (g) {
@@ -435,6 +549,7 @@
                 $('t-result').hidden = true; $('t-bar').hidden = true; $('t-body').hidden = true;
                 $('t-start').hidden = false; $('t-resume').hidden = true;
                 result = null; state = null;
+                paintViewBtn();
                 window.scrollTo(0, 0);
             });
             Array.prototype.forEach.call($('t-result').querySelectorAll('.tr-filter .btn-tool'), function (b) {
