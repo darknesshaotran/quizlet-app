@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+    </script>
+    <title><%= t('test.listTitle') %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-tests">
+    <%- include('index.ejs') %>
+
+    <main class="tests-page">
+        <header class="tests-hero">
+            <p class="home-kicker">日本語能力試験 · 模擬試験</p>
+            <h1 class="home-title"><%= t('test.listTitle') %></h1>
+            <p class="home-sub"><%= t('test.listSub') %></p>
+        </header>
+
+        <% levels.slice().reverse().forEach(function (level) { var list = tests[level] || []; %>
+        <section class="tests-level lv-<%= level %><%= list.length ? '' : ' is-empty' %>">
+            <div class="tests-level-head">
+                <span class="level-badge"><%= level.toUpperCase() %></span>
+                <span class="level-name"><%= t('level.' + level) %></span>
+                <% if (!list.length) { %><span class="tests-empty"><%= t('test.noTests') %></span><% } %>
+            </div>
+            <% if (list.length) { %>
+            <div class="tests-grid">
+                <% list.forEach(function (tst) { %>
+                <a class="test-card" href="/thi-thu/<%= level %>/<%= tst.slug %>">
+                    <span class="test-card-title"><%= tst.title %></span>
+                    <% if (tst.description) { %><span class="test-card-desc"><%= tst.description %></span><% } %>
+                    <span class="test-card-tags">
+                        <% tst.sections.forEach(function (s) { %><span class="test-tag"><%= s %></span><% }); %>
+                    </span>
+                    <span class="test-card-meta">
+                        <span><%= t('test.questions', { n: tst.questionCount }) %></span>
+                        <% if (tst.timeLimitMin) { %><span>⏱ <%= t('test.minutes', { n: tst.timeLimitMin }) %></span><% } %>
+                        <span class="test-card-go"><%= t('test.start') %></span>
+                    </span>
+                </a>
+                <% }); %>
+            </div>
+            <% } %>
+        </section>
+        <% }); %>
+    </main>
+</body>
+</html>

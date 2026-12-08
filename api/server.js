@@ -9,6 +9,7 @@ const supabase = require('./config/supabaseClient');
 const supabaseAdmin = require('./config/supabaseAdmin');
 const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext } = require('./middleware/auth');
 const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
+const jlpt = require('./jlpt');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
@@ -194,6 +195,33 @@ app.get('/quiz/:type/:level', (req, res) => {
     }
 
     res.render('quiz', { type, level, cards: localizeCards(cards, req.lang) });
+});
+
+// ===== Thi thử JLPT (đề + đáp án trong data/de-thi, chấm ở server, KHÔNG lưu kết quả) =====
+app.get('/thi-thu', (req, res) => {
+    res.render('tests', { tests: jlpt.listTests(req.lang), levels: jlpt.LEVELS });
+});
+
+app.get('/thi-thu/:level/:slug', (req, res) => {
+    const test = jlpt.loadTest(req.params.level, req.params.slug);
+    if (!test) return res.status(404).send(req.t('test.notFound'));
+    res.render('test', { test: jlpt.publicTest(test, req.lang) });
+});
+
+// Luyện tập: chấm từng câu ngay khi chọn
+app.post('/api/thi-thu/:level/:slug/check', (req, res) => {
+    const test = jlpt.loadTest(req.params.level, req.params.slug);
+    if (!test) return res.status(404).json({ error: 'not found' });
+    const r = jlpt.checkOne(test, String((req.body || {}).id || ''), (req.body || {}).choice, req.lang);
+    if (!r) return res.status(400).json({ error: 'bad question id' });
+    res.json(r);
+});
+
+// Nộp bài: chấm cả đề, trả điểm + đáp án + giải thích
+app.post('/api/thi-thu/:level/:slug/submit', (req, res) => {
+    const test = jlpt.loadTest(req.params.level, req.params.slug);
+    if (!test) return res.status(404).json({ error: 'not found' });
+    res.json(jlpt.grade(test, (req.body || {}).answers, req.lang));
 });
 
 // Trang Dashboard tổng quan (tiến độ N1-N5, streak, tổng số từ đã học) — BẮT BUỘC đăng nhập

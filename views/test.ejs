@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+    </script>
+    <title><%= test.title %> - <%= t('test.listTitle') %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-test">
+    <%- include('index.ejs') %>
+
+    <main class="test-page lv-<%= test.level %>" id="test-app">
+        <a class="test-back" href="/thi-thu">← <%= t('test.backList') %></a>
+        <header class="test-head">
+            <span class="level-badge"><%= test.level.toUpperCase() %></span>
+            <h1 class="test-title"><%= test.title %></h1>
+            <p class="test-head-meta">
+                <%= t('test.questions', { n: test.total }) %>
+                <% if (test.timeLimitMin) { %> · ⏱ <%= t('test.minutes', { n: test.timeLimitMin }) %><% } %>
+                · <% test.sections.forEach(function (s, i) { %><%= i ? ' + ' : '' %><span lang="ja"><%= s.titleJa || s.title %></span><% }); %>
+            </p>
+        </header>
+
+        <!-- Màn hình chọn chế độ -->
+        <section id="t-start" class="test-start">
+            <div class="test-resume" id="t-resume" hidden>
+                <span id="t-resume-text"></span>
+                <div class="test-resume-actions">
+                    <button type="button" class="btn btn-primary" id="t-resume-btn"><%= t('test.resumeBtn') %></button>
+                    <button type="button" class="btn-tool" id="t-restart-btn"><%= t('test.restartBtn') %></button>
+                </div>
+            </div>
+            <div class="test-modes" role="radiogroup">
+                <button type="button" class="test-mode is-on" data-mode="exam" role="radio" aria-checked="true">
+                    <span class="test-mode-icon" aria-hidden="true">⏱</span>
+                    <span class="test-mode-name"><%= t('test.modeExam') %></span>
+                    <span class="test-mode-desc"><%= t('test.modeExamDesc') %></span>
+                </button>
+                <button type="button" class="test-mode" data-mode="practice" role="radio" aria-checked="false">
+                    <span class="test-mode-icon" aria-hidden="true">💡</span>
+                    <span class="test-mode-name"><%= t('test.modePractice') %></span>
+                    <span class="test-mode-desc"><%= t('test.modePracticeDesc') %></span>
+                </button>
+            </div>
+            <div class="btn-group"><button type="button" class="btn btn-primary" id="t-begin"><%= t('test.begin') %></button></div>
+        </section>
+
+        <!-- Thanh trạng thái khi đang làm -->
+        <div class="test-bar" id="t-bar" hidden>
+            <span class="test-timer" id="t-timer" hidden></span>
+            <span class="test-progress" id="t-progress"></span>
+            <button type="button" class="btn-tool" id="t-nav-toggle" aria-expanded="false" aria-controls="t-nav"><%= t('test.navigator') %></button>
+            <button type="button" class="btn btn-primary test-submit" id="t-submit"><%= t('test.submit') %></button>
+        </div>
+        <nav class="test-nav" id="t-nav" hidden aria-label="<%= t('test.navigator') %>"></nav>
+
+        <!-- Kết quả -->
+        <section class="test-result" id="t-result" hidden></section>
+
+        <!-- Đề thi -->
+        <div class="test-body" id="t-body" hidden></div>
+    </main>
+
+    <script>
+    (function () {
+        var TEST = <%- JSON.stringify(test).replace(/</g, '\\u003c') %>;
+        var API = '/api/thi-thu/' + TEST.level + '/' + TEST.slug;
+        var KEY = 'jlptTest:' + TEST.level + '/' + TEST.slug;
+
+        var $ = function (id) { return document.getElementById(id); };
+        var questions = [];   // danh sách phẳng theo thứ tự
+        TEST.sections.forEach(function (s) { s.mondai.forEach(function (m) { m.questions.forEach(function (q) { q._m = m; questions.push(q); }); }); });
+
+        // state: { mode, answers:{id:idx}, checked:{id:{answer,correct,explanation}}, endAt }
+        var state = null;
+        var result = null;     // kết quả sau khi nộp (chỉ trong bộ nhớ, không lưu)
+        var timerId = null;
+        var submitting = false;
+
+        function save() { try { if (state) localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+        function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+        function clearSaved() { try { localStorage.removeItem(KEY); } catch (e) {} }
+
+        function esc(s) {
+            return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+            });
+        }
+        // Định dạng đề: [[gạch chân]], ___ ô trống, _★_ ô sao, xuống dòng
+        function fmt(s) {
+            return esc(s)
+                .replace(/_★_/g, '<span class="tq-slot tq-star">★</span>')
+                .replace(/___/g, '<span class="tq-slot"></span>')
+                .replace(/\[\[(.+?)\]\]/g, '<u class="tq-ul">$1</u>')
+                .replace(/\n/g, '<br>');
+        }
+        function byId(id) { for (var i = 0; i < questions.length; i++) if (questions[i].id === id) return questions[i]; return null; }
+
+        // ---------- Vẽ đề ----------
+        function renderBody() {
+            var html = '';
+            TEST.sections.forEach(function (sec) {
+                html += '<h2 class="test-section-title"><span lang="ja">' + esc(sec.titleJa) + '</span>' +
+                        (sec.titleJa && sec.title !== sec.titleJa ? '<small>' + esc(sec.title) + '</small>' : '') + '</h2>';
+                sec.mondai.forEach(function (m) {
+                    var first = m.questions[0], last = m.questions[m.questions.length - 1];
+                    var instr = esc(m.instruction).replace('[[blanks]]', '（' + first.no + '）から（' + last.no + '）');
+                    instr = instr.replace(/\[\[(.+?)\]\]/g, '<u class="tq-ul">$1</u>');
+                    html += '<section class="tm" data-type="' + esc(m.type) + '">' +
+                        '<header class="tm-head"><span class="tm-no" lang="ja">' + esc(T('test.mondai', { n: m.no })) + '</span>' +
+                        '<span class="tm-type">' + esc(T('test.type.' + m.type)) + '</span></header>' +
+                        '<p class="tm-instr" lang="ja">' + instr + '</p>';
+                    if (m.passage) {
+                        var p = esc(m.passage).replace(/\{\{([a-z0-9]+)\}\}/gi, function (all, id) {
+                            var q = byId(id);
+                            return '<a class="tq-blank" href="#q-' + id + '" data-blank="' + id + '">（' + (q ? q.no : '?') + '）</a>';
+                        }).replace(/\n/g, '<br>');
+                        html += '<div class="tm-passage" lang="ja">' + p + '</div>';
+                    }
+                    m.questions.forEach(function (q) {
+                        var long = q.options.some(function (o) { return String(o).length > 14; });
+                        html += '<article class="tq" id="q-' + esc(q.id) + '" data-id="' + esc(q.id) + '">' +
+                            '<div class="tq-head"><span class="tq-no">' + q.no + '</span>' +
+                            (m.type === 'usage'
+                                ? '<div class="tq-prompt tq-word" lang="ja">' + fmt(q.prompt) + '</div>'
+                                : '<div class="tq-prompt" lang="ja">' + fmt(q.prompt) + '</div>') +
+                            '</div><div class="tq-opts' + (long ? ' tq-opts-long' : '') + '" role="radiogroup">';
+                        q.options.forEach(function (o, i) {
+                            html += '<button type="button" class="tq-opt" data-i="' + i + '" role="radio" aria-checked="false">' +
+                                '<span class="tq-opt-no">' + (i + 1) + '</span><span class="tq-opt-text" lang="ja">' + fmt(o) + '</span></button>';
+                        });
+                        html += '</div><div class="tq-fb" hidden></div></article>';
+                    });
+                    html += '</section>';
+                });
+            });
+            $('t-body').innerHTML = html;
+
+            var nav = '';
+            questions.forEach(function (q) { nav += '<a href="#q-' + esc(q.id) + '" class="tn" data-id="' + esc(q.id) + '">' + q.no + '</a>'; });
+            $('t-nav').innerHTML = nav;
+        }
+
+        // Cập nhật giao diện 1 câu theo state / result
+        function paintQuestion(q) {
+            var el = $('q-' + q.id);
+            if (!el) return;
+            var chosen = state && state.answers[q.id] !== undefined ? state.answers[q.id] : null;
+            var info = null;
+            if (result) info = result.byId[q.id];
+            else if (state && state.mode === 'practice' && state.checked[q.id]) info = state.checked[q.id];
+            var locked = !!info;
+            el.classList.toggle('is-locked', locked);
+            el.classList.toggle('is-right', !!(info && info.correct));
+            el.classList.toggle('is-wrong', !!(info && !info.correct));
+            Array.prototype.forEach.call(el.querySelectorAll('.tq-opt'), function (b) {
+                var i = +b.getAttribute('data-i');
+                b.classList.toggle('is-chosen', chosen === i);
+                b.setAttribute('aria-checked', chosen === i ? 'true' : 'false');
+                b.classList.toggle('is-answer', !!(info && info.answer === i));
+                b.classList.toggle('is-miss', !!(info && chosen === i && info.answer !== i));
+                b.disabled = locked;
+            });
+            var fb = el.querySelector('.tq-fb');
+            if (info) {
+                var head = info.correct ? '✓ ' + T('test.correct')
+                    : (chosen === null ? '— ' + T('test.noAnswer') : '✗ ' + T('test.wrong')) +
+                      ' · ' + T('test.correctAnswer') + ': ' + (info.answer + 1);
+                fb.innerHTML = '<strong>' + esc(head) + '</strong>' + (info.explanation ? '<p>' + esc(info.explanation) + '</p>' : '');
+                fb.className = 'tq-fb ' + (info.correct ? 'is-right' : 'is-wrong');
+                fb.hidden = false;
+            } else {
+                fb.hidden = true;
+            }
+            var tn = document.querySelector('.tn[data-id="' + q.id + '"]');
+            if (tn) {
+                tn.classList.toggle('is-done', chosen !== null);
+                tn.classList.toggle('is-right', !!(info && info.correct));
+                tn.classList.toggle('is-wrong', !!(info && !info.correct));
+            }
+            var blank = document.querySelector('.tq-blank[data-blank="' + q.id + '"]');
+            if (blank) blank.classList.toggle('is-done', chosen !== null);
+        }
+        function paintAll() { questions.forEach(paintQuestion); paintProgress(); }
+        function answeredCount() { return state ? Object.keys(state.answers).length : 0; }
+        function paintProgress() {
+            $('t-progress').textContent = T('test.answered', { a: answeredCount(), b: questions.length });
+        }
+
+        // ---------- Đồng hồ ----------
+        function tick() {
+            if (!state || !state.endAt) return;
+            var left = Math.max(0, Math.round((state.endAt - Date.now()) / 1000));
+            var mm = Math.floor(left / 60), ss = left % 60;
+            var el = $('t-timer');
+            el.textContent = '⏱ ' + mm + ':' + (ss < 10 ? '0' : '') + ss;
+            el.classList.toggle('is-low', left <= 300);
+            if (left <= 0) { stopTimer(); alert(T('test.timeUp')); submit(true); }
+        }
+        function startTimer() { stopTimer(); if (state.endAt) { $('t-timer').hidden = false; tick(); timerId = setInterval(tick, 1000); } }
+        function stopTimer() { if (timerId) clearInterval(timerId); timerId = null; }
+
+        // ---------- Bắt đầu / làm tiếp ----------
+        var chosenMode = 'exam';
+        Array.prototype.forEach.call(document.querySelectorAll('.test-mode'), function (b) {
+            b.addEventListener('click', function () {
+                chosenMode = b.getAttribute('data-mode');
+                Array.prototype.forEach.call(document.querySelectorAll('.test-mode'), function (x) {
+                    var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-checked', on ? 'true' : 'false');
+                });
+            });
+        });
+
+        function enterTest() {
+            result = null;
+            $('t-start').hidden = true;
+            $('t-result').hidden = true;
+            $('t-bar').hidden = false;
+            $('t-body').hidden = false;
+            $('t-submit').hidden = false;
+            $('t-timer').hidden = true;
+            document.getElementById('test-app').classList.toggle('is-practice', state.mode === 'practice');
+            renderBody();
+            paintAll();
+            startTimer();
+            window.scrollTo(0, 0);
+        }
+        function begin(mode) {
+            state = { mode: mode, answers: {}, checked: {}, endAt: (mode === 'exam' && TEST.timeLimitMin) ? Date.now() + TEST.timeLimitMin * 60000 : 0 };
+            save();
+            enterTest();
+        }
+        $('t-begin').addEventListener('click', function () { begin(chosenMode); });
+
+        var saved = load();
+        if (saved && saved.answers) {
+            $('t-resume').hidden = false;
+            $('t-resume-text').textContent = T('test.resume', { n: Object.keys(saved.answers).length }) +
+                ' (' + (saved.mode === 'practice' ? T('test.modePractice') : T('test.modeExam')) + ')';
+            $('t-resume-btn').addEventListener('click', function () {
+                state = saved; state.checked = state.checked || {};
+                enterTest();
+                if (state.endAt && state.endAt <= Date.now()) submit(true);
+            });
+            $('t-restart-btn').addEventListener('click', function () { clearSaved(); $('t-resume').hidden = true; });
+        }
+
+        // ---------- Chọn đáp án ----------
+        $('t-body').addEventListener('click', function (e) {
+            var btn = e.target.closest('.tq-opt');
+            if (!btn || btn.disabled || !state || result) return;
+            var art = btn.closest('.tq');
+            var q = byId(art.getAttribute('data-id'));
+            var i = +btn.getAttribute('data-i');
+            state.answers[q.id] = i;
+            save();
+            paintQuestion(q);
+            paintProgress();
+            if (state.mode === 'practice') {
+                art.classList.add('is-busy');
+                postJSON(API + '/check', { id: q.id, choice: i }).then(function (r) {
+                    state.checked[q.id] = { answer: r.answer, correct: r.correct, explanation: r.explanation };
+                    save();
+                    paintQuestion(q);
+                }).catch(function () {
+                    delete state.answers[q.id];
+                    paintQuestion(q); paintProgress();
+                    alert(T('test.netError'));
+                }).then(function () { art.classList.remove('is-busy'); });
+            }
+        });
+
+        // Bảng số câu
+        $('t-nav-toggle').addEventListener('click', function () {
+            var nav = $('t-nav'); nav.hidden = !nav.hidden;
+            this.setAttribute('aria-expanded', nav.hidden ? 'false' : 'true');
+        });
+        $('t-nav').addEventListener('click', function (e) {
+            var a = e.target.closest('.tn'); if (!a) return;
+            e.preventDefault();
+            var el = $('q-' + a.getAttribute('data-id'));
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+        function postJSON(url, body) {
+            return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), credentials: 'same-origin' })
+                .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+        }
+
+        // ---------- Nộp bài ----------
+        function submit(force) {
+            if (!state || submitting || result) return;
+            if (!force) {
+                var left = questions.length - answeredCount();
+                if (!confirm(left > 0 ? T('test.confirmSubmit', { n: left }) : T('test.confirmSubmitAll'))) return;
+            }
+            submitting = true;
+            $('t-submit').disabled = true;
+            postJSON(API + '/submit', { answers: state.answers }).then(function (r) {
+                stopTimer();
+                r.byId = {};
+                r.review.forEach(function (x) { r.byId[x.id] = x; });
+                result = r;
+                clearSaved();
+                showResult();
+            }).catch(function () {
+                alert(T('test.netError'));
+            }).then(function () { submitting = false; $('t-submit').disabled = false; });
+        }
+        $('t-submit').addEventListener('click', function () { submit(false); });
+
+        function showResult() {
+            var r = result;
+            var pct = Math.round(r.score / r.scaledMax * 100);
+            var badge = r.score < r.minScore
+                ? '<span class="tr-badge is-bad">' + esc(T('test.belowMin', { n: r.minScore })) + '</span>'
+                : (r.passed ? '<span class="tr-badge is-good">' + esc(T('test.passed')) + '</span>'
+                            : '<span class="tr-badge is-mid">' + esc(T('test.failed')) + '</span>');
+            var rows = '';
+            r.sections.forEach(function (s) {
+                s.mondai.forEach(function (m) {
+                    var p = m.total ? Math.round(m.correct / m.total * 100) : 0;
+                    rows += '<li class="tr-row"><span class="tr-row-name"><span lang="ja">' + esc(T('test.mondai', { n: m.no })) + '</span> ' +
+                        esc(T('test.type.' + m.type)) + '</span><span class="tr-bar"><span style="width:' + p + '%"></span></span>' +
+                        '<span class="tr-row-num">' + m.correct + '/' + m.total + '</span></li>';
+                });
+            });
+            $('t-result').innerHTML =
+                '<div class="tr-card">' +
+                    '<div class="tr-ring" style="--p:' + pct + '"><span class="tr-score">' + r.score + '</span><span class="tr-max">/ ' + r.scaledMax + '</span></div>' +
+                    '<div class="tr-main">' +
+                        '<h2>' + esc(T('test.resultTitle')) + '</h2>' +
+                        '<p class="tr-correct">' + esc(T('test.correctOf', { a: r.correct, b: r.total })) + '</p>' + badge +
+                        '<p class="tr-note">' + esc(T('test.scoreNote', { max: r.scaledMax, min: r.minScore, pass: r.passScore })) + '</p>' +
+                    '</div>' +
+                '</div>' +
+                '<h3 class="tr-h">' + esc(T('test.byMondai')) + '</h3><ul class="tr-rows">' + rows + '</ul>' +
+                '<div class="tr-actions">' +
+                    '<button type="button" class="btn btn-primary" id="tr-retry">' + esc(T('test.retry')) + '</button>' +
+                    '<a class="btn btn-tool" href="/thi-thu">' + esc(T('test.backList')) + '</a>' +
+                '</div>' +
+                '<div class="tr-review-head"><h3 class="tr-h">' + esc(T('test.review')) + '</h3>' +
+                    '<div class="tr-filter" role="group">' +
+                        '<button type="button" class="btn-tool btn-tool-active" data-f="all">' + esc(T('test.showAll')) + '</button>' +
+                        '<button type="button" class="btn-tool" data-f="wrong">' + esc(T('test.onlyWrong')) + '</button>' +
+                    '</div></div>';
+            $('t-result').hidden = false;
+            $('t-submit').hidden = true;
+            $('t-timer').hidden = true;
+            $('t-nav').hidden = true;
+            $('t-nav-toggle').setAttribute('aria-expanded', 'false');
+            $('test-app').classList.remove('only-wrong');
+            paintAll();
+            $('t-progress').textContent = T('test.correctOf', { a: r.correct, b: r.total });
+            $('tr-retry').addEventListener('click', function () {
+                $('t-result').hidden = true; $('t-bar').hidden = true; $('t-body').hidden = true;
+                $('t-start').hidden = false; $('t-resume').hidden = true;
+                result = null; state = null;
+                window.scrollTo(0, 0);
+            });
+            Array.prototype.forEach.call($('t-result').querySelectorAll('.tr-filter .btn-tool'), function (b) {
+                b.addEventListener('click', function () {
+                    Array.prototype.forEach.call(b.parentNode.children, function (x) { x.classList.toggle('btn-tool-active', x === b); });
+                    $('test-app').classList.toggle('only-wrong', b.getAttribute('data-f') === 'wrong');
+                });
+            });
+            window.scrollTo(0, 0);
+        }
+    })();
+    </script>
+</body>
+</html>

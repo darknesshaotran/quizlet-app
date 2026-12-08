@@ -115,6 +115,10 @@
         </div>
 
         <div class="nav-item">
+            <a href="/thi-thu"><%= t('nav.mockTest') %></a>
+        </div>
+
+        <div class="nav-item">
             <a href="/dashboard">📊 Dashboard</a>
         </div>
 
@@ -220,6 +224,15 @@
             </div>
             <% }); %>
         </section>
+
+        <a class="test-cta" href="/thi-thu">
+            <span class="test-cta-icon" aria-hidden="true" lang="ja">試</span>
+            <span class="test-cta-body">
+                <span class="test-cta-title"><%= t('test.homeCta') %></span>
+                <span class="test-cta-sub"><%= t('test.homeCtaSub') %></span>
+            </span>
+            <span class="test-cta-arrow" aria-hidden="true">→</span>
+        </a>
 
         <% if (soonLevels.length) { %>
         <p class="level-soon-line">

@@ -1,0 +1,1025 @@
+{
+  "id": "n3-de-01",
+  "level": "n3",
+  "title": {
+    "vi": "Đề luyện tập N3 – Số 1",
+    "en": "N3 Practice Test 1"
+  },
+  "description": {
+    "vi": "Kiến thức ngôn ngữ: chữ Hán, từ vựng và ngữ pháp (58 câu).",
+    "en": "Language knowledge: kanji, vocabulary and grammar (58 questions)."
+  },
+  "timeLimitMin": 55,
+  "scoring": {
+    "scaledMax": 60,
+    "minScore": 19,
+    "passScore": 32
+  },
+  "sections": [
+    {
+      "id": "moji-goi",
+      "title": {
+        "ja": "言語知識（文字・語彙）",
+        "vi": "Chữ Hán – Từ vựng",
+        "en": "Kanji & Vocabulary"
+      },
+      "mondai": [
+        {
+          "no": 1,
+          "type": "kanji-reading",
+          "instruction": "＿＿＿のことばの読み方として最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q1",
+              "prompt": "この[[地方]]は冬になると雪がたくさん降る。",
+              "options": [
+                "じほう",
+                "ちほう",
+                "ちぼう",
+                "じぼう"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: ちほう (地方) – vùng, địa phương. 地 ở đây đọc là ち, không phải じ, và 方 đọc là ほう (không biến âm thành ぼう).",
+                "en": "Answer: ちほう (地方), \"region\". 地 is read ち here, not じ, and 方 stays ほう rather than ぼう."
+              },
+              "cardRef": "718"
+            },
+            {
+              "id": "q2",
+              "prompt": "台風による[[被害]]は思ったより小さかった。",
+              "options": [
+                "ひけい",
+                "ひかい",
+                "びがい",
+                "ひがい"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: ひがい (被害) – thiệt hại. 害 đọc là がい (âm đục), nên ひかい sai.",
+                "en": "Answer: ひがい (被害), \"damage\". 害 is voiced がい, so ひかい is wrong."
+              },
+              "cardRef": "61"
+            },
+            {
+              "id": "q3",
+              "prompt": "梅雨の時期は[[湿気]]が多くて、洗濯物がなかなか乾かない。",
+              "options": [
+                "しっけ",
+                "しっき",
+                "しつけ",
+                "しけ"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: しっけ (湿気) – độ ẩm. Có âm ngắt (っ) và 気 đọc là け; しっき là cách đọc sai thường gặp.",
+                "en": "Answer: しっけ (湿気), \"humidity\". It has a small っ and 気 is read け; しっき is a common mistake."
+              },
+              "cardRef": "874"
+            },
+            {
+              "id": "q4",
+              "prompt": "試合のあと、両チームの選手は[[握手]]をした。",
+              "options": [
+                "あっしゅ",
+                "あくしゅう",
+                "あくしゅ",
+                "あくて"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: あくしゅ (握手) – bắt tay. 手 đọc là しゅ (âm ngắn), không kéo dài thành しゅう.",
+                "en": "Answer: あくしゅ (握手), \"handshake\". 手 is the short しゅ, not the long しゅう."
+              },
+              "cardRef": "46"
+            },
+            {
+              "id": "q5",
+              "prompt": "レポートの[[締め切り]]は来週の金曜日です。",
+              "options": [
+                "とじきり",
+                "しめぎり",
+                "しめきり",
+                "しまきり"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: しめきり (締め切り) – hạn chót. 切り ở đây không biến thành âm đục ぎり.",
+                "en": "Answer: しめきり (締め切り), \"deadline\". 切り is not voiced to ぎり here."
+              },
+              "cardRef": "475"
+            },
+            {
+              "id": "q6",
+              "prompt": "祖母の体の[[状態]]は、だんだんよくなってきた。",
+              "options": [
+                "じょうたい",
+                "じょたい",
+                "じょうだい",
+                "しょうたい"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: じょうたい (状態) – trạng thái, tình trạng. 状 có trường âm じょう, còn 態 đọc là たい (không phải だい).",
+                "en": "Answer: じょうたい (状態), \"condition\". 状 has a long vowel (じょう) and 態 is たい, not だい."
+              },
+              "cardRef": "682"
+            },
+            {
+              "id": "q7",
+              "prompt": "暑い日に牛乳を出しっぱなしにしたら、[[腐って]]しまった。",
+              "options": [
+                "こわって",
+                "くずって",
+                "ふさって",
+                "くさって"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: くさって (腐る) – bị hỏng, bị thiu. くずって gần với 崩す/崩れる nhưng không phải cách đọc của 腐る.",
+                "en": "Answer: くさって (腐る), \"to go bad, rot\". くずって resembles 崩れる but is not a reading of 腐る."
+              },
+              "cardRef": "331"
+            },
+            {
+              "id": "q8",
+              "prompt": "昨夜は[[激しい]]雨が一晩中降り続いた。",
+              "options": [
+                "きびしい",
+                "はげしい",
+                "けわしい",
+                "はがしい"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: はげしい (激しい) – dữ dội, mạnh. きびしい là 厳しい (nghiêm khắc) nên không đúng.",
+                "en": "Answer: はげしい (激しい), \"intense, fierce\". きびしい is the reading of 厳しい (strict), a different word."
+              },
+              "cardRef": "103"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "type": "orthography",
+          "instruction": "＿＿＿のことばを漢字で書くとき、最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q9",
+              "prompt": "兄は明るい[[せいかく]]で、だれとでもすぐ仲よくなる。",
+              "options": [
+                "性格",
+                "正格",
+                "性各",
+                "生格"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 性格 – tính cách. 性各 dùng sai chữ 各 (mỗi) thay cho 格.",
+                "en": "Answer: 性格, \"personality\". 性各 wrongly uses 各 (each) instead of 格."
+              },
+              "cardRef": "262"
+            },
+            {
+              "id": "q10",
+              "prompt": "サイズが合わなかったので、店で靴を[[こうかん]]してもらった。",
+              "options": [
+                "校換",
+                "交替",
+                "交換",
+                "交喚"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 交換 – đổi, trao đổi. 交替 đọc là こうたい (thay phiên), không phải こうかん.",
+                "en": "Answer: 交換, \"exchange\". 交替 is read こうたい (taking turns), not こうかん."
+              },
+              "cardRef": "439"
+            },
+            {
+              "id": "q11",
+              "prompt": "新しいアパートの[[けいやく]]は来月で切れる。",
+              "options": [
+                "係約",
+                "契約",
+                "計約",
+                "契訳"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 契約 – hợp đồng. 契訳 dùng chữ 訳 (dịch) nhìn giống nhưng sai.",
+                "en": "Answer: 契約, \"contract\". 契訳 uses 訳 (translate), which is wrong."
+              },
+              "cardRef": "697"
+            },
+            {
+              "id": "q12",
+              "prompt": "犬が庭に骨を[[うめて]]いるのを見た。",
+              "options": [
+                "里めて",
+                "理めて",
+                "坦めて",
+                "埋めて"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 埋めて (埋める) – chôn, lấp. 理 và 里 trông giống nhưng không có nghĩa \"chôn\".",
+                "en": "Answer: 埋めて (埋める), \"to bury\". 理 and 里 look similar but do not mean \"bury\"."
+              },
+              "cardRef": "523"
+            },
+            {
+              "id": "q13",
+              "prompt": "将来のために、毎月少しずつ[[ちょきん]]している。",
+              "options": [
+                "貯全",
+                "貯銀",
+                "著金",
+                "貯金"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 貯金 – tiết kiệm tiền. 貯銀 dùng 銀 (bạc) thay cho 金 nên sai.",
+                "en": "Answer: 貯金, \"savings\". 貯銀 uses 銀 (silver) instead of 金, which is wrong."
+              },
+              "cardRef": "868"
+            },
+            {
+              "id": "q14",
+              "prompt": "最近運動していないので、[[たいじゅう]]が3キロも増えた。",
+              "options": [
+                "体量",
+                "体重",
+                "休重",
+                "体住"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 体重 – cân nặng. 休重 dùng nhầm chữ 休 (nghỉ) trông giống 体.",
+                "en": "Answer: 体重, \"body weight\". 休重 mistakes 休 (rest) for the similar-looking 体."
+              },
+              "cardRef": "871"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "type": "context",
+          "instruction": "（　　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q15",
+              "prompt": "体調が悪かったので、レポートの締め切りを一週間（　　）もらった。",
+              "options": [
+                "過ごして",
+                "続けて",
+                "延ばして",
+                "重ねて"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 延ばして (延ばす) – kéo dài, hoãn lại. 続けて (tiếp tục) không dùng với 締め切り theo nghĩa lùi hạn.",
+                "en": "Answer: 延ばして (延ばす), \"to extend/postpone\". 続けて (continue) does not mean pushing back a deadline."
+              },
+              "cardRef": "763"
+            },
+            {
+              "id": "q16",
+              "prompt": "歯が痛かったが、病院が開く朝まで（　　）した。",
+              "options": [
+                "我慢",
+                "遠慮",
+                "反省",
+                "安心"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 我慢 – chịu đựng. 遠慮 là \"ngại, khách sáo\", không hợp với việc chịu đau.",
+                "en": "Answer: 我慢, \"enduring\". 遠慮 means holding back out of politeness, not putting up with pain."
+              },
+              "cardRef": "4"
+            },
+            {
+              "id": "q17",
+              "prompt": "私の言い方が悪くて、友達に（　　）されてしまった。",
+              "options": [
+                "冗談",
+                "理解",
+                "想像",
+                "誤解"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 誤解 – hiểu lầm. 理解 (hiểu) không hợp vì câu nói về kết quả xấu (言い方が悪くて…しまった).",
+                "en": "Answer: 誤解, \"misunderstanding\". 理解 (understand) does not fit the negative result implied by しまった."
+              },
+              "cardRef": "133"
+            },
+            {
+              "id": "q18",
+              "prompt": "先生の（　　）で、子どもたちは一斉に走り出した。",
+              "options": [
+                "場面",
+                "合図",
+                "番組",
+                "文句"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 合図 – tín hiệu, hiệu lệnh. 場面 là \"cảnh, tình huống\", không thể là thứ khiến mọi người bắt đầu chạy.",
+                "en": "Answer: 合図, \"signal\". 場面 (scene) cannot be something that starts everyone running."
+              },
+              "cardRef": "142"
+            },
+            {
+              "id": "q19",
+              "prompt": "新しい商品をテレビで（　　）したら、よく売れるようになった。",
+              "options": [
+                "宣伝",
+                "拍手",
+                "反省",
+                "活動"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 宣伝 – quảng cáo. 活動 (hoạt động) không đi với \"商品をテレビで…する\".",
+                "en": "Answer: 宣伝, \"advertising\". 活動 (activity) does not take a product as its object like this."
+              },
+              "cardRef": "58"
+            },
+            {
+              "id": "q20",
+              "prompt": "授業を休む場合は、（　　）先生に連絡してください。",
+              "options": [
+                "いつの間にか",
+                "とうとう",
+                "前もって",
+                "そっと"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 前もって – trước, từ trước. そっと (nhẹ nhàng, lặng lẽ) không diễn tả thời điểm liên lạc.",
+                "en": "Answer: 前もって, \"in advance\". そっと (quietly) says nothing about when to contact the teacher."
+              },
+              "cardRef": "112"
+            },
+            {
+              "id": "q21",
+              "prompt": "この靴は10年もはいているので、もう（　　）になってしまった。",
+              "options": [
+                "はっきり",
+                "いらいら",
+                "ぴったり",
+                "ぼろぼろ"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: ぼろぼろ – rách nát, sờn cũ. ぴったり (vừa khít) không hợp với việc đi giày 10 năm.",
+                "en": "Answer: ぼろぼろ, \"worn out, tattered\". ぴったり (perfect fit) does not match shoes worn for ten years."
+              },
+              "cardRef": "106"
+            },
+            {
+              "id": "q22",
+              "prompt": "毎日同じ料理を食べていたら、さすがに（　　）しまった。",
+              "options": [
+                "冷めて",
+                "飽きて",
+                "済んで",
+                "腐って"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 飽きて (飽きる) – chán, ngán. 冷めて (nguội) nói về món ăn, không phải cảm xúc của người ăn.",
+                "en": "Answer: 飽きて (飽きる), \"to grow tired of\". 冷めて (cool down) describes food, not the eater's feelings."
+              },
+              "cardRef": "742"
+            },
+            {
+              "id": "q23",
+              "prompt": "引っ越しの前に、要らない物を（　　）した。",
+              "options": [
+                "録画",
+                "保存",
+                "整理",
+                "想像"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 整理 – sắp xếp, dọn dẹp. 保存 (bảo quản, lưu giữ) mâu thuẫn với \"đồ không cần\".",
+                "en": "Answer: 整理, \"sorting out\". 保存 (preserve) contradicts \"things you don't need\"."
+              },
+              "cardRef": "211"
+            },
+            {
+              "id": "q24",
+              "prompt": "このクラスでは、女子学生の（　　）が男子学生より高い。",
+              "options": [
+                "割合",
+                "温度",
+                "幅",
+                "番"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 割合 – tỉ lệ. 温度 (nhiệt độ) không dùng để so sánh số lượng nữ và nam.",
+                "en": "Answer: 割合, \"proportion\". 温度 (temperature) cannot compare numbers of students."
+              },
+              "cardRef": "706"
+            },
+            {
+              "id": "q25",
+              "prompt": "1万円札しかなくて、（　　）お金を持っていないんです。",
+              "options": [
+                "浅い",
+                "薄い",
+                "ぬるい",
+                "細かい"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 細かい – (tiền) lẻ, nhỏ. 薄い (mỏng) không dùng cho tiền lẻ.",
+                "en": "Answer: 細かい, \"small (change)\". 薄い (thin) is not used for small change."
+              },
+              "cardRef": "616"
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "type": "paraphrase",
+          "instruction": "＿＿＿に意味が最も近いものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q26",
+              "prompt": "この書類を書くのは[[面倒だ]]。",
+              "options": [
+                "簡単だ",
+                "手間がかかる",
+                "おもしろい",
+                "大切だ"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 手間がかかる – tốn công. 面倒だ nghĩa là phiền phức, mất công; 簡単だ (đơn giản) mang nghĩa ngược lại.",
+                "en": "Answer: 手間がかかる, \"takes effort\". 面倒だ means troublesome; 簡単だ (easy) is the opposite."
+              },
+              "cardRef": "40"
+            },
+            {
+              "id": "q27",
+              "prompt": "一時間待ったが、彼は[[とうとう]]来なかった。",
+              "options": [
+                "結局",
+                "急に",
+                "もうすぐ",
+                "何度も"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 結局 – rốt cuộc. とうとう ở đây nghĩa là \"cuối cùng (vẫn)\"; もうすぐ (sắp) nói về tương lai nên sai.",
+                "en": "Answer: 結局, \"in the end\". とうとう means \"after all\" here; もうすぐ (soon) refers to the future."
+              },
+              "cardRef": "118"
+            },
+            {
+              "id": "q28",
+              "prompt": "明日は[[なるべく]]早く来てください。",
+              "options": [
+                "もっと",
+                "必ず",
+                "できるだけ",
+                "少しだけ"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: できるだけ – càng... càng tốt, trong khả năng. 必ず (nhất định) mạnh hơn, không mang nghĩa \"nếu có thể\".",
+                "en": "Answer: できるだけ, \"as much as possible\". 必ず (without fail) is stronger and lacks the \"if possible\" nuance."
+              },
+              "cardRef": "121"
+            },
+            {
+              "id": "q29",
+              "prompt": "父は去年、会社を[[退職]]した。",
+              "options": [
+                "仕事を変えた",
+                "仕事を始めた",
+                "仕事を休んだ",
+                "仕事をやめた"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 仕事をやめた – nghỉ việc. 退職 là thôi việc hẳn, khác với 休んだ (nghỉ tạm thời).",
+                "en": "Answer: 仕事をやめた, \"quit the job\". 退職 means leaving for good, unlike 休んだ (took time off)."
+              },
+              "cardRef": "190"
+            },
+            {
+              "id": "q30",
+              "prompt": "今日の電車は[[ずいぶん]]混んでいる。",
+              "options": [
+                "かなり",
+                "少し",
+                "いつも",
+                "急に"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: かなり – khá, rất. ずいぶん chỉ mức độ cao; 少し (một chút) ngược nghĩa.",
+                "en": "Answer: かなり, \"quite\". ずいぶん expresses a high degree; 少し (a little) is the opposite."
+              },
+              "cardRef": "109"
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "type": "usage",
+          "instruction": "つぎのことばの使い方として最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q31",
+              "prompt": "似合う",
+              "options": [
+                "兄と弟は顔がよく似合っている。",
+                "計算の答えが、教科書の答えと似合った。",
+                "この青いシャツは、あなたによく似合う。",
+                "待ち合わせの時間に似合うように家を出た。"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: \"この青いシャツは、あなたによく似合う。\" – 似合う là hợp, vừa (trang phục). Câu \"顔が似合っている\" sai, phải dùng 似ている (giống).",
+                "en": "Answer: \"この青いシャツは、あなたによく似合う。\" — 似合う means \"to suit\". For faces resembling each other, 似ている is correct, not 似合う."
+              },
+              "cardRef": "877"
+            },
+            {
+              "id": "q32",
+              "prompt": "断る",
+              "options": [
+                "電車の中で、お年寄りに席を断った。",
+                "用事があったので、友達の誘いを断った。",
+                "髪が長くなったので、美容院で断ってもらった。",
+                "雨が降り出したので、窓を断った。"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: \"用事があったので、友達の誘いを断った。\" – 断る là từ chối. \"席を断った\" sai, phải là 席を譲った (nhường ghế).",
+                "en": "Answer: \"用事があったので、友達の誘いを断った。\" — 断る means \"to decline\". Giving up a seat is 席を譲る, not 断る."
+              },
+              "cardRef": "292"
+            },
+            {
+              "id": "q33",
+              "prompt": "冷ます",
+              "options": [
+                "風が強くなって、急に気温が冷ました。",
+                "ジュースを冷蔵庫に入れて冷ました。",
+                "朝6時に目を冷まして、散歩に行った。",
+                "熱いスープを少し冷ましてから飲んだ。"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: \"熱いスープを少し冷ましてから飲んだ。\" – 冷ます là làm nguội thứ đang nóng. Làm lạnh nước trái cây trong tủ lạnh phải dùng 冷やす.",
+                "en": "Answer: \"熱いスープを少し冷ましてから飲んだ。\" — 冷ます means cooling something hot. Chilling juice in a fridge is 冷やす."
+              },
+              "cardRef": "343"
+            },
+            {
+              "id": "q34",
+              "prompt": "届く",
+              "options": [
+                "先週注文した本が、今日やっと届いた。",
+                "駅に届いたら、電話してください。",
+                "この料理には塩が少し届いていない。",
+                "彼の病気は、もうすっかり届いた。"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: \"先週注文した本が、今日やっと届いた。\" – 届く là (đồ vật) được gửi đến. Người đến nơi thì dùng 着く, nên \"駅に届いたら\" sai.",
+                "en": "Answer: \"先週注文した本が、今日やっと届いた。\" — 届く means \"to be delivered\". A person arriving is 着く, so 駅に届いたら is wrong."
+              },
+              "cardRef": "490"
+            },
+            {
+              "id": "q35",
+              "prompt": "活躍",
+              "options": [
+                "毎朝公園で活躍するのは健康にいい。",
+                "新しく入った選手が、試合で大活躍した。",
+                "この機械は電気で活躍する。",
+                "長い間静かだった火山が、また活躍を始めた。"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: \"新しく入った選手が、試合で大活躍した。\" – 活躍 là hoạt động nổi bật, thể hiện tốt. Núi lửa hoạt động phải dùng 活動.",
+                "en": "Answer: \"新しく入った選手が、試合で大活躍した。\" — 活躍 means playing an active, successful role. A volcano becoming active is 活動."
+              },
+              "cardRef": "52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunpou",
+      "title": {
+        "ja": "言語知識（文法）",
+        "vi": "Ngữ pháp",
+        "en": "Grammar"
+      },
+      "mondai": [
+        {
+          "no": 1,
+          "type": "grammar-form",
+          "instruction": "つぎの文の（　　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "g1",
+              "prompt": "A：「もう晩ご飯、食べた？」\nB：「ううん、これから（　　）ところ。」",
+              "options": [
+                "食べた",
+                "食べる",
+                "食べている",
+                "食べて"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "「Vる＋ところだ」= sắp làm V. Có 「これから」 (từ bây giờ) nên dùng 食べる. 食べたところ = vừa ăn xong, 食べているところ = đang ăn, đều mâu thuẫn với これから.",
+                "en": "\"Vる + ところだ\" means \"about to do V\"; これから (from now) requires 食べる. 食べたところ (just ate) and 食べているところ (in the middle of eating) contradict これから."
+              },
+              "cardRef": "6"
+            },
+            {
+              "id": "g2",
+              "prompt": "昨日、夜遅くまでゲームをしていた（　　）、今朝は寝坊してしまった。",
+              "options": [
+                "おかげで",
+                "うちに",
+                "くせに",
+                "せいで"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "「〜せいで」= tại vì, dùng cho nguyên nhân dẫn đến kết quả xấu (ngủ quên). おかげで dùng cho kết quả tốt; くせに mang ý trách móc \"vậy mà\"; うちに = trong lúc, không hợp nghĩa.",
+                "en": "\"〜せいで\" means \"because of\" with a bad result (oversleeping). おかげで is for good results, くせに means \"even though (criticism)\", and うちに means \"while\"."
+              },
+              "cardRef": "26"
+            },
+            {
+              "id": "g3",
+              "prompt": "この歌を聞く（　　）、高校時代のことを思い出す。",
+              "options": [
+                "たびに",
+                "ところに",
+                "最中に",
+                "とたんに"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "「Vる＋たびに」= mỗi lần V thì… Đây là thói quen lặp lại. とたんに phải đi với thể た (聞いたとたん); 最中に và ところに không diễn tả sự lặp lại.",
+                "en": "\"Vる + たびに\" means \"every time\", fitting a repeated habit. とたんに needs the た-form (聞いたとたん), and 最中に / ところに don't express repetition."
+              },
+              "cardRef": "82"
+            },
+            {
+              "id": "g4",
+              "prompt": "明日は大切な試験があるので、熱があっても休む（　　）。",
+              "options": [
+                "わけではない",
+                "はずがない",
+                "わけにはいかない",
+                "ことはない"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "「Vる＋わけにはいかない」= không thể (vì hoàn cảnh/lý do) mà làm V. Vì có kỳ thi quan trọng nên không thể nghỉ. ことはない = không cần, はずがない = chắc chắn không, わけではない = không hẳn là — đều sai nghĩa.",
+                "en": "\"Vる + わけにはいかない\" means \"cannot (afford to) do\" due to circumstances: with an important exam, I can't take the day off. ことはない (no need), はずがない (can't be), わけではない (not necessarily) don't fit."
+              },
+              "cardRef": "99"
+            },
+            {
+              "id": "g5",
+              "prompt": "田中さんは３年もアメリカに住んでいたから、英語が話せる（　　）。",
+              "options": [
+                "わけがない",
+                "ことにする",
+                "ようにする",
+                "はずだ"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "「〜はずだ」= chắc chắn là (suy luận có căn cứ): sống ở Mỹ 3 năm nên chắc chắn nói được tiếng Anh. わけがない ngược nghĩa; ことにする / ようにする nói về quyết định, nỗ lực của bản thân.",
+                "en": "\"〜はずだ\" expresses a confident, reasoned expectation: having lived in the US for 3 years, he should speak English. わけがない is the opposite; ことにする / ようにする describe one's own decisions or efforts."
+              },
+              "cardRef": "57"
+            },
+            {
+              "id": "g6",
+              "prompt": "ドアを開けた（　　）、猫が外に飛び出していった。",
+              "options": [
+                "うちに",
+                "とたん",
+                "あいだ",
+                "ついでに"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "「Vた＋とたん」= ngay khi vừa V thì (việc bất ngờ xảy ra). Mở cửa ra là con mèo lao ra ngay. うちに / あいだ chỉ khoảng thời gian; ついでに = nhân tiện, không hợp.",
+                "en": "\"Vた + とたん\" means \"the moment ~, (something unexpected) happened\": the cat ran out as soon as the door opened. うちに / あいだ denote a span of time, and ついでに means \"while at it\"."
+              },
+              "cardRef": "115"
+            },
+            {
+              "id": "g7",
+              "prompt": "冬は運動不足になり（　　）なので、毎朝散歩するようにしている。",
+              "options": [
+                "っぽい",
+                "だらけ",
+                "向き",
+                "がち"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "「Vます＋がち」= hay có khuynh hướng (thường là điều không tốt): mùa đông dễ bị thiếu vận động. っぽい, だらけ, 向き không gắn sau thể ます với nghĩa này.",
+                "en": "\"Vます + がち\" means \"tend to (something undesirable)\": in winter one tends to lack exercise. っぽい, だらけ and 向き don't attach to なり with this meaning."
+              },
+              "cardRef": "109"
+            },
+            {
+              "id": "g8",
+              "prompt": "この店の料理は値段が安い（　　）、とてもおいしい。",
+              "options": [
+                "わりに",
+                "ために",
+                "からには",
+                "ように"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "「〜わりに」= so với… thì (kết quả khác với dự đoán): rẻ mà lại rất ngon. ために (vì/để), からには (một khi đã), ように (để/như) đều không tạo được ý tương phản này.",
+                "en": "\"〜わりに\" means \"considering ~ / for ~\" (unexpectedly): cheap yet very tasty. ために (because/for), からには (now that) and ように (so that/like) don't express this contrast."
+              },
+              "cardRef": "97"
+            },
+            {
+              "id": "g9",
+              "prompt": "今日は忙しくて、昼ご飯を食べる時間（　　）なかった。",
+              "options": [
+                "だけ",
+                "ばかり",
+                "さえ",
+                "ほど"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "「N＋さえ〜ない」= ngay cả N cũng không: bận đến mức ngay cả thời gian ăn trưa cũng không có. だけ / ばかり / ほど không mang nghĩa nhấn mạnh \"ngay cả\".",
+                "en": "\"N + さえ ~ない\" means \"not even N\": so busy there wasn't even time for lunch. だけ, ばかり and ほど don't carry the \"even\" emphasis."
+              },
+              "cardRef": "105"
+            },
+            {
+              "id": "g10",
+              "prompt": "弟は何度注意しても、部屋を片付け（　　）。",
+              "options": [
+                "ようにする",
+                "ようとしない",
+                "たがる",
+                "きる"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "「Vよう＋としない」= nhất định không chịu làm V (người khác). Nhắc mấy lần em trai vẫn không chịu dọn phòng. ようにする (cố gắng làm), たがる (muốn làm), きる (làm hết) mâu thuẫn với 〜ても.",
+                "en": "\"Vよう + としない\" means someone \"refuses to / won't do\": despite repeated warnings, my brother won't tidy his room. ようにする (try to), たがる (want to), and きる (do completely) clash with 何度注意しても."
+              },
+              "cardRef": "52"
+            },
+            {
+              "id": "g11",
+              "prompt": "A：「田中さんから連絡はありましたか。」\nB：「はい。電車が遅れているので、少し遅れる（　　）。」",
+              "options": [
+                "とのことです",
+                "ようにします",
+                "ばかりです",
+                "ところでした"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "「〜とのことです」= nghe nói là / truyền đạt lại lời người khác: B chuyển lời anh Tanaka rằng sẽ đến muộn. ようにします là nỗ lực của bản thân; ばかりです / ところでした sai nghĩa và thì.",
+                "en": "\"〜とのことです\" relays a message: \"(he says) he'll be a little late\". ようにします is the speaker's own effort; ばかりです and ところでした (almost) don't fit the meaning or tense."
+              },
+              "cardRef": "89"
+            },
+            {
+              "id": "g12",
+              "prompt": "疲れたときは、温かいお風呂に入って早く寝る（　　）。",
+              "options": [
+                "に違いない",
+                "わけだ",
+                "に限る",
+                "ばかりだ"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "「Vる＋に限る」= tốt nhất là V: khi mệt thì tốt nhất là tắm nước ấm rồi ngủ sớm. に違いない (chắc chắn), わけだ (thảo nào), ばかりだ (toàn là) không dùng để khuyên.",
+                "en": "\"Vる + に限る\" means \"nothing beats ~ / it's best to ~\". に違いない (surely), わけだ (no wonder), and ばかりだ (nothing but) don't express a recommendation."
+              },
+              "cardRef": "155"
+            },
+            {
+              "id": "g13",
+              "prompt": "兄は自分では何もしない（　　）、私にばかり文句を言う。",
+              "options": [
+                "おかげで",
+                "ように",
+                "くせに",
+                "ついでに"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "「〜くせに」= vậy mà / thế mà (phê phán, bất mãn): bản thân chẳng làm gì vậy mà toàn phàn nàn tôi. おかげで (nhờ), ように (để), ついでに (nhân tiện) không mang ý trách móc.",
+                "en": "\"〜くせに\" means \"even though ~ (and yet)\" with criticism: he does nothing himself yet keeps complaining at me. おかげで (thanks to), ように (so that), and ついでに (while at it) don't fit."
+              },
+              "cardRef": "157"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "type": "sentence-order",
+          "instruction": "つぎの文の ★ に入る最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "g14",
+              "prompt": "日本のアニメを ___ ___ _★_ ___ 始めました。",
+              "options": [
+                "勉強を",
+                "日本語の",
+                "見たの",
+                "をきっかけに"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: 日本のアニメを見たのをきっかけに、日本語の勉強を始めました。「〜をきっかけに」= nhân dịp / bắt đầu từ ~. Vị trí ★ là 日本語の.",
+                "en": "Correct sentence: 日本のアニメを見たのをきっかけに、日本語の勉強を始めました。 \"〜をきっかけに\" = \"triggered by ~\". The ★ slot is 日本語の."
+              },
+              "cardRef": "131"
+            },
+            {
+              "id": "g15",
+              "prompt": "日本の生活に ___ _★_ ___ ___ なってきた。",
+              "options": [
+                "楽しく",
+                "友達と話すのが",
+                "につれて",
+                "慣れる"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Câu đúng: 日本の生活に慣れるにつれて、友達と話すのが楽しくなってきた。「Vる＋につれて」= cùng với việc ~ thì dần dần ~. Vị trí ★ là につれて.",
+                "en": "Correct sentence: 日本の生活に慣れるにつれて、友達と話すのが楽しくなってきた。 \"Vる + につれて\" = \"as ~, gradually ~\". The ★ slot is につれて."
+              },
+              "cardRef": "144"
+            },
+            {
+              "id": "g16",
+              "prompt": "この書類は、___ ___ _★_ ___ できません。",
+              "options": [
+                "確認して",
+                "提出",
+                "部長に",
+                "もらってからでないと"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Câu đúng: この書類は、部長に確認してもらってからでないと提出できません。「Vてからでないと」= nếu chưa V thì không thể ~. Vị trí ★ là もらってからでないと.",
+                "en": "Correct sentence: この書類は、部長に確認してもらってからでないと提出できません。 \"Vてからでないと\" = \"cannot ~ unless one has first V-ed\". The ★ slot is もらってからでないと."
+              },
+              "cardRef": "69"
+            },
+            {
+              "id": "g17",
+              "prompt": "彼女は ___ _★_ ___ ___ 有名だ。",
+              "options": [
+                "として",
+                "歌手",
+                "女優としても",
+                "だけでなく"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Câu đúng: 彼女は歌手としてだけでなく、女優としても有名だ。「N＋として」= với tư cách là N. Vị trí ★ là として.",
+                "en": "Correct sentence: 彼女は歌手としてだけでなく、女優としても有名だ。 \"N + として\" = \"as N (in the role of)\". The ★ slot is として."
+              },
+              "cardRef": "34"
+            },
+            {
+              "id": "g18",
+              "prompt": "昨夜はとても疲れていて、___ ___ _★_ ___ しまった。",
+              "options": [
+                "寝て",
+                "まま",
+                "テレビを",
+                "つけた"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: 昨夜はとても疲れていて、テレビをつけたまま寝てしまった。「Vた＋まま」= để nguyên trạng thái ~ mà làm việc khác. Vị trí ★ là まま.",
+                "en": "Correct sentence: 昨夜はとても疲れていて、テレビをつけたまま寝てしまった。 \"Vた + まま\" = \"leaving it as is (TV on) while ~\". The ★ slot is まま."
+              },
+              "cardRef": "78"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "type": "text-grammar",
+          "instruction": "つぎの文章を読んで、文章全体の内容を考えて、[[blanks]]の中に入る最もよいものを、1・2・3・4から一つえらびなさい。",
+          "passage": "私は去年の春、ベトナムから日本に来ました。来たばかりのころは、日本語がほとんど分からなかった{{g19}}、買い物をするのも大変でした。店員さんに何か聞かれても、うまく答えられなかったのです。\n{{g20}}、近くのレストランでアルバイトを始めてから、少しずつ変わってきました。店長はとても厳しい人で、毎日のように注意されました。最初はつらいと思いましたが、店長の{{g21}}、今では敬語も自然に使えるようになりました。\nまた、日本語が上手になる{{g22}}、日本人の友達も増えました。週末には一緒に料理を作ったり、旅行に行ったりしています。\n来年の春からは大学に進学する予定です。大変なこともたくさんあると思いますが、この一年で学んだことを忘れずに、これからも{{g23}}と思っています。",
+          "questions": [
+            {
+              "id": "g19",
+              "prompt": "",
+              "options": [
+                "ものだから",
+                "くせに",
+                "わりに",
+                "としても"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "「〜ものだから」= vì (lý do cá nhân, mang tính giải thích): vì hầu như không hiểu tiếng Nhật nên mua sắm cũng vất vả. くせに (vậy mà), わりに (so với), としても (dù cho) không diễn tả nguyên nhân.",
+                "en": "\"〜ものだから\" gives a personal reason: because I hardly understood Japanese, even shopping was hard. くせに, わりに and としても don't express cause."
+              },
+              "cardRef": "130"
+            },
+            {
+              "id": "g20",
+              "prompt": "",
+              "options": [
+                "そのうえ",
+                "しかし",
+                "つまり",
+                "たとえば"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đoạn trước nói khó khăn, đoạn sau nói tình hình thay đổi tốt lên, nên dùng từ nối trái nghĩa 「しかし」(nhưng). そのうえ (hơn nữa), つまり (tức là), たとえば (ví dụ) không hợp mạch văn.",
+                "en": "The text shifts from difficulties to improvement, so the contrastive しかし (however) fits. そのうえ (moreover), つまり (in other words), and たとえば (for example) don't match the flow."
+              },
+              "cardRef": null
+            },
+            {
+              "id": "g21",
+              "prompt": "",
+              "options": [
+                "せいで",
+                "くせに",
+                "かわりに",
+                "おかげで"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "「N の＋おかげで」= nhờ có N (kết quả tốt): nhờ cửa hàng trưởng mà giờ đã dùng kính ngữ tự nhiên. せいで dùng cho kết quả xấu; くせに, かわりに không hợp nghĩa.",
+                "en": "\"Nの + おかげで\" means \"thanks to N\" with a good result: thanks to the manager, I can now use keigo naturally. せいで is for bad results; くせに and かわりに don't fit."
+              },
+              "cardRef": "25"
+            },
+            {
+              "id": "g22",
+              "prompt": "",
+              "options": [
+                "ところに",
+                "代わりに",
+                "とともに",
+                "最中に"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "「Vる＋とともに」= cùng với (sự thay đổi) ~ thì ~ cũng thay đổi: tiếng Nhật giỏi lên thì bạn bè người Nhật cũng tăng lên. ところに (đúng lúc), 代わりに (thay vì), 最中に (đang giữa lúc) không diễn tả sự thay đổi song song.",
+                "en": "\"Vる + とともに\" means \"as ~ (changes), ~ also changes\": as my Japanese improved, my Japanese friends increased. ところに, 代わりに, and 最中に don't express parallel change."
+              },
+              "cardRef": "142"
+            },
+            {
+              "id": "g23",
+              "prompt": "",
+              "options": [
+                "がんばってしまおう",
+                "がんばりかけよう",
+                "がんばったばかりだ",
+                "がんばっていこう"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "「Vていく」= tiếp tục làm V từ bây giờ trở đi; đi với これからも → がんばっていこう (sẽ tiếp tục cố gắng). Các lựa chọn khác sai nghĩa (làm xong mất, làm dở, vừa mới làm).",
+                "en": "\"Vていく\" means \"continue doing from now on\", matching これからも: がんばっていこう (I'll keep doing my best). The others mean \"finish off\", \"half-do\", or \"just did\"."
+              },
+              "cardRef": "139"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
