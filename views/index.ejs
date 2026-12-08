@@ -80,7 +80,7 @@
 
         <!-- Dropdown Từ Chưa Thuộc -->
         <div class="nav-item">
-            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #d98a92; font-weight: 700;"><%= t('nav.unlearned') %> ▾</button>
+            <button type="button" class="nav-btn nav-btn-unl" aria-haspopup="true" aria-expanded="false"><%= t('nav.unlearned') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
@@ -96,7 +96,7 @@
 
         <!-- Dropdown Từ Đã Thuộc -->
         <div class="nav-item">
-            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #5fb891; font-weight: 700;"><%= t('nav.learned') %> ▾</button>
+            <button type="button" class="nav-btn nav-btn-lrn" aria-haspopup="true" aria-expanded="false"><%= t('nav.learned') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">

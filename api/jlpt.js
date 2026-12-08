@@ -22,6 +22,13 @@ function loadTest(level, slug) {
             const raw = fs.readFileSync(path.join(TEST_ROOT, level, slug + '.json'), 'utf-8');
             const test = JSON.parse(raw);
             // Đánh số câu liên tục toàn đề (1, 2, 3...) như đề thật
+            // Bài đọc: mondai có "passages" (mỗi đoạn có câu hỏi riêng) -> gộp thành m.questions, ghi nhớ q._p
+            (test.sections || []).forEach(sec => (sec.mondai || []).forEach(m => {
+                if (Array.isArray(m.passages)) {
+                    m.questions = [];
+                    m.passages.forEach((ps, pi) => (ps.questions || []).forEach(q => { q._p = pi; m.questions.push(q); }));
+                }
+            }));
             let n = 0;
             test._index = {};
             (test.sections || []).forEach(sec => (sec.mondai || []).forEach(m => (m.questions || []).forEach(q => {
@@ -64,6 +71,24 @@ function listTests(lang) {
     return out;
 }
 
+// Khối nội dung bài đọc: chỉ giữ các trường cần để vẽ (đoạn văn, tiêu đề, ghi chú, ảnh, bảng, biểu đồ)
+const BLOCK_TYPES = ['heading', 'text', 'note', 'image', 'table', 'chart'];
+function publicBlocks(blocks) {
+    if (typeof blocks === 'string') blocks = [{ type: 'text', text: blocks }];
+    return (Array.isArray(blocks) ? blocks : []).filter(b => b && BLOCK_TYPES.includes(b.type)).map(b => ({
+        type: b.type,
+        text: b.text || '',
+        src: b.src || '',
+        alt: b.alt || '',
+        caption: b.caption || '',
+        head: Array.isArray(b.head) ? b.head : [],
+        rows: Array.isArray(b.rows) ? b.rows : [],
+        title: b.title || '',
+        unit: b.unit || '',
+        data: Array.isArray(b.data) ? b.data.map(d => ({ label: String(d.label || ''), value: Number(d.value) || 0 })) : []
+    }));
+}
+
 // Bản đề gửi xuống trình duyệt: bỏ answer / explanation / cardRef
 function publicTest(test, lang) {
     return {
@@ -81,8 +106,10 @@ function publicTest(test, lang) {
                 type: m.type,
                 instruction: m.instruction || '',
                 passage: m.passage || '',
+                passages: Array.isArray(m.passages) ? m.passages.map(ps => ({ content: publicBlocks(ps.content) })) : null,
                 questions: (m.questions || []).map(q => ({
-                    id: q.id, no: q.no, prompt: q.prompt || '', options: q.options || []
+                    id: q.id, no: q.no, prompt: q.prompt || '', options: q.options || [],
+                    p: q._p === undefined ? null : q._p
                 }))
             }))
         }))
@@ -112,7 +139,7 @@ function checkOne(test, qid, choice, lang) {
 function grade(test, answers, lang) {
     answers = (answers && typeof answers === 'object') ? answers : {};
     const scoring = test.scoring || {};
-    const scaledMax = scoring.scaledMax || 100;
+    const scaledMax = scoring.scaledMax || 60;
     let correct = 0, answered = 0;
     const review = [];
     const sections = (test.sections || []).map(sec => {
@@ -132,14 +159,25 @@ function grade(test, answers, lang) {
         });
         return { id: sec.id, title: pick(sec.title, lang), correct: sCorrect, total: sTotal, mondai };
     });
-    const total = test._total || 1;
-    const score = Math.round(correct / total * scaledMax);
+    // Nhóm tính điểm như đề thật (言語知識 0–60, 読解 0–60...). Không khai báo thì cả đề là 1 nhóm.
+    const groupDefs = Array.isArray(scoring.groups) && scoring.groups.length ? scoring.groups
+        : [{ id: 'all', title: test.title, scaledMax, minScore: scoring.minScore || 0, sections: sections.map(s => s.id) }];
+    const groups = groupDefs.map(g => {
+        const secs = sections.filter(s => (g.sections || []).includes(s.id));
+        const gc = secs.reduce((a, s) => a + s.correct, 0);
+        const gt = secs.reduce((a, s) => a + s.total, 0);
+        const max = g.scaledMax || 60;
+        const sc = gt ? Math.round(gc / gt * max) : 0;
+        return { id: g.id, title: pick(g.title, lang), correct: gc, total: gt, score: sc, scaledMax: max,
+                 minScore: g.minScore || 0, belowMin: sc < (g.minScore || 0) };
+    });
+    const score = groups.reduce((a, g) => a + g.score, 0);
+    const passScore = scoring.passScore || 0;
     return {
-        correct, total, answered,
-        score, scaledMax,
-        minScore: scoring.minScore || 0,
-        passScore: scoring.passScore || 0,
-        passed: score >= (scoring.passScore || 0) && score >= (scoring.minScore || 0),
+        correct, total: test._total, answered,
+        score, scaledMax: groups.reduce((a, g) => a + g.scaledMax, 0), passScore,
+        passed: score >= passScore && groups.every(g => !g.belowMin),
+        groups,
         sections,
         review
     };

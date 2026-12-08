@@ -123,7 +123,28 @@
                         }).replace(/\n/g, '<br>');
                         html += '<div class="tm-passage" lang="ja">' + p + '</div>';
                     }
-                    m.questions.forEach(function (q) {
+                    if (m.passages) {
+                        m.passages.forEach(function (ps, pi) {
+                            html += '<div class="tp" lang="ja">' +
+                                (m.passages.length > 1 ? '<span class="tp-label">（' + (pi + 1) + '）</span>' : '') +
+                                renderBlocks(ps.content) + '</div>';
+                            m.questions.filter(function (q) { return q.p === pi; }).forEach(function (q) { html += questionHtml(q, m); });
+                        });
+                    } else {
+                        m.questions.forEach(function (q) { html += questionHtml(q, m); });
+                    }
+                    html += '</section>';
+                });
+            });
+            $('t-body').innerHTML = html;
+
+            var nav = '';
+            questions.forEach(function (q) { nav += '<a href="#q-' + esc(q.id) + '" class="tn" data-id="' + esc(q.id) + '">' + q.no + '</a>'; });
+            $('t-nav').innerHTML = nav;
+        }
+
+        function questionHtml(q, m) {
+                        var html = '';
                         var long = q.options.some(function (o) { return String(o).length > 14; });
                         html += '<article class="tq" id="q-' + esc(q.id) + '" data-id="' + esc(q.id) + '">' +
                             '<div class="tq-head"><span class="tq-no">' + q.no + '</span>' +
@@ -136,15 +157,41 @@
                                 '<span class="tq-opt-no">' + (i + 1) + '</span><span class="tq-opt-text" lang="ja">' + fmt(o) + '</span></button>';
                         });
                         html += '</div><div class="tq-fb" hidden></div></article>';
-                    });
-                    html += '</section>';
-                });
-            });
-            $('t-body').innerHTML = html;
+                        return html;
+        }
 
-            var nav = '';
-            questions.forEach(function (q) { nav += '<a href="#q-' + esc(q.id) + '" class="tn" data-id="' + esc(q.id) + '">' + q.no + '</a>'; });
-            $('t-nav').innerHTML = nav;
+        // Nội dung bài đọc: đoạn văn, tiêu đề, ghi chú, ảnh (bấm để phóng to), bảng, biểu đồ cột
+        function para(text) {
+            return String(text || '').split(/\n+/).filter(function (x) { return x.trim(); })
+                .map(function (x) { return '<p>' + fmt(x) + '</p>'; }).join('');
+        }
+        function renderBlocks(blocks) {
+            return (blocks || []).map(function (b) {
+                if (b.type === 'heading') return '<h4 class="tp-heading">' + fmt(b.text) + '</h4>';
+                if (b.type === 'note') return '<div class="tp-note">' + para(b.text) + '</div>';
+                if (b.type === 'image') {
+                    return '<a class="tp-img-link" href="' + esc(b.src) + '" target="_blank" rel="noopener" title="' + esc(T('test.zoom')) + '">' +
+                        '<img class="tp-img" src="' + esc(b.src) + '" alt="' + esc(b.alt) + '" loading="lazy"></a>';
+                }
+                if (b.type === 'table') {
+                    return '<div class="tp-table-wrap"><table class="tp-table">' +
+                        (b.caption ? '<caption>' + fmt(b.caption) + '</caption>' : '') +
+                        (b.head.length ? '<thead><tr>' + b.head.map(function (h) { return '<th>' + fmt(h) + '</th>'; }).join('') + '</tr></thead>' : '') +
+                        '<tbody>' + b.rows.map(function (row) {
+                            return '<tr>' + row.map(function (c) { return '<td>' + fmt(c) + '</td>'; }).join('') + '</tr>';
+                        }).join('') + '</tbody></table></div>';
+                }
+                if (b.type === 'chart') {
+                    var max = Math.max.apply(null, b.data.map(function (d) { return d.value; }).concat([1]));
+                    return '<figure class="tp-chart">' + (b.title ? '<figcaption>' + fmt(b.title) + '</figcaption>' : '') +
+                        b.data.map(function (d) {
+                            return '<div class="tp-bar-row"><span class="tp-bar-label">' + fmt(d.label) + '</span>' +
+                                '<span class="tp-bar"><span style="width:' + (d.value / max * 100).toFixed(1) + '%"></span></span>' +
+                                '<span class="tp-bar-val">' + esc(d.value) + esc(b.unit) + '</span></div>';
+                        }).join('') + '</figure>';
+                }
+                return para(b.text);
+            }).join('');
         }
 
         // Cập nhật giao diện 1 câu theo state / result
@@ -192,6 +239,20 @@
         function paintProgress() {
             $('t-progress').textContent = T('test.answered', { a: answeredCount(), b: questions.length });
         }
+
+        // Thanh trạng thái dính ngay dưới menu trên cùng (menu cao khác nhau theo màn hình, có thể bị ẩn)
+        var navbarEl = document.querySelector('.navbar');
+        function syncBarTop() {
+            var top = 0;
+            if (navbarEl && getComputedStyle(navbarEl).position !== 'static') top = Math.max(0, navbarEl.getBoundingClientRect().bottom);
+            $('t-bar').style.top = (Math.round(top) + 8) + 'px';
+            $('q-scroll-pad').textContent = '.tq{scroll-margin-top:' + (Math.round(top) + 90) + 'px}';
+        }
+        var padStyle = document.createElement('style'); padStyle.id = 'q-scroll-pad'; document.head.appendChild(padStyle);
+        window.addEventListener('resize', syncBarTop);
+        window.addEventListener('scroll', syncBarTop, { passive: true });
+        document.addEventListener('click', function () { setTimeout(syncBarTop, 0); });
+        syncBarTop();
 
         // ---------- Đồng hồ ----------
         function tick() {
@@ -318,8 +379,16 @@
         function showResult() {
             var r = result;
             var pct = Math.round(r.score / r.scaledMax * 100);
-            var badge = r.score < r.minScore
-                ? '<span class="tr-badge is-bad">' + esc(T('test.belowMin', { n: r.minScore })) + '</span>'
+            var anyLow = r.groups.some(function (g) { return g.belowMin; });
+            var groupsHtml = r.groups.length > 1 ? '<div class="tr-groups">' + r.groups.map(function (g) {
+                return '<div class="tr-group' + (g.belowMin ? ' is-low' : '') + '"><span class="tr-group-name">' + esc(g.title) + '</span>' +
+                    '<span class="tr-group-score"><b>' + g.score + '</b> / ' + g.scaledMax + '</span>' +
+                    '<span class="tr-group-sub">' + esc(T('test.correctOf', { a: g.correct, b: g.total })) +
+                    (g.belowMin ? ' · ' + esc(T('test.belowMinShort', { n: g.minScore })) : '') + '</span></div>';
+            }).join('') + '</div>' : '';
+            var minScore = r.groups.length ? r.groups[0].minScore : 0;
+            var badge = anyLow
+                ? '<span class="tr-badge is-bad">' + esc(T('test.belowMin', { n: minScore })) + '</span>'
                 : (r.passed ? '<span class="tr-badge is-good">' + esc(T('test.passed')) + '</span>'
                             : '<span class="tr-badge is-mid">' + esc(T('test.failed')) + '</span>');
             var rows = '';
@@ -337,9 +406,9 @@
                     '<div class="tr-main">' +
                         '<h2>' + esc(T('test.resultTitle')) + '</h2>' +
                         '<p class="tr-correct">' + esc(T('test.correctOf', { a: r.correct, b: r.total })) + '</p>' + badge +
-                        '<p class="tr-note">' + esc(T('test.scoreNote', { max: r.scaledMax, min: r.minScore, pass: r.passScore })) + '</p>' +
+                        '<p class="tr-note">' + esc(T('test.scoreNote', { max: r.scaledMax, min: minScore, pass: r.passScore })) + '</p>' +
                     '</div>' +
-                '</div>' +
+                '</div>' + groupsHtml +
                 '<h3 class="tr-h">' + esc(T('test.byMondai')) + '</h3><ul class="tr-rows">' + rows + '</ul>' +
                 '<div class="tr-actions">' +
                     '<button type="button" class="btn btn-primary" id="tr-retry">' + esc(T('test.retry')) + '</button>' +

@@ -6,14 +6,41 @@
     "en": "N3 Practice Test 1"
   },
   "description": {
-    "vi": "Kiến thức ngôn ngữ: chữ Hán, từ vựng và ngữ pháp (58 câu).",
-    "en": "Language knowledge: kanji, vocabulary and grammar (58 questions)."
+    "vi": "Kiến thức ngôn ngữ (chữ Hán, từ vựng, ngữ pháp) và Đọc hiểu — 74 câu, chưa có phần Nghe.",
+    "en": "Language knowledge (kanji, vocabulary, grammar) and Reading — 74 questions, no Listening yet."
   },
-  "timeLimitMin": 55,
+  "timeLimitMin": 100,
   "scoring": {
-    "scaledMax": 60,
-    "minScore": 19,
-    "passScore": 32
+    "passScore": 63,
+    "groups": [
+      {
+        "id": "gengo",
+        "title": {
+          "ja": "言語知識（文字・語彙・文法）",
+          "vi": "Kiến thức ngôn ngữ",
+          "en": "Language knowledge"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "moji-goi",
+          "bunpou"
+        ]
+      },
+      {
+        "id": "dokkai",
+        "title": {
+          "ja": "読解",
+          "vi": "Đọc hiểu",
+          "en": "Reading"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "dokkai"
+        ]
+      }
+    ]
   },
   "sections": [
     {
@@ -1016,6 +1043,412 @@
                 "en": "\"Vていく\" means \"continue doing from now on\", matching これからも: がんばっていこう (I'll keep doing my best). The others mean \"finish off\", \"half-do\", or \"just did\"."
               },
               "cardRef": "139"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dokkai",
+      "title": {
+        "ja": "読解",
+        "vi": "Đọc hiểu",
+        "en": "Reading"
+      },
+      "mondai": [
+        {
+          "no": 4,
+          "type": "reading-short",
+          "instruction": "つぎの(1)から(4)の文章を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "heading",
+                  "text": "件名：明日の営業会議の場所変更について"
+                },
+                {
+                  "type": "text",
+                  "text": "営業部のみなさん\nお疲れさまです。総務部の山田です。\n明日10日（木）午後2時からの営業会議ですが、予定していた3階の第一会議室のエアコンが故障したため、5階の第三会議室に変更します。第三会議室には大きなモニターがないので、資料を画面で見せる予定だった方は、紙に印刷して人数分持ってきてください。なお、出席者が12人に増えましたので、いすは総務部で準備しておきます。\nよろしくお願いします。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r1",
+                  "prompt": "資料を画面で見せる予定だった人は、何をしなければならないか。",
+                  "options": [
+                    "第一会議室のモニターを5階に運んでおく。",
+                    "資料を出席者の数だけ紙に印刷して持っていく。",
+                    "総務部に行って、いすを12人分準備する。",
+                    "エアコンが直ったかどうか、総務部に確認する。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Email viết: phòng họp số 3 không có màn hình lớn nên ai định chiếu tài liệu thì 「紙に印刷して人数分持ってきてください」 (in ra giấy đủ số người). Ghế do phòng tổng vụ chuẩn bị.",
+                    "en": "The email says the third meeting room has no large monitor, so anyone planning to show materials on screen should 「紙に印刷して人数分持ってきてください」 (print enough copies for everyone). The chairs will be prepared by General Affairs."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ゆうたへ\nお母さんは今日、おばあちゃんの病院に行くので、帰りは8時ごろになります。晩ご飯は冷蔵庫にカレーがあるので、温めて食べてください。ご飯は炊いてあります。\nそれから、5時ごろに宅配便が届く予定です。お父さんあての荷物なので、受け取ったら開けないで、お父さんの部屋に置いておいてください。もし留守のときに来たら、ポストに不在票が入るので、捨てないでテーブルの上に置いておいてね。\n母より"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r2",
+                  "prompt": "宅配便が来たときにゆうたさんが家にいなかった場合、ゆうたさんはどうしなければならないか。",
+                  "options": [
+                    "荷物を開けて、中を確認しておく。",
+                    "お父さんに電話をして、荷物のことを知らせる。",
+                    "配達の会社に電話をして、もう一度届けてもらう。",
+                    "ポストに入っている紙を、テーブルの上に置いておく。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Mẹ viết: nếu người giao hàng đến khi vắng nhà thì sẽ có phiếu báo vắng (不在票) trong hộp thư, 「捨てないでテーブルの上に置いておいてね」.",
+                    "en": "The memo says if the delivery comes while he is out, a missed-delivery slip (不在票) will be left in the mailbox, and he should 「捨てないでテーブルの上に置いておいてね」 (not throw it away but leave it on the table)."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "最近、電車の中で本を読んでいる人をあまり見なくなった。ほとんどの人がスマートフォンを見ている。私も以前はそうだったが、去年から通勤のときはスマートフォンをかばんにしまい、文庫本を読むことにしている。きっかけは、目がとても疲れるようになったことだ。本を読むようになって、目の疲れが減っただけでなく、一冊を最後まで読んだときの満足感を久しぶりに味わうことができた。片道二十分でも、毎日続ければ一か月に三、四冊は読める。電車の中の時間も、使い方次第で大切な時間になるのだと思う。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r3",
+                  "prompt": "この文章を書いた人が最も言いたいことは何か。",
+                  "options": [
+                    "電車に乗っている時間も、使い方によって意味のある時間になる。",
+                    "スマートフォンは目に悪いので、なるべく使わないほうがいい。",
+                    "電車の中で本を読む人が減ってしまったのは、残念なことだ。",
+                    "一か月に三、四冊は本を読むようにしたほうがいい。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Câu kết: 「電車の中の時間も、使い方次第で大切な時間になるのだと思う」 – thời gian trên tàu tùy cách dùng mà trở nên quý giá. Các ý khác chỉ là chi tiết hoặc không được khẳng định.",
+                    "en": "The final sentence states the main point: 「電車の中の時間も、使い方次第で大切な時間になるのだと思う」 (time on the train can become valuable depending on how you use it). The other options are details or claims the author does not make."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "heading",
+                  "text": "断水のお知らせ"
+                },
+                {
+                  "type": "text",
+                  "text": "さくらマンションにお住まいのみなさまへ\n水道管の点検工事のため、下記の時間、マンション全体で水が使えなくなります。\n日時：12月15日（火）午前9時～午後3時（雨の場合も工事を行います）\n工事の間は、トイレも使えません。必要な方は、前日までに水をためておいてください。また、工事が終わったあと、しばらく水が少しにごることがありますが、数分間流せばきれいになります。\nご不便をおかけしますが、ご協力をお願いいたします。\nさくらマンション管理会社"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r4",
+                  "prompt": "このお知らせからわかることは何か。",
+                  "options": [
+                    "雨が降ったら、工事は別の日に行われる。",
+                    "工事の間も、トイレは使うことができる。",
+                    "工事のあと水がにごっていたら、しばらく流しておけばいい。",
+                    "工事の日の朝までに、水をためておかなければならない。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Thông báo viết sau khi thi công nước có thể hơi đục nhưng 「数分間流せばきれいになります」. Trời mưa vẫn thi công, không dùng được toilet, và cần trữ nước trước đó một ngày (前日まで), không phải sáng hôm đó.",
+                    "en": "The notice says the water may be cloudy after the work, but 「数分間流せばきれいになります」 (it clears after running for a few minutes). Work happens even in rain, toilets can't be used, and water should be stored by the previous day, not that morning."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "type": "reading-mid",
+          "instruction": "つぎの(1)と(2)の文章を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "大学生のころ、私は駅前の喫茶店でアルバイトをしていた。始めたばかりのころは、仕事を早く覚えたくて、わからないことがあっても先輩に聞かずに、自分で考えて何とかしようとしていた。忙しそうに働いている先輩に質問するのは悪いと思ったからだ。\nある日、私はお客さんの注文を間違えて、コーヒーを二回も作り直すことになった。そのとき、店長に[[こう言われた]]。「わからないまま仕事をするほうが、ずっと周りに迷惑をかけるんだよ。聞くのは一回で済むけど、間違いは何回も起こるからね。」\nそれから私は、わからないことはその場ですぐに聞くようにした。最初ははずかしかったが、先輩たちはいやな顔をせずに教えてくれた。今、会社で後輩に仕事を教える立場になって、あのときの店長の言葉の意味がよくわかる。わからないことをきちんと質問してくる後輩のほうが、安心して仕事を任せられるのだ。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r5",
+                  "prompt": "筆者がアルバイトを始めたばかりのころ、先輩に質問しなかったのはなぜか。",
+                  "options": [
+                    "自分で考えるように、店長に言われていたから",
+                    "質問したら、先輩がいやな顔をすると思ったから",
+                    "忙しい先輩のじゃまをしたくなかったから",
+                    "仕事をもうほとんど覚えていたから"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Tác giả viết: 「忙しそうに働いている先輩に質問するのは悪いと思ったからだ」 – ngại làm phiền đàn anh đang bận. Việc đàn anh không khó chịu là chuyện về sau.",
+                    "en": "The author writes 「忙しそうに働いている先輩に質問するのは悪いと思ったからだ」 — he felt bad bothering busy seniors. The seniors not minding is mentioned later and was not his reason."
+                  }
+                },
+                {
+                  "id": "r6",
+                  "prompt": "「こう言われた」とあるが、店長が言いたかったことは何か。",
+                  "options": [
+                    "わからないことは、間違える前に聞いたほうがいい。",
+                    "間違えた注文は、すぐに作り直さなければならない。",
+                    "仕事は先輩を見て、自分で覚えるものだ。",
+                    "お客さんに迷惑をかけたら、すぐにあやまるべきだ。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Cửa hàng trưởng nói làm việc mà không hiểu thì gây phiền hơn, vì hỏi chỉ một lần còn sai thì lặp lại nhiều lần – tức là nên hỏi trước khi mắc lỗi.",
+                    "en": "The manager says working without understanding causes more trouble, because asking takes only once while mistakes happen many times — i.e., ask before you make mistakes."
+                  }
+                },
+                {
+                  "id": "r7",
+                  "prompt": "この文章で筆者が最も言いたいことは何か。",
+                  "options": [
+                    "アルバイトでは、仕事を早く覚えることが一番大切だ。",
+                    "後輩に仕事を教えるのは、はずかしいことではない。",
+                    "先輩は、後輩の質問にいやな顔をしてはいけない。",
+                    "わからないことを質問できる人のほうが、安心して仕事を任せられる。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Cuối bài, từ vị trí người hướng dẫn, tác giả kết luận: 「わからないことをきちんと質問してくる後輩のほうが、安心して仕事を任せられるのだ」.",
+                    "en": "At the end, now teaching juniors himself, the author concludes 「わからないことをきちんと質問してくる後輩のほうが、安心して仕事を任せられるのだ」 (juniors who ask questions can be trusted with work)."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ある食品会社が、朝ご飯を食べない習慣がある20代の会社員500人に、その理由を聞いた（複数回答）。結果は下のグラフのとおりである。"
+                },
+                {
+                  "type": "chart",
+                  "kind": "bar",
+                  "title": "朝ご飯を食べない理由（20代会社員・複数回答）",
+                  "unit": "%",
+                  "data": [
+                    {
+                      "label": "時間がない",
+                      "value": 47
+                    },
+                    {
+                      "label": "準備が面倒だ",
+                      "value": 33
+                    },
+                    {
+                      "label": "少しでも長く寝ていたい",
+                      "value": 26
+                    },
+                    {
+                      "label": "食欲がない",
+                      "value": 21
+                    },
+                    {
+                      "label": "ダイエットのため",
+                      "value": 9
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "一番多かったのは「時間がない」で、半数近くの人が選んでいる。私が意外に思ったのは、「準備が面倒だ」が「少しでも長く寝ていたい」より多かったことだ。朝の時間が足りないのは寝坊のせいだと思っていたが、そうではなく、作ることや片付けることを負担に感じている人が多いようだ。\n朝ご飯を食べないと、昼までに集中力が下がりやすいと言われている。しかし、毎朝きちんと料理をするのは、一人暮らしの若い人には簡単ではない。それなら、バナナやヨーグルトなど、準備も片付けもいらないものから始めてみてはどうだろうか。完璧な朝ご飯でなくても、何か口に入れる習慣をつけることが大切だと思う。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r8",
+                  "prompt": "グラフの調査結果について、正しいものはどれか。",
+                  "options": [
+                    "「時間がない」と答えた人は、半数より多かった。",
+                    "「食欲がない」と答えた人は、「ダイエットのため」と答えた人の2倍以上だった。",
+                    "「少しでも長く寝ていたい」と答えた人が、二番目に多かった。",
+                    "「ダイエットのため」と答えた人は、1割をこえていた。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Theo biểu đồ, 「食欲がない」 là 21%, 「ダイエットのため」 là 9%, hơn gấp đôi. 「時間がない」 là 47% (chưa quá nửa), 「長く寝ていたい」 đứng thứ ba, và 9% chưa vượt 10%.",
+                    "en": "In the chart, 「食欲がない」 is 21% and 「ダイエットのため」 is 9%, more than double. 「時間がない」 is 47% (not over half), 「長く寝ていたい」 is third, and 9% does not exceed 10%."
+                  }
+                },
+                {
+                  "id": "r9",
+                  "prompt": "筆者が意外に思ったのは、どんなことか。",
+                  "options": [
+                    "朝ご飯を食べない人が、半数近くいたこと",
+                    "寝坊して朝ご飯を食べられない人が多かったこと",
+                    "朝ご飯を食べないと、集中力が下がりやすいこと",
+                    "料理や片付けを負担に感じている人が、思ったより多かったこと"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Tác giả bất ngờ vì 「準備が面倒だ」 nhiều hơn 「少しでも長く寝ていたい」, tức là nhiều người thấy việc nấu và dọn dẹp là gánh nặng, chứ không phải do ngủ dậy muộn.",
+                    "en": "The author was surprised that 「準備が面倒だ」 outnumbered 「少しでも長く寝ていたい」, meaning many people find cooking and cleaning up a burden rather than oversleeping."
+                  }
+                },
+                {
+                  "id": "r10",
+                  "prompt": "筆者は、朝ご飯についてどのように考えているか。",
+                  "options": [
+                    "簡単なものでもいいから、何か食べる習慣をつけたほうがいい。",
+                    "一人暮らしでも、毎朝きちんと料理をしたほうがいい。",
+                    "時間がない人は、無理に食べなくてもいい。",
+                    "少し早く起きて、朝ご飯の準備をしたほうがいい。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Tác giả gợi ý bắt đầu từ chuối, sữa chua… và kết luận 「完璧な朝ご飯でなくても、何か口に入れる習慣をつけることが大切だ」.",
+                    "en": "The author suggests starting with bananas or yogurt and concludes 「完璧な朝ご飯でなくても、何か口に入れる習慣をつけることが大切だ」 (even if not perfect, the habit of eating something matters)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "type": "reading-long",
+          "instruction": "つぎの文章を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "去年の秋、私は足にけがをして、一か月ほどつえを使って歩く生活をした。それまでの私は、いつも急いで歩いていた。駅まで十分の道を七分で歩くのが自慢で、前をゆっくり歩く人がいると、少しいらいらしたほどだ。\nけがをしてからは、そうはいかなかった。駅まで二十分以上かかり、信号が青のうちに横断歩道を渡り切れないこともあった。最初はとても不便で、早く元の生活に戻りたいとばかり考えていた。\nところが、二週間ほどたったころ、[[毎日の道が少し違って見えるようになった]]。ある家の庭に季節の花がきれいに咲いていること、角のパン屋が朝早くから店を開けていること、いつも同じベンチに座っているお年寄りがいること。何年も通っていた道なのに、私は何も知らなかったのだ。また、段差や坂道がこんなに多いことにも初めて気がついた。お年寄りや小さい子どもを連れた人にとって、この町は決して歩きやすい町ではないのかもしれない。\nけがが治った今、私はまた速く歩けるようになった。しかし、時間に余裕がある日は、わざとゆっくり歩くことにしている。速く歩けば時間は節約できるが、そのかわりに見落としているものがたくさんある。急ぐことが悪いわけではない。ただ、ときどき速度を落としてみると、いつもの景色の中に、新しい発見があるのではないだろうか。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r11",
+                  "prompt": "けがをする前の筆者について、正しいものはどれか。",
+                  "options": [
+                    "駅まで歩くのに、二十分以上かかっていた。",
+                    "ゆっくり歩く人を見ると、うらやましく思っていた。",
+                    "速く歩けることを、自慢に思っていた。",
+                    "町に段差や坂道が多いことに、困っていた。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Đoạn 1: 「駅まで十分の道を七分で歩くのが自慢で」 – tác giả tự hào vì đi nhanh. Đi mất hơn 20 phút và nhận ra bậc thềm, dốc là chuyện sau khi bị thương.",
+                    "en": "Paragraph 1: 「駅まで十分の道を七分で歩くのが自慢で」 — he was proud of walking fast. Taking over 20 minutes and noticing steps and slopes happened only after the injury."
+                  }
+                },
+                {
+                  "id": "r12",
+                  "prompt": "「毎日の道が少し違って見えるようになった」とあるが、それはなぜか。",
+                  "options": [
+                    "けがをしてから、いつもと違う道を通るようになったから",
+                    "ゆっくり歩くようになって、それまで気づかなかったものが目に入るようになったから",
+                    "町に新しい店や家がたくさんできたから",
+                    "季節が変わって、庭の花が咲き始めたから"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Vì phải đi chậm, tác giả bắt đầu thấy hoa trong vườn, tiệm bánh mở sớm, người già trên ghế… – những thứ 「何年も通っていた道なのに、私は何も知らなかった」.",
+                    "en": "Walking slowly, the author began to notice flowers, an early-opening bakery, an elderly person on a bench — things on a road he had used for years but 「何も知らなかった」 (never knew about)."
+                  }
+                },
+                {
+                  "id": "r13",
+                  "prompt": "筆者は、自分の町についてどのようなことに気がついたか。",
+                  "options": [
+                    "お年寄りが多く住んでいること",
+                    "信号が青の時間が短すぎること",
+                    "朝早くから開いている店が少ないこと",
+                    "段差や坂道が多く、歩きにくいと感じる人がいるかもしれないこと"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Tác giả viết lần đầu nhận ra có nhiều bậc thềm và dốc, và với người già hay người dắt trẻ nhỏ thì thị trấn 「歩きやすい町ではないのかもしれない」.",
+                    "en": "The author first noticed how many steps and slopes there were, and thought that for the elderly or people with small children the town 「歩きやすい町ではないのかもしれない」 (may not be easy to walk in)."
+                  }
+                },
+                {
+                  "id": "r14",
+                  "prompt": "この文章で筆者が最も言いたいことは何か。",
+                  "options": [
+                    "ときどきゆっくり歩いてみると、いつもの景色の中に新しい発見がある。",
+                    "時間を節約するために、なるべく速く歩いたほうがいい。",
+                    "けがをしたときは、無理をせずに休んだほうがいい。",
+                    "町をお年寄りや子どもにとって歩きやすくするべきだ。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Câu cuối: 「ときどき速度を落としてみると、いつもの景色の中に、新しい発見があるのではないだろうか」. Tác giả không phản đối việc vội, cũng không đề xuất cải tạo thị trấn.",
+                    "en": "The last sentence: 「ときどき速度を落としてみると、いつもの景色の中に、新しい発見があるのではないだろうか」. The author doesn't reject hurrying, nor does he call for redesigning the town."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "type": "info-search",
+          "instruction": "右のページは、ＡＢＣ料理教室の案内である。これを読んで、下の質問に答えなさい。答えは、１・２・３・４から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "image",
+                  "src": "/de-thi/n3/de-01/dokkai-7-1.png",
+                  "alt": "ＡＢＣ料理教室　4月からのコース　ご案内（コース一覧の表）"
+                },
+                {
+                  "type": "image",
+                  "src": "/de-thi/n3/de-01/dokkai-7-2.png",
+                  "alt": "お申し込み・会費のお支払い・持ちもの"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "r15",
+                  "prompt": "和食が好きなエリナさんは、４月から料理教室に通って、自分でも、簡単な和食を作れるようになりたいと思っている。平日は毎日仕事があるため、休日に通うことにした。エリナさんに合うコースはどれか。",
+                  "options": [
+                    "①",
+                    "②",
+                    "③",
+                    "④"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Đáp án ②「日本料理の基本Ⅰ」: học món Nhật gia đình cơ bản, vào thứ Bảy hằng tuần. ① học thứ Tư (ngày thường); ③ chỉ dành cho người đã học xong khoá Ⅰ; ④ là bánh kẹo Nhật (和菓子), không phải nấu món ăn.",
+                    "en": "Answer ② \"日本料理の基本Ⅰ\": basic home-style Japanese cooking, every Saturday. ① is on Wednesdays (weekdays); ③ is only for those who finished course Ⅰ; ④ is Japanese sweets, not cooking."
+                  },
+                  "cardRef": null
+                },
+                {
+                  "id": "r16",
+                  "prompt": "田中さんは、パーティー料理やケーキ作りなどを習うために４月からＡＢＣ料理教室に通うことにした。田中さんが１回目の授業の時に用意しなければならないものはどれか。",
+                  "options": [
+                    "会費",
+                    "自分用の箸",
+                    "お菓子を入れる物",
+                    "１０００円"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Đáp án「1000円」: phần 持ちもの ghi chỉ buổi đầu tiên phải mang thêm tiền giáo trình 1000 yên. Học phí phải đóng trước buổi đầu 1 tuần; đũa thìa nĩa lớp đã chuẩn bị; hộp đựng bánh chỉ dành cho lớp 和菓子.",
+                    "en": "Answer \"1000円\": the 持ちもの section says to bring the 1,000-yen textbook fee on the first day only. The course fee is due a week before; chopsticks/spoons/forks are provided; a container for sweets is only for the 和菓子 course."
+                  },
+                  "cardRef": null
+                }
+              ]
             }
           ]
         }
