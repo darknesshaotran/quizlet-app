@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>JLPT Quizlet - Ôn Thi Từ Vựng & Ngữ Pháp Tiếng Nhật N1-N5</title>
-    <meta name="description" content="Ứng dụng học và ôn thi JLPT N1, N2, N3, N4, N5 qua Flashcard Quizlet. Học từ vựng, ngữ pháp tiếng Nhật hiệu quả với bài tập trắc nghiệm miễn phí.">
+    <title><%= t('meta.homeTitle') %></title>
+    <meta name="description" content="<%= t('meta.homeDesc') %>">
     <meta name="keywords" content="jlpt quizlet, học từ vựng jlpt, ôn thi jlpt n2, ngữ pháp jlpt, flashcard tiếng nhật, mimikara oboeru, jlpt n1, jlpt n2, jlpt n3, jlpt n4, jlpt n5, học tiếng nhật online, học tiếng nhật miễn phí, từ vựng tiếng nhật, ngữ pháp tiếng nhật, học kanji, miễn phí, học tiếng nhật, luyện thi jlpt, jlpt practice, jlpt test, jlpt vocabulary, jlpt grammar">
     <meta name="robots" content="index, follow">
     <script>
@@ -19,16 +19,25 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+    <script>
+        // Từ điển giao diện cho script phía trình duyệt: T('key', { n: 1 }) (xem api/i18n.js)
+        window.LANG = <%- JSON.stringify(lang) %>;
+        window.I18N = <%- JSON.stringify(i18nDict).replace(/</g, '\\u003c') %>;
+        window.T = function (key, vars) {
+            var s = (window.I18N && window.I18N[key] !== undefined) ? window.I18N[key] : key;
+            return vars ? s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] !== undefined ? String(vars[k]) : m; }) : s;
+        };
+    </script>
 
     <% var isLoggedIn = (typeof user !== 'undefined' && user) ? true : false; %>
     <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && currentUrl !== '/') ? '?next=' + encodeURIComponent(currentUrl) : ''); %>
     <nav class="navbar">
         <div class="nav-item">
-            <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank">textBook</a>
+            <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank"><%= t('nav.textbook') %></a>
         </div>
         
         <!-- Dropdown Bài Học Chính (kèm Progress Bar % đã thuộc) -->
@@ -41,8 +50,8 @@
                         <ul class="sub-dropdown">
                             <li class="progress-item">
                                 <div class="progress-item-row">
-                                    <a href="/quizlet/tu-vung/<%= level %>">Từ vựng</a>
-                                    <a class="quiz-quicklink" href="/quiz/tu-vung/<%= level %>" title="Chế độ Quiz trắc nghiệm">🎯</a>
+                                    <a href="/quizlet/tu-vung/<%= level %>"><%= t('type.tu-vung') %></a>
+                                    <a class="quiz-quicklink" href="/quiz/tu-vung/<%= level %>" title="<%= t('nav.quizTitle') %>">🎯</a>
                                 </div>
                                 <% if (isLoggedIn) { %>
                                 <div class="progress-bar-mini">
@@ -53,8 +62,8 @@
                             </li>
                             <li class="progress-item">
                                 <div class="progress-item-row">
-                                    <a href="/quizlet/ngu-phap/<%= level %>">Ngữ pháp</a>
-                                    <a class="quiz-quicklink" href="/quiz/ngu-phap/<%= level %>" title="Chế độ Quiz trắc nghiệm">🎯</a>
+                                    <a href="/quizlet/ngu-phap/<%= level %>"><%= t('type.ngu-phap') %></a>
+                                    <a class="quiz-quicklink" href="/quiz/ngu-phap/<%= level %>" title="<%= t('nav.quizTitle') %>">🎯</a>
                                 </div>
                                 <% if (isLoggedIn) { %>
                                 <div class="progress-bar-mini">
@@ -71,14 +80,14 @@
 
         <!-- Dropdown Từ Chưa Thuộc -->
         <div class="nav-item">
-            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #d98a92; font-weight: 700;">⚠ Chưa thuộc ▾</button>
+            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #d98a92; font-weight: 700;"><%= t('nav.unlearned') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
                         <a href="#" aria-haspopup="true" aria-expanded="false"><%= level.toUpperCase() %> ▸</a>
                         <ul class="sub-dropdown">
-                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=unlearned">Từ vựng</a></li>
-                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=unlearned">Ngữ pháp</a></li>
+                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=unlearned"><%= t('type.tu-vung') %></a></li>
+                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=unlearned"><%= t('type.ngu-phap') %></a></li>
                         </ul>
                     </li>
                 <% }); %>
@@ -87,14 +96,14 @@
 
         <!-- Dropdown Từ Đã Thuộc -->
         <div class="nav-item">
-            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #5fb891; font-weight: 700;">✓ Đã thuộc ▾</button>
+            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false" style="color: #5fb891; font-weight: 700;"><%= t('nav.learned') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
                         <a href="#" aria-haspopup="true" aria-expanded="false"><%= level.toUpperCase() %> ▸</a>
                         <ul class="sub-dropdown">
-                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=learned">Từ vựng</a></li>
-                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=learned">Ngữ pháp</a></li>
+                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=learned"><%= t('type.tu-vung') %></a></li>
+                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=learned"><%= t('type.ngu-phap') %></a></li>
                         </ul>
                     </li>
                 <% }); %>
@@ -102,7 +111,7 @@
         </div>
 
         <div class="nav-item">
-            <a href="https://drive.google.com/drive/folders/1n3P0RVh_--djt3Pd_f9Huxng1_1eIC5s" target="_blank">Luyện thi</a>
+            <a href="https://drive.google.com/drive/folders/1n3P0RVh_--djt3Pd_f9Huxng1_1eIC5s" target="_blank"><%= t('nav.exam') %></a>
         </div>
 
         <div class="nav-item">
@@ -114,74 +123,116 @@
                 <div class="nav-user">
                     <span class="nav-user-email" title="<%= user.email %>">👤 <%= user.email %></span>
                     <form action="/logout" method="POST" class="nav-logout-form">
-                        <button type="submit" class="nav-logout-btn">Đăng xuất</button>
+                        <button type="submit" class="nav-logout-btn"><%= t('nav.logout') %></button>
                     </form>
                 </div>
             <% } else { %>
-                <a href="<%= loginHref %>">Đăng nhập</a>
+                <a href="<%= loginHref %>"><%= t('nav.login') %></a>
             <% } %>
         </div>
 
         <div class="nav-controls">
-            <button class="header-toggle-btn" id="btn-hide-header" type="button" title="Ẩn thanh menu" aria-label="Ẩn thanh menu"><span class="icon-desktop">▲</span><span class="icon-phone">✕</span></button>
-            <button class="theme-toggle-btn" id="btn-theme-toggle" type="button" title="Chuyển giao diện sáng/tối" aria-label="Chuyển giao diện sáng/tối">🌙</button>
+            <% var otherLang = lang === 'en' ? 'vi' : 'en'; %>
+            <a class="lang-toggle-btn" href="/lang/<%= otherLang %>?next=<%= encodeURIComponent(typeof currentUrl !== 'undefined' && currentUrl ? currentUrl : '/') %>" hreflang="<%= otherLang %>" title="<%= t('nav.switchLang') %>" aria-label="<%= t('nav.switchLang') %>"><%= t('nav.langBtn') %></a>
+            <button class="header-toggle-btn" id="btn-hide-header" type="button" title="<%= t('nav.hideMenu') %>" aria-label="<%= t('nav.hideMenu') %>"><span class="icon-desktop">▲</span><span class="icon-phone">✕</span></button>
+            <button class="theme-toggle-btn" id="btn-theme-toggle" type="button" title="<%= t('nav.toggleTheme') %>" aria-label="<%= t('nav.toggleTheme') %>">🌙</button>
         </div>
     </nav>
 
     <!-- Nút nổi để hiện lại thanh menu khi đang ẩn -->
-    <button class="header-restore-btn" id="btn-show-header" type="button" title="Hiện lại thanh menu" aria-label="Hiện lại thanh menu" style="display:none;">☰</button>
+    <button class="header-restore-btn" id="btn-show-header" type="button" title="<%= t('nav.showMenu') %>" aria-label="<%= t('nav.showMenu') %>" style="display:none;">☰</button>
 
     <% if (typeof isHome !== 'undefined' && isHome) { %>
     <!-- TRANG CHỦ (chỉ hiện ở "/": file này còn được include làm thanh menu cho các trang khác) -->
     <main class="home">
+        <%
+            var hc = (typeof homeCounts !== 'undefined' && homeCounts) || {};
+            function lvTotal(level) { return ((hc['tu-vung'] || {})[level] || 0) + ((hc['ngu-phap'] || {})[level] || 0); }
+            var readyLevels = ['n5','n4','n3','n2','n1'].filter(function (l) { return lvTotal(l) > 0; });
+            var soonLevels = ['n5','n4','n3','n2','n1'].filter(function (l) { return lvTotal(l) === 0; });
+            var w = (typeof wotd !== 'undefined') ? wotd : null;
+        %>
         <section class="home-hero">
-            <h1 class="home-title">Học JLPT mỗi ngày</h1>
-            <p class="home-sub" id="home-sub">Chọn một cấp độ bên dưới để bắt đầu.</p>
+            <p class="home-kicker">日本語能力試験 · JLPT</p>
+            <h1 class="home-title"><%= t('home.title') %></h1>
+            <p class="home-sub" id="home-sub"><%= t('home.sub') %></p>
+
 
             <!-- "Tiếp tục học": đọc localStorage 'lastStudy' do trang học ghi lại -->
             <a class="continue-card" id="continue-card" href="#" hidden>
                 <span class="continue-icon" aria-hidden="true">▶</span>
                 <span class="continue-body">
-                    <span class="continue-label" id="continue-label">Tiếp tục học</span>
+                    <span class="continue-label" id="continue-label"><%= t('home.continue') %></span>
                     <span class="continue-title" id="continue-title"></span>
                     <span class="continue-meta" id="continue-meta"></span>
                     <span class="continue-bar"><span class="continue-bar-fill" id="continue-bar-fill"></span></span>
                 </span>
             </a>
+
+            <% if (w) { %>
+            <!-- Từ của ngày: chọn sẵn ở server (api/server.js -> wordOfTheDay) -->
+            <article class="wotd lv-<%= w.level %>" aria-label="<%= t('home.wotd') %>">
+                <div class="wotd-kanji" lang="ja"><%= w.kanji %></div>
+                <div class="wotd-body">
+                    <div class="wotd-label"><%= t('home.wotd') %> <span class="wotd-level"><%= w.level.toUpperCase() %></span></div>
+                    <% if (w.furigana && w.furigana !== w.kanji) { %><div class="wotd-reading" lang="ja"><%= w.furigana %></div><% } %>
+                    <div class="wotd-meaning"><%= w.meaning %></div>
+                    <% if (w.hanviet && lang !== 'en') { %><div class="wotd-hanviet"><%= w.hanviet %></div><% } %>
+                </div>
+                <button type="button" class="wotd-speak" id="wotd-speak" data-text="<%= w.furigana || w.kanji %>" title="<%= t('common.listen') %>" aria-label="<%= t('common.listen') %>" hidden>🔊</button>
+            </article>
+            <% } %>
         </section>
 
-        <section class="level-grid" aria-label="Các cấp độ JLPT">
-            <% ['n5','n4','n3','n2','n1'].forEach(function (level) { %>
-            <div class="level-card" id="home-level-<%= level %>">
+        <section class="level-grid" aria-label="<%= t('home.levelsAria') %>">
+            <% readyLevels.forEach(function (level) { %>
+            <div class="level-card lv-<%= level %>" id="home-level-<%= level %>">
+                <span class="level-watermark" aria-hidden="true"><%= level.toUpperCase() %></span>
                 <div class="level-card-head">
                     <span class="level-badge"><%= level.toUpperCase() %></span>
-                    <span class="level-soon">Sắp có</span>
+                    <span class="level-name"><%= t('level.' + level) %></span>
                 </div>
-                <% [['tu-vung','Từ vựng'],['ngu-phap','Ngữ pháp']].forEach(function (t) { var type = t[0]; %>
-                <div class="level-row">
+                <% [['tu-vung','語'],['ngu-phap','文']].forEach(function (row) {
+                    var type = row[0], typeName = t('type.' + type);
+                    var total = (hc[type] || {})[level] || 0;
+                    if (!total) return; %>
+                <div class="level-row" id="home-row-<%= type %>-<%= level %>">
                     <a class="level-row-main" href="/quizlet/<%= type %>/<%= level %>">
-                        <span class="level-row-top">
-                            <span class="level-row-name"><%= t[1] %></span>
-                            <span class="level-row-pct" id="home-pct-<%= type %>-<%= level %>"></span>
+                        <span class="level-row-icon" aria-hidden="true" lang="ja"><%= row[1] %></span>
+                        <span class="level-row-info">
+                            <span class="level-row-top">
+                                <span class="level-row-name"><%= typeName %></span>
+                                <span class="level-row-pct" id="home-pct-<%= type %>-<%= level %>"></span>
+                            </span>
+                            <span class="level-bar"><span class="level-bar-fill" id="home-bar-<%= type %>-<%= level %>"></span></span>
+                            <span class="level-row-meta">
+                                <span id="home-meta-<%= type %>-<%= level %>"><%= t('home.cards', { n: total }) %></span>
+                                <span class="level-row-start"><%= t('home.start') %></span>
+                            </span>
                         </span>
-                        <span class="level-bar"><span class="level-bar-fill" id="home-bar-<%= type %>-<%= level %>"></span></span>
-                        <span class="level-row-meta" id="home-meta-<%= type %>-<%= level %>">&nbsp;</span>
                     </a>
                     <div class="level-row-actions">
-                        <a class="level-chip level-chip-warn" id="home-unl-<%= type %>-<%= level %>" href="/quizlet/<%= type %>/<%= level %>?mode=unlearned" title="Ôn các từ chưa thuộc" hidden></a>
-                        <a class="level-chip" href="/quiz/<%= type %>/<%= level %>" title="Quiz trắc nghiệm" aria-label="Quiz <%= t[1] %> <%= level.toUpperCase() %>">🎯</a>
+                        <a class="level-chip level-chip-warn" id="home-unl-<%= type %>-<%= level %>" href="/quizlet/<%= type %>/<%= level %>?mode=unlearned" title="<%= t('home.reviewUnlearned') %>" hidden></a>
+                        <a class="level-chip level-chip-quiz" href="/quiz/<%= type %>/<%= level %>" title="<%= t('home.quiz') %>" aria-label="Quiz <%= typeName %> <%= level.toUpperCase() %>">Quiz</a>
                     </div>
                 </div>
                 <% }); %>
             </div>
             <% }); %>
         </section>
+
+        <% if (soonLevels.length) { %>
+        <p class="level-soon-line">
+            <%= t('home.soon') %>
+            <% soonLevels.forEach(function (level) { %><span class="level-soon-pill lv-<%= level %>"><%= level.toUpperCase() %></span><% }); %>
+        </p>
+        <% } %>
     </main>
 
     <script>
     (function () {
         var LOGGED_IN = <%= isLoggedIn %>;
-        var TYPES = { 'tu-vung': 'Từ vựng', 'ngu-phap': 'Ngữ pháp' };
+        var TYPES = { 'tu-vung': T('type.tu-vung'), 'ngu-phap': T('type.ngu-phap') };
         var LEVELS = ['n1', 'n2', 'n3', 'n4', 'n5'];
 
         // ---- Nút "Tiếp tục học" ----
@@ -191,20 +242,20 @@
             if (!last || !TYPES[last.type] || LEVELS.indexOf(last.level) < 0 || !last.total) return;
 
             var url = '/quizlet/' + last.type + '/' + last.level + (last.mode && last.mode !== 'normal' ? '?mode=' + last.mode : '');
-            var modeLabel = last.mode === 'unlearned' ? ' · ôn chưa thuộc' : (last.mode === 'learned' ? ' · xem lại đã thuộc' : '');
+            var modeLabel = last.mode === 'unlearned' ? T('home.modeUnlearned') : (last.mode === 'learned' ? T('home.modeLearned') : '');
             var card = document.getElementById('continue-card');
             card.href = url;
             document.getElementById('continue-title').textContent = TYPES[last.type] + ' ' + last.level.toUpperCase() + modeLabel;
             if (last.done) {
-                document.getElementById('continue-label').textContent = 'Lần trước bạn đã học xong 🎉';
-                document.getElementById('continue-meta').textContent = 'Bấm để học tiếp hoặc ôn lại';
+                document.getElementById('continue-label').textContent = T('home.continueDone');
+                document.getElementById('continue-meta').textContent = T('home.continueDoneMeta');
             } else {
-                document.getElementById('continue-meta').textContent = 'Thẻ ' + (last.index + 1) + ' / ' + last.total;
+                document.getElementById('continue-meta').textContent = T('common.card', { a: last.index + 1, b: last.total });
             }
             var pct = Math.min(100, Math.round(((last.done ? last.total : last.index) / last.total) * 100));
             document.getElementById('continue-bar-fill').style.width = pct + '%';
             card.hidden = false;
-            document.getElementById('home-sub').textContent = 'Học tiếp chỗ đang dở, hoặc chọn cấp độ khác bên dưới.';
+            document.getElementById('home-sub').textContent = T('home.subContinue');
         }
 
         // ---- Tiến độ từng cấp ----
@@ -226,29 +277,26 @@
             return out;
         }
 
-        function paintLevels(counts, summary) {
-            // Cấp chưa có dữ liệu: làm mờ + dồn xuống cuối, để cấp học được nằm trên cùng
-            var grid = document.querySelector('.level-grid');
-            LEVELS.slice().reverse().forEach(function (level) { // giữ thứ tự N5 -> N1 trong mỗi nhóm
-                var empty = Object.keys(TYPES).every(function (type) { return !(counts[type] && counts[type][level]); });
-                var card = document.getElementById('home-level-' + level);
-                card.classList.toggle('is-empty', empty);
-                if (empty) grid.appendChild(card);
-            });
+        // Tổng số thẻ đã có sẵn từ server; hàng nào đã render thì mới tô tiến độ
+        var COUNTS = <%- JSON.stringify(hc) %>;
+        function paintLevels(summary) {
             Object.keys(TYPES).forEach(function (type) {
                 LEVELS.forEach(function (level) {
-                    var total = (counts[type] && counts[type][level]) || 0;
+                    var row = document.getElementById('home-row-' + type + '-' + level);
+                    if (!row) return;
+                    var total = (COUNTS[type] && COUNTS[type][level]) || 0;
                     var s = (summary && summary[type] && summary[type][level]) || { learned: 0, unlearned: 0 };
                     var pct = total ? Math.round((s.learned / total) * 100) : 0;
+                    row.classList.toggle('is-started', s.learned + s.unlearned > 0);
                     document.getElementById('home-bar-' + type + '-' + level).style.width = pct + '%';
                     document.getElementById('home-pct-' + type + '-' + level).textContent = s.learned ? pct + '%' : '';
-                    document.getElementById('home-meta-' + type + '-' + level).textContent = total
-                        ? (s.learned ? s.learned + ' / ' + total + ' đã thuộc' : total + ' thẻ')
-                        : 'Chưa có dữ liệu';
+                    document.getElementById('home-meta-' + type + '-' + level).textContent = s.learned
+                        ? T('home.learnedOf', { a: s.learned, b: total })
+                        : T('home.cards', { n: total });
                     var unl = document.getElementById('home-unl-' + type + '-' + level);
                     if (s.unlearned > 0) {
                         unl.textContent = '⚠ ' + s.unlearned;
-                        unl.setAttribute('aria-label', 'Ôn ' + s.unlearned + ' từ chưa thuộc');
+                        unl.setAttribute('aria-label', T('home.reviewUnlearnedN', { n: s.unlearned }));
                         unl.hidden = false;
                     } else {
                         unl.hidden = true;
@@ -257,17 +305,34 @@
             });
         }
 
+        // ---- 🔊 Từ của ngày (speechSynthesis của trình duyệt) ----
+        var speakBtn = document.getElementById('wotd-speak');
+        if (speakBtn && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
+            speakBtn.hidden = false;
+            speakBtn.addEventListener('click', function () {
+                var synth = window.speechSynthesis;
+                var text = (speakBtn.getAttribute('data-text') || '').split(/[,、;\/／|]/)[0];
+                if (!text) return;
+                if (synth.speaking || synth.pending) synth.cancel();
+                var u = new SpeechSynthesisUtterance(text);
+                u.lang = 'ja-JP';
+                var ja = (synth.getVoices() || []).filter(function (v) { return /^ja([-_]|$)/i.test(v.lang || ''); });
+                if (ja.length) u.voice = ja[0];
+                u.rate = 0.9;
+                synth.speak(u);
+            });
+        }
+
         renderContinue();
 
-        var countsReq = fetch('/api/counts').then(function (r) { return r.json(); });
         var summaryReq = LOGGED_IN
             ? fetch('/api/progress-summary?detail=1', { credentials: 'same-origin' })
                 .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
                 .catch(function () { return null; })
             : Promise.resolve(guestSummary());
 
-        Promise.all([countsReq, summaryReq])
-            .then(function (r) { paintLevels(r[0], r[1]); })
+        summaryReq
+            .then(paintLevels)
             .catch(function (e) { console.warn('Không tải được tiến độ trang chủ:', e); });
     })();
     </script>
@@ -374,7 +439,7 @@
             if (!btn) return;
             var dark = getTheme() === 'dark';
             btn.textContent = dark ? '☀️' : '🌙';
-            var label = dark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
+            var label = dark ? T('nav.toLight') : T('nav.toDark');
             btn.title = label;
             btn.setAttribute('aria-label', label);
         }

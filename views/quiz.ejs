@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
             }
         } catch (e) {}
     </script>
-    <title>Quiz <%= type %> - <%= level.toUpperCase() %></title>
+    <title>Quiz <%= t('type.' + type) %> - <%= level.toUpperCase() %></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
     <%- include('index.ejs') %>
 
     <div class="container" id="app">
-        <h2>🎯 Quiz: <%= type.toUpperCase() %> - <%= level.toUpperCase() %></h2>
+        <h2>🎯 Quiz: <%= t('type.' + type) %> - <%= level.toUpperCase() %></h2>
         <div id="quiz-stats" class="quiz-stats"></div>
 
         <div id="quiz-question-box">
@@ -33,20 +33,20 @@
         </div>
 
         <div class="btn-group" id="quiz-next-wrap" style="display:none;">
-            <button class="btn btn-primary" id="btn-quiz-next">Câu tiếp theo →</button>
+            <button class="btn btn-primary" id="btn-quiz-next"><%= t('quiz.next') %></button>
         </div>
 
         <div id="quiz-result" style="display:none;">
-            <h3>Kết quả</h3>
+            <h3><%= t('quiz.result') %></h3>
             <p id="quiz-result-text" style="font-size: 1.1rem; font-weight: 700;"></p>
             <div class="btn-group">
-                <button class="btn btn-primary" id="btn-quiz-restart">Làm lại</button>
-                <a class="btn btn-danger" href="/quizlet/<%= type %>/<%= level %>" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;">Về học Flashcard</a>
+                <button class="btn btn-primary" id="btn-quiz-restart"><%= t('quiz.restart') %></button>
+                <a class="btn btn-danger" href="/quizlet/<%= type %>/<%= level %>" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;"><%= t('quiz.backToCards') %></a>
             </div>
         </div>
 
         <% if (!cards || cards.length < 2) { %>
-            <p style="color: var(--ink-soft);">Cần ít nhất 2 thẻ trong danh mục này để tạo Quiz.</p>
+            <p style="color: var(--ink-soft);"><%= t('quiz.needTwo') %></p>
         <% } %>
     </div>
 
@@ -56,7 +56,7 @@
     const levelKey = '<%= level %>';
 
     function labelOf(card) {
-        return card.meaning || card.structure || '(không rõ)';
+        return card.meaning || card.structure || T('quiz.unknownLabel');
     }
     function promptOf(card) {
         if (card.kanji) return `${card.kanji}${card.furigana ? ' (' + card.furigana + ')' : ''}`;
@@ -84,7 +84,7 @@
     }
 
     function renderStats() {
-        document.getElementById('quiz-stats').innerText = `Câu ${Math.min(qIndex + 1, queue.length)} / ${queue.length} · Đúng: ${correctCount}`;
+        document.getElementById('quiz-stats').innerText = T('quiz.stats', { a: Math.min(qIndex + 1, queue.length), b: queue.length, c: correctCount });
     }
 
     function renderQuestion() {
@@ -97,7 +97,7 @@
             document.getElementById('quiz-question-box').style.display = 'none';
             document.getElementById('quiz-result').style.display = 'block';
             const pct = queue.length ? Math.round((correctCount / queue.length) * 100) : 0;
-            document.getElementById('quiz-result-text').innerText = `Bạn trả lời đúng ${correctCount}/${queue.length} câu (${pct}%).`;
+            document.getElementById('quiz-result-text').innerText = T('quiz.resultText', { c: correctCount, n: queue.length, pct: pct });
             if (pct === 100 && typeof confetti === 'function') {
                 confetti({ particleCount: 160, spread: 90, origin: { y: 0.6 } });
             }
@@ -106,7 +106,7 @@
 
         renderStats();
         const card = queue[qIndex];
-        document.getElementById('quiz-prompt').innerHTML = `<h3>${promptOf(card)}</h3><p style="color:var(--ink-soft);">Chọn nghĩa đúng:</p>`;
+        document.getElementById('quiz-prompt').innerHTML = `<h3>${promptOf(card)}</h3><p style="color:var(--ink-soft);">${T('quiz.pick')}</p>`;
 
         const distractorPool = cards.filter(c => c.id !== card.id);
         const distractors = shuffle(distractorPool).slice(0, Math.min(3, distractorPool.length));
@@ -133,11 +133,11 @@
         if (isCorrect) {
             btn.classList.add('quiz-option-correct');
             correctCount++;
-            document.getElementById('quiz-feedback').innerText = '✅ Chính xác!';
+            document.getElementById('quiz-feedback').innerText = T('quiz.correct');
             document.getElementById('quiz-feedback').className = 'quiz-feedback quiz-feedback-correct';
         } else {
             btn.classList.add('quiz-option-wrong');
-            document.getElementById('quiz-feedback').innerText = '❌ Chưa đúng.';
+            document.getElementById('quiz-feedback').innerText = T('quiz.wrong');
             document.getElementById('quiz-feedback').className = 'quiz-feedback quiz-feedback-wrong';
             buttons.forEach(b => { if (b.dataset.id === String(queue[qIndex].id)) b.classList.add('quiz-option-correct'); });
         }

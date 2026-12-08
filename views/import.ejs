@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
             }
         } catch (e) {}
     </script>
-    <title>Import Dữ Liệu</title>
+    <title><%= t('import.title') %></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -22,13 +22,13 @@
     <%- include('index.ejs') %>
 
     <div class="container">
-        <h2>Import dữ liệu TXT -> JSON</h2>
+        <h2><%= t('import.heading') %></h2>
         <form action="/api/convert" method="POST" enctype="multipart/form-data">
             <div style="margin-bottom: 20px;">
-                <label style="font-weight: bold;">Loại dữ liệu: </label>
+                <label style="font-weight: bold;"><%= t('import.type') %> </label>
                 <select name="type" required style="padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--paper-alt); color: var(--ink);">
-                    <option value="tu-vung">Từ vựng</option>
-                    <option value="ngu-phap">Ngữ pháp</option>
+                    <option value="tu-vung"><%= t('type.tu-vung') %></option>
+                    <option value="ngu-phap"><%= t('type.ngu-phap') %></option>
                 </select>
             </div>
             
@@ -36,7 +36,7 @@
                 <input type="file" name="txtFile" accept=".txt" required />
             </div>
 
-            <button type="submit" class="btn btn-primary">Import & Tải file JSON</button>
+            <button type="submit" class="btn btn-primary"><%= t('import.submit') %></button>
         </form>
     </div>
 </body>

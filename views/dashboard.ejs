@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,27 +23,27 @@
 
     <div class="container dashboard-container">
         <h1>📊 Dashboard</h1>
-        <p>Tổng quan tiến độ học tập của bạn.</p>
+        <p><%= t('dash.sub') %></p>
 
         <div class="dash-summary-row">
             <div class="dash-summary-card">
                 <div class="dash-summary-num" id="dash-streak">0</div>
-                <div class="dash-summary-label">🔥 Ngày liên tiếp</div>
+                <div class="dash-summary-label"><%= t('dash.streak') %></div>
             </div>
             <div class="dash-summary-card">
                 <div class="dash-summary-num" id="dash-total-learned">0</div>
-                <div class="dash-summary-label">📚 Tổng số từ đã thuộc</div>
+                <div class="dash-summary-label"><%= t('dash.totalLearned') %></div>
             </div>
             <div class="dash-summary-card">
                 <div class="dash-summary-num" id="dash-total-cards">0</div>
-                <div class="dash-summary-label">🗂️ Tổng số thẻ có sẵn</div>
+                <div class="dash-summary-label"><%= t('dash.totalCards') %></div>
             </div>
         </div>
 
-        <h2 style="margin-top:36px;">Từ vựng theo cấp độ</h2>
+        <h2 style="margin-top:36px;"><%= t('dash.vocabByLevel') %></h2>
         <div class="dash-bars" id="dash-bars-tu-vung"></div>
 
-        <h2 style="margin-top:28px;">Ngữ pháp theo cấp độ</h2>
+        <h2 style="margin-top:28px;"><%= t('dash.grammarByLevel') %></h2>
         <div class="dash-bars" id="dash-bars-ngu-phap"></div>
     </div>
 

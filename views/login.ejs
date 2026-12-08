@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +10,7 @@
             }
         } catch (e) {}
     </script>
-    <title>Đăng nhập - JLPT Quizlet</title>
+    <title><%= t('auth.loginTitle') %> - JLPT Quizlet</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -21,10 +21,11 @@
     <% var guestUrl = (nextUrl && nextUrl.indexOf('/dashboard') !== 0) ? nextUrl : ''; /* dashboard bắt buộc đăng nhập -> khách về trang chủ */ %>
     <div class="container auth-container">
         <div class="auth-back-links">
-            <a href="<%= guestUrl || '/' %>">&larr; <%= guestUrl ? 'Quay lại trang đang học' : 'Về trang chủ' %></a>
-            <% if (guestUrl) { %><a href="/">Trang chủ</a><% } %>
+            <a href="<%= guestUrl || '/' %>">&larr; <%= guestUrl ? t('auth.backStudy') : t('auth.backHome') %></a>
+            <% if (guestUrl) { %><a href="/"><%= t('auth.home') %></a><% } %>
+            <a class="auth-lang-link" href="/lang/<%= lang === 'en' ? 'vi' : 'en' %>?next=<%= encodeURIComponent(currentUrl || '/') %>" title="<%= t('nav.switchLang') %>"><%= t('nav.langBtn') %></a>
         </div>
-        <h2>Đăng nhập</h2>
+        <h2><%= t('auth.loginTitle') %></h2>
 
         <% if (typeof notice !== 'undefined' && notice) { %>
             <p style="color: var(--emerald); font-weight: 600;"><%= notice %></p>
@@ -40,18 +41,18 @@
                 <input type="email" name="email" required autofocus class="auth-input">
             </label>
             <label>
-                Mật khẩu
+                <%= t('auth.password') %>
                 <input type="password" name="password" required class="auth-input">
             </label>
-            <button type="submit" class="btn btn-primary" style="margin-top: 8px;">Đăng nhập</button>
+            <button type="submit" class="btn btn-primary" style="margin-top: 8px;"><%= t('auth.loginBtn') %></button>
         </form>
 
         <p style="margin-top: 16px;">
-            Chưa có tài khoản? <a href="/register<%= nextUrl ? '?next=' + encodeURIComponent(nextUrl) : '' %>">Đăng ký ngay</a>
+            <%= t('auth.noAccount') %> <a href="/register<%= nextUrl ? '?next=' + encodeURIComponent(nextUrl) : '' %>"><%= t('auth.registerNow') %></a>
         </p>
         <p class="auth-guest-note">
-            Không cần tài khoản vẫn học được: tiến độ sẽ lưu trên thiết bị này.
-            <a href="<%= guestUrl || '/' %>">Học không cần đăng nhập &rarr;</a>
+            <%= t('auth.guestNote') %>
+            <a href="<%= guestUrl || '/' %>"><%= t('auth.guestLink') %> &rarr;</a>
         </p>
     </div>
 </body>

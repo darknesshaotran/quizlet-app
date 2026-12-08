@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<%= lang %>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -12,7 +12,7 @@
             }
         } catch (e) {}
     </script>
-    <title>Học <%= type %> - <%= level.toUpperCase() %></title>
+    <title><%= t('study.pageTitle', { type: t('type.' + type), level: level.toUpperCase() }) %></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -24,14 +24,14 @@
 
     <div class="container" id="app">
         <h2>
-            <%= isUnlearned ? '⚠️ Đang ôn (chưa thuộc):' : (isLearned ? '✅ Xem lại (đã thuộc):' : 'Đang học:') %>
-            <%= type.toUpperCase() %> - <%= level.toUpperCase() %>
+            <%= isUnlearned ? t('study.headUnlearned') : (isLearned ? t('study.headLearned') : t('study.headNormal')) %>
+            <%= t('type.' + type) %> - <%= level.toUpperCase() %>
         </h2>
 
         <% if (!(typeof user !== 'undefined' && user)) { %>
         <div class="guest-note">
-            Bạn đang học ở chế độ khách: tiến độ chỉ lưu trên thiết bị này.
-            <a href="/login?next=<%= encodeURIComponent(typeof currentUrl !== 'undefined' ? currentUrl : '/') %>">Đăng nhập</a> để lưu lên tài khoản và đồng bộ giữa các thiết bị.
+            <%= t('study.guestNote') %>
+            <a href="/login?next=<%= encodeURIComponent(typeof currentUrl !== 'undefined' ? currentUrl : '/') %>"><%= t('study.guestLogin') %></a> <%= t('study.guestNoteTail') %>
         </div>
         <% } %>
 
@@ -41,23 +41,23 @@
         <!-- Thanh công cụ: nút dùng thường xuyên để ngoài; các nút làm thay đổi/mất lượt học
              (Trộn thẻ / SRS / Học lại / Xoá tiến độ) gom vào menu "Tuỳ chọn" để tránh bấm nhầm -->
         <div class="toolbar" id="toolbar">
-            <button class="btn-tool" id="btn-undo" title="Hoàn tác thao tác vừa rồi" disabled>↩️ Hoàn tác</button>
-            <button class="btn-tool" id="btn-toggle-furigana" title="Ẩn/hiện phiên âm ở mặt trước thẻ">あ Phiên âm: HIỆN</button>
+            <button class="btn-tool" id="btn-undo" title="<%= t('study.undoTitle') %>" disabled><%= t('study.undo') %></button>
+            <button class="btn-tool" id="btn-toggle-furigana" title="<%= t('study.furiganaTitle') %>"><%= t('study.furigana') %></button>
             <div class="tool-menu" id="tool-menu">
-                <button class="btn-tool" id="btn-tool-menu" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tool-menu-list">⚙️ Tuỳ chọn ▾</button>
+                <button class="btn-tool" id="btn-tool-menu" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tool-menu-list"><%= t('study.options') %></button>
                 <div class="tool-menu-list" id="tool-menu-list" role="menu" hidden>
-                    <button class="tool-menu-item" id="btn-shuffle" role="menuitem" title="Trộn ngẫu nhiên các thẻ chưa xem">🔀 Trộn thẻ</button>
-                    <button class="tool-menu-item" id="btn-srs-toggle" role="menuitem" title="Bật/tắt chế độ Spaced Repetition (SM-2)">🧠 SRS: TẮT</button>
-                    <button class="tool-menu-item" id="btn-reset-session" role="menuitem" title="Xoá tiến trình phiên này và học lại từ đầu">↺ Học lại từ đầu</button>
+                    <button class="tool-menu-item" id="btn-shuffle" role="menuitem" title="<%= t('study.shuffleTitle') %>"><%= t('study.shuffle') %></button>
+                    <button class="tool-menu-item" id="btn-srs-toggle" role="menuitem" title="<%= t('study.srsTitle') %>"><%= t('study.srsOff') %></button>
+                    <button class="tool-menu-item" id="btn-reset-session" role="menuitem" title="<%= t('study.resetTitle') %>"><%= t('study.reset') %></button>
                     <div class="tool-menu-sep" role="separator"></div>
-                    <button class="tool-menu-item tool-menu-danger" id="btn-clear-all" role="menuitem" title="Xoá vĩnh viễn toàn bộ Đã thuộc / Chưa thuộc / lịch SRS của mục này">🗑️ Xoá tiến độ</button>
+                    <button class="tool-menu-item tool-menu-danger" id="btn-clear-all" role="menuitem" title="<%= t('study.clearAllTitle') %>"><%= t('study.clearAll') %></button>
                 </div>
             </div>
         </div>
 
         <!-- Khung 3D Flashcard + Nút điều hướng Trước / Sau -->
         <div class="card-nav-wrapper" id="card-nav-wrapper">
-            <button class="nav-arrow nav-arrow-left" id="btn-prev" onclick="prevCard()" title="Thẻ trước (←)" aria-label="Thẻ trước">&#8249;</button>
+            <button class="nav-arrow nav-arrow-left" id="btn-prev" onclick="prevCard()" title="<%= t('study.prev') %> (←)" aria-label="<%= t('study.prev') %>">&#8249;</button>
 
             <div class="card-stack">
                 <!-- Thẻ KẾ TIẾP nằm sẵn phía sau (chỉ mặt trước), vuốt thẻ trên đi là thấy ngay -->
@@ -68,48 +68,48 @@
                         <div class="card-back" id="card-back"></div>
                     </div>
                     <div class="swipe-tint" id="swipe-tint" aria-hidden="true"></div>
-                    <div class="swipe-hint swipe-hint-left" id="swipe-hint-left">CHƯA THUỘC</div>
-                    <div class="swipe-hint swipe-hint-right" id="swipe-hint-right">ĐÃ THUỘC</div>
+                    <div class="swipe-hint swipe-hint-left" id="swipe-hint-left"><%= t('study.swipeUnknown') %></div>
+                    <div class="swipe-hint swipe-hint-right" id="swipe-hint-right"><%= t('study.swipeKnown') %></div>
                 </div>
             </div>
 
-            <button class="nav-arrow nav-arrow-right" id="btn-next" onclick="nextCard()" title="Thẻ tiếp theo (→)" aria-label="Thẻ tiếp theo">&#8250;</button>
+            <button class="nav-arrow nav-arrow-right" id="btn-next" onclick="nextCard()" title="<%= t('study.next') %> (→)" aria-label="<%= t('study.next') %>">&#8250;</button>
         </div>
 
-        <div class="hint-row">Space/Enter: lật thẻ · ←/→: chuyển thẻ · 1/2: đánh dấu · vuốt trái/phải trên di động · đánh dấu lại một thẻ sẽ luôn thay thế lượt trước đó</div>
+        <div class="hint-row"><%= t('study.hint') %></div>
 
         <div class="btn-group" id="action-btns">
-            <button class="btn btn-danger" id="btn-mark-unknown" onclick="markCard(false)">Chưa thuộc <span class="kbd-hint">1</span><span class="count-badge" id="badge-unknown"></span></button>
-            <button class="btn btn-success" id="btn-mark-known" onclick="markCard(true)">Đã thuộc <span class="kbd-hint">2</span><span class="count-badge" id="badge-known"></span></button>
+            <button class="btn btn-danger" id="btn-mark-unknown" onclick="markCard(false)"><%= t('study.unknown') %> <span class="kbd-hint">1</span><span class="count-badge" id="badge-unknown"></span></button>
+            <button class="btn btn-success" id="btn-mark-known" onclick="markCard(true)"><%= t('study.known') %> <span class="kbd-hint">2</span><span class="count-badge" id="badge-known"></span></button>
         </div>
 
         <div class="btn-group srs-btn-group" id="srs-btns" style="display:none;">
-            <button class="btn btn-srs btn-srs-again" onclick="gradeCard(0)">Lại <span class="kbd-hint">1</span></button>
-            <button class="btn btn-srs btn-srs-hard" onclick="gradeCard(1)">Khó <span class="kbd-hint">2</span></button>
-            <button class="btn btn-srs btn-srs-good" onclick="gradeCard(2)">Tốt <span class="kbd-hint">3</span></button>
-            <button class="btn btn-srs btn-srs-easy" onclick="gradeCard(3)">Dễ <span class="kbd-hint">4</span></button>
+            <button class="btn btn-srs btn-srs-again" onclick="gradeCard(0)"><%= t('study.again') %> <span class="kbd-hint">1</span></button>
+            <button class="btn btn-srs btn-srs-hard" onclick="gradeCard(1)"><%= t('study.hard') %> <span class="kbd-hint">2</span></button>
+            <button class="btn btn-srs btn-srs-good" onclick="gradeCard(2)"><%= t('study.good') %> <span class="kbd-hint">3</span></button>
+            <button class="btn btn-srs btn-srs-easy" onclick="gradeCard(3)"><%= t('study.easy') %> <span class="kbd-hint">4</span></button>
         </div>
 
         <div id="counter-stats" style="margin-top: 18px; display: flex; justify-content: center; gap: 12px; font-weight: 700;">
-            <span style="color: var(--emerald);">Đã thuộc: <span id="count-known">0</span></span>
-            <span style="color: var(--ruby);">Chưa thuộc: <span id="count-unknown">0</span></span>
+            <span style="color: var(--emerald);"><%= t('study.knownCount') %> <span id="count-known">0</span></span>
+            <span style="color: var(--ruby);"><%= t('study.unknownCount') %> <span id="count-unknown">0</span></span>
         </div>
 
         <!-- Màn hình không còn thẻ nào cần ôn hôm nay (chế độ SRS) -->
         <div id="srs-empty-screen" style="display: none;">
-            <h3>🎉 Không còn thẻ nào cần ôn hôm nay!</h3>
-            <p style="color: var(--ink-soft);">Các thẻ sẽ tự động quay lại đúng lịch (SM-2) khi đến hạn ôn tập.</p>
+            <h3><%= t('study.srsEmpty') %></h3>
+            <p style="color: var(--ink-soft);"><%= t('study.srsEmptySub') %></p>
             <div class="btn-group">
-                <button class="btn btn-primary" onclick="toggleSrs(false)">Tắt SRS, học toàn bộ ngay</button>
+                <button class="btn btn-primary" onclick="toggleSrs(false)"><%= t('study.srsDisableAll') %></button>
             </div>
         </div>
 
         <!-- Màn hình hoàn thành -->
         <div id="complete-screen" style="display: none;">
-            <h3>🎉 Bạn đã hoàn thành lượt học!</h3>
+            <h3><%= t('study.complete') %></h3>
             <div class="btn-group">
-                <button class="btn btn-primary" onclick="restart(false)">Học lại toàn bộ</button>
-                <button class="btn btn-danger" onclick="restart(true)">Chỉ học lại các từ CHƯA THUỘC</button>
+                <button class="btn btn-primary" onclick="restart(false)"><%= t('study.restartAll') %></button>
+                <button class="btn btn-danger" onclick="restart(true)"><%= t('study.restartUnknown') %></button>
             </div>
         </div>
     </div>
@@ -179,7 +179,7 @@ function showSyncError(msg) {
             'font-weight:700;z-index:9999;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:90vw;text-align:center;';
         document.body.appendChild(el);
     }
-    el.textContent = msg || 'Không lưu được lên máy chủ. Kiểm tra kết nối rồi thử lại.';
+    el.textContent = msg || T('study.syncError');
     el.style.display = 'block';
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => { el.style.display = 'none'; }, 8000);
@@ -194,8 +194,8 @@ function showSessionExpired() {
     const bar = document.createElement('div');
     bar.className = 'session-expired-bar';
     const next = encodeURIComponent(location.pathname + location.search);
-    bar.innerHTML = 'Phiên đăng nhập đã hết hạn, tiến độ mới chưa được lưu lên tài khoản. ' +
-        `<a href="/login?next=${next}">Đăng nhập lại</a>`;
+    bar.innerHTML = T('study.sessionExpired') + ' ' +
+        `<a href="/login?next=${next}">${T('study.loginAgain')}</a>`;
     document.body.appendChild(bar);
 }
 
@@ -204,7 +204,7 @@ function enqueue(task) {
     writeChain = writeChain.then(task).catch(err => {
         if (err && err.sessionExpired) return; // đã có thanh thông báo riêng, không spam toast lỗi
         console.error('Lỗi đồng bộ:', err);
-        showSyncError('Không lưu được lên máy chủ: ' + (err && err.message ? err.message : err));
+        showSyncError(T('study.syncErrorDetail', { msg: err && err.message ? err.message : err }));
     });
 }
 
@@ -266,7 +266,7 @@ function saveGuestProgress() {
         localStorage.setItem(guestProgressKey, JSON.stringify(progressMap));
         return true;
     } catch (e) {
-        showSyncError('Không lưu được tiến độ trên thiết bị này (bộ nhớ trình duyệt bị chặn hoặc đầy).');
+        showSyncError(T('study.localSaveError'));
         return false;
     }
 }
@@ -337,7 +337,7 @@ function updateFuriganaToggleUI() {
     if (!btn) return;
     const on = isFuriganaVisible();
     // Trên điện thoại ẩn phần ": HIỆN/ẨN" cho gọn (trạng thái vẫn thấy qua màu nút: tô đậm = đang hiện)
-    btn.innerHTML = 'あ Phiên âm<span class="tool-state">: ' + (on ? 'HIỆN' : 'ẨN') + '</span>';
+    btn.innerHTML = T('study.furigana') + '<span class="tool-state">: ' + (on ? T('study.on') : T('study.off')) + '</span>';
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     btn.classList.toggle('btn-tool-active', on);
 }
@@ -376,7 +376,7 @@ function cardSpeechText(card) {
 // Nút 🔊 nằm trên thẻ (cả 2 mặt). stopPropagation để bấm nút không làm lật thẻ.
 function speakBtnHtml(card) {
     if (!TTS_SUPPORTED || !cardSpeechText(card)) return '';
-    return '<button type="button" class="speak-btn" title="Nghe phát âm" aria-label="Nghe phát âm" ' +
+    return `<button type="button" class="speak-btn" title="${T('common.listen')}" aria-label="${T('common.listen')}" ` +
            'onclick="event.stopPropagation(); speakCurrent();">🔊</button>';
 }
 
@@ -390,7 +390,7 @@ function speakCurrent() {
     const hasVoices = (synth.getVoices() || []).length > 0;
     if (hasVoices && !jaVoice && !noVoiceWarned) {
         noVoiceWarned = true;
-        showSyncError('Thiết bị chưa có giọng đọc tiếng Nhật. Hãy cài gói ngôn ngữ tiếng Nhật trong cài đặt hệ thống để nghe đúng.');
+        showSyncError(T('study.noJaVoice'));
     }
     if (synth.speaking || synth.pending) synth.cancel(); // ngắt câu đang đọc dở
     const u = new SpeechSynthesisUtterance(text);
@@ -578,7 +578,7 @@ function updateUndoButton() {
 function updateSrsToggleUI() {
     const on = isSrsEnabled();
     const btn = document.getElementById('btn-srs-toggle');
-    btn.innerText = on ? '🧠 SRS: BẬT' : '🧠 SRS: TẮT';
+    btn.innerText = on ? T('study.srsOn') : T('study.srsOff');
     btn.classList.toggle('btn-tool-active', on);
     document.getElementById('action-btns').style.display = on ? 'none' : 'flex';
     document.getElementById('srs-btns').style.display = on ? 'flex' : 'none';
@@ -647,7 +647,7 @@ function renderCard() {
             setStudyProgress(1, 1);
             saveLastStudy(true);
         } else {
-            document.getElementById('stats').innerText = "Chưa có từ nào trong danh mục này.";
+            document.getElementById('stats').innerText = T('study.empty');
         }
         clearSession();
         return;
@@ -655,7 +655,7 @@ function renderCard() {
 
     document.getElementById('card-scene').classList.remove('is-flipped');
     const card = currentQueue[currentIndex];
-    document.getElementById('stats').innerText = `Thẻ ${currentIndex + 1} / ${currentQueue.length}`;
+    document.getElementById('stats').innerText = T('common.card', { a: currentIndex + 1, b: currentQueue.length });
     setStudyProgress(currentIndex, currentQueue.length);
     renderBehindCard();
     saveLastStudy(false);
@@ -677,11 +677,11 @@ function renderCard() {
     }
 
     let backHtml = '';
-    if (hanviet) backHtml += `<p><strong>Hán Việt:</strong> ${hanviet}</p>`;
-    if (meaning) backHtml += `<p style="white-space: pre-line;"><strong>Nghĩa:</strong> ${meaning}</p>`;
+    if (hanviet) backHtml += `<p><strong>${T('study.hanviet')}</strong> ${hanviet}</p>`;
+    if (meaning) backHtml += `<p style="white-space: pre-line;"><strong>${T('study.meaning')}</strong> ${meaning}</p>`;
     if (example) backHtml += `<p style="white-space: pre-line;"><small style="color: var(--card-back-muted);">${example}</small></p>`;
 
-    document.getElementById('card-back').innerHTML = speakBtnHtml(card) + (backHtml || '<p>Chưa có chi tiết</p>');
+    document.getElementById('card-back').innerHTML = speakBtnHtml(card) + (backHtml || `<p>${T('study.noDetail')}</p>`);
 
     updateUndoButton();
     saveSession();
@@ -881,7 +881,7 @@ function restart(onlyUnlearned) {
             .filter(Boolean);
         // Không còn từ chưa thuộc trong lượt này -> giữ nguyên màn hoàn thành thay vì rơi vào trang trống
         if (unknownCards.length === 0) {
-            document.getElementById('stats').innerText = '👍 Lượt này không có từ nào CHƯA THUỘC.';
+            document.getElementById('stats').innerText = T('study.noUnknownThisRound');
             return;
         }
         currentQueue = unknownCards;
@@ -932,14 +932,12 @@ function confirmIfProgress(message) {
 }
 
 document.getElementById('btn-shuffle').addEventListener('click', () => {
-    if (!confirmIfProgress('Trộn lại thứ tự các thẻ CHƯA xem?\nCác thẻ đã học trong lượt này giữ nguyên.')) return;
+    if (!confirmIfProgress(T('study.confirmShuffle'))) return;
     shuffleRemaining();
 });
 document.getElementById('btn-undo').addEventListener('click', undoLast);
 document.getElementById('btn-srs-toggle').addEventListener('click', () => {
-    const msg = isSrsEnabled()
-        ? 'Tắt SRS và học toàn bộ thẻ?\nLượt học hiện tại sẽ bắt đầu lại từ thẻ đầu tiên (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).'
-        : 'Bật SRS (chỉ ôn các thẻ đến hạn)?\nLượt học hiện tại sẽ bắt đầu lại từ thẻ đầu tiên (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).';
+    const msg = isSrsEnabled() ? T('study.confirmSrsOff') : T('study.confirmSrsOn');
     if (!confirmIfProgress(msg)) return;
     toggleSrs();
 });
@@ -949,7 +947,7 @@ document.getElementById('btn-toggle-furigana').addEventListener('click', () => {
     renderCard(); // vẽ lại thẻ hiện tại ngay để thấy hiệu quả tức thì
 });
 document.getElementById('btn-reset-session').addEventListener('click', () => {
-    if (!confirmIfProgress('Học lại từ đầu?\nVị trí đang học của lượt này sẽ bị xoá (tiến độ Đã thuộc / Chưa thuộc vẫn giữ).')) return;
+    if (!confirmIfProgress(T('study.confirmReset'))) return;
     clearSession();
     restart(false);
 });
@@ -958,11 +956,7 @@ document.getElementById('btn-reset-session').addEventListener('click', () => {
 // Khác với "Học lại từ đầu" (chỉ reset lượt xem hiện tại), nút này xoá luôn tiến độ trên DB.
 async function clearAllProgress() {
     const confirmed = window.confirm(
-        `Thao tác này sẽ XOÁ VĨNH VIỄN:\n` +
-        `- Toàn bộ danh sách "Đã thuộc" và "Chưa thuộc"\n` +
-        `- Toàn bộ lịch ôn tập SRS\n` +
-        `của mục ${typeKey.toUpperCase()} - ${levelKey.toUpperCase()}.\n\n` +
-        `Bạn có chắc chắn muốn tiếp tục không?`
+        T('study.confirmClearAll', { deck: `${T('type.' + typeKey)} - ${levelKey.toUpperCase()}` })
     );
     if (!confirmed) return;
 
@@ -973,7 +967,7 @@ async function clearAllProgress() {
         }
     } catch (e) {
         console.error(e);
-        showSyncError('Không xoá được tiến độ trên máy chủ. Thử lại sau.');
+        showSyncError(T('study.clearAllError'));
         return;
     }
 
@@ -1167,7 +1161,7 @@ async function init() {
     updateFuriganaToggleUI();
     updateCounters();
     updateUndoButton();
-    if (isLoggedIn) document.getElementById('stats').innerText = 'Đang tải tiến trình...';
+    if (isLoggedIn) document.getElementById('stats').innerText = T('study.loading');
 
     if (isLoggedIn) {
         try {
@@ -1176,7 +1170,7 @@ async function init() {
             await migrateLocalToDb();
         } catch (e) {
             console.error('Không tải được tiến trình:', e);
-            showSyncError('Không tải được tiến trình từ máy chủ.');
+            showSyncError(T('study.loadError'));
         }
     } else {
         loadGuestProgress();

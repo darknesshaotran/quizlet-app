@@ -8,6 +8,7 @@ const cookieParser = require('cookie-parser');
 const supabase = require('./config/supabaseClient');
 const supabaseAdmin = require('./config/supabaseAdmin');
 const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext } = require('./middleware/auth');
+const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
@@ -16,6 +17,9 @@ const upload = multer({ storage: multer.memoryStorage() });
 app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
+
+// Ngôn ngữ giao diện (vi/en) theo cookie `lang` -> res.locals.t() cho mọi view
+app.use(i18nMiddleware);
 
 // Gắn req.user + res.locals.user cho MỌI request (không chặn trang nào ở đây,
 // việc chặn cụ thể do requireAuth đảm nhận ở từng route bên dưới).
@@ -30,8 +34,58 @@ app.set('views', path.join(__dirname, '../views'));
 
 // Cấu hình thư mục chứa file tĩnh (CSS, Images, JS Client)
 app.use(express.static(path.join(__dirname, '../public')));
+// Đổi ngôn ngữ: lưu cookie 1 năm rồi quay về đúng trang đang xem
+app.get('/lang/:code', (req, res) => {
+    const code = SUPPORTED.includes(req.params.code) ? req.params.code : 'vi';
+    res.cookie(LANG_COOKIE, code, { maxAge: 1000 * 60 * 60 * 24 * 365, sameSite: 'lax' });
+    res.redirect(safeNext(req.query.next) || '/');
+});
+
 // Trang chủ
-app.get('/', (req, res) => res.render('index', { isHome: true }));
+// Đọc bộ thẻ 1 lần rồi giữ trong bộ nhớ (dữ liệu JSON chỉ đổi khi deploy lại)
+const homeDeckCache = {};
+function readDeckCached(type, level) {
+    const key = type + '/' + level;
+    if (!homeDeckCache[key]) {
+        let arr = [];
+        try {
+            const raw = fs.readFileSync(path.join(__dirname, '../data', type, `${level}.json`), 'utf-8').trim();
+            arr = raw ? JSON.parse(raw) : [];
+        } catch (e) { arr = []; }
+        homeDeckCache[key] = Array.isArray(arr) ? arr : [];
+    }
+    return homeDeckCache[key];
+}
+
+// "Từ của ngày": cùng 1 từ cho mọi người trong cả ngày (theo giờ Việt Nam), sang ngày mới thì đổi
+function wordOfTheDay(lang) {
+    const pool = [];
+    ['n5', 'n4', 'n3', 'n2', 'n1'].forEach(level => {
+        readDeckCached('tu-vung', level).forEach(c => {
+            if (c && c.kanji && c.meaning) pool.push({ level, card: c });
+        });
+    });
+    if (!pool.length) return null;
+    const day = Math.floor((Date.now() + 7 * 3600 * 1000) / 86400000);
+    const pick = pool[(day * 7919) % pool.length]; // nhân số nguyên tố để các ngày liền nhau không ra từ liền nhau
+    const card = localizeCard(pick.card, lang);
+    return {
+        level: pick.level,
+        kanji: card.kanji,
+        furigana: card.furigana || '',
+        hanviet: card.hanviet || '',
+        meaning: card.meaning
+    };
+}
+
+app.get('/', (req, res) => {
+    const homeCounts = {};
+    ['tu-vung', 'ngu-phap'].forEach(type => {
+        homeCounts[type] = {};
+        ['n1', 'n2', 'n3', 'n4', 'n5'].forEach(level => { homeCounts[type][level] = readDeckCached(type, level).length; });
+    });
+    res.render('index', { isHome: true, homeCounts, wotd: wordOfTheDay(req.lang) });
+});
 
 // Trang Import TXT
 app.get('/import', (req, res) => res.render('import'));
@@ -61,7 +115,7 @@ app.post('/register', async (req, res) => {
         setSessionCookies(res, data.session);
         return res.redirect(next || '/dashboard');
     }
-    res.render('login', { error: null, notice: 'Đăng ký thành công! Vui lòng kiểm tra email để xác nhận, sau đó đăng nhập.', next });
+    res.render('login', { error: null, notice: req.t('auth.registered'), next });
 });
 
 app.get('/login', (req, res) => {
@@ -78,9 +132,9 @@ app.post('/login', async (req, res) => {
     if (error || !data.session) {
         if (error) console.error('Login error:', error.status, error.code, error.message);
         // Phân biệt các lỗi hay gặp thay vì luôn báo "sai mật khẩu"
-        let msg = 'Sai email hoặc mật khẩu.';
-        if (error && error.code === 'email_not_confirmed') msg = 'Email chưa được xác nhận. Hãy bấm link xác nhận trong hộp thư rồi đăng nhập lại.';
-        else if (error && !error.status) msg = 'Không kết nối được máy chủ đăng nhập. Vui lòng thử lại sau.';
+        let msg = req.t('auth.wrongCreds');
+        if (error && error.code === 'email_not_confirmed') msg = req.t('auth.notConfirmed');
+        else if (error && !error.status) msg = req.t('auth.noServer');
         return res.render('login', { error: msg, next });
     }
     setSessionCookies(res, data.session);
@@ -103,7 +157,7 @@ function isValidDeck(type, level) {
 // Học flashcard KHÔNG cần đăng nhập (khách lưu tiến độ trên thiết bị; có tài khoản thì lưu lên DB)
 app.get('/quizlet/:type/:level', (req, res) => {
     const { type, level } = req.params;
-    if (!isValidDeck(type, level)) return res.status(404).send('Không tìm thấy bộ thẻ');
+    if (!isValidDeck(type, level)) return res.status(404).send(req.t('err.deckNotFound'));
     const mode = req.query.mode;
     const isUnlearned = mode === 'unlearned'; // Chế độ xem từ CHƯA THUỘC
     const isLearned = mode === 'learned';     // Chế độ xem từ ĐÃ THUỘC
@@ -119,14 +173,14 @@ app.get('/quizlet/:type/:level', (req, res) => {
         }
     }
 
-    res.render('quizlet', { type, level, cards, isUnlearned, isLearned });
+    res.render('quizlet', { type, level, cards: localizeCards(cards, req.lang), isUnlearned, isLearned });
 });
 
 // Trang Quiz trắc nghiệm (chọn nghĩa đúng trong 4 đáp án)
 // Quiz trắc nghiệm cũng không cần đăng nhập
 app.get('/quiz/:type/:level', (req, res) => {
     const { type, level } = req.params;
-    if (!isValidDeck(type, level)) return res.status(404).send('Không tìm thấy bộ thẻ');
+    if (!isValidDeck(type, level)) return res.status(404).send(req.t('err.deckNotFound'));
     const filePath = path.join(__dirname, '../data', type, `${level}.json`);
     let cards = [];
 
@@ -139,7 +193,7 @@ app.get('/quiz/:type/:level', (req, res) => {
         }
     }
 
-    res.render('quiz', { type, level, cards });
+    res.render('quiz', { type, level, cards: localizeCards(cards, req.lang) });
 });
 
 // Trang Dashboard tổng quan (tiến độ N1-N5, streak, tổng số từ đã học) — BẮT BUỘC đăng nhập
@@ -365,7 +419,7 @@ app.get('/api/counts', (req, res) => {
 
 // API Convert File TXT -> JSON
 app.post('/api/convert', upload.single('txtFile'), (req, res) => {
-    if (!req.file) return res.status(400).send('Vui lòng chọn file TXT');
+    if (!req.file) return res.status(400).send(req.t('import.noFile'));
 
     const type = req.body.type;
     const content = req.file.buffer.toString('utf-8');
