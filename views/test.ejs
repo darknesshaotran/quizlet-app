@@ -94,10 +94,15 @@
         }
         // Định dạng đề: [[gạch chân]], ___ ô trống, _★_ ô sao, xuống dòng
         function fmt(s) {
+            // Gộp furigana viết riêng từng chữ {休|きゅう}{憩|けい} -> {休憩|きゅうけい} để chữ không bị giãn
+            s = String(s == null ? '' : s);
+            var RUBY2 = /\{([^{}|]+)\|([^{}|]+)\}\{([^{}|]+)\|([^{}|]+)\}/;
+            while (RUBY2.test(s)) s = s.replace(RUBY2, '{$1$3|$2$4}');
             return esc(s)
                 .replace(/_★_/g, '<span class="tq-slot tq-star">★</span>')
                 .replace(/___/g, '<span class="tq-slot"></span>')
                 .replace(/\[\[(.+?)\]\]/g, '<u class="tq-ul">$1</u>')
+                .replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '<ruby>$1<rt>$2</rt></ruby>')   // {漢字|かな} -> furigana
                 .replace(/\n/g, '<br>');
         }
         function byId(id) { for (var i = 0; i < questions.length; i++) if (questions[i].id === id) return questions[i]; return null; }
@@ -110,17 +115,16 @@
                         (sec.titleJa && sec.title !== sec.titleJa ? '<small>' + esc(sec.title) + '</small>' : '') + '</h2>';
                 sec.mondai.forEach(function (m) {
                     var first = m.questions[0], last = m.questions[m.questions.length - 1];
-                    var instr = esc(m.instruction).replace('[[blanks]]', '（' + first.no + '）から（' + last.no + '）');
-                    instr = instr.replace(/\[\[(.+?)\]\]/g, '<u class="tq-ul">$1</u>');
+                    var instr = fmt(String(m.instruction || '').replace('[[blanks]]', '（' + first.no + '）から（' + last.no + '）'));
                     html += '<section class="tm" data-type="' + esc(m.type) + '">' +
                         '<header class="tm-head"><span class="tm-no" lang="ja">' + esc(T('test.mondai', { n: m.no })) + '</span>' +
                         '<span class="tm-type">' + esc(T('test.type.' + m.type)) + '</span></header>' +
                         '<p class="tm-instr" lang="ja">' + instr + '</p>';
                     if (m.passage) {
-                        var p = esc(m.passage).replace(/\{\{([a-z0-9]+)\}\}/gi, function (all, id) {
+                        var p = fmt(m.passage).replace(/\{\{([a-z0-9]+)\}\}/gi, function (all, id) {
                             var q = byId(id);
                             return '<a class="tq-blank" href="#q-' + id + '" data-blank="' + id + '">（' + (q ? q.no : '?') + '）</a>';
-                        }).replace(/\n/g, '<br>');
+                        }).split('<br>').map(function (line) { return '<p>' + line + '</p>'; }).join('');
                         html += '<div class="tm-passage" lang="ja">' + p + '</div>';
                     }
                     if (m.passages) {

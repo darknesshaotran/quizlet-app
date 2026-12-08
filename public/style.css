@@ -2320,3 +2320,10 @@ h1, h2, h3 {
 /* Nút "Chưa thuộc" / "Đã thuộc" trên menu (màu theo theme) */
 .nav-btn.nav-btn-unl { color: var(--nav-unl); font-weight: 700; }
 .nav-btn.nav-btn-lrn { color: var(--nav-lrn); font-weight: 700; }
+
+/* Furigana trong đề thi */
+.test-page ruby rt { font-size: 0.5em; color: var(--ink-soft); font-weight: 500; }
+.tm-instr ruby rt { font-size: 0.55em; }
+.tm-passage p { margin: 0; text-indent: 1em; }
+.test-page ruby { ruby-align: center; }
+.test-page ruby rt { font-size: 0.45em; letter-spacing: -0.02em; ruby-align: center; }

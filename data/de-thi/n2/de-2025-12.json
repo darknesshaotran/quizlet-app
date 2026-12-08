@@ -1,0 +1,1426 @@
+{
+  "id": "n2-de-2025-12",
+  "level": "n2",
+  "title": {
+    "vi": "Đề thi JLPT N2 – Tháng 12/2025",
+    "en": "JLPT N2 – December 2025"
+  },
+  "description": {
+    "vi": "Kiến thức ngôn ngữ (chữ Hán, từ vựng, ngữ pháp) và Đọc hiểu — 71 câu, không có phần Nghe.",
+    "en": "Language knowledge (kanji, vocabulary, grammar) and Reading — 71 questions, no Listening."
+  },
+  "timeLimitMin": 105,
+  "scoring": {
+    "passScore": 60,
+    "groups": [
+      {
+        "id": "gengo",
+        "title": {
+          "ja": "言語知識（文字・語彙・文法）",
+          "vi": "Kiến thức ngôn ngữ",
+          "en": "Language knowledge"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "moji-goi",
+          "bunpou"
+        ]
+      },
+      {
+        "id": "dokkai",
+        "title": {
+          "ja": "読解",
+          "vi": "Đọc hiểu",
+          "en": "Reading"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "dokkai"
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "moji-goi",
+      "title": {
+        "ja": "文字・語彙",
+        "vi": "Chữ Hán – Từ vựng",
+        "en": "Kanji & Vocabulary"
+      },
+      "mondai": [
+        {
+          "no": 1,
+          "type": "kanji-reading",
+          "instruction": "＿＿＿＿の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q1",
+              "prompt": "この家の[[柱]]はしっかりしている。",
+              "options": [
+                "はしら",
+                "ゆか",
+                "かべ",
+                "たな"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: はしら (柱) – cột nhà. ゆか là 床 (sàn), かべ là 壁 (tường), たな là 棚 (kệ).",
+                "en": "Answer: はしら (柱), \"pillar\". ゆか = 床 (floor), かべ = 壁 (wall), たな = 棚 (shelf)."
+              }
+            },
+            {
+              "id": "q2",
+              "prompt": "なかなか[[討論]]が終わらない。",
+              "options": [
+                "どうろん",
+                "ぎろん",
+                "とうろん",
+                "きろん"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: とうろん (討論) – cuộc thảo luận, tranh luận. 討 đọc là とう (không đục). ぎろん là 議論.",
+                "en": "Answer: とうろん (討論), \"debate\". 討 is read とう (unvoiced); ぎろん is 議論."
+              }
+            },
+            {
+              "id": "q3",
+              "prompt": "家具の色は白で[[統一]]した。",
+              "options": [
+                "とういつ",
+                "とういち",
+                "どういつ",
+                "どういち"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: とういつ (統一) – thống nhất. 一 ở đây đọc là いつ, không phải いち.",
+                "en": "Answer: とういつ (統一), \"unify\". 一 is read いつ here, not いち."
+              }
+            },
+            {
+              "id": "q4",
+              "prompt": "彼はいつも誰かと[[争って]]いる。",
+              "options": [
+                "たたかって",
+                "あらそって",
+                "きそって",
+                "ぶつかって"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: あらそって (争う) – tranh cãi, cãi nhau. たたかう là 戦う, きそう là 競う.",
+                "en": "Answer: あらそって (争う), \"to quarrel/compete\". たたかう = 戦う, きそう = 競う."
+              }
+            },
+            {
+              "id": "q5",
+              "prompt": "この野菜はビタミンが[[豊富]]です。",
+              "options": [
+                "ほんふう",
+                "ほんふ",
+                "ほうふう",
+                "ほうふ"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: ほうふ (豊富) – phong phú, dồi dào. 豊 đọc ほう, 富 đọc ふ (ngắn).",
+                "en": "Answer: ほうふ (豊富), \"abundant\". 豊 = ほう, 富 = ふ (short vowel)."
+              }
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "type": "orthography",
+          "instruction": "＿＿＿＿の言葉を漢字で書くとき、最もよいものを1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q6",
+              "prompt": "「デジタルカメラ」を[[りゃくして]]「デジカメ」という。",
+              "options": [
+                "縮して",
+                "省して",
+                "略して",
+                "簡して"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 略して (りゃくする) – viết tắt, nói tắt. 「デジカメ」 là cách nói tắt của 「デジタルカメラ」.",
+                "en": "Answer: 略して (略する), \"to abbreviate\". デジカメ is the abbreviation of デジタルカメラ."
+              }
+            },
+            {
+              "id": "q7",
+              "prompt": "暑いので、日陰で[[すずんだ]]。",
+              "options": [
+                "快んだ",
+                "冷んだ",
+                "清んだ",
+                "涼んだ"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 涼んだ (涼む – すずむ) – hóng mát. Trời nóng nên ngồi hóng mát trong bóng râm.",
+                "en": "Answer: 涼んだ (涼む), \"to cool off\". It was hot, so I cooled off in the shade."
+              }
+            },
+            {
+              "id": "q8",
+              "prompt": "来年からサービスを[[かくじゅう]]することになった。",
+              "options": [
+                "拡張",
+                "拡充",
+                "各充",
+                "各張"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 拡充 (かくじゅう) – mở rộng và bổ sung (dịch vụ, nội dung). 拡張 đọc là かくちょう.",
+                "en": "Answer: 拡充 (かくじゅう), \"expansion/enhancement\". 拡張 is read かくちょう."
+              }
+            },
+            {
+              "id": "q9",
+              "prompt": "私はあの人たちに[[すくわれました]]。",
+              "options": [
+                "嫌われました",
+                "敬われました",
+                "疑われました",
+                "救われました"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 救われました (救う – すくう) – được cứu giúp. 嫌われる: bị ghét, 敬われる: được kính trọng, 疑われる: bị nghi ngờ.",
+                "en": "Answer: 救われました (救う), \"to be saved/helped\". The others: 嫌われる (disliked), 敬われる (respected), 疑われる (suspected)."
+              }
+            },
+            {
+              "id": "q10",
+              "prompt": "犯人はすでに国外に逃亡した可能性が[[のうこう]]だ。",
+              "options": [
+                "濃厚",
+                "農厚",
+                "濃高",
+                "農高"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 濃厚 (のうこう) – (khả năng) rất cao, đậm đặc. 「可能性が濃厚だ」 = khả năng rất lớn.",
+                "en": "Answer: 濃厚 (のうこう), \"strong/highly likely\". 可能性が濃厚だ = there is a strong possibility."
+              }
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "type": "word-formation",
+          "instruction": "（　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q11",
+              "prompt": "9時（　　）の新幹線に乗るために、8時に家を出た。",
+              "options": [
+                "行",
+                "発",
+                "進",
+                "始"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 発 (〜はつ) – khởi hành lúc ~. 「9時発の新幹線」 = chuyến Shinkansen khởi hành lúc 9 giờ.",
+                "en": "Answer: 発, \"departing at ~\". 9時発の新幹線 = the 9 o'clock Shinkansen."
+              }
+            },
+            {
+              "id": "q12",
+              "prompt": "コンサートのチケットは、先着（　　）で買うことができます。",
+              "options": [
+                "列",
+                "番",
+                "序",
+                "順"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 順 – 「先着順」 = theo thứ tự ai đến trước được trước.",
+                "en": "Answer: 順 – 先着順 means \"first come, first served\"."
+              }
+            },
+            {
+              "id": "q13",
+              "prompt": "（　　）予約の場合は、キャンセル料がかかりません。",
+              "options": [
+                "単",
+                "副",
+                "仮",
+                "中"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 仮 – 「仮予約」 = đặt chỗ tạm thời (chưa chính thức), nên không mất phí hủy.",
+                "en": "Answer: 仮 – 仮予約 is a provisional booking, so there is no cancellation fee."
+              }
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "type": "context",
+          "instruction": "（　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q14",
+              "prompt": "{風邪|かぜ}の（　　）のために、{栄養|えいよう}と睡眠を十分に取りましょう。",
+              "options": [
+                "{自|じ}{衛|えい}",
+                "{予備|よび}",
+                "{予|よ}{防|ぼう}",
+                "{守衛|しゅえい}"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 予防 (よぼう) – phòng ngừa. 「風邪の予防」 = phòng ngừa cảm cúm.",
+                "en": "Answer: 予防 (よぼう), \"prevention\". 風邪の予防 = preventing colds."
+              }
+            },
+            {
+              "id": "q15",
+              "prompt": "昨日のコンサートでは（　　）に近い席に座れたので、{演奏者|えんそうしゃ}の様子が良く見えた。",
+              "options": [
+                "ホール",
+                "ステージ",
+                "スペース",
+                "マーケット"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: ステージ – sân khấu. Ngồi gần sân khấu nên nhìn rõ người biểu diễn.",
+                "en": "Answer: ステージ, \"stage\". Sitting near the stage let me see the performers well."
+              }
+            },
+            {
+              "id": "q16",
+              "prompt": "来週の発表内容を（　　）して、大事なところだけ短くまとめて話してください。",
+              "options": [
+                "要約",
+                "節約",
+                "減量",
+                "縮小"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 要約 (ようやく) – tóm tắt. Phù hợp với \"chỉ tóm gọn những điểm quan trọng\".",
+                "en": "Answer: 要約 (ようやく), \"summarize\", matching \"keep only the important points short\"."
+              }
+            },
+            {
+              "id": "q17",
+              "prompt": "フライパンの油が回りに（　　）、キッチンが汚れた。",
+              "options": [
+                "飛び散って",
+                "飛び立って",
+                "飛び越えて",
+                "飛び上がって"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 飛び散って (飛び散る) – văng tung tóe. Dầu văng ra xung quanh làm bẩn bếp.",
+                "en": "Answer: 飛び散って (飛び散る), \"to splatter\". The oil splattered around and dirtied the kitchen."
+              }
+            },
+            {
+              "id": "q18",
+              "prompt": "私の娘は音に（　　）で、小さな音でも目を覚ましてしまう。",
+              "options": [
+                "{詳|しょう}{細|さい}",
+                "{器|き}{用|よう}",
+                "{敏感|びんかん}",
+                "{短|たん}{気|き}"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 敏感 (びんかん) – nhạy cảm. 「音に敏感」 = nhạy cảm với âm thanh, tiếng nhỏ cũng thức dậy.",
+                "en": "Answer: 敏感 (びんかん), \"sensitive\". 音に敏感 = sensitive to sound, so even small noises wake her."
+              }
+            },
+            {
+              "id": "q19",
+              "prompt": "ユーキ教授の主張が正しいことを（　　）貴重な資料が見つかった。",
+              "options": [
+                "近づける",
+                "取り上げる",
+                "持ち上げる",
+                "裏づける"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 裏づける – chứng minh, củng cố (bằng chứng). Tài liệu quý giá chứng minh chủ trương của giáo sư là đúng.",
+                "en": "Answer: 裏づける, \"to back up/corroborate\". Valuable material that supports the professor's claim was found."
+              }
+            },
+            {
+              "id": "q20",
+              "prompt": "今日は仕事で一日中歩き回ったので、（　　）疲れた。",
+              "options": [
+                "かさかさに",
+                "くたくたに",
+                "ぶくぶくに",
+                "ふさふさに"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: くたくたに – mệt rã rời. 「くたくたに疲れた」 = mệt lả người.",
+                "en": "Answer: くたくたに, \"utterly exhausted\". くたくたに疲れた = worn out."
+              }
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "type": "paraphrase",
+          "instruction": "＿＿＿＿の言葉に意味が最も近いものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q21",
+              "prompt": "二人の意見は[[一致していた]]。",
+              "options": [
+                "正しかった",
+                "同じだった",
+                "はっきりしていた",
+                "似ていた"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 同じだった. 一致する = trùng khớp, giống hệt nhau. 似ていた chỉ là \"giống\" chứ không hoàn toàn trùng.",
+                "en": "Answer: 同じだった. 一致する = \"to coincide/match exactly\"; 似ていた only means \"similar\"."
+              }
+            },
+            {
+              "id": "q22",
+              "prompt": "この作品の[[題]]はとても印象的だ。",
+              "options": [
+                "デザイン",
+                "アイデア",
+                "ストーリー",
+                "タイトル"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: タイトル. 題 (だい) = tiêu đề, tên tác phẩm.",
+                "en": "Answer: タイトル. 題 (だい) means \"title\"."
+              }
+            },
+            {
+              "id": "q23",
+              "prompt": "この辺りはいつも[[そうぞうしい]]。",
+              "options": [
+                "暗い",
+                "静かだ",
+                "明るい",
+                "うるさい"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: うるさい. そうぞうしい (騒々しい) = ồn ào.",
+                "en": "Answer: うるさい. そうぞうしい (騒々しい) means \"noisy\"."
+              }
+            },
+            {
+              "id": "q24",
+              "prompt": "私はいつもより[[用心]]した。",
+              "options": [
+                "注意",
+                "努力",
+                "準備",
+                "集中"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 注意. 用心する = cẩn thận, đề phòng, gần nghĩa với 注意する.",
+                "en": "Answer: 注意. 用心する = \"to be careful/take precautions\", close to 注意する."
+              }
+            },
+            {
+              "id": "q25",
+              "prompt": "このシャツは私には[[ぶかぶか]]だ。",
+              "options": [
+                "{派手|はで}すぎる",
+                "小さすぎる",
+                "大きすぎる",
+                "{地味|じみ}すぎる"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 大きすぎる. ぶかぶか = rộng thùng thình (quần áo quá rộng).",
+                "en": "Answer: 大きすぎる. ぶかぶか describes clothes that are baggy/too big."
+              }
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "type": "usage",
+          "instruction": "次の言葉の使い方として最もよいものを、１・２・３・４から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q26",
+              "prompt": "{休|きゅう}{憩|けい}",
+              "options": [
+                "仕事の途中だったが、少し疲れたので[[{休|きゅう}{憩|けい}]]を取った。",
+                "今週は日曜日に仕事がありますが、月曜日は[[{休|きゅう}{憩|けい}]]です。",
+                "夏の[[{休|きゅう}{憩|けい}]]を使って、家族と海外旅行に行きました。",
+                "手術のため、病院で1週間、[[{休|きゅう}{憩|けい}]]をすることになった。"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án 1: 休憩 = nghỉ giải lao ngắn giữa lúc làm việc. Ngày nghỉ là 休み, kỳ nghỉ hè là 夏休み, nghỉ dưỡng bệnh là 入院/療養.",
+                "en": "Answer 1: 休憩 is a short break during work. A day off is 休み, a summer holiday is 夏休み, and a hospital stay is 入院/療養."
+              }
+            },
+            {
+              "id": "q27",
+              "prompt": "進める",
+              "options": [
+                "一度試合に勝って自信を[[進めれば]]、チームの成績は必ずよくなるだろう。",
+                "朝にトレーニングを行うことで、運動の効果を[[進める]]ことができるそうです。",
+                "市では現在、防災対策として、道路整備の検討を[[進めて]]います。",
+                "ユーキさんが仕事で同じ失敗を繰り返すのは、その失敗の反省を[[進めて]]いないからだ。"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án 3: 進める = xúc tiến, đẩy mạnh (công việc, kế hoạch). 「検討を進める」 = tiến hành xem xét. Các câu khác nên dùng 自信をつける, 効果を高める, 反省をする.",
+                "en": "Answer 3: 進める = \"to move forward (a plan/process)\"; 検討を進める = proceed with the review. The others need 自信をつける, 効果を高める, 反省する."
+              }
+            },
+            {
+              "id": "q28",
+              "prompt": "{貢献|こうけん}",
+              "options": [
+                "高校時代の先生の一言が、私の人生に大きく[[{貢献|こうけん}]]した。",
+                "この薬は、痛みを{抑|おさ}えるのに大きく[[{貢献|こうけん}]]するのでよく売れるらしい。",
+                "鈴木氏が長い間行ってきた活動は、地域の安全に大きく[[{貢献|こうけん}]]した。",
+                "海外での経験が{就職|しゅうしょく}に大きく[[{貢献|こうけん}]]し、希望の会社に入社できた。"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án 3: 貢献 = cống hiến, đóng góp (cho xã hội, cộng đồng, tổ chức). 「地域の安全に貢献する」 là cách dùng đúng. Các câu khác nên dùng 影響する, 効く, 役立つ.",
+                "en": "Answer 3: 貢献 = \"contribution\" to a community/society/organization; 地域の安全に貢献する fits. The others need 影響する, 効く or 役立つ."
+              }
+            },
+            {
+              "id": "q29",
+              "prompt": "早急",
+              "options": [
+                "{原|はら}さんは素質があるので、[[早急]]に強くなって、試合にも勝てるだろう。",
+                "薬がよく効いたようで、痛みは[[早急]]に治まった。",
+                "二つの液体を混ぜると、[[早急]]に反応して気体が発生する。",
+                "この問題については[[早急]]に対策を検討する必要がある。"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án 4: 早急 (さっきゅう/そうきゅう) = khẩn cấp, gấp rút (cần xử lý ngay). Các câu khác nên dùng すぐに, すぐ, 急速に.",
+                "en": "Answer 4: 早急 = \"urgently\" (something must be dealt with right away). The others need すぐに or 急速に."
+              }
+            },
+            {
+              "id": "q30",
+              "prompt": "区切り",
+              "options": [
+                "雨が降っている間、[[区切り]]がついていた試合が、やっと再開された。",
+                "この仕事は今日中には終わりそうもないので、[[区切り]]をつけて帰ります。",
+                "今が成功か失敗かの[[区切り]]なので、{諦|あきら}めずに{頑|がん}{張|ば}りましょう。",
+                "次のバスまで[[区切り]]が2時間あるので、食事をしながら待つことにした。"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án 2: 区切りをつける = tạm dừng ở một điểm thích hợp. Công việc không xong trong hôm nay nên làm đến chỗ dừng hợp lý rồi về. Các câu khác nên dùng 中断, 分かれ目, 間 (時間).",
+                "en": "Answer 2: 区切りをつける = \"to stop at a convenient point\". The others need 中断, 分かれ目 or 時間/間."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunpou",
+      "title": {
+        "ja": "文法",
+        "vi": "Ngữ pháp",
+        "en": "Grammar"
+      },
+      "mondai": [
+        {
+          "no": 7,
+          "type": "grammar-form",
+          "instruction": "次の文の（　　）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q31",
+              "prompt": "今朝は{寝|ね}{坊|ぼう}をしてしまい、（　　）抜きで大学に来た。",
+              "options": [
+                "朝食が",
+                "朝食の",
+                "朝食に",
+                "朝食"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 朝食. 「N抜きで」 = không có N, bỏ qua N; danh từ gắn trực tiếp với 抜き (朝食抜き).",
+                "en": "Answer: 朝食. 「N抜きで」 = \"without N\"; the noun attaches directly: 朝食抜きで = skipping breakfast."
+              }
+            },
+            {
+              "id": "q32",
+              "prompt": "新しいコーヒーカップを使い始めて（　　）たたないうちに、床に落として割ってしまった。",
+              "options": [
+                "まだ",
+                "まもなく",
+                "いくらも",
+                "いつのまにか"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: いくらも. 「いくらも〜ない」 = chẳng được bao lâu/bao nhiêu. Dùng chưa được bao lâu đã làm vỡ.",
+                "en": "Answer: いくらも. 「いくらも〜ない」 = \"hardly any (time)\": not long after I started using it, I broke it."
+              }
+            },
+            {
+              "id": "q33",
+              "prompt": "（鉄道会社のホームページで）\n「一日乗車券」は、ご{購|こう}{入|にゅう}いただいた当日（　　）、何度でも自由に乗り降りができる乗車券です。",
+              "options": [
+                "につれ",
+                "に際し",
+                "にわたり",
+                "に限り"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: に限り – chỉ giới hạn trong ~. Vé chỉ dùng được tự do trong ngày đã mua.",
+                "en": "Answer: に限り, \"only/limited to\". The pass allows unlimited rides only on the day of purchase."
+              }
+            },
+            {
+              "id": "q34",
+              "prompt": "苦手な{同|どう}{僚|りょう}と同じチームで仕事をすることになってしまったが、決まった（　　）、うまく付き合っていこうと思う。",
+              "options": [
+                "からには",
+                "わりには",
+                "ばかりか",
+                "どころか"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: からには – một khi đã ~ thì (quyết tâm). Một khi đã quyết định rồi thì sẽ cố gắng hòa hợp.",
+                "en": "Answer: からには, \"now that ~ (I should)\". Now that it has been decided, I will try to get along well."
+              }
+            },
+            {
+              "id": "q35",
+              "prompt": "A社のおもちゃは、赤ちゃんが口に（　　）、米や小麦を原料にして作られているそうだ。",
+              "options": [
+                "入れてもよければ",
+                "入れてもいいように",
+                "入れることがあれば",
+                "入れることがあるように"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 入れてもいいように – để (dù em bé) cho vào miệng cũng không sao. 「〜ように」 chỉ mục đích.",
+                "en": "Answer: 入れてもいいように, \"so that it is safe even if (babies) put it in their mouths\"; 〜ように expresses purpose."
+              }
+            },
+            {
+              "id": "q36",
+              "prompt": "私は音楽大学でバイオリンを{専攻|せんこう}しているが、卒業後は{演|えん}{奏|そう}{家|か}（　　）、子供たちに教えるという形でバイオリンに関わっていきたいと思っている。",
+              "options": [
+                "としてだったら",
+                "にとってだったら",
+                "としてではなく",
+                "にとってではなく"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: としてではなく – không phải với tư cách ~ (mà là ...). Không phải với tư cách nghệ sĩ biểu diễn mà bằng hình thức dạy trẻ em.",
+                "en": "Answer: としてではなく, \"not as ~ (but rather...)\": not as a performer, but by teaching children."
+              }
+            },
+            {
+              "id": "q37",
+              "prompt": "（{卓|たっ}{球|きゅう}教室で）\nA「私、卓球初めてなんです。」\nB「私も、友達と遊びで少し（　　）、習うのははじめてです。」",
+              "options": [
+                "やったことがあるだけで",
+                "やったことがあることで",
+                "やっていなかったことで",
+                "やっていなかっただけで"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: やったことがあるだけで – chỉ mới chơi qua một chút (cho vui) thôi, còn học bài bản thì là lần đầu.",
+                "en": "Answer: やったことがあるだけで, \"I have only played a little (for fun)\", but this is my first time taking lessons."
+              }
+            },
+            {
+              "id": "q38",
+              "prompt": "{後輩|こうはい}の田中さんは仕事熱心だが、少しまじめすぎる（　　）。",
+              "options": [
+                "ことになっている",
+                "ところがある",
+                "がちだ",
+                "ものだ"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: ところがある – có phần, có mặt (tính cách) ~. Anh Tanaka có phần hơi quá nghiêm túc.",
+                "en": "Answer: ところがある, \"has a tendency/side of being ~\": Tanaka is a bit too serious at times."
+              }
+            },
+            {
+              "id": "q39",
+              "prompt": "駅前のラーメン屋はいつも込んでいて、けっこう待たされるのに、今日はそんなに（　　）。",
+              "options": [
+                "待たずに済んだ",
+                "待ったおかげだ",
+                "待ちきれなかった",
+                "待たなければよかった"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 待たずに済んだ – không phải chờ lâu. 「〜ずに済む」 = không cần phải ~ mà vẫn xong.",
+                "en": "Answer: 待たずに済んだ, \"didn't have to wait (that long)\". 「〜ずに済む」 = to get by without ~."
+              }
+            },
+            {
+              "id": "q40",
+              "prompt": "私は彼と結婚したいと思っているが、彼はきっとまだ結婚は（　　）。",
+              "options": [
+                "考えなくなってもしかたない",
+                "考えなくなるに違いない",
+                "考えていなくてもしかたない",
+                "考えていないに違いない"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: 考えていないに違いない – chắc chắn (anh ấy) vẫn chưa nghĩ đến chuyện kết hôn. きっと đi với 〜に違いない; まだ đi với 〜ていない.",
+                "en": "Answer: 考えていないに違いない, \"he surely isn't thinking about it yet\". きっと pairs with 〜に違いない and まだ with 〜ていない."
+              }
+            },
+            {
+              "id": "q41",
+              "prompt": "（会議で）\n社長「新商品のコマーシャルについては、どうなっていますか。」\n課長「はい。それについては、担当の私からご報告（　　）。」",
+              "options": [
+                "なさいます",
+                "おっしゃいます",
+                "申し上げます",
+                "伺います"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 申し上げます – khiêm nhường ngữ: 「ご報告申し上げます」 = tôi xin báo cáo. Người nói tự hạ mình trước giám đốc.",
+                "en": "Answer: 申し上げます. ご報告申し上げます is humble language: \"I will report (to you)\", used toward the company president."
+              }
+            },
+            {
+              "id": "q42",
+              "prompt": "ピアノの発表会の前に、間違えそうで怖いと先生に言ったら、「ちょっとぐらい（　　）よ。大事なのは楽しんで{弾|ひ}くことだよ。」と言ってくれた。",
+              "options": [
+                "間違えちゃいけないんだ",
+                "間違えたっていいんだ",
+                "間違えなきゃいいんだ",
+                "間違えたいんじゃないんだ"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: 間違えたっていいんだ – sai một chút cũng không sao đâu (たって = ても, văn nói).",
+                "en": "Answer: 間違えたっていいんだ, \"it's fine even if you make a small mistake\" (たって = casual ても)."
+              }
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "type": "sentence-order",
+          "instruction": "次の文の ★ に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "questions": [
+            {
+              "id": "q43",
+              "prompt": "ちょっと ___ ___ _★_ ___ 好みのTシャツを見つけてしまい、つい買ってしまった。",
+              "options": [
+                "だけの",
+                "つもりで",
+                "服屋に入ったら",
+                "見る"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: ちょっと見るだけのつもりで服屋に入ったら好みのTシャツを見つけてしまい、つい買ってしまった。Vị trí ★ là つもりで.",
+                "en": "Correct sentence: ちょっと見るだけのつもりで服屋に入ったら好みのTシャツを見つけてしまい、つい買ってしまった。 (\"I went into a clothes shop intending just to look…\") The ★ slot is つもりで."
+              }
+            },
+            {
+              "id": "q44",
+              "prompt": "兄は最近ずっと「歯が痛くて眠れない」と言っているけれど、歯医者には行こうとしない。そんなに ___ ___ _★_ ___。",
+              "options": [
+                "痛い",
+                "早く行けばいい",
+                "のに",
+                "んだったら"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: そんなに痛いんだったら早く行けばいいのに。(Đau đến thế thì đi sớm đi chứ.) Vị trí ★ là 早く行けばいい.",
+                "en": "Correct sentence: そんなに痛いんだったら早く行けばいいのに。 (\"If it hurts that much, he should just go soon.\") The ★ slot is 早く行けばいい."
+              }
+            },
+            {
+              "id": "q45",
+              "prompt": "「ABCチーズ」はチーズ料理の専門店で、私のような ___ ___ _★_ ___ 店だ。",
+              "options": [
+                "人に",
+                "好きでたまらないという",
+                "チーズが",
+                "ぜひおすすめしたい"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Câu đúng: 「ABCチーズ」はチーズ料理の専門店で、私のようなチーズが好きでたまらないという人にぜひおすすめしたい店だ。Vị trí ★ là 人に.",
+                "en": "Correct sentence: …私のようなチーズが好きでたまらないという人にぜひおすすめしたい店だ。 (\"a shop I highly recommend to people who, like me, love cheese\") The ★ slot is 人に."
+              }
+            },
+            {
+              "id": "q46",
+              "prompt": "親友の{花|はな}{子|こ}に初めて会ったとき、初対面とは思えない ___ ___ _★_ ___。",
+              "options": [
+                "よく覚えている",
+                "ぐらい",
+                "のを",
+                "話が{盛|も}り上がった"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Câu đúng: 初対面とは思えないぐらい話が盛り上がったのをよく覚えている。(Tôi nhớ rõ hai người nói chuyện rôm rả đến mức không nghĩ là mới gặp lần đầu.) Vị trí ★ là のを.",
+                "en": "Correct sentence: 初対面とは思えないぐらい話が盛り上がったのをよく覚えている。 (\"I remember our conversation was so lively it didn't feel like a first meeting.\") The ★ slot is のを."
+              }
+            },
+            {
+              "id": "q47",
+              "prompt": "学生のころ、様々な国を旅行して、自分の ___ ___ _★_ ___、世界には多様な考え方があることを知った。",
+              "options": [
+                "出会えない",
+                "交流したことで",
+                "国にいては",
+                "様々な文化や価値観を持つ人と"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Câu đúng: 自分の国にいては出会えない様々な文化や価値観を持つ人と交流したことで、世界には多様な考え方があることを知った。Vị trí ★ là 様々な文化や価値観を持つ人と.",
+                "en": "Correct sentence: 自分の国にいては出会えない様々な文化や価値観を持つ人と交流したことで、… (\"by interacting with people of diverse cultures and values I couldn't meet in my own country\") The ★ slot is 様々な文化や価値観を持つ人と."
+              }
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "type": "text-grammar",
+          "instruction": "次の文章を読んで、文章全体の内容を考えて、48 から 51 の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+          "passage": "以下は、雑話のコラムである。\n目で味わう\n「目で味わう」という言葉があります。もちろん、目で食べ物を食べるという意味ではありません。食べる前に目で見て料理の見た目を楽しむという意味です。しかし、「味わう」という言葉は普通、舌で料理の味を楽しむことを指します。目でも味を感じることはできるのでしょうか。\n色使いや{盛|も}り方など、料理の見た目がきれいだと食事の楽しみが増すという人も{{q48}}。料理人たちも、塩や酢などを使って野菜の色を鮮やかに保ったり、料理に合う色や形の器を選んだりと、見た目を大切にしています。同じ料理でも、見た目がより良いもののほうがおいしそうに感じられます。\nでは、単に料理を見ておいしそうだと思うことを「味わう」と表現しているのでしょうか。{{q49}}近年、料理の見た目が{影|えい}{響|きょう}するのは食べる前だけではないことがわかってきました。ある研究で、食べ物の味は変えずに、色や器の種類などを変えて{提|てい}{供|きょう}し、それぞれどんな味か評価させる実験が行われました。すると、全く同じ味のものを食べたにもかかわらず、味が異なると評価した人が多かったそうです。目から入る情報は、食べた時の味の感じ方{{q50}}{影|えい}{響|きょう}していたのです。このように科学的にも、実際に目で味わっているということが証明されつつあります。\n味を感じる仕組みは複雑で、見た目も大切な要素の一つです。それが感覚的に理解されていたからこそ、「目で味わう」と表現されるように{{q51}}。",
+          "questions": [
+            {
+              "id": "q48",
+              "prompt": "",
+              "options": [
+                "多いとします",
+                "多かったとします",
+                "多いでしょう",
+                "多かったでしょう"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Đáp án: 多いでしょう – chắc hẳn nhiều người (nghĩ như vậy). Phỏng đoán về hiện tại, phù hợp giọng văn chung của bài.",
+                "en": "Answer: 多いでしょう, \"there are probably many people (who feel this)\": a present-tense conjecture fitting the essay."
+              }
+            },
+            {
+              "id": "q49",
+              "prompt": "",
+              "options": [
+                "実は",
+                "確かに",
+                "しかも",
+                "ところが"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Đáp án: 実は – thật ra. Sau câu hỏi tu từ, tác giả đưa ra sự thật mới: vẻ ngoài món ăn ảnh hưởng cả khi đang ăn.",
+                "en": "Answer: 実は, \"in fact\". After the rhetorical question, the writer reveals that appearance matters even while eating."
+              }
+            },
+            {
+              "id": "q50",
+              "prompt": "",
+              "options": [
+                "にのみ",
+                "にまで",
+                "に限らず",
+                "に比べて"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Đáp án: にまで – đến cả ~. Thông tin từ mắt ảnh hưởng đến cả cảm nhận vị khi ăn (không chỉ trước khi ăn).",
+                "en": "Answer: にまで, \"even (extending to)\": visual information affects even how taste is perceived while eating."
+              }
+            },
+            {
+              "id": "q51",
+              "prompt": "",
+              "options": [
+                "なったにすぎません",
+                "なったはずがありません",
+                "なったとはいえません",
+                "なったのかもしれません"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Đáp án: なったのかもしれません – có lẽ (vì thế) mà người ta mới nói 「目で味わう」. Kết luận mang tính suy đoán nhẹ nhàng.",
+                "en": "Answer: なったのかもしれません, \"perhaps that is why it came to be expressed as 目で味わう\" – a soft concluding conjecture."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dokkai",
+      "title": {
+        "ja": "読解",
+        "vi": "Đọc hiểu",
+        "en": "Reading"
+      },
+      "mondai": [
+        {
+          "no": 10,
+          "type": "reading-short",
+          "instruction": "次の(1)から(5)の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "「他人は自分を映す{鏡|かがみ}」といいます。こちらが気がね（注1）をして本音（注2）を話さなければ、相手も本心（注3）を口にしてくれることはありません。そんなふうにお互いの本音がわからないままでは、コミュニケーションもギクシャクした（注4）ものになってしまいます。\n「嫌われてしまうかも」と自分を{抑|おさ}えるのではなく、「私の本心を話してみよう」「どんな言い方をしたらわかってもらえるかな」と考えてみてください。\nそんな自分への問いかけが小さな勇気となり、よりよい人間関係をつくる力になっていくと思います。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） 気がね：{遠慮|えんりょ}\n（注2） 本音：ありのままの気持ち\n（注3） 本心：本当の気持ち\n（注4） ギクシャクした：スムーズにいかない"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q52",
+                  "prompt": "自分と他者との関係について、筆者はどのように考えているか。",
+                  "options": [
+                    "本当の気持ちを理解し合おうとすれば、より深い関係が築ける。",
+                    "自分から本当の気持ちを伝える努力をすれば、相手とよい関係が築ける。",
+                    "相手の本当の気持ちを理解しようとすれば、自分の気持ちも理解してもらえる。",
+                    "よい関係ができていれば、自分の本当の気持ちを伝えても嫌われることはない。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Tác giả nói nếu mình ngại ngùng không nói thật lòng thì đối phương cũng không nói thật lòng, và khuyên hãy nghĩ \"thử nói ra suy nghĩ thật của mình\"; việc đó sẽ tạo nên mối quan hệ tốt hơn. Tức là tự mình cố gắng truyền đạt cảm xúc thật.",
+                    "en": "The author says that if we hold back and hide our real feelings, the other person will not open up either, and urges us to try \"speaking our true mind\", which builds better relationships. So making the effort to convey our own feelings first leads to good relations."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "以下は、マンションの駐車輪に貼られていたお知らせである。"
+                },
+                {
+                  "type": "text",
+                  "text": "9月1日\nマンション森村ご入居の皆様\nマンション森村管理会社"
+                },
+                {
+                  "type": "heading",
+                  "text": "自転車の移動について"
+                },
+                {
+                  "type": "text",
+                  "text": "現在、長期間使われていない自転車が多く、駐輪場が使いにくくなっております。そのため、これらの自転車を市の不要自転車置き場に移動することにします。\n9月8日から駐輪場のすべての自転車に目印の紙をつけておきますので、ご使用中のものは、30日までにご自身でその紙を外してください。10月1日以降に紙が残っているものは、移動します。\n移動後の自転車の返却には対応できません。ご理解をお願いいたします。\nどうぞよろしくお願いいたします。\n問い合わせ先：038-359-8688（担当：黒田）\n島本洋太"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q53",
+                  "prompt": "このお知らせで伝えたいことは何か。",
+                  "options": [
+                    "自転車がまだ使用中であれば、9月30日までに紙の印を外してほしい。",
+                    "自転車がまだ使用中であれば、10月1日以降に紙の印を外してほしい。",
+                    "捨ててもいい自転車であれば、9月30日までに紙の印をつけてほしい。",
+                    "捨ててもいい自転車であれば、9月30日までに紙の印を外してほしい。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Thông báo ghi: xe nào đang sử dụng thì hãy tự tháo tờ giấy đánh dấu trước ngày 30 (tháng 9); xe còn giấy sau ngày 1/10 sẽ bị chuyển đi.",
+                    "en": "The notice says that owners of bicycles still in use must remove the marker paper themselves by the 30th (of September); bicycles still marked on or after October 1 will be moved."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "{市場|いちば}は、モノのつくり手と買い手がただ集まる場ではない。そこでは、単にモノの売り買いだけでなく、つくり手と買い手の間でいろいろな情報の交流がある。何よりもそこに{惹|ひ}かれて（注）、人々は市場に集まるのである。つくり手は、モノの出来・不出来、つまり品質への客の評価を直接聞ける。つくったモノがよかったのかどうか、{振|ふ}り{返|かえ}る機会になる。\nまた、どんなものが欲しいのかといった、それぞれの客の好みもわかってくる。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注） {惹|ひ}かれる：{魅力|みりょく}を感じる"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q54",
+                  "prompt": "筆者によると、人々はなぜ{市場|いちば}に集まるか。",
+                  "options": [
+                    "好きなモノの売り買いができるから",
+                    "情報のやり取りができるから",
+                    "いろいろな人に会える場だから",
+                    "場の楽しい{雰囲気|ふんいき}が好きだから"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Bài viết nói ở chợ có \"sự giao lưu nhiều loại thông tin\" giữa người làm ra và người mua, và \"hơn hết, bị thu hút bởi điều đó mà mọi người tụ họp ở chợ\".",
+                    "en": "The text says that at a market there is an exchange of various information between makers and buyers, and \"above all, people gather at markets because they are drawn to that\"."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "以下は、ある会社の販売担当者に届いたメールである。"
+                },
+                {
+                  "type": "text",
+                  "text": "セカノ{株式会社|かぶしきがいしゃ}\n販売課　若村健次様\n\nいつもお世話になっております。\n11月10日に納品していただくコピー機の見積もり書を受け取りました。\n内容を{確認|かくにん}しましたところ、商品代金とは別に設置費用が含まれています。\n11月中は設置費用が無料となるサービス期間のため、支払いは必要なかったのではないでしょうか。ご{確認|かくにん}のうえ電話かメールで至急ご連絡いただきたく、お願いいたします。\nコピー機の納品は予定どおりお願いいたします。\n\n春下商事\n営業課　月島良子\nryoko_tsukishima@harushita.co.jp"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q55",
+                  "prompt": "このメールで問い合わせていることは何か。",
+                  "options": [
+                    "11月10日にコピー機を納品できるかどうか。",
+                    "サービス期間はいつ終了するのか。",
+                    "設置費用を支払う必要があるかどうか。",
+                    "商品代金について、いつ連絡をもらえるのか。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Báo giá có tính phí lắp đặt, nhưng trong tháng 11 phí lắp đặt được miễn, nên người viết hỏi \"có phải không cần trả khoản đó không\" và nhờ kiểm tra rồi liên lạc lại.",
+                    "en": "The quote includes an installation fee, but installation is free during November, so the writer asks whether that payment is really necessary and requests a reply after checking."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "{誰|だれ}かの才能というものを人はふつうどういうときに感じるだろうか。何かすばらしい作品、何かすぐれた仕事や処理を見たときだ。才能がある人物を目にしたときに、オーラ（注1）のようなものが見えてその人に才能があると確信するわけではない。\nだから、現実の成果や行動を見て、そのすばらしい結果の{前提|ぜんてい}として才能があったはずだと{類推|るいすい}して（注2）いるわけだ。したがって、前もって（注3）才能があるとかないとか決して言うことはできない。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） オーラ：ここでは、独特な{雰囲気|ふんいき}\n（注2） {類推|るいすい}する：ここでは、判断する\n（注3） 前もって：事前に"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q56",
+                  "prompt": "才能について、筆者の考えに合うのはどれか。",
+                  "options": [
+                    "結果にかかわらず、才能のある人は{雰囲気|ふんいき}から感じ取れる。",
+                    "独特な{雰囲気|ふんいき}があって結果も出していれば、才能があると言える。",
+                    "人の才能の有無は結果だけでは判断できない。",
+                    "人の才能の有無は結果を見なければ判断できない。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Tác giả cho rằng ta nhìn thành quả, hành động thực tế rồi suy ra là người đó có tài; vì vậy không thể nói trước là có tài hay không. Tức là phải xem kết quả mới đánh giá được.",
+                    "en": "The author says we infer talent from actual results and actions, so we can never say in advance whether someone has talent; talent can only be judged by seeing results."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "type": "reading-mid",
+          "instruction": "次の(1)から(3)の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "以下は若い人たちに向けて書かれた文章である。"
+                },
+                {
+                  "type": "text",
+                  "text": "私は、なにかを知るため、料理するために費やす（注1）時間が、その長さが大切だと思っている。知りたいことがあって、すぐにわからなければ、その疑問はずっと頭の{片隅|かたすみ}に残っている。こびりついて（注2）いる。わからない間、もしかしたらこうではないか、ああではないか、と想像力が働く。これが答えだと思って確かめるとまた違う。そうすると再び、こうではないか、ああではいないか、と想像する…。この{飽|あ}くなき（注3）プロセスによってこそ、想像力が養われていく。\nインターネットはすぐに答えを得られるので便利な反面、「なんでかな」「こうではないかな」と思って疑問を抱え込み、自らそれなりに考えてみるという時間を少なくしている。これでは想像力が働く場面がない。\nこの、すぐに答えが返ってくるという時間感覚は、人々にどんな{影響|えいきょう}を{及|およ}ぼす（注4）だろうか。\n興味というのは、わからないことから{湧|わ}いてくるものだ。最初からすべてわかっていたら、それは知識の対象にはなるだろうが、興味を持つ対象にはならないだろう。「わからない」部分があるからこそ、「知りたい」という欲求が{湧|わ}くのである。（中略）\nどれくらい自分の中で問いや疑問を{維持|いじ}し続けられるか。この「わからない時間」に{耐|た}え、しかもそれを楽しむという習慣を、私たちはもっと大切にすべきだし、若い読者はぜひいまから心して（注5）おいて欲しいと思う。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） 費やす：使う\n（注2） こびりつく：ここでは、消えずに残る\n（注3） {飽|あ}くなき：ここでは、いつまでも続く\n（注4） {及|およ}ぼす：ここでは、与える\n（注5） 心する：心に留める"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q57",
+                  "prompt": "インターネットで調べることについて、筆者はどのように述べているか。",
+                  "options": [
+                    "なんでも答えがわかるので、不必要なことまで知ってしまう。",
+                    "有力な情報に{影響|えいきょう}されて、自分自身の考えが持てなくなる。",
+                    "想像力を働かせられず、インターネットに頼りがちになる。",
+                    "答えが簡単に得られるので、想像力を働かせる機会がない。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Tác giả viết: Internet tiện vì có ngay câu trả lời, nhưng lại làm giảm thời gian tự suy nghĩ, \"như thế thì không có lúc nào trí tưởng tượng được vận động\".",
+                    "en": "The author writes that the internet is convenient because answers come immediately, but it reduces the time we spend thinking for ourselves, so \"there is no occasion for the imagination to work\"."
+                  }
+                },
+                {
+                  "id": "q58",
+                  "prompt": "筆者が言いたいことは何か。",
+                  "options": [
+                    "興味の対象を広げていけば、「知りたい」という気持ちが持ち続けられる。",
+                    "わからないことを考え続けていれば、考えることが楽しめるようになる。",
+                    "すぐに答えを得ようとせずに、考え続けることを楽しむべきだ。",
+                    "正しい答えにたどり着くには、「わからない時間」に{耐|た}えるべきだ。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Ở đoạn cuối tác giả nói nên coi trọng thói quen chịu đựng \"khoảng thời gian chưa biết\" và còn tận hưởng nó, thay vì lấy ngay câu trả lời.",
+                    "en": "In the last paragraph the author says we should value the habit of enduring \"the time of not knowing\" and even enjoying it, rather than getting answers right away."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "食事、睡眠、活動など、毎日はほぼ規則正しい生活をしていると、およそ決まった時刻に空腹を感じ、眠け（注1）を{催|もよお}しますが、これは生体に{備|そな}わった（注2）リズムによるものです。\n地球は24時間で一回転するので、昼と夜の周期が生まれ、野生の（注3）動物たちはその周期に逆らわずに生きています。昼行性の動物は昼間に活動して夜間は休息するという生活で、夜行性の動物はこの逆です。人間は昼行性の動物ですが、機械文明の発達した現在、照明により室内の明暗を調節できるので、昼夜の周期（リズム）とは無関係に生きているように見えます。しかし、自然界の昼夜のリズムは人間の体に{備|そな}わっているリズムに影響し、自分の意志とは無関係に体の調子が{制御|せいぎょ}（注4）されている部分があります。\n[[食事の時刻が近づいても空腹を感じない場合]]は、前の食事や間食（注5）を食べ過ぎているなど、何か原因があると思います。そのようなときに「食べたくないから」と言って食事を抜いてしまうと、今度はまた次の食事になる前におなかがすいてしまい、何か食べてしまう結果、また食べたくないという{悪循環|あくじゅんかん}に{陥|おちい}って（注6）しまうことになります。そうならないためには、食欲がなくても少しだけ食べて自分自身の気持ちに「食事をした」と、けり（注7）をつけることも大切です。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） 眠けを{催|もよお}す：眠くなる\n（注2） {備|そな}わる：もともとある\n（注3） 野生の：自然の中で生きている\n（注4） {制御|せいぎょ}する：コントロールする\n（注5） 間食：食事と食事の間に食べる物\n（注6） {陥|おちい}る：ここでは、落ちる\n（注7） けり：ここでは、区切り"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q59",
+                  "prompt": "人間の体のリズムについて、筆者はどのように述べているか。",
+                  "options": [
+                    "照明の技術が発達して昼夜を問わず行動できるようになっても、自然界の昼夜のリズムの{影響|えいきょう}を受けている。",
+                    "照明により昼夜の区別があいまいになったことで、自然界の昼夜のリズムに逆らって不規則になっている。",
+                    "技術が発達した現在でも、動物と同様に、自身の意志より自然界の昼夜のリズムのほうが{影響|えいきょう}が大きい。",
+                    "技術が発達した結果、動物とは異なり、自然界の昼夜のリズムの{影響|えいきょう}を受けずに生きられるようになっている。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Nhờ đèn chiếu sáng, con người trông như sống không liên quan đến chu kỳ ngày đêm, \"nhưng nhịp ngày đêm của tự nhiên vẫn ảnh hưởng đến nhịp vốn có trong cơ thể con người\".",
+                    "en": "Thanks to lighting, humans seem to live independently of the day-night cycle, \"but the natural day-night rhythm still affects the rhythm built into the human body\"."
+                  }
+                },
+                {
+                  "id": "q60",
+                  "prompt": "筆者によると、[[食事の時刻が近づいても空腹を感じない場合]]はどうすればいいか。",
+                  "options": [
+                    "無理に食べないで、食事をしたと思い込むようにする。",
+                    "食欲がわかない原因を考えて、いろいろな食べ方を試してみる。",
+                    "食事をしたいという気持ちになるまで、少しずつ食べるようにする。",
+                    "食事をしたいという気持ちになるために、少しでも食べるようにする。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Bỏ bữa sẽ dẫn đến vòng luẩn quẩn (đói trước bữa sau, ăn vặt, rồi lại không muốn ăn). Để tránh điều đó, tác giả khuyên dù không thèm ăn cũng nên ăn một chút để tự \"chốt\" là đã ăn, giúp nhịp ăn uống trở lại bình thường.",
+                    "en": "Skipping the meal leads to a vicious circle (getting hungry before the next meal, snacking, then not wanting to eat again). To avoid this, the author advises eating at least a little even without appetite, to mark that \"I have eaten\" and keep the eating rhythm normal."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ひと言で人間関係と言っても、友人関係や異性関係、家族関係などさまざまです。しかし、こうした人間関係に関わる{悩|なや}みには[[共通すること]]があるようです。\nそのひとつは、人との関係についての悩みには、「自分ではどうにもならない感じ」があることです。人間関係の{悩|なや}みには、「相手しだい」という面が大きいのです。「相手がこうなってくれないと、どうにもならない」とか「相手がこういう人だから、こちらには何もできない」などという感じになることが多いようなのです。\n（中略）\n相手しだいの{状況|じょうきょう}を何とか解決しようとすると、時に人は「自分を変えよう」と努力します。しかし、その{状況|じょうきょう}を解決するためだけに努力して変化しようとすると、「自分を見失う（注1）」という状態になりやすいのです。\n自分を見失った状態は、かえって苦しく、実際に起きている事態にも何も変化をもたらさない（注2）か、あるいは、ますます悪くしがちです。自分を見失わずに進んでいくなかで、正面から思い{悩|なや}み、そして結果的に自然に自分が変わってゆくという形での「変化」でなければ、うまくはいかないようです。実は、そうした変化は、一般に「成長」と呼ばれるのです。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） ～を見失う：～が見えなくなる\n（注2） もたらす：ここでは、起こす"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q61",
+                  "prompt": "[[共通すること]]として筆者が述べているのはどれか。",
+                  "options": [
+                    "自分にも相手にも原因があると感じられること。",
+                    "自分では解決できそうにないと感じられること。",
+                    "相手に原因があっても、自分が悪いと感じられること。",
+                    "相手が変わっても解決しないと感じられること。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Điểm chung đầu tiên được nêu là các phiền muộn về quan hệ con người đều có \"cảm giác bản thân mình không làm gì được\" (phụ thuộc vào đối phương).",
+                    "en": "The first common point the author gives is that worries about relationships come with \"a feeling that there is nothing I can do about it myself\", because it depends on the other person."
+                  }
+                },
+                {
+                  "id": "q62",
+                  "prompt": "筆者の考えに合うのはどれか。",
+                  "options": [
+                    "{悩|なや}みと真剣に向き合うことが、自分が変わることにつながる。",
+                    "{悩|なや}みがあっても、自分が変わらないでいることが大切だ。",
+                    "{悩|なや}んでばかりいては、自分をいい方向に変化させられない。",
+                    "自分を変えようと努力していれば、自然に{悩|なや}みを解決できる。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Tác giả nói chỉ khi trăn trở trực diện mà không đánh mất bản thân, rồi kết quả là bản thân tự nhiên thay đổi, thì mọi việc mới suôn sẻ; sự thay đổi đó gọi là \"trưởng thành\".",
+                    "en": "The author says things only work out when you face your worries head-on without losing yourself and, as a result, naturally change; such change is called \"growth\"."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "人間にとって、どのくらいの規模のコミュニティーで暮らすのが合っているのか。実は、それが{脳|のう}の大きさから{推定|すいてい}できるという説がある。\n人間の{脳|のう}は700万年前、チンパンジー（注1）との共通祖先と分かれた後も、ずっと小さいままだった。200万年前にやっとゴリラの{脳|のう}サイズ500ccを{超|こ}えて大きくなりはじめ、40～60万年前までには3倍に増加して現代人の{脳|のう}サイズに達する。でも、人間が言葉を話すようになったのは約7万年前だというので、{脳|のう}は言葉を話すことによって大きくなったのではないということになる。\nではなんのために大きくなったのか。人間以外の{霊長類|れいちょうるい}（注2）で{脳|のう}の大きさに関係しそうな特徴から調べてみると、それぞれの種が示す集団の平均サイズがきれいに正の相関（注3）を示すことがわかった。つまり、集団サイズが大きいほど、仲間の数が多いほど、{脳|のう}が大きくなっているのだ。\nそれを現代人の{脳|のう}サイズにあてはめると、私たちの{脳|のう}の大きさに対応する集団規模は150人だということがわかった。（中略）今、都市に暮らす私たちは数千人、数万人規模のコミュニティーで暮らしているが、実際信頼関係を築いてつき合っている人の数は150人程度なのかもしれない。\n私はそれを、{年賀状|ねんがじょう}を出すときにリストに頼らず思い浮かべられる人の顔の数ではないかと思う。それは、言葉でも文字でもなく、いっしょに何かを体験した、共有した経験によって記憶に収められている人の数である。つまりその数が、{互酬性|ごしゅうせい}（注4）にもとづいて自分よりよき関係を保ちたいと思う社会の規模なのだ。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） チンパンジー：{猿|さる}と同じ種類の動物\n（注2） {霊長類|れいちょうるい}：{猿|さる}や人間などの動物の種類\n（注3） 正の相関：ここでは、片方が増えるにつれてもう一方も増えるという関係\n（注4） {互酬性|ごしゅうせい}：ここでは、互いに助け合う性質"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q63",
+                  "prompt": "人間の{脳|のう}について、筆者が述べていることに合うのはどれか。",
+                  "options": [
+                    "700万年前から大きくなりはじめ、200万年前にゴリラの{脳|のう}より大きくなった。",
+                    "200万年前から大きくなりはじめ、7万年前に現代人の{脳|のう}と同じ大きさになった。",
+                    "言葉を話しはじめる前に、現代人の{脳|のう}と同じ大きさになった。",
+                    "言葉を話しはじめたころ、ゴリラの{脳|のう}より大きくなった。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Não đạt kích thước của người hiện đại vào khoảng 40–60 vạn năm trước, còn con người bắt đầu nói khoảng 7 vạn năm trước, tức là não đã lớn như hiện nay trước khi biết nói.",
+                    "en": "The brain reached modern size by 400,000–600,000 years ago, while humans began to speak only about 70,000 years ago, so it reached its present size before language."
+                  }
+                },
+                {
+                  "id": "q64",
+                  "prompt": "150人という数について、筆者はどのように考えているか。",
+                  "options": [
+                    "共有した経験によって記憶に残り、信頼関係が築ける人の数である。",
+                    "人間がよりよく生きるために必要な人の数である。",
+                    "都市での生活で誰もが知り合うことのできる人の数である。",
+                    "言葉や文字を使えば記憶でき、信頼してつき合える人の数である。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Tác giả cho rằng 150 là số người thực sự xây dựng quan hệ tin cậy, và là số người được lưu trong trí nhớ nhờ \"kinh nghiệm đã cùng chia sẻ\", không phải nhờ lời nói hay chữ viết.",
+                    "en": "The author sees 150 as the number of people we actually build trust with, remembered \"through shared experiences\" rather than through words or writing."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "type": "integrated",
+          "instruction": "次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "heading",
+                  "text": "A"
+                },
+                {
+                  "type": "text",
+                  "text": "子供が成長していくうえで失敗の経験は大事だ。だが子供が失敗したときに、親が子供の行動を責めると、子供は「自分が悪いことをしたんだ」と思い、失敗を隠すようになってしまう。また、失敗したくないという気持ちが強くなりチャレンジすることをやめてしまうだろう。\n子供が失敗したときは、責めるのではなく、子供と{一緒|いっしょ}になぜできなかったのか、どうすればうまくいくのかを考えることが大切だ。それでも分からない場合にはアドバイスをすればいい。子供と{一緒|いっしょ}に考えるようにすれば、自身で次のセテップを考える習慣が身についていく。失敗の経験を次に生かせるように導くことが何よりも大切だ。"
+                },
+                {
+                  "type": "heading",
+                  "text": "B"
+                },
+                {
+                  "type": "text",
+                  "text": "子供は失敗の経験を重ねながら強い精神力を身につけていくものだ。そのため、子供が失敗したときは、親は助けたい気持ちを{我慢|がまん}して見守ることが大切だ。親が手助けしなければ、子供は自身で{試行錯誤|しこうさくご}しながら何がいけなかったのか、次に成功するために何が必要かを考えようとする。その経験が心を強くしていくのだ。\n子供が失敗すると責める親がいるが、それでは子供は自分の行動に自信が持てなくなり、失敗することを恐れて、チャレンジする前からあきらめるようになってしまう。子供が失敗の経験を生かして成長するには、親は責めることもアドバイスもしないほうがいい。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q65",
+                  "prompt": "失敗を親に責められた子供について、AとBが共通して述べているのはどれか。",
+                  "options": [
+                    "失敗したことを親に話さなくなる。",
+                    "新しいことをやってみようと思わなくなる。",
+                    "自分が失敗したことを認めたくなくなる。",
+                    "自分のしていることに自信を持てなくなる。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "A nói trẻ sẽ \"thôi không thử thách nữa\", B nói trẻ sẽ \"bỏ cuộc ngay cả trước khi thử thách\". Cả hai đều cho rằng trẻ sẽ không muốn thử điều mới.",
+                    "en": "A says the child \"will stop taking on challenges\", and B says the child \"will give up even before trying\". Both say the child will no longer want to try new things."
+                  }
+                },
+                {
+                  "id": "q66",
+                  "prompt": "子供が失敗したときの親の対応のしかたについて、AとBはどのようにアドバイスしているか。",
+                  "options": [
+                    "AもBも、なぜ失敗したのか子供自身に考えさせればいいと述べている。",
+                    "AもBも、子供とともに改善方法を試してみるといいと述べている。",
+                    "Aは子供と{一緒|いっしょ}に原因と改善方法を考えるといいと述べ、Bは子供自身が原因と改善方法を考えるのを見守るといいと述べている。",
+                    "Aは失敗を次に生かす方法をアドバイスするといいと述べ、Bは子供自身で対処できないことだけを手助けすればいいと述べている。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "A khuyên cùng con suy nghĩ vì sao không làm được và làm thế nào thì sẽ suôn sẻ. B khuyên cha mẹ kìm lòng, đứng nhìn để con tự thử và tự nghĩ, không trách cũng không khuyên.",
+                    "en": "A advises thinking together with the child about why it failed and how to succeed. B advises parents to hold back and watch while the child works out the cause and what to do, with neither blame nor advice."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "type": "reading-long",
+          "instruction": "次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "愛を歌にすることに特有の（注1）利点は何かあるのでしょうか。ここで注目したいのは、歌詞は情報が少ないという点です。\nドラマや小説には複数の人物が登場し、それぞれの登場人物は、年齢・性別・容姿・職業といった特徴で区別されます。さらに、物語が進むにつれ、この人物はこういう場面ではこんな感じで行動する、こういう性格・{人柄|ひとがら}をしている、といったことが具体的に明らかになっていきます。そのため、登場人物が発するセフリは、かなり具体化された人物の気持ちの表れとして{鑑賞|かんしょう}されるでしょう。\nしかし、具体化されるからこそ、登場人物と鑑賞者との違いも明らかになってしまいます。「自分はこの人の言うことには共感できない（注2）」ということも出てくるわけです。もちろん、登場人物と鑑賞者に共通点が多くあれば、そのセフリは自分の体験にぴったりなものとして私物化されるでしょう。ですが、自分と何の共通点もない人物のセフリは自分の気持ちを代弁する（注3）ものにはならないわけです。\nこれに対しラブソング（注4）の歌詞は、ドラマのセフリと同じく他人の気持ちを表明した（注5）ものですが、表明している人物に関する情報がそう多くありません。{誰|だれ}が{誰|だれ}を好きになって具体的にどう行動したということは言われておらず、「愛に落ちたら人はこういうことをする」という一般的な傾向が{描|えが}かれています。\n確かに、歌手や作詞家の{人柄|ひとがら}を知っていれば、歌手や作詞家という具体的な人物の気持ちの表明として歌詞を鑑賞することになるでしょうが、歌はドラマとは違って作品内に特定の人物に関する詳しい情報が描かれていません。むしろ、ラブソングの歌詞から得られる情報は、多くの人に当てはまる一般的／抽象的なものです。そして、こうした情報の少なさのために、ラブソングの歌詞はドラマのセフリよりも私物化しやすいものになっているでしょう。自分に当てはめやすくなっているのです。その点でラブソングは、他の芸術よりも多くの人の共感を得やすいものになっていると言えます。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1） 特有の：特徴的な\n（注2） 共感する：同じ気持ちになる\n（注3） {代弁|だいべん}する：ここでは、代わりに伝える\n（注4） ラブソング：愛をテーマにした歌\n（注5） 表明する：表す"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q67",
+                  "prompt": "ドラマや小説について、筆者はどのように述べているか。",
+                  "options": [
+                    "物語が進むにしたがって、登場人物の気持ちが理解できなくなる。",
+                    "場面や行動より登場人物の気持ちが優先されていて、かえって分かりにくい。",
+                    "登場人物の気持ちが具体的に{描|えが}かれているので、物語の展開が分かりやすい。",
+                    "登場人物が詳しく{描|えが}かれているので、それぞれの人物が具体的にイメージできる。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Nhân vật trong phim, tiểu thuyết được phân biệt bằng tuổi, giới tính, ngoại hình, nghề nghiệp, và tính cách, con người họ dần được làm rõ một cách cụ thể.",
+                    "en": "Characters in dramas and novels are distinguished by age, gender, appearance and occupation, and their personalities become concretely clear as the story goes on."
+                  }
+                },
+                {
+                  "id": "q68",
+                  "prompt": "筆者によると、愛の歌の歌詞と比べてドラマや小説のセフリの不利な点は何か。",
+                  "options": [
+                    "{鑑賞者|かんしょうしゃ}が登場人物と同じ気持ちになれなければ、作品が理解できない点。",
+                    "登場人物の気持ちに注目しすぎて、{鑑賞者|かんしょうしゃ}は自分との共通点に気づけない点。",
+                    "登場人物と共通点がなければ、{鑑賞者|かんしょうしゃ}は登場人物と同じ気持ちになれない点。",
+                    "登場人物と共通点が多くても、{鑑賞者|かんしょうしゃ}が登場人物の気持ちを理解するのは難しい点。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Vì nhân vật được cụ thể hóa nên sự khác biệt với người xem cũng rõ ra: lời thoại của nhân vật không có điểm chung với mình thì không thể nói hộ cảm xúc của mình (không đồng cảm được).",
+                    "en": "Because characters are concrete, differences from the viewer become clear: the lines of a character who has nothing in common with you cannot speak for your feelings, so you cannot empathize."
+                  }
+                },
+                {
+                  "id": "q69",
+                  "prompt": "愛の歌の歌詞について、筆者はどのように考えているか。",
+                  "options": [
+                    "歌手や作詞家の情報が少ないほうが、{鑑賞者|かんしょうしゃ}が自分のこととして理解できる。",
+                    "特定の人物を想像しにくく、{鑑賞者|かんしょうしゃ}が自由に自身の気持ちを重ねられる。",
+                    "抽象的なものよりも具体的なもののほうが、{鑑賞者|かんしょうしゃ}に受け入れられる。",
+                    "一般的な体験が詳細に{描|えが}かれており、{鑑賞者|かんしょうしゃ}が親しみを感じられる。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Lời bài hát tình yêu ít thông tin về một nhân vật cụ thể, chỉ mô tả xu hướng chung, nên người nghe dễ \"biến thành của mình\" và dễ áp vào bản thân.",
+                    "en": "Love song lyrics give little information about any specific person and describe only general tendencies, so listeners can easily make them their own and apply them to themselves."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 14,
+          "type": "info-search",
+          "instruction": "右のページは、ある定期船会社のホームページに載っている案内である。下の問いに対する答えとして最もよいものを、１・２・３・４から一つ選ぶなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "image",
+                  "src": "/de-thi/n2/de-2025-12/dokkai-14.png",
+                  "alt": "丸山汽船　岩根島への船の旅　運賃と予約のご案内"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "q70",
+                  "prompt": "中村さんは、4歳の娘と一緒に、夏野港から岩根島に行こうと思っている。なるべく安く行きたいが、いすには座りたい。中村さんたちの運賃はいくらになるか。",
+                  "options": [
+                    "中村さん2,960円、娘1,480円",
+                    "中村さん2,960円、娘は無料",
+                    "中村さん5,020円、娘2,510円",
+                    "中村さん5,020円、娘は無料"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Hạng 2 không có ghế, nên hạng có ghế rẻ nhất là hạng 1: người lớn tuyến Natsuno–Iwane là 5.020 yên. Trẻ dưới 6 tuổi miễn phí, nên con gái 4 tuổi không mất tiền.",
+                    "en": "Second class has no seats, so the cheapest class with seats is first class: 5,020 yen for an adult on the Natsuno route. Children under 6 travel free, so the 4-year-old pays nothing."
+                  }
+                },
+                {
+                  "id": "q71",
+                  "prompt": "ユーキさんは、10月22日（月）に赤木港を出発する船で、岩根島に行こうと思っている。予約のしかたとして合っているのはどれか。",
+                  "options": [
+                    "10月20日（土）の17時30分までに、丸山{汽船|きせん}本社に電話する。",
+                    "10月20日（土）の17時30分までに、赤木港発着所に電話する。",
+                    "10月21日（日）の17時までに、丸山{汽船|きせん}本社に電話する。",
+                    "10月21日（日）の17時までに、赤木港発着所に電話する。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Đặt chỗ nhận đến ngày làm việc trước ngày khởi hành. Văn phòng cảng Akagi làm việc mỗi ngày 9–17 giờ, nên có thể gọi đến 17 giờ ngày 21/10 (CN). Trụ sở chính nghỉ Chủ nhật, thứ Bảy chỉ làm đến 12 giờ, nên phương án 1, 3 sai.",
+                    "en": "Bookings are accepted until the business day before departure. The Akagi Port office is open daily 9:00–17:00, so you can call it by 17:00 on Sunday, Oct 21. The head office is closed on Sundays and open only until 12:00 on Saturdays, so options 1 and 3 are wrong."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
