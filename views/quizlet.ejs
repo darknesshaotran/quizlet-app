@@ -15,15 +15,16 @@
     <title><%= t('study.pageTitle', { type: t('type.' + type), level: level.toUpperCase() }) %></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1/dist/confetti.browser.min.js"></script>
 </head>
 <body class="page-study">
     <%- include('index.ejs') %>
 
-    <div class="container" id="app">
+    <div class="container lv-<%= level %>" id="app">
         <h2>
+            <span class="study-level-badge"><%= level.toUpperCase() %></span>
             <%= isUnlearned ? t('study.headUnlearned') : (isLearned ? t('study.headLearned') : t('study.headNormal')) %>
             <%= t('type.' + type) %> - <%= level.toUpperCase() %>
         </h2>
@@ -598,8 +599,8 @@ function renderBehindCard() {
     if (!next) { behind.classList.add('is-empty'); behind.innerHTML = ''; return; }
     behind.classList.remove('is-empty');
     const front = next.kanji || next.structure || '';
-    const reading = (next.kanji && next.furigana && isFuriganaVisible()) ? `<p>(${next.furigana})</p>` : '';
-    behind.innerHTML = `<h3>${front}</h3>${reading}`;
+    const reading = (next.kanji && next.furigana && isFuriganaVisible()) ? `<p>(${escHtml(next.furigana)})</p>` : '';
+    behind.innerHTML = `<h3 lang="ja">${escHtml(front)}</h3>${reading}`;
 }
 function resetBehindCard() {
     const behind = document.getElementById('card-behind');
@@ -620,6 +621,109 @@ function saveLastStudy(done) {
             ts: Date.now()
         }));
     } catch (e) {}
+}
+
+// ==== Mặt sau thẻ: tách nghĩa / ví dụ thành từng khối cho dễ đọc ====
+// Dữ liệu ví dụ có nhiều kiểu ("□ romaji - 日本語 - dịch", "日本語 - dịch", "1. 日本語。(dịch)"...).
+// Dòng nào không nhận ra được kiểu thì hiện nguyên văn như cũ -> không bao giờ mất nội dung.
+function escHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+}
+const JP_CHAR = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\u3005\uff10-\uff19]/g;
+const LATIN_CHAR = /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/g;
+// Phần lớn là chữ Nhật? (để không nhận nhầm câu giải thích tiếng Việt có lẫn 1-2 chữ Nhật)
+function mostlyJapanese(s) {
+    const jp = (s.match(JP_CHAR) || []).length;
+    const lat = (s.match(LATIN_CHAR) || []).length;
+    return jp > 0 && jp >= lat;
+}
+
+function parseExampleItem(raw) {
+    const item = raw.replace(/^\s*[-–]\s*/, '').trim();
+    if (!item) return null;
+    // Kiểu ngữ pháp: "1. 日本語の文。(Bản dịch)"
+    const m = item.match(/^(?:\d+[.)．]\s*)?([\s\S]*[\u3040-\u30ff\u3400-\u9fff\u3005。、！？」』）〜~])\s*[（(]([\s\S]+)[)）]\s*$/);
+    if (m && mostlyJapanese(m[1])) return { jp: m[1].trim(), tr: m[2].trim() };
+    // Kiểu "romaji - 日本語 - dịch" / "日本語 - dịch" / "日本語 : dịch"
+    // Ưu tiên tách theo " - "; chỉ khi không có mới tách theo ":" (tránh cắt nhầm dấu ":" trong câu giải thích)
+    let parts = item.split(/\s*\n\s*-\s*|\s+-\s+/).map(x => x.trim()).filter(Boolean);
+    if (parts.length < 2) parts = item.split(/\s+[:：]\s*|\s*[:：]\s+/).map(x => x.trim()).filter(Boolean);
+    if (parts.length >= 2) {
+        const i = parts.findIndex(mostlyJapanese);
+        if (i >= 0 && i < parts.length - 1 && !mostlyJapanese(parts[i + 1])) {
+            return {
+                romaji: i > 0 ? parts.slice(0, i).join(' ') : '',
+                jp: parts[i],
+                tr: parts.slice(i + 1).join(' - ')
+            };
+        }
+    }
+    return { raw: item };
+}
+
+function buildExamplesHtml(example) {
+    let items;
+    if (example.indexOf('□') >= 0) items = example.split('□');
+    else if (/\n\s*\n/.test(example)) items = example.split(/\n\s*\n/);
+    else items = example.split(/\n/);
+    const parsed = items.map(parseExampleItem).filter(Boolean);
+    // Không tách được câu nào -> giữ nguyên khối chữ như trước
+    if (!parsed.some(p => p.jp)) return `<div class="cb-ex-raw">${escHtml(example.trim())}</div>`;
+    return '<ul class="cb-examples">' + parsed.map(p => p.jp
+        ? `<li class="cb-ex"><span class="cb-ex-jp" lang="ja">${escHtml(p.jp)}</span>` +
+          (p.romaji ? `<span class="cb-ex-romaji">${escHtml(p.romaji)}</span>` : '') +
+          `<span class="cb-ex-tr">${escHtml(p.tr)}</span></li>`
+        : `<li class="cb-ex cb-ex-plain">${escHtml(p.raw)}</li>`
+    ).join('') + '</ul>';
+}
+
+const MEANING_LABEL = /^(Ý nghĩa|Nghĩa|Cách dùng|Lưu ý|Chú ý|Meaning|Usage|Note|Notes)\s*[:：]\s*/i;
+function buildMeaningHtml(meaning) {
+    let text = meaning.trim();
+    let pos = '';
+    // Từ loại ở đầu: "(danh từ) ●..." / "(noun) ●..."
+    const pm = text.match(/^[（(]([^()（）]{2,40})[)）]\s*(?=●|\S)/);
+    if (pm && !mostlyJapanese(pm[1])) { pos = pm[1]; text = text.slice(pm[0].length).trim(); }
+    let body;
+    const lines = text.split(/\n/).map(x => x.trim()).filter(Boolean);
+    if (lines.length > 1 && lines.some(l => MEANING_LABEL.test(l))) {
+        // Ngữ pháp: "Ý nghĩa: ..." + "Cách dùng: ..." -> mỗi phần 1 khối có nhãn
+        body = lines.map((l, idx) => {
+            const lm = l.match(MEANING_LABEL);
+            if (!lm) return `<p class="cb-meaning-line">${escHtml(l)}</p>`;
+            const cls = idx === 0 ? 'cb-meaning-main' : 'cb-meaning-line';
+            return `<p class="${cls}"><span class="cb-label">${escHtml(lm[1])}</span>${escHtml(l.slice(lm[0].length))}</p>`;
+        }).join('');
+    } else {
+        const bullets = text.split('●').map(x => x.trim()).filter(Boolean);
+        if (text.indexOf('●') >= 0 && bullets.length > 1) {
+            body = '<ol class="cb-senses">' + bullets.map(b => `<li>${escHtml(b.replace(/^\d+[.．]\s*/, ''))}</li>`).join('') + '</ol>';
+        } else {
+            const plain = text.replace(/^●\s*/, '');
+            body = `<p class="cb-meaning-main${plain.length > 90 ? ' is-long' : ''}">${escHtml(plain)}</p>`;
+        }
+    }
+    return (pos ? `<span class="cb-pos">${escHtml(pos)}</span>` : '') + body;
+}
+
+function buildBackHtml(card, f) {
+    const head = f.kanji || card.structure || '';
+    if (!head && !f.meaning && !f.example) return `<div class="cb"><p>${T('study.noDetail')}</p></div>`;
+    const isGrammar = typeKey === 'ngu-phap';
+    let html = '<div class="cb">';
+    html += `<div class="cb-head"><span class="cb-word" lang="ja">${escHtml(head)}</span>`;
+    if (f.furigana && !isGrammar) html += `<span class="cb-reading" lang="ja">${escHtml(f.furigana)}</span>`;
+    if (f.hanviet) html += `<span class="cb-hanviet" title="${escHtml(T('study.hanviet'))}">${escHtml(f.hanviet)}</span>`;
+    html += '</div>';
+    if (f.furigana && isGrammar) {
+        html += `<div class="cb-section"><span class="cb-section-title">${T('study.structure')}</span>` +
+                `<div class="cb-structure" lang="ja">${escHtml(f.furigana)}</div></div>`;
+    }
+    if (f.meaning) html += `<div class="cb-section cb-meaning">${buildMeaningHtml(f.meaning)}</div>`;
+    if (f.example && f.example.trim()) {
+        html += `<div class="cb-section"><span class="cb-section-title">${T('study.examples')}</span>${buildExamplesHtml(f.example)}</div>`;
+    }
+    return html + '</div>';
 }
 
 function renderCard() {
@@ -669,19 +773,16 @@ function renderCard() {
     const meaning = card.meaning || '';
     const example = card.example || '';
 
+    const chip = `<span class="card-chip">${levelKey.toUpperCase()} · ${T('type.' + typeKey)}</span>`;
+    const flipHint = `<span class="card-flip-hint">↻ ${T('study.tapToFlip')}</span>`;
     if (kanji) {
-        const furiganaHtml = (furigana && isFuriganaVisible()) ? `<p>(${furigana})</p>` : '';
-        document.getElementById('card-front').innerHTML = `<h3>${kanji}</h3>${furiganaHtml}${speakBtnHtml(card)}`;
+        const furiganaHtml = (furigana && isFuriganaVisible()) ? `<p>(${escHtml(furigana)})</p>` : '';
+        document.getElementById('card-front').innerHTML = `${chip}<h3 lang="ja">${escHtml(kanji)}</h3>${furiganaHtml}${speakBtnHtml(card)}${flipHint}`;
     } else {
-        document.getElementById('card-front').innerHTML = `<h3>${card.structure || ''}</h3>${speakBtnHtml(card)}`;
+        document.getElementById('card-front').innerHTML = `${chip}<h3 lang="ja">${escHtml(card.structure || '')}</h3>${speakBtnHtml(card)}${flipHint}`;
     }
 
-    let backHtml = '';
-    if (hanviet) backHtml += `<p><strong>${T('study.hanviet')}</strong> ${hanviet}</p>`;
-    if (meaning) backHtml += `<p style="white-space: pre-line;"><strong>${T('study.meaning')}</strong> ${meaning}</p>`;
-    if (example) backHtml += `<p style="white-space: pre-line;"><small style="color: var(--card-back-muted);">${example}</small></p>`;
-
-    document.getElementById('card-back').innerHTML = speakBtnHtml(card) + (backHtml || `<p>${T('study.noDetail')}</p>`);
+    document.getElementById('card-back').innerHTML = speakBtnHtml(card) + buildBackHtml(card, { kanji, furigana, hanviet, meaning, example });
 
     updateUndoButton();
     saveSession();

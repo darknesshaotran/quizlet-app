@@ -1779,3 +1779,200 @@ h1, h2, h3 {
     .wotd-kanji { min-width: 76px; padding: 6px 10px 6px 0; }
     .wotd-meaning { font-size: 17px; }
 }
+
+/* =========================================================
+   MÀN HỌC: thẻ có màu theo cấp độ + mặt sau chia khối
+   (màu --lv lấy từ .lv-n1..n5 gắn trên #app)
+   ========================================================= */
+.page-study #app { --lv: var(--gold); --lv-soft: rgba(201,162,77,0.12); }
+.page-study #app.lv-n5 { --lv: #2f9c72; --lv-soft: rgba(47,156,114,0.12); }
+.page-study #app.lv-n4 { --lv: #2b8a9e; --lv-soft: rgba(43,138,158,0.12); }
+.page-study #app.lv-n3 { --lv: #c9892d; --lv-soft: rgba(201,137,45,0.13); }
+.page-study #app.lv-n2 { --lv: #c2525f; --lv-soft: rgba(194,82,95,0.12); }
+.page-study #app.lv-n1 { --lv: #7b5cc4; --lv-soft: rgba(123,92,196,0.13); }
+
+.study-level-badge {
+    display: inline-block;
+    vertical-align: 3px;
+    margin-right: 6px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--lv);
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 0.6em;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+.page-study .study-progress-fill { background: linear-gradient(90deg, var(--lv-soft), var(--lv)); }
+
+/* ---- Mặt trước ---- */
+.page-study .card-front {
+    background:
+        linear-gradient(var(--lv), var(--lv)) top / 100% 4px no-repeat,
+        radial-gradient(520px 260px at 50% 0%, var(--lv-soft), transparent 65%),
+        var(--paper-alt);
+    padding-bottom: 40px; /* chừa chỗ cho dòng "Chạm để lật" */
+}
+.page-study .card-front h3,
+.page-study .card-behind h3 {
+    font-family: 'Noto Serif JP', var(--font-heading);
+    font-weight: 600;
+    font-size: clamp(34px, 9vw, 58px);
+    line-height: 1.25;
+    letter-spacing: 1px;
+}
+.page-study .card-front p {
+    display: inline-block;
+    padding: 3px 14px;
+    border-radius: 999px;
+    background: var(--lv-soft);
+    color: var(--lv);
+    font-weight: 700;
+    text-align: center;
+}
+.card-chip {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--paper);
+    color: var(--ink-soft);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    pointer-events: none;
+}
+.card-flip-hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* ---- Mặt sau ---- */
+.page-study .card-back {
+    align-items: stretch;
+    text-align: left;
+    padding: 18px 20px 20px;
+    background:
+        linear-gradient(var(--lv), var(--lv)) top / 100% 4px no-repeat,
+        linear-gradient(160deg, var(--card-back-bg-1) 0%, var(--card-back-bg-2) 100%);
+}
+.cb { display: flex; flex-direction: column; gap: 12px; margin: auto 0; } /* nội dung ngắn thì nằm giữa, dài thì cuộn từ đầu */
+.cb > p { text-align: center; }
+
+.cb-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
+    padding: 2px 48px 10px 0; /* chừa chỗ nút 🔊 */
+    border-bottom: 1px dashed rgba(201,162,77,0.45);
+}
+.cb-word {
+    font-family: 'Noto Serif JP', var(--font-heading);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--card-back-text);
+    overflow-wrap: anywhere;
+}
+.cb-reading { font-size: 15px; font-weight: 700; color: var(--lv); }
+.cb-hanviet {
+    padding: 2px 9px;
+    border-radius: 6px;
+    background: rgba(201,162,77,0.16);
+    color: var(--card-back-muted);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.cb-section { display: flex; flex-direction: column; gap: 6px; }
+.cb-section-title,
+.cb-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--card-back-muted);
+}
+.cb-label { display: block; margin-bottom: 2px; }
+
+.cb-pos {
+    align-self: flex-start;
+    padding: 1px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--lv);
+    color: var(--lv);
+    font-size: 11.5px;
+    font-weight: 800;
+}
+.cb-meaning p { margin: 0; }
+.cb-meaning-main {
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+    color: var(--card-back-text);
+}
+.cb-meaning-main.is-long { font-size: 16px; font-weight: 700; }
+.cb-meaning-line { font-size: 14.5px; line-height: 1.55; margin-top: 6px !important; }
+.cb-senses {
+    margin: 0;
+    padding-left: 22px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+.cb-senses li + li { margin-top: 4px; }
+.cb-senses li::marker { color: var(--lv); font-weight: 800; }
+
+.cb-structure {
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.5);
+    border: 1px solid rgba(201,162,77,0.35);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+:root[data-theme="dark"] .cb-structure { background: rgba(255,255,255,0.05); }
+
+.cb-examples { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.cb-ex {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 12px;
+    border-left: 3px solid var(--lv);
+    border-radius: 0 10px 10px 0;
+    background: rgba(255,255,255,0.45);
+}
+:root[data-theme="dark"] .cb-ex { background: rgba(255,255,255,0.05); }
+.cb-ex-jp { font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--card-back-text); }
+.cb-ex-romaji { font-size: 12px; font-style: italic; color: var(--card-back-muted); }
+.cb-ex-tr { font-size: 14px; line-height: 1.45; color: var(--card-back-muted); }
+.cb-ex-plain,
+.cb-ex-raw { font-size: 14px; line-height: 1.55; color: var(--card-back-muted); white-space: pre-line; }
+.cb-ex-raw { padding: 8px 12px; border-radius: 10px; background: rgba(255,255,255,0.45); }
+:root[data-theme="dark"] .cb-ex-raw { background: rgba(255,255,255,0.05); }
+
+@media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
+    .page-study .card-back { padding: 14px 14px 16px; }
+    .cb-word { font-size: 21px; }
+    .cb-meaning-main { font-size: 17px; }
+    .cb-ex-jp { font-size: 15px; }
+}
+
+/* Máy tính (có chuột): thẻ cao hơn chút để mặt sau đủ chỗ cho nghĩa + ví dụ */
+@media (hover: hover) and (min-width: 601px) {
+    .page-study .card-stack .card-scene { height: 330px; }
+}
