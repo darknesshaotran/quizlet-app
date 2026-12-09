@@ -4,8 +4,8 @@ Express 4 + EJS app for JLPT study (flashcards, quiz, mock tests), deployed on V
 
 ## Mock tests (thi thử JLPT)
 
-Code: `api/jlpt.js` (load, strip answers, grade), routes in `api/server.js` (`/thi-thu`, `/thi-thu/:level/:slug`, `POST /api/thi-thu/:level/:slug/check|submit`), views `views/tests.ejs` + `views/test.ejs`, styles at the end of `public/style.css`.
-Results are NOT saved anywhere (owner's decision). Answers never reach the browser before grading.
+Code: `api/jlpt.js` (load, strip answers, grade), routes in `api/server.js` (`/thi-thu`, `/thi-thu/:level/:slug`, `POST /api/thi-thu/:level/:slug/check|submit`, `DELETE /api/thi-thu/:level/:slug/history`), score history `api/testHistory.js`, views `views/tests.ejs` + `views/test.ejs`, styles at the end of `public/style.css`.
+Score history: logged-in users → Supabase table `user_test_results` (one row per submit, written only by the server from its own grading on `/submit`; RLS on, select-own policy, no client writes). Logged-out users → browser localStorage `jlptHistory` (not migrated on login). Shown on the test start screen, result screen (vs. last attempt) and list cards. "Redo missed questions" rounds are never saved. Answers never reach the browser before grading.
 
 ### Adding a test = 1 JSON file (+ images). No code change needed.
 

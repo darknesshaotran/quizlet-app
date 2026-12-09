@@ -35,12 +35,13 @@
             <div class="tests-body-inner">
             <div class="tests-grid">
                 <% list.forEach(function (tst) { %>
-                <a class="test-card" href="/thi-thu/<%= level %>/<%= tst.slug %>">
+                <a class="test-card" href="/thi-thu/<%= level %>/<%= tst.slug %>" data-test="<%= level %>/<%= tst.slug %>">
                     <span class="test-card-title"><%= tst.title %></span>
                     <% if (tst.description) { %><span class="test-card-desc"><%= tst.description %></span><% } %>
                     <span class="test-card-tags">
                         <% tst.sections.forEach(function (s) { %><span class="test-tag"><%= s %></span><% }); %>
                     </span>
+                    <span class="test-card-hist" hidden></span>
                     <span class="test-card-meta">
                         <span><%= t('test.questions', { n: tst.questionCount }) %></span>
                         <% if (tst.timeLimitMin) { %><span>⏱ <%= t('test.minutes', { n: tst.timeLimitMin }) %></span><% } %>
@@ -93,6 +94,29 @@
                     if (r.bottom > window.innerHeight) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }, 320);
             });
+        });
+        // Điểm đã làm: đã đăng nhập -> tóm tắt từ tài khoản (server gửi sẵn); chưa -> localStorage (xem views/test.ejs)
+        var ACCOUNT =<%- JSON.stringify(typeof history !== 'undefined' && history ? history : null) %>;
+        var hist = {};
+        if (!ACCOUNT) try { hist = JSON.parse(localStorage.getItem('jlptHistory') || '{}') || {}; } catch (e) {}
+        Array.prototype.forEach.call(document.querySelectorAll('.test-card[data-test]'), function (card) {
+            var id = card.getAttribute('data-test'), sum = null;
+            if (ACCOUNT) sum = ACCOUNT[id] || null;
+            else if (Array.isArray(hist[id]) && hist[id].length) {
+                sum = { last: hist[id][hist[id].length - 1], best: Math.max.apply(null, hist[id].map(function (h) { return h.score; })) };
+            }
+            var going = false;
+            try { going = !!localStorage.getItem('jlptTest:' + id); } catch (e) {}
+            if (!sum && !going) return;
+            var el = card.querySelector('.test-card-hist'), html = '';
+            if (sum) {
+                var last = sum.last, best = sum.best;
+                html += '<span class="tch-last ' + (last.passed ? 'is-pass' : 'is-fail') + '">' + T('test.histLast', { s: last.score, m: last.max }) + '</span>' +
+                        '<span class="tch-best">🏆 ' + T('test.histBest', { s: best, m: last.max }) + '</span>';
+            }
+            if (going) html += '<span class="tch-going">● ' + T('test.inProgress') + '</span>';
+            el.innerHTML = html;
+            el.hidden = false;
         });
         if (hash) { var t = document.getElementById('lv-head-' + hash); if (t) t.scrollIntoView({ block: 'start' }); }
     })();

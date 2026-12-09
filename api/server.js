@@ -10,6 +10,7 @@ const supabaseAdmin = require('./config/supabaseAdmin');
 const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext } = require('./middleware/auth');
 const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
 const jlpt = require('./jlpt');
+const testHistory = require('./testHistory');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
@@ -197,15 +198,27 @@ app.get('/quiz/:type/:level', (req, res) => {
     res.render('quiz', { type, level, cards: localizeCards(cards, req.lang) });
 });
 
-// ===== Thi thử JLPT (đề + đáp án trong data/de-thi, chấm ở server, KHÔNG lưu kết quả) =====
-app.get('/thi-thu', (req, res) => {
-    res.render('tests', { tests: jlpt.listTests(req.lang), levels: jlpt.LEVELS });
+// ===== Thi thử JLPT (đề + đáp án trong data/de-thi, chấm ở server) =====
+// Lịch sử điểm: đã đăng nhập -> bảng user_test_results (api/testHistory.js); chưa đăng nhập -> localStorage.
+// history = null nghĩa là trang dùng localStorage.
+app.get('/thi-thu', async (req, res) => {
+    let history = null;
+    if (req.user) {
+        try { history = await testHistory.summary(req.user.id); }
+        catch (e) { console.error('test history summary:', e.message); }
+    }
+    res.render('tests', { tests: jlpt.listTests(req.lang), levels: jlpt.LEVELS, history });
 });
 
-app.get('/thi-thu/:level/:slug', (req, res) => {
+app.get('/thi-thu/:level/:slug', async (req, res) => {
     const test = jlpt.loadTest(req.params.level, req.params.slug);
     if (!test) return res.status(404).send(req.t('test.notFound'));
-    res.render('test', { test: jlpt.publicTest(test, req.lang) });
+    let history = null;
+    if (req.user) {
+        try { history = await testHistory.forTest(req.user.id, test.level, req.params.slug); }
+        catch (e) { console.error('test history:', e.message); }
+    }
+    res.render('test', { test: jlpt.publicTest(test, req.lang), history });
 });
 
 // Luyện tập: chấm từng câu ngay khi chọn
@@ -217,11 +230,32 @@ app.post('/api/thi-thu/:level/:slug/check', (req, res) => {
     res.json(r);
 });
 
-// Nộp bài: chấm cả đề, trả điểm + đáp án + giải thích
-app.post('/api/thi-thu/:level/:slug/submit', (req, res) => {
+// Nộp bài: chấm cả đề, trả điểm + đáp án + giải thích. Đã đăng nhập thì lưu kết quả vào lịch sử (saved: true).
+app.post('/api/thi-thu/:level/:slug/submit', async (req, res) => {
     const test = jlpt.loadTest(req.params.level, req.params.slug);
     if (!test) return res.status(404).json({ error: 'not found' });
-    res.json(jlpt.grade(test, (req.body || {}).answers, req.lang));
+    const body = req.body || {};
+    const r = jlpt.grade(test, body.answers, req.lang);
+    r.saved = false;
+    if (req.user) {
+        try {
+            await testHistory.record(req.user.id, test.level, req.params.slug, body.mode, r, body.answers, body.durationSec);
+            r.saved = true;
+        } catch (e) { console.error('test history record:', e.message); }
+    }
+    res.json(r);
+});
+
+// Xoá lịch sử làm 1 đề của tài khoản đang đăng nhập
+app.delete('/api/thi-thu/:level/:slug/history', requireAuth, async (req, res) => {
+    const test = jlpt.loadTest(req.params.level, req.params.slug);
+    if (!test) return res.status(404).json({ error: 'not found' });
+    try {
+        await testHistory.clear(req.user.id, test.level, req.params.slug);
+        res.json({ ok: true });
+    } catch (e) {
+        res.status(500).json({ error: e.message });
+    }
 });
 
 // Trang Dashboard tổng quan (tiến độ N1-N5, streak, tổng số từ đã học) — BẮT BUỘC đăng nhập
