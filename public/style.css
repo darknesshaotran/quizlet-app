@@ -2644,3 +2644,36 @@ h1, h2, h3 {
     .navbar > .nav-item.is-active > a,
     .navbar > .nav-item.is-active > .nav-btn { box-shadow: inset 3px 0 0 var(--gold); }
 }
+
+/* ---- Thi thử, chế độ sách: lật kiểu gập giấy (public/test-book.js -> _setPoint) ---- */
+.bk-shadow-wrap, .bk-flap-wrap { position: absolute; inset: 0; pointer-events: none; display: none; }
+.book.is-turning .bk-shadow-wrap, .book.is-turning .bk-flap-wrap { display: block; }
+.bk-shadow-wrap { z-index: 25; overflow: hidden; border-radius: 4px 14px 14px 4px; }
+/* Bóng của tờ đang gập đổ lên trang bên dưới, đậm nhất ngay đường gấp */
+.bk-shadow {
+    position: absolute; left: 0; top: 0; height: 400%; transform-origin: 0 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.34), rgba(0,0,0,0.12) 30%, rgba(0,0,0,0) 100%);
+}
+.bk-flap-wrap { z-index: 35; overflow: hidden; filter: drop-shadow(0 3px 12px rgba(0,0,0,0.30)); } /* không thò ra ngoài khung sách (tránh làm trang cuộn ngang) */
+.bk-flap {
+    position: absolute; left: 0; top: 0; width: 100%; height: 100%; transform-origin: 0 0;
+    background: var(--paper-alt); overflow: hidden; border-radius: 4px 14px 14px 4px;
+}
+/* Chữ của mặt trước in xuyên qua giấy: bản sao lật ngược, rất mờ */
+.bk-flap-ink { position: absolute; inset: 0; opacity: 0.1; filter: blur(0.3px); }
+.bk-flap-ink .bp-front { backface-visibility: visible; -webkit-backface-visibility: visible; box-shadow: none; border-color: transparent; background: none; }
+/* Độ cong của tờ giấy: tối ở nếp gấp, sáng phần phồng, hơi tối về phía mép */
+.bk-flap-shade {
+    position: absolute; left: 0; top: 0; height: 400%; transform-origin: 0 0;
+    background: linear-gradient(to right,
+        rgba(0,0,0,0.20) 0%, rgba(0,0,0,0.04) 10%, rgba(255,255,255,0.45) 28%,
+        rgba(255,255,255,0.10) 55%, rgba(0,0,0,0.05) 82%, rgba(0,0,0,0.12) 100%);
+    opacity: var(--curl, 1);
+}
+:root[data-theme="dark"] .bk-flap-shade {
+    background: linear-gradient(to right,
+        rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.10) 12%, rgba(255,255,255,0.10) 30%,
+        rgba(255,255,255,0.02) 55%, rgba(0,0,0,0.12) 85%, rgba(0,0,0,0.25) 100%);
+}
+:root[data-theme="dark"] .bk-flap-wrap { filter: drop-shadow(0 3px 14px rgba(0,0,0,0.55)); }
+:root[data-theme="dark"] .bk-shadow { background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.2) 30%, rgba(0,0,0,0) 100%); }
