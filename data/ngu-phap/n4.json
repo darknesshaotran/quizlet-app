@@ -1,1 +1,682 @@
-[]
+[
+  {
+    "id": "1",
+    "kanji": "～んです",
+    "furigana": "Thể thông thường（普通形）+ んです（「～だ」→ なんです）",
+    "example": "1. おもしろいデザインの靴ですね。どこで買ったんですか。(Đôi giày của anh/chị có kiểu thiết kế thật thú vị. Anh/chị mua ở đâu đó?)",
+    "meaning": "Ý nghĩa: Dùng để hỏi/giải thích lý do, tình huống (～のです trong văn nói)",
+    "meaning_en": "Meaning: Used to ask about or explain a reason or situation (spoken form of ～のです)",
+    "example_en": "1. おもしろいデザインの靴ですね。どこで買ったんですか。(Your shoes have such an interesting design. Where did you buy them?)",
+    "furigana_en": "Plain form（普通形）+ んです（「～だ」→ なんです）"
+  },
+  {
+    "id": "2",
+    "kanji": "～ていただけませんか",
+    "furigana": "Vて + いただけませんか",
+    "example": "1. いい先生を紹介していただけませんか。(Anh/chị giới thiệu cho tôi một giáo viên tốt được không?)",
+    "meaning": "Ý nghĩa: Cho tôi ~ có được không?",
+    "meaning_en": "Meaning: Could you please ~ for me?",
+    "example_en": "1. いい先生を紹介していただけませんか。(Could you introduce me to a good teacher?)",
+    "furigana_en": "Vて + いただけませんか"
+  },
+  {
+    "id": "3",
+    "kanji": "～たらいいですか",
+    "furigana": "Từ nghi vấn + Vたら + いいですか",
+    "example": "1. A: どこでカメラをかったらいいですか。B: ABCストアが安いですよ。(A: Tôi nên mua máy ảnh ở đâu thì tốt? B: Cửa hàng ABC rẻ đấy.)",
+    "meaning": "Ý nghĩa: Tôi nên/phải ~ (từ nghi vấn)",
+    "meaning_en": "Meaning: Where/what/how... should I ~? (with a question word)",
+    "example_en": "1. A: どこでカメラをかったらいいですか。B: ABCストアが安いですよ。(A: Where should I buy a camera? B: The ABC Store is cheap.)",
+    "furigana_en": "Question word + Vたら + いいですか"
+  },
+  {
+    "id": "4",
+    "kanji": "可能形（Thể khả năng）",
+    "furigana": "Nhóm 1: う → える; Nhóm 2: る → られる; Nhóm 3 (bất quy tắc): する → できる, 来る → こられる",
+    "example": "1. 書く（かく）→ 書ける (viết)\n2. 食べる（たべる）→ 食べられる (ăn) (食べれる)\n3. する → できる、来る（くる）→ こられる",
+    "meaning": "Ý nghĩa: Thể khả năng (có thể làm ~)",
+    "meaning_en": "Meaning: Potential form (can do ~)",
+    "example_en": "1. 書く（かく）→ 書ける (write)\n2. 食べる（たべる）→ 食べられる (eat) (colloquial: 食べれる)\n3. する → できる、来る（くる）→ こられる",
+    "furigana_en": "Group 1: う → える; Group 2: る → られる; Group 3 (irregular): する → できる, 来る → こられる"
+  },
+  {
+    "id": "5",
+    "kanji": "～ほうがいいです",
+    "furigana": "Vた + ほうがいいです: Nên làm gì\nVない + ほうがいいです: Không nên làm gì",
+    "example": "1. かぜなら、くすりをすぐ飲んだほうがいいですよ。(Nếu bị cảm thì cậu nên uống thuốc ngay đi.)\n2. 毎日運動したほうがいいです。(Hàng ngày anh/chị nên vận động.)",
+    "meaning": "Ý nghĩa: Nên/không nên... (khuyên nhủ người khác)",
+    "meaning_en": "Meaning: Should / should not... (giving advice to someone)",
+    "example_en": "1. かぜなら、くすりをすぐ飲んだほうがいいですよ。(If you have a cold, you should take some medicine right away.)\n2. 毎日運動したほうがいいです。(You should exercise every day.)",
+    "furigana_en": "Vた + ほうがいいです: should do\nVない + ほうがいいです: should not do"
+  },
+  {
+    "id": "6",
+    "kanji": "～のに",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ thêm な)・N (bỏ だ thêm な) + のに、~",
+    "example": "1. このレストランは安いのに、けっこうおいしいです。(Nhà hàng này tuy rẻ nhưng khá ngon.)\n2. 春なのに、まだ寒いです。(Mặc dù đã là mùa xuân rồi nhưng vẫn lạnh.)\n3. 約束をしたのに、彼女はきませんでした。(Tôi đã hẹn với cô ấy, thế mà cô ấy không đến.)",
+    "meaning": "Ý nghĩa: Mặc dù\nCách dùng: Mệnh đề sau biểu thị kết quả trái mệnh đề trước.",
+    "meaning_en": "Meaning: Even though / despite\nUsage: The second clause shows a result contrary to the first clause (even though ~).",
+    "example_en": "1. このレストランは安いのに、けっこうおいしいです。(This restaurant is cheap, yet it's quite good.)\n2. 春なのに、まだ寒いです。(Even though it's already spring, it's still cold.)\n3. 約束をしたのに、彼女はきませんでした。(Even though we had an appointment, she didn't come.)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ, add な)・N (drop だ, add な) + のに、~"
+  },
+  {
+    "id": "7",
+    "kanji": "～ながら",
+    "furigana": "V1（bỏ ます）+ ながら + V2",
+    "example": "1. 音楽を聞きながら食事します。(Tôi vừa ăn cơm vừa nghe nhạc.)",
+    "meaning": "Ý nghĩa: Vừa làm V1 vừa làm V2\nCách dùng: V2 là động từ chính.",
+    "meaning_en": "Meaning: Doing V1 while doing V2\nUsage: V2 is the main verb.",
+    "example_en": "1. 音楽を聞きながら食事します。(I eat while listening to music.)",
+    "furigana_en": "V1 (ます-stem) + ながら + V2"
+  },
+  {
+    "id": "8",
+    "kanji": "～ています（Thói quen）",
+    "furigana": "Vて + います",
+    "example": "1. 毎朝ジョギングをしています。(Tôi chạy bộ hàng sáng.)",
+    "meaning": "Ý nghĩa: Chỉ một hành động lặp đi lặp lại theo thói quen",
+    "meaning_en": "Meaning: Indicates an action repeated habitually",
+    "example_en": "1. 毎朝ジョギングをしています。(I go jogging every morning.)",
+    "furigana_en": "Vて + います"
+  },
+  {
+    "id": "9",
+    "kanji": "～し、～し",
+    "furigana": "Thể thông thường + し、thể thông thường + し",
+    "example": "1. 鈴木さんはピアノも弾けるし、歌も歌えるし、ダンスもできます。(Anh Suzuki vừa có thể đánh đàn piano, vừa có thể hát và vừa có thể khiêu vũ.)",
+    "meaning": "Ý nghĩa: Liệt kê hai nội dung tương đồng nhau cùng một chủ đề.",
+    "meaning_en": "Meaning: Lists similar points on the same topic (and also..., and...).",
+    "example_en": "1. 鈴木さんはピアノも弾けるし、歌も歌えるし、ダンスもできます。(Mr. Suzuki can play the piano, sing, and dance as well.)",
+    "furigana_en": "Plain form + し、plain form + し"
+  },
+  {
+    "id": "10",
+    "kanji": "～ています（Trạng thái kết quả）",
+    "furigana": "Vて + います",
+    "example": "1. まどが割れています。(Cửa sổ bị vỡ.)",
+    "meaning": "Ý nghĩa: Diễn tả trạng thái phát sinh với tư cách kết quả của động tác hoặc hành động được biểu thị bởi động từ.",
+    "meaning_en": "Meaning: Expresses a state that exists as the result of the action expressed by the verb.",
+    "example_en": "1. まどが割れています。(The window is broken.)",
+    "furigana_en": "Vて + います"
+  },
+  {
+    "id": "11",
+    "kanji": "～てしまいました／～てしまいます",
+    "furigana": "Vて + しまいました／しまいます",
+    "example": "1. シュミットさんが持って来たワインはみんなで飲んでしまいました。(Mọi người đã uống hết phần rượu vang mà anh Schmidt mang đến.)\n2. 昼ごはんまでにレポートを書いてしまいます。(Cho đến trước bữa cơm, tôi sẽ viết xong bản báo cáo.)",
+    "meaning": "Ý nghĩa: ～てしまいました: diễn tả động tác hoặc việc đó đã kết thúc, hoàn thành\n～てしまいます: diễn tả động tác hoặc việc đó sẽ kết thúc ở tương lai",
+    "meaning_en": "Meaning: ～てしまいました: the action or matter has finished, been completed\n～てしまいます: the action or matter will be finished in the future",
+    "example_en": "1. シュミットさんが持って来たワインはみんなで飲んでしまいました。(Everyone drank up all the wine Mr. Schmidt brought.)\n2. 昼ごはんまでにレポートを書いてしまいます。(I'll finish writing the report before lunch.)",
+    "furigana_en": "Vて + しまいました／しまいます"
+  },
+  {
+    "id": "12",
+    "kanji": "～てあります",
+    "furigana": "N1 に N2 が Vてあります\nN2 は N1 に Vてあります (dùng khi muốn đưa N2 lên làm chủ ngữ)",
+    "example": "1. 机の上にメモがおいてあります。(Ở trên bàn có để tờ giấy ghi chú.)",
+    "meaning": "Ý nghĩa: Diễn tả trạng thái còn hiện hữu như một kết quả đã phát sinh do một hành động của ai đó\nCách dùng: Động từ dùng là ngoại động từ.",
+    "meaning_en": "Meaning: Expresses a state that remains as the result of someone's action\nUsage: The verb used is a transitive verb.",
+    "example_en": "1. 机の上にメモがおいてあります。(A memo has been left on the desk.)",
+    "furigana_en": "N1 に N2 が Vてあります\nN2 は N1 に Vてあります (used when making N2 the subject)"
+  },
+  {
+    "id": "13",
+    "kanji": "～ておきます",
+    "furigana": "Vて + おきます",
+    "example": "1. 旅行のまえに、切符をかっておきます。(Trước khi đi du lịch tôi mua sẵn vé.)",
+    "meaning": "Ý nghĩa: Làm sẵn cái gì.",
+    "meaning_en": "Meaning: Do something in advance.",
+    "example_en": "1. 旅行のまえに、切符をかっておきます。(I'll buy the tickets in advance before the trip.)",
+    "furigana_en": "Vて + おきます"
+  },
+  {
+    "id": "14",
+    "kanji": "まだ～",
+    "furigana": "まだ + thể khẳng định",
+    "example": "1. まだ雨が降っています。(Trời vẫn đang mưa.)",
+    "meaning": "Ý nghĩa: Vẫn còn",
+    "meaning_en": "Meaning: Still",
+    "example_en": "1. まだ雨が降っています。(It's still raining.)",
+    "furigana_en": "まだ + affirmative form"
+  },
+  {
+    "id": "15",
+    "kanji": "意向形（Thể ý định）",
+    "furigana": "Nhóm 1: chuyển đuôi い sang お sau đó thêm う (かきます → かこう); Nhóm 2: thêm よう vào sau thể ます (たべます → たべよう); Nhóm 3: します → しよう, きます → こよう",
+    "example": "1. かきます → かこう、いそぎます → いそごう\n2. たべます → たべよう、みます → みよう\n3. します → しよう、きます → こよう",
+    "meaning": "Ý nghĩa: Thể ý định (dạng ý chí: định ~ / cùng ~ nào)",
+    "meaning_en": "Meaning: Volitional form (intend to ~ / let's ~)",
+    "example_en": "1. かきます → かこう、いそぎます → いそごう\n2. たべます → たべよう、みます → みよう\n3. します → しよう、きます → こよう",
+    "furigana_en": "Group 1: change the ending い to お, then add う (かきます → かこう); Group 2: add よう after the ます-stem (たべます → たべよう); Group 3: します → しよう, きます → こよう"
+  },
+  {
+    "id": "16",
+    "kanji": "～（よ）うと思っています",
+    "furigana": "Động từ thể ý định + と思っています",
+    "example": "1. 週末は海へ行こうと思っています。(Tôi đang định cuối tuần này đi biển.)",
+    "meaning": "Ý nghĩa: Đang dự định làm gì",
+    "meaning_en": "Meaning: Am thinking of / planning to do something",
+    "example_en": "1. 週末は海へ行こうと思っています。(I'm thinking of going to the beach this weekend.)",
+    "furigana_en": "Volitional form + と思っています"
+  },
+  {
+    "id": "17",
+    "kanji": "～つもりです",
+    "furigana": "Vる / Vない + つもりです",
+    "example": "1. くにへ帰っても、日本語の勉強を続けるつもりです。(Khi về nước rồi, tôi dự định vẫn tiếp tục học tiếng Nhật.)\n2. あしたからはたばこを吸わないつもりです。(Tôi dự định từ mai sẽ không hút thuốc lá nữa.)",
+    "meaning": "Ý nghĩa: Dự định làm gì, dự định không làm gì",
+    "meaning_en": "Meaning: Intend to do something / intend not to do something",
+    "example_en": "1. くにへ帰っても、日本語の勉強を続けるつもりです。(Even after I go back to my country, I intend to keep studying Japanese.)\n2. あしたからはたばこを吸わないつもりです。(I intend to stop smoking from tomorrow.)",
+    "furigana_en": "Vる / Vない + つもりです"
+  },
+  {
+    "id": "18",
+    "kanji": "～よていです",
+    "furigana": "Vる / Nの + よていです",
+    "example": "1. ７月の終わりにドイツへ出張するよていです。(Theo kế hoạch thì cuối tháng 7 tôi đi công tác ở Đức.)\n2. 旅行は１週間ぐらいのよていです。(Chuyến du lịch theo dự định kéo dài 1 tuần.)",
+    "meaning": "Ý nghĩa: Dự định, kế hoạch làm gì.",
+    "meaning_en": "Meaning: Plan / schedule to do something.",
+    "example_en": "1. ７月の終わりにドイツへ出張するよていです。(I'm scheduled to go on a business trip to Germany at the end of July.)\n2. 旅行は１週間ぐらいのよていです。(The trip is planned to last about a week.)",
+    "furigana_en": "Vる / Nの + よていです"
+  },
+  {
+    "id": "19",
+    "kanji": "まだ～ていません",
+    "furigana": "まだ + Vていません",
+    "example": "1. 銀行はまだ開いていません。(Ngân hàng chưa mở cửa.)",
+    "meaning": "Ý nghĩa: Diễn tả một hành động chưa phát sinh tại thời điểm nói.",
+    "meaning_en": "Meaning: Expresses an action that has not yet happened at the time of speaking (not yet).",
+    "example_en": "1. 銀行はまだ開いていません。(The bank isn't open yet.)",
+    "furigana_en": "まだ + Vていません"
+  },
+  {
+    "id": "20",
+    "kanji": "～でしょう",
+    "furigana": "V thông thường / Aい / Aな（bỏ だ）/ N（bỏ だ）+ でしょう",
+    "example": "1. あしたは雨が降るでしょう。(Ngày mai có lẽ trời mưa.)",
+    "meaning": "Ý nghĩa: Biểu đạt suy đoán của người nói về một việc.",
+    "meaning_en": "Meaning: Expresses the speaker's conjecture about something (probably).",
+    "example_en": "1. あしたは雨が降るでしょう。(It will probably rain tomorrow.)",
+    "furigana_en": "V plain form / Aい / Aな (drop だ) / N (drop だ) + でしょう"
+  },
+  {
+    "id": "21",
+    "kanji": "～かもしれません",
+    "furigana": "V thông thường / Aい / Aな（bỏ だ）/ N（bỏ だ）+ かもしれません",
+    "example": "1. やくそくの時間に間に合わないかもしれません。(Có thể tôi sẽ không kịp giờ hẹn.)",
+    "meaning": "Ý nghĩa: Nói về tình huống dù ít khả năng nhưng vẫn xảy ra.",
+    "meaning_en": "Meaning: Talks about a situation that is not very likely but could still happen (might, may).",
+    "example_en": "1. やくそくの時間に間に合わないかもしれません。(I might not make it in time for the appointment.)",
+    "furigana_en": "V plain form / Aい / Aな (drop だ) / N (drop だ) + かもしれません"
+  },
+  {
+    "id": "22",
+    "kanji": "～ましょう",
+    "furigana": "V（bỏ ます）+ ましょう",
+    "example": "1. A: エンジンの音がおかしいんですが。B: そうですね。故障かもしれません。ちょっとしらべましょう。(A: Tiếng động cơ nghe lạ quá. B: Ừ nhỉ. Có thể bị hỏng rồi. Để tôi xem thử.)",
+    "meaning": "Ý nghĩa: Tôi làm gì cho bạn nhé? (người nói làm)",
+    "meaning_en": "Meaning: Shall I do ~ for you? / Let me ~ (the speaker does it)",
+    "example_en": "1. A: エンジンの音がおかしいんですが。B: そうですね。故障かもしれません。ちょっとしらべましょう。(A: The engine sounds strange. B: You're right. It might be broken. Let me take a look.)",
+    "furigana_en": "V (ます-stem) + ましょう"
+  },
+  {
+    "id": "23",
+    "kanji": "命令形・禁止形（Thể mệnh lệnh và thể cấm chỉ）",
+    "furigana": "Thể mệnh lệnh: Nhóm 1: chuyển đuôi い sang え (かきます → かけ); Nhóm 2: thêm ろ vào sau thể ます (たべます → たべろ; ngoại lệ: くれます → くれ); Nhóm 3: します → しろ, きます → こい\nThể cấm chỉ: Vる + な",
+    "example": "1. かきます → かけ、よみます → よめ\n2. たべます → たべろ、みます → みろ (Ngoại lệ: くれます → くれ)\n3. します → しろ、きます → こい\n4. 入るな (Cấm vào!)",
+    "meaning": "Ý nghĩa: Thể mệnh lệnh (hãy làm ~!) và thể cấm chỉ (cấm làm ~!)",
+    "meaning_en": "Meaning: Imperative form (do ~!) and prohibitive form (don't ~!)",
+    "example_en": "1. かきます → かけ、よみます → よめ\n2. たべます → たべろ、みます → みろ (Exception: くれます → くれ)\n3. します → しろ、きます → こい\n4. 入るな (No entry!)",
+    "furigana_en": "Imperative: Group 1: change the ending い to え (かきます → かけ); Group 2: add ろ after the ます-stem (たべます → たべろ; exception: くれます → くれ); Group 3: します → しろ, きます → こい\nProhibitive: Vる + な"
+  },
+  {
+    "id": "24",
+    "kanji": "～は～といういみです",
+    "furigana": "X は Y といういみです",
+    "example": "1. ［立入禁止］ははいるなといういみです。(\"Tachi-iri kinshi\" có nghĩa là cấm vào.)",
+    "meaning": "Ý nghĩa: X có nghĩa là Y",
+    "meaning_en": "Meaning: X means Y",
+    "example_en": "1. ［立入禁止］ははいるなといういみです。(\"Tachi-iri kinshi\" means \"no entry\".)",
+    "furigana_en": "X は Y といういみです"
+  },
+  {
+    "id": "25",
+    "kanji": "～といっていました",
+    "furigana": "Câu / Vる + といっていました",
+    "example": "1. 田中さんは「あした休みます」といっていました。(Anh Tanaka nói rằng \"ngày mai tôi sẽ nghỉ\".)",
+    "meaning": "Ý nghĩa: Dùng để trích dẫn lại lời nói của người thứ 3",
+    "meaning_en": "Meaning: Used to quote what a third person said (said that...)",
+    "example_en": "1. 田中さんは「あした休みます」といっていました。(Mr. Tanaka said, \"I'll be off tomorrow.\")",
+    "furigana_en": "Sentence / Vる + といっていました"
+  },
+  {
+    "id": "26",
+    "kanji": "～と伝えていただけませんか",
+    "furigana": "Câu / Vる + と伝えていただけませんか",
+    "example": "1. ワンさんに「あとで電話をください」と伝えていただけませんか。(Anh/chị có thể nhắn lại với anh Wang là tí nữa hãy gọi điện cho tôi có được không?)",
+    "meaning": "Ý nghĩa: Nhờ truyền đạt lại lời nhắn một cách lịch sự",
+    "meaning_en": "Meaning: Politely asks someone to pass on a message",
+    "example_en": "1. ワンさんに「あとで電話をください」と伝えていただけませんか。(Could you tell Mr. Wang to call me later?)",
+    "furigana_en": "Sentence / Vる + と伝えていただけませんか"
+  },
+  {
+    "id": "27",
+    "kanji": "～とおりに",
+    "furigana": "V1た / Nの + とおりに、V2",
+    "example": "1. わたしがやったとおりに、やってください。(Hãy làm theo đúng như tôi đã làm.)\n2. せんのとおりに、紙を切ってください。(Hãy cắt giấy theo đúng đường kẻ.)",
+    "meaning": "Ý nghĩa: Thực hiện V2 theo đúng V1 hoặc N",
+    "meaning_en": "Meaning: Do V2 exactly as in V1 or N",
+    "example_en": "1. わたしがやったとおりに、やってください。(Please do it exactly as I did.)\n2. せんのとおりに、紙を切ってください。(Please cut the paper along the line.)",
+    "furigana_en": "V1た / Nの + とおりに、V2"
+  },
+  {
+    "id": "28",
+    "kanji": "～あとで",
+    "furigana": "V1た / Nの + あとで、V2",
+    "example": "1. 新しいのを買ったあとで、なくした時計が見つかりました。(Sau khi mua cái đồng hồ mới thì tôi tìm thấy cái đồng hồ đã mất.)\n2. 仕事のあとで、飲みにいきませんか。(Sau khi xong việc anh/chị có đi uống với tôi không?)",
+    "meaning": "Ý nghĩa: Sau ... thì V2 xảy ra",
+    "meaning_en": "Meaning: After ..., V2 happens",
+    "example_en": "1. 新しいのを買ったあとで、なくした時計が見つかりました。(After I bought a new one, I found the watch I had lost.)\n2. 仕事のあとで、飲みにいきませんか。(Would you like to go for a drink after work?)",
+    "furigana_en": "V1た / Nの + あとで、V2"
+  },
+  {
+    "id": "29",
+    "kanji": "条件形（Thể điều kiện）",
+    "furigana": "Nhóm 1: đổi đuôi い sang え rồi thêm ば (かきます → かけば); Nhóm 2: thêm れば vào sau thể ます (たべます → たべれば); Nhóm 3: します → すれば, きます → くれば; Vない → なければ; Aい: い → ければ; Aな: bỏ な + なら; N + なら",
+    "example": "1. かきます → かけば、いそぎます → いそげば\n2. たべます → たべれば\n3. します → すれば、きます → くれば\n4. いかない → いかなければ",
+    "meaning": "Ý nghĩa: Thể điều kiện (nếu ~ thì ~)\nCách dùng: Khi tạo thể điều kiện từ dạng phủ định của động từ (Vない) ta thêm [なければ] vào. Tính từ đuôi い: đổi đuôi [い] thành [ければ]. Tính từ đuôi な: bỏ đuôi [な] và thêm [なら]. Danh từ: thêm [なら] vào.",
+    "meaning_en": "Meaning: Conditional form (if ~, then ~)\nUsage: To make the conditional from a verb's negative form (Vない), add [なければ]. い-adjectives: change the ending [い] to [ければ]. な-adjectives: drop [な] and add [なら]. Nouns: add [なら].",
+    "example_en": "1. かきます → かけば、いそぎます → いそげば\n2. たべます → たべれば\n3. します → すれば、きます → くれば\n4. いかない → いかなければ",
+    "furigana_en": "Group 1: change the ending い to え, then add ば (かきます → かけば); Group 2: add れば after the ます-stem (たべます → たべれば); Group 3: します → すれば, きます → くれば; Vない → なければ; Aい: い → ければ; Aな: drop な + なら; N + なら"
+  },
+  {
+    "id": "30",
+    "kanji": "～ばいいですか",
+    "furigana": "Từ nghi vấn + động từ thể điều kiện + いいですか",
+    "example": "1. 本を借りたいんですが、どうすればいいですか。(Tôi muốn mượn sách thì phải làm thế nào?)",
+    "meaning": "Ý nghĩa: Tôi phải làm thế nào (xin lời khuyên)",
+    "meaning_en": "Meaning: What/how should I do... (asking for advice)",
+    "example_en": "1. 本を借りたいんですが、どうすればいいですか。(I'd like to borrow a book. What should I do?)",
+    "furigana_en": "Question word + verb conditional form + いいですか"
+  },
+  {
+    "id": "31",
+    "kanji": "～ように",
+    "furigana": "V1る / V1ない + ように、V2",
+    "example": "1. 速く泳げるように、毎日練習しています。(Hàng ngày tôi luyện tập để có thể bơi nhanh.)\n2. わすれないように、メモしてください。(Hãy ghi chú lại để không quên.)",
+    "meaning": "Ý nghĩa: Làm V2 để được V1",
+    "meaning_en": "Meaning: Do V2 so that V1 (happens / becomes possible)",
+    "example_en": "1. 速く泳げるように、毎日練習しています。(I practice every day so that I can swim fast.)\n2. わすれないように、メモしてください。(Please take notes so you don't forget.)",
+    "furigana_en": "V1る / V1ない + ように、V2"
+  },
+  {
+    "id": "32",
+    "kanji": "～ようになります",
+    "furigana": "Vる + ようになります",
+    "example": "1. 毎日練習すれば、およげるようになります。(Nếu hàng ngày luyện tập thì sẽ có thể bơi được.)",
+    "meaning": "Ý nghĩa: Trở nên như thế nào",
+    "meaning_en": "Meaning: Come to (be able to) / become",
+    "example_en": "1. 毎日練習すれば、およげるようになります。(If you practice every day, you'll become able to swim.)",
+    "furigana_en": "Vる + ようになります"
+  },
+  {
+    "id": "33",
+    "kanji": "～ようにします",
+    "furigana": "Vる / Vない + ようにします",
+    "example": "1. 毎日運動して、何でも食べるようにしています。(Hàng ngày tôi cố gắng vận động và ăn mọi thứ.)\n2. もっとやさいをたべるようにしてください。(Anh/chị cố gắng ăn nhiều rau hơn.)",
+    "meaning": "Ý nghĩa: Cố gắng làm gì",
+    "meaning_en": "Meaning: Try to do / make a point of doing something",
+    "example_en": "1. 毎日運動して、何でも食べるようにしています。(I make a point of exercising every day and eating everything.)\n2. もっとやさいをたべるようにしてください。(Please try to eat more vegetables.)",
+    "furigana_en": "Vる / Vない + ようにします"
+  },
+  {
+    "id": "34",
+    "kanji": "受身形（Thể bị động）",
+    "furigana": "Nhóm 1: chuyển đuôi い sang あ sau đó thêm れる; Nhóm 2: bỏ đuôi る → られる; Nhóm 3: する → される, 来る → 来られる（こられる）",
+    "example": "1. 話す（はなす）→ 話される、言う（いう）→ 言われる\n2. 食べる（たべる）→ 食べられる、見る（みる）→ 見られる\n3. する → される、来る（くる）→ 来られる（こられる）",
+    "meaning": "Ý nghĩa: Thể bị động (bị/được ~)",
+    "meaning_en": "Meaning: Passive form (be ~ed)",
+    "example_en": "1. 話す（はなす）→ 話される、言う（いう）→ 言われる\n2. 食べる（たべる）→ 食べられる、見る（みる）→ 見られる\n3. する → される、来る（くる）→ 来られる（こられる）",
+    "furigana_en": "Group 1: change the ending い to あ, then add れる; Group 2: drop る → られる; Group 3: する → される, 来る → 来られる（こられる）"
+  },
+  {
+    "id": "35",
+    "kanji": "～は～に～（ら）れます",
+    "furigana": "N1（người）は N2 に + động từ bị động",
+    "example": "1. 先生が私をほめました。(Giáo viên khen tôi.) → 私は先生にほめられました。(Tôi được giáo viên khen.)",
+    "meaning": "Ý nghĩa: Câu bị động: N1 được/bị N2 làm gì",
+    "meaning_en": "Meaning: Passive sentence: N1 is (done something) by N2",
+    "example_en": "1. 先生が私をほめました。(The teacher praised me.) → 私は先生にほめられました。(I was praised by the teacher.)",
+    "furigana_en": "N1 (person) は N2 に + passive verb"
+  },
+  {
+    "id": "36",
+    "kanji": "～は～に～を～（ら）れます",
+    "furigana": "N1（người 1）は N2（người 2）に N3 を + động từ bị động",
+    "example": "1. 弟は私のパソコンを壊しました。(Em trai làm hỏng máy tính của tôi.) → 私は弟にパソコンをこわされました。(Tôi bị em trai làm hỏng máy tính.)",
+    "meaning": "Ý nghĩa: Câu bị động: N1 bị N2 làm gì đó với N3 (của N1)",
+    "meaning_en": "Meaning: Passive sentence: N1 has their N3 (done something to) by N2",
+    "example_en": "1. 弟は私のパソコンを壊しました。(My younger brother broke my computer.) → 私は弟にパソコンをこわされました。(I had my computer broken by my younger brother.)",
+    "furigana_en": "N1 (person 1) は N2 (person 2) に N3 を + passive verb"
+  },
+  {
+    "id": "37",
+    "kanji": "～から／～でつくられます",
+    "furigana": "N から／N でつくられます",
+    "example": "1. ビールはむぎからつくられます。(Bia được làm từ lúa mạch.)",
+    "meaning": "Ý nghĩa: Làm từ cái gì",
+    "meaning_en": "Meaning: Made from something",
+    "example_en": "1. ビールはむぎからつくられます。(Beer is made from barley.)",
+    "furigana_en": "N から／N でつくられます"
+  },
+  {
+    "id": "38",
+    "kanji": "～のは［形容詞］です",
+    "furigana": "Vる + のは + Tính từ + です",
+    "example": "1. テニスを見るのはおもしろいです。(Xem quần vợt thật là thú vị.)",
+    "meaning": "Ý nghĩa: Việc V thì (tính từ)\nCách dùng: Các tính từ thường được dùng trong mẫu câu này là: むずかしい、やさしい、おもしろい、たのしい、きけん(な)、たいへん(な), v.v.",
+    "meaning_en": "Meaning: Doing V is (adjective)\nUsage: Adjectives commonly used in this pattern are: むずかしい、やさしい、おもしろい、たのしい、きけん(な)、たいへん(な), etc.",
+    "example_en": "1. テニスを見るのはおもしろいです。(Watching tennis is fun.)",
+    "furigana_en": "Vる + のは + Adjective + です"
+  },
+  {
+    "id": "39",
+    "kanji": "～のが［形容詞］です",
+    "furigana": "Vる + のが + Tính từ + です",
+    "example": "1. 東京の人はあるくのがはやいです。(Người Tokyo đi bộ nhanh.)",
+    "meaning": "Ý nghĩa: (Ai đó) thích/ghét/giỏi/kém/nhanh… ở việc V\nCách dùng: Vる trở thành đối tượng được miêu tả của tính từ. Tính từ được dùng trong mẫu câu này là: すき(な)、きらい(な)、じょうず(な)、へた(な)、はやい, v.v.",
+    "meaning_en": "Meaning: (Someone) likes/dislikes/is good at/is bad at/is fast at… doing V\nUsage: Vる becomes the object described by the adjective. Adjectives used in this pattern: すき(な)、きらい(な)、じょうず(な)、へた(な)、はやい, etc.",
+    "example_en": "1. 東京の人はあるくのがはやいです。(People in Tokyo walk fast.)",
+    "furigana_en": "Vる + のが + Adjective + です"
+  },
+  {
+    "id": "40",
+    "kanji": "～のをわすれました",
+    "furigana": "Vる + のをわすれました",
+    "example": "1. 車の窓をしめるのを忘れました。(Tôi quên đóng cửa sổ ô-tô.)",
+    "meaning": "Ý nghĩa: Quên cái gì",
+    "meaning_en": "Meaning: Forgot (to do) something",
+    "example_en": "1. 車の窓をしめるのを忘れました。(I forgot to close the car window.)",
+    "furigana_en": "Vる + のをわすれました"
+  },
+  {
+    "id": "41",
+    "kanji": "～のを知っていますか",
+    "furigana": "Động từ thể thông thường + のを知っていますか",
+    "example": "1. 鈴木さんが来月結婚するのをしっていますか。(Anh/chị có biết anh Suzuki sẽ cưới vào tháng sau không?)",
+    "meaning": "Ý nghĩa: Anh/chị có biết (việc ~) không?",
+    "meaning_en": "Meaning: Do you know (that ~)?",
+    "example_en": "1. 鈴木さんが来月結婚するのをしっていますか。(Do you know that Mr. Suzuki is getting married next month?)",
+    "furigana_en": "Verb plain form + のを知っていますか"
+  },
+  {
+    "id": "42",
+    "kanji": "～のは［名詞］です",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ thêm な)・N1 (bỏ だ thêm な) + のは N2 です",
+    "example": "1. A: 初めてあったのはいつですか。(Lần đầu tiên anh chị gặp nhau là khi nào?) B: ３年前です。(3 năm trước.)",
+    "meaning": "Ý nghĩa: (Điều/lúc/người…) mà ~ là N2 — nhấn mạnh N2",
+    "meaning_en": "Meaning: The (thing/time/person…) that ~ is N2 — emphasizes N2",
+    "example_en": "1. A: 初めてあったのはいつですか。(When was it that you first met?) B: ３年前です。(Three years ago.)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ, add な)・N1 (drop だ, add な) + のは N2 です"
+  },
+  {
+    "id": "43",
+    "kanji": "～て／～なくて／～くて／～で（Nguyên nhân）",
+    "furigana": "Vて・V(ない)なくて・tính từ đuôi (い)→くて・tính từ đuôi (な)→で + ~",
+    "example": "1. ニュースを聞いて、びっくりしました。(Tôi ngạc nhiên khi nghe tin.)\n2. 土曜日都合が悪くて、行けません。(Thứ bảy tôi có việc, nên không thể đi được.)",
+    "meaning": "Ý nghĩa: Biểu thị nguyên nhân, lý do.\nCách dùng: Sau ~ là các biểu hiện mang tính trạng thái chứ không mang tính ý chí:\n- Những động từ, tính từ biểu thị cảm xúc: びっくりします、あんしんします、こまります、さびしい、うれしい、ざんねん v.v.\n- Những động từ, biểu hiện chỉ khả năng hoặc trạng thái.",
+    "meaning_en": "Meaning: Expresses a cause or reason.\nUsage: What follows ~ is a state, not a volitional action:\n- Verbs and adjectives expressing feelings: びっくりします、あんしんします、こまります、さびしい、うれしい、ざんねん etc.\n- Verbs and expressions of ability or state.",
+    "example_en": "1. ニュースを聞いて、びっくりしました。(I was surprised to hear the news.)\n2. 土曜日都合が悪くて、行けません。(Saturday doesn't suit me, so I can't go.)",
+    "furigana_en": "Vて・V(ない)なくて・い-adjective (い)→くて・な-adjective (な)→で + ~"
+  },
+  {
+    "id": "44",
+    "kanji": "～で（Nguyên nhân）",
+    "furigana": "N + で",
+    "example": "1. 地震でビルが倒れました。(Tòa nhà đổ do động đất.)",
+    "meaning": "Ý nghĩa: Vì\nCách dùng: Danh từ trong trường hợp này thường chỉ các hiện tượng thiên nhiên, biến cố, sự kiện như [じこ]、[じしん]、[かじ], v.v.",
+    "meaning_en": "Meaning: Because of\nUsage: The noun here usually refers to natural phenomena, incidents or events such as [じこ], [じしん], [かじ], etc.",
+    "example_en": "1. 地震でビルが倒れました。(The building collapsed because of the earthquake.)",
+    "furigana_en": "N + で"
+  },
+  {
+    "id": "45",
+    "kanji": "～ので",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ thêm な)・N (bỏ だ thêm な) + ので、~",
+    "example": "1. 日本語がわからないので、英語で話していただけませんか。(Vì tôi không hiểu tiếng Nhật, nên anh/chị làm ơn nói tiếng Anh được không?)",
+    "meaning": "Ý nghĩa: Nguyên nhân – kết quả",
+    "meaning_en": "Meaning: Cause – result (because ~, so ~)",
+    "example_en": "1. 日本語がわからないので、英語で話していただけませんか。(I don't understand Japanese, so could you please speak in English?)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ, add な)・N (drop だ, add な) + ので、~"
+  },
+  {
+    "id": "46",
+    "kanji": "～途中で",
+    "furigana": "Vる・Nの + 途中で",
+    "example": "1. じつは来る途中で事故があって、バスが遅れてしまったんです。(Sự tình là trên đường đến đây có một vụ tai nạn nên xe buýt bị chậm.)",
+    "meaning": "Ý nghĩa: Trên đường (đi/đến) ~, giữa chừng ~",
+    "meaning_en": "Meaning: On the way (to) ~, in the middle of ~",
+    "example_en": "1. じつは来る途中で事故があって、バスが遅れてしまったんです。(Actually, there was an accident on the way here, so the bus was late.)",
+    "furigana_en": "Vる・Nの + 途中で"
+  },
+  {
+    "id": "47",
+    "kanji": "～か、～",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ)・N (bỏ だ) + か、~",
+    "example": "1. 結婚のお祝いは何がいいか、話しています。(Chúng tôi đang bàn xem quà mừng đám cưới nên như thế nào.)",
+    "meaning": "Ý nghĩa: Lồng một câu nghi vấn dùng từ nghi vấn vào trong câu văn khác.",
+    "meaning_en": "Meaning: Embeds a question containing a question word into another sentence.",
+    "example_en": "1. 結婚のお祝いは何がいいか、話しています。(We're discussing what would be good as a wedding gift.)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ)・N (drop だ) + か、~"
+  },
+  {
+    "id": "48",
+    "kanji": "～かどうか",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ)・N (bỏ だ) + かどうか",
+    "example": "1. 忘年会に出席するかどうか、20日までに返事をください。(Anh/chị có thể trả lời tôi trước ngày 20 về việc có tham dự được bữa tiệc tất niên hay không?)",
+    "meaning": "Ý nghĩa: Mẫu câu này được dùng để lồng một câu nghi vấn (có ~ hay không) trong câu văn.",
+    "meaning_en": "Meaning: This pattern embeds a yes/no question (whether or not ~) into a sentence.",
+    "example_en": "1. 忘年会に出席するかどうか、20日までに返事をください。(Please let me know by the 20th whether or not you will attend the year-end party.)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ)・N (drop だ) + かどうか"
+  },
+  {
+    "id": "49",
+    "kanji": "～てみます",
+    "furigana": "Vて + みます",
+    "example": "1. このズボンをはいてみてもいいですか。(Tôi mặc thử cái quần này có được không?)",
+    "meaning": "Ý nghĩa: Thử làm cái gì",
+    "meaning_en": "Meaning: Try doing something",
+    "example_en": "1. このズボンをはいてみてもいいですか。(May I try these trousers on?)",
+    "furigana_en": "Vて + みます"
+  },
+  {
+    "id": "50",
+    "kanji": "いただきます・くださいます（Cách nói cho và nhận）",
+    "furigana": "N1（người）に N2 をいただきます\n[わたしに] N をくださいます",
+    "example": "1. 私は社長にお土産をいただきます。(Tôi được giám đốc tặng quà.)\n2. 社長がわたしにお土産をくださいました。(Giám đốc đã tặng quà cho tôi.)",
+    "meaning": "Ý nghĩa: Cách nói cho và nhận\nCách dùng:\n- N1(người) に N2 をいただきます: người nói nhận N2 từ người trên (N1).\n- [わたしに] N をくださいます: khi người trên cho hoặc tặng người nói cái gì đó.",
+    "meaning_en": "Meaning: Expressions of giving and receiving\nUsage:\n- N1 (person) に N2 をいただきます: the speaker receives N2 from a superior (N1).\n- [わたしに] N をくださいます: when a superior gives the speaker something.",
+    "example_en": "1. 私は社長にお土産をいただきます。(I receive a gift from the company president.)\n2. 社長がわたしにお土産をくださいました。(The company president gave me a gift.)",
+    "furigana_en": "N1 (person) に N2 をいただきます\n[わたしに] N をくださいます"
+  },
+  {
+    "id": "51",
+    "kanji": "～ていただきます・～てくださいます（Cho nhận về hành vi）",
+    "furigana": "Vて + いただきます\nVて + くださいます",
+    "example": "1. わたしは部長に手紙のまちがいをなおしていただきました。(Tôi được trưởng phòng sửa chỗ sai ở lá thư.)\n2. 部長のおくさんが[わたしに]お茶を教えてくださいました。(Vợ trưởng phòng dạy trà đạo cho tôi.)",
+    "meaning": "Ý nghĩa: Cho nhận về hành vi\nCách dùng:\n- Vていただきます: được người trên làm cho việc gì.\n- Vてくださいます: người trên làm cho (người nói) việc gì.",
+    "meaning_en": "Meaning: Giving and receiving actions\nUsage:\n- Vていただきます: to have a superior do something for you.\n- Vてくださいます: a superior does something for (the speaker).",
+    "example_en": "1. わたしは部長に手紙のまちがいをなおしていただきました。(The department manager kindly corrected the mistakes in my letter.)\n2. 部長のおくさんが[わたしに]お茶を教えてくださいました。(The department manager's wife taught me the tea ceremony.)",
+    "furigana_en": "Vて + いただきます\nVて + くださいます"
+  },
+  {
+    "id": "52",
+    "kanji": "～てくださいませんか",
+    "furigana": "Vて + くださいませんか",
+    "example": "1. コピー機の使い方を教えてくださいませんか。(Anh/chị chỉ cho tôi cách dùng máy photocopy có được không?)",
+    "meaning": "Ý nghĩa: Có thể làm cho tôi được không?",
+    "meaning_en": "Meaning: Could you (kindly) do ~ for me?",
+    "example_en": "1. コピー機の使い方を教えてくださいませんか。(Could you please show me how to use the photocopier?)",
+    "furigana_en": "Vて + くださいませんか"
+  },
+  {
+    "id": "53",
+    "kanji": "～ために",
+    "furigana": "Vる・Nの + ために、~",
+    "example": "1. 自分の店を持つために、貯金しています。(Tôi để dành tiền để mở cửa hàng riêng của mình.)",
+    "meaning": "Ý nghĩa: Để ~, cho ~, vì ~",
+    "meaning_en": "Meaning: In order to ~, for ~, for the sake of ~",
+    "example_en": "1. 自分の店を持つために、貯金しています。(I'm saving money in order to have my own shop.)",
+    "furigana_en": "Vる・Nの + ために、~"
+  },
+  {
+    "id": "54",
+    "kanji": "～のに・～に（Mục đích sử dụng）",
+    "furigana": "Vるの・N + に ~",
+    "example": "1. このはさみは花を切るのにつかいます。(Cái kéo này dùng để cắt hoa.)\n2. このかばんは大きくて、旅行にべんりです。(Cái túi này to nên rất tiện cho du lịch.)",
+    "meaning": "Ý nghĩa: Việc sử dụng hoặc mục đích sử dụng\nCách dùng: Mẫu câu này dùng với: つかいます、いいです、べんりです、やくにたちます、(じかん)がかかります, v.v.",
+    "meaning_en": "Meaning: Use or purpose of use (for ~ing)\nUsage: This pattern is used with: つかいます、いいです、べんりです、やくにたちます、(じかん)がかかります, etc.",
+    "example_en": "1. このはさみは花を切るのにつかいます。(These scissors are used for cutting flowers.)\n2. このかばんは大きくて、旅行にべんりです。(This bag is big, so it's handy for traveling.)",
+    "furigana_en": "Vるの・N + に ~"
+  },
+  {
+    "id": "55",
+    "kanji": "～そうです（様態）",
+    "furigana": "V(ます)・tính từ đuôi (い)・tính từ đuôi (な) + そうです",
+    "example": "1. 今にも雨が降りそうです。(Trời có vẻ sắp mưa đến nơi rồi.)\n2. この料理はからそうです。(Món này có vẻ cay.)",
+    "meaning": "Ý nghĩa: Có vẻ như\nCách dùng:\n- V(ます) そうです: biểu đạt một sự biến động hoặc thay đổi mà động từ biểu thị sắp xảy ra.\n- Tính từ đuôi (い), tính từ đuôi (な) + そうです: diễn tả sự suy đoán về tính chất đó của sự vật sự việc dựa trên vẻ bề ngoài dù chưa xác nhận thực tế như nào.",
+    "meaning_en": "Meaning: Looks like, seems\nUsage:\n- V(ます) そうです: expresses that the movement or change shown by the verb is about to happen.\n- い-adjective (い), な-adjective (な) + そうです: expresses a guess about a quality of something based on its appearance, without having confirmed the reality.",
+    "example_en": "1. 今にも雨が降りそうです。(It looks like it's going to rain any minute.)\n2. この料理はからそうです。(This dish looks spicy.)",
+    "furigana_en": "V(ます)・い-adjective (い)・な-adjective (な) + そうです"
+  },
+  {
+    "id": "56",
+    "kanji": "～てきます",
+    "furigana": "Vて + きます",
+    "example": "1. ちょっとたばこを買ってきます。(Tôi đi mua thuốc lá một chút rồi về.)",
+    "meaning": "Ý nghĩa: Đi đến một nơi nào đó thực hiện hành động rồi quay về.",
+    "meaning_en": "Meaning: Go somewhere, do something and come back.",
+    "example_en": "1. ちょっとたばこを買ってきます。(I'll just go and buy some cigarettes and come back.)",
+    "furigana_en": "Vて + きます"
+  },
+  {
+    "id": "57",
+    "kanji": "～てくれませんか",
+    "furigana": "Vて + くれませんか",
+    "example": "1. A: コンビニへ行ってきます。(Tôi đi cửa hàng tiện lợi rồi quay lại.) B: じゃ、お弁当をかって来てくれませんか。(Thế thì, anh/chị (làm ơn) mua giúp tôi hộp cơm được không?)",
+    "meaning": "Ý nghĩa: Làm ơn ~?",
+    "meaning_en": "Meaning: Could you (please) ~?",
+    "example_en": "1. A: コンビニへ行ってきます。(I'm going to the convenience store and coming back.) B: じゃ、お弁当をかって来てくれませんか。(Then could you buy me a boxed lunch?)",
+    "furigana_en": "Vて + くれませんか"
+  },
+  {
+    "id": "58",
+    "kanji": "～すぎます",
+    "furigana": "V(ます)・tính từ đuôi (い)・tính từ đuôi (な) + すぎます",
+    "example": "1. ゆうべお酒を飲みすぎました。(Tối qua tôi uống quá nhiều rượu.)",
+    "meaning": "Ý nghĩa: Vượt quá mức",
+    "meaning_en": "Meaning: Too much, excessively",
+    "example_en": "1. ゆうべお酒を飲みすぎました。(I drank too much last night.)",
+    "furigana_en": "V(ます)・い-adjective (い)・な-adjective (な) + すぎます"
+  },
+  {
+    "id": "59",
+    "kanji": "～やすいです・～にくいです",
+    "furigana": "V(ます) + やすいです／にくいです",
+    "example": "1. このパソコンは使いやすいです。(Cái máy tính này dễ sử dụng.)\n2. 東京は住みにくいです。(Tokyo khó sống.)\n3. 白いシャツは汚れやすいです。(Áo sơ-mi trắng dễ bẩn.)\n4. このコップは割れにくくて、安全ですよ。(Cái cốc này khó vỡ nên an toàn lắm.)",
+    "meaning": "Ý nghĩa: Dễ ~ / Khó ~\nCách dùng:\n- Trường hợp Vます là động từ thể hiện ý chí thì [~やすい] có nghĩa là việc thực hiện động tác đó dễ, [~にくい] có nghĩa là thực hiện động tác đó khó.\n- Trường hợp Vます là động từ không thể hiện ý chí thì [~やすい] biểu đạt rằng việc đó dễ xảy ra, [~にくい] biểu đạt rằng việc đó khó xảy ra.",
+    "meaning_en": "Meaning: Easy to ~ / Hard to ~\nUsage:\n- When Vます is a volitional verb, [~やすい] means the action is easy to do and [~にくい] means it is hard to do.\n- When Vます is a non-volitional verb, [~やすい] means it easily happens and [~にくい] means it rarely happens.",
+    "example_en": "1. このパソコンは使いやすいです。(This computer is easy to use.)\n2. 東京は住みにくいです。(Tokyo is a hard place to live.)\n3. 白いシャツは汚れやすいです。(White shirts get dirty easily.)\n4. このコップは割れにくくて、安全ですよ。(This cup doesn't break easily, so it's safe.)",
+    "furigana_en": "V(ます) + やすいです／にくいです"
+  },
+  {
+    "id": "60",
+    "kanji": "～場合は",
+    "furigana": "Vる・Vない・Vた・tính từ đuôi (い)・tính từ đuôi (な)・Nの + 場合は、~",
+    "example": "1. 会議に間に合わない場合は、連絡してください。(Trong trường hợp không kịp giờ họp thì hãy liên lạc với chúng tôi.)",
+    "meaning": "Ý nghĩa: Trường hợp (giả định một tình huống nào đó)",
+    "meaning_en": "Meaning: In case (assuming a certain situation)",
+    "example_en": "1. 会議に間に合わない場合は、連絡してください。(If you can't make it to the meeting in time, please contact us.)",
+    "furigana_en": "Vる・Vない・Vた・い-adjective (い)・な-adjective (な)・Nの + 場合は、~"
+  },
+  {
+    "id": "61",
+    "kanji": "～ところです",
+    "furigana": "Vる・Vている・Vた + ところです",
+    "example": "1. A: 昼ごはんはもうたべましたか。(Anh/chị đã ăn cơm chưa?) B: いいえ、これから食べるところです。(Chưa, bây giờ tôi sẽ ăn.)\n2. A: 故障の原因がわかりましたか。(Anh/chị đã biết nguyên nhân hỏng chưa?) B: いいえ、今調べているところです。(Chưa, bây giờ tôi đang xem.)\n3. A: 渡辺さんはいますか。(Chị Watanabe có ở đây không?) B: あ、たった今帰ったところです。(Ô, chị ấy vừa về tức thì.)",
+    "meaning": "Ý nghĩa: Sắp / đang / vừa mới (làm gì)\nCách dùng:\n- Vるところです: mẫu câu này biểu thị thời điểm một hành động sắp sửa bắt đầu. Thường dùng với các phó từ như: これから、[ちょうど]いまから, v.v.\n- Vているところです: dùng để biểu thị một việc đang diễn ra. Thường được dùng kèm với [いま].\n- Vたところです: biểu thị một việc gì đó vừa kết thúc. Thường đi kèm với phó từ [たったいま].",
+    "meaning_en": "Meaning: About to / in the middle of / have just (done)\nUsage:\n- Vるところです: shows the moment just before an action begins. Often used with adverbs such as これから、[ちょうど]いまから, etc.\n- Vているところです: shows something in progress. Often used with [いま].\n- Vたところです: shows that something has just finished. Often used with the adverb [たったいま].",
+    "example_en": "1. A: 昼ごはんはもうたべましたか。(Have you had lunch yet?) B: いいえ、これから食べるところです。(No, I'm just about to eat.)\n2. A: 故障の原因がわかりましたか。(Have you found the cause of the breakdown?) B: いいえ、今調べているところです。(No, I'm looking into it right now.)\n3. A: 渡辺さんはいますか。(Is Ms. Watanabe here?) B: あ、たった今帰ったところです。(Oh, she has just left.)",
+    "furigana_en": "Vる・Vている・Vた + ところです"
+  },
+  {
+    "id": "62",
+    "kanji": "～たばかりです",
+    "furigana": "Vた + ばかりです",
+    "example": "1. さっき昼ごはんを食べたばかりです。(Tôi vừa ăn cơm trưa lúc nãy.)",
+    "meaning": "Ý nghĩa: Biểu thị một hành động diễn ra chưa lâu theo cảm nhận của người nói.",
+    "meaning_en": "Meaning: Shows that, in the speaker's feeling, an action happened not long ago (have just ~).",
+    "example_en": "1. さっき昼ごはんを食べたばかりです。(I just had lunch a little while ago.)",
+    "furigana_en": "Vた + ばかりです"
+  },
+  {
+    "id": "63",
+    "kanji": "～はずです",
+    "furigana": "Vる・Vない・Vた・tính từ đuôi (い)・tính từ đuôi (な)・Nの + はずです",
+    "example": "1. A: ミラーさんはきょう来るでしょうか。(Anh Miller hôm nay có đến không?) B: 来るはずですよ。きのう電話がありましたから。(Chắc chắn anh ấy sẽ đến. Vì hôm qua tôi nhận được điện thoại của anh ấy.)",
+    "meaning": "Ý nghĩa: Mẫu câu này biểu thị người nói dựa trên một căn cứ nào đó, phán đoán chắc chắn là một việc sẽ xảy ra.",
+    "meaning_en": "Meaning: Shows that the speaker, based on some grounds, judges with confidence that something will happen (should, must be).",
+    "example_en": "1. A: ミラーさんはきょう来るでしょうか。(Will Mr. Miller come today?) B: 来るはずですよ。きのう電話がありましたから。(He should come. He called me yesterday.)",
+    "furigana_en": "Vる・Vない・Vた・い-adjective (い)・な-adjective (な)・Nの + はずです"
+  },
+  {
+    "id": "64",
+    "kanji": "～そうです（伝聞）",
+    "furigana": "V thông thường + そうです",
+    "example": "1. 天気予報によると、あしたは寒くなるそうです。(Theo dự báo thời tiết thì ngày mai trời trở lạnh.)",
+    "meaning": "Ý nghĩa: Nghe nói",
+    "meaning_en": "Meaning: I hear that, they say that",
+    "example_en": "1. 天気予報によると、あしたは寒くなるそうです。(According to the weather forecast, it will get cold tomorrow.)",
+    "furigana_en": "V plain form + そうです"
+  },
+  {
+    "id": "65",
+    "kanji": "～ようです",
+    "furigana": "V thông thường・tính từ đuôi い・tính từ đuôi な (bỏ だ thêm な)・N (bỏ だ thêm の) + ようです",
+    "example": "1. A: 人が大勢集まっていますね。(Đông người tập trung nhỉ.) B: 事故のようですね。パトカーと救急車が来ていますよ。(Hình như có tai nạn thì phải. Có xe ô-tô cảnh sát và xe cấp cứu ở đây đấy.)",
+    "meaning": "Ý nghĩa: Hình như, có lẽ ~",
+    "meaning_en": "Meaning: It seems, apparently ~",
+    "example_en": "1. A: 人が大勢集まっていますね。(A lot of people have gathered, haven't they?) B: 事故のようですね。パトカーと救急車が来ていますよ。(It seems there's been an accident. There's a police car and an ambulance here.)",
+    "furigana_en": "V plain form・い-adjective・な-adjective (drop だ, add な)・N (drop だ, add の) + ようです"
+  },
+  {
+    "id": "66",
+    "kanji": "使役形（Thể sai khiến）",
+    "furigana": "Nhóm 1: chuyển đuôi [い] sang [あ] và thêm [せる] vào sau\nNhóm 2: thêm させる vào sau thể ます (bỏ ます)\nNhóm 3: します→させます、きます→こさせます",
+    "example": "1. いきます→いかせる\n2. たべます→たべさせる\n3. します→させます\n4. きます→こさせます",
+    "meaning": "Ý nghĩa: Động từ thể sai khiến (sai, bắt, cho ai làm gì)",
+    "meaning_en": "Meaning: Causative form of verbs (make / let someone do something)",
+    "example_en": "1. いきます→いかせる\n2. たべます→たべさせる\n3. します→させます\n4. きます→こさせます",
+    "furigana_en": "Group 1: change the ending [い] to [あ] and add [せる]\nGroup 2: add させる to the ます-stem (drop ます)\nGroup 3: します→させます、きます→こさせます"
+  },
+  {
+    "id": "67",
+    "kanji": "使役文（Câu động từ thể sai khiến）",
+    "furigana": "N（người）を + động từ sai khiến (nội động từ)\nN1（người）に N2 を + động từ sai khiến (ngoại động từ)",
+    "example": "1. 部長はミラーさんをアメリカへ出張させます。(Trưởng phòng phân công anh Miller đi công tác ở Mỹ.)\n2. 朝は忙しいですから、娘に朝ごはんの準備をてつだわせます。(Vì bận vào buổi sáng, nên tôi sai con gái giúp chuẩn bị bữa sáng.)",
+    "meaning": "Ý nghĩa: Sai, bắt, phân công, để (ai làm gì)\nCách dùng:\n- N(người) を + động từ sai khiến: dùng với nội động từ.\n- N1(người) に N2 を + động từ sai khiến: dùng với ngoại động từ.",
+    "meaning_en": "Meaning: Make, have, assign, let (someone do something)\nUsage:\n- N (person) を + causative verb: used with intransitive verbs.\n- N1 (person) に N2 を + causative verb: used with transitive verbs.",
+    "example_en": "1. 部長はミラーさんをアメリカへ出張させます。(The department manager is sending Mr. Miller on a business trip to America.)\n2. 朝は忙しいですから、娘に朝ごはんの準備をてつだわせます。(Mornings are busy, so I have my daughter help prepare breakfast.)",
+    "furigana_en": "N (person) を + causative verb (intransitive)\nN1 (person) に N2 を + causative verb (transitive)"
+  },
+  {
+    "id": "68",
+    "kanji": "～させていただけませんか",
+    "furigana": "Động từ thể sai khiến (thể て) + いただけませんか",
+    "example": "1. 友達の結婚式があるので、早く帰らせていただけませんか。(Tôi phải đi dự đám cưới bạn nên cho phép tôi về sớm có được không?)",
+    "meaning": "Ý nghĩa: Làm ơn cho tôi / cho phép tôi",
+    "meaning_en": "Meaning: Would you please let me / allow me to ~?",
+    "example_en": "1. 友達の結婚式があるので、早く帰らせていただけませんか。(I have a friend's wedding, so could you let me leave early?)",
+    "furigana_en": "Causative verb (て-form) + いただけませんか"
+  }
+]
