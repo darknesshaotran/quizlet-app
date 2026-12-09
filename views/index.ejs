@@ -34,7 +34,7 @@
     </script>
 
     <% var isLoggedIn = (typeof user !== 'undefined' && user) ? true : false; %>
-    <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && currentUrl !== '/') ? '?next=' + encodeURIComponent(currentUrl) : ''); %>
+    <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && !/^\/(?:[?#]|$)/.test(currentUrl)) ? '?next=' + encodeURIComponent(currentUrl) : ''); /* từ trang chủ: không gửi next -> đăng nhập xong vào Dashboard */ %>
     <nav class="navbar">
         <div class="nav-item">
             <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank"><%= t('nav.textbook') %></a>

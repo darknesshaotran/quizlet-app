@@ -95,15 +95,20 @@ app.get('/import', (req, res) => res.render('import'));
 // ==== Đăng ký / Đăng nhập / Đăng xuất ====
 // `next`: trang cần quay lại sau khi đăng nhập (VD: đang học dở thì bị hỏi đăng nhập).
 // Luôn qua safeNext() để chỉ chấp nhận đường dẫn nội bộ.
+// Đăng nhập/đăng ký từ trang chủ (kể cả "/?fbclid=..." hay "/#...") thì vào Dashboard thay vì quay lại trang chủ.
+function afterLoginNext(next) {
+    next = safeNext(next);
+    return next && /^\/(?:[?#]|$)/.test(next) ? null : next;
+}
 app.get('/register', (req, res) => {
-    const next = safeNext(req.query.next);
+    const next = afterLoginNext(req.query.next);
     if (req.user) return res.redirect(next || '/dashboard');
     res.render('register', { error: null, next });
 });
 
 app.post('/register', async (req, res) => {
     const { email, password } = req.body;
-    const next = safeNext(req.body.next);
+    const next = afterLoginNext(req.body.next);
     const { data, error } = await supabase.auth.signUp({ email, password });
 
     if (error) {
@@ -121,14 +126,14 @@ app.post('/register', async (req, res) => {
 });
 
 app.get('/login', (req, res) => {
-    const next = safeNext(req.query.next);
+    const next = afterLoginNext(req.query.next);
     if (req.user) return res.redirect(next || '/dashboard');
     res.render('login', { error: null, next });
 });
 
 app.post('/login', async (req, res) => {
     const { email, password } = req.body;
-    const next = safeNext(req.body.next);
+    const next = afterLoginNext(req.body.next);
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
 
     if (error || !data.session) {
