@@ -56,7 +56,7 @@ function listTests(lang) {
             .filter(f => /\.json$/.test(f))
             .map(f => f.replace(/\.json$/, ''))
             .filter(slug => SLUG_RE.test(slug))
-            .sort()
+            .sort().reverse() // đề mới nhất lên đầu
             .map(slug => loadTest(level, slug))
             .filter(Boolean)
             .map(t => ({

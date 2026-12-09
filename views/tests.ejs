@@ -24,12 +24,15 @@
 
         <% levels.slice().reverse().forEach(function (level) { var list = tests[level] || []; %>
         <section class="tests-level lv-<%= level %><%= list.length ? '' : ' is-empty' %>">
-            <div class="tests-level-head">
+            <% if (list.length) { %>
+            <button type="button" class="tests-level-head tests-toggle" id="lv-head-<%= level %>" aria-expanded="false" aria-controls="lv-body-<%= level %>" data-level="<%= level %>">
                 <span class="level-badge"><%= level.toUpperCase() %></span>
                 <span class="level-name"><%= t('level.' + level) %></span>
-                <% if (!list.length) { %><span class="tests-empty"><%= t('test.noTests') %></span><% } %>
-            </div>
-            <% if (list.length) { %>
+                <span class="tests-count"><%= list.length === 1 ? t('test.countOne') : t('test.count', { n: list.length }) %></span>
+                <span class="tests-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="tests-body" id="lv-body-<%= level %>" role="region" aria-labelledby="lv-head-<%= level %>" inert>
+            <div class="tests-body-inner">
             <div class="tests-grid">
                 <% list.forEach(function (tst) { %>
                 <a class="test-card" href="/thi-thu/<%= level %>/<%= tst.slug %>">
@@ -46,9 +49,53 @@
                 </a>
                 <% }); %>
             </div>
+            </div>
+            </div>
+            <% } else { %>
+            <div class="tests-level-head">
+                <span class="level-badge"><%= level.toUpperCase() %></span>
+                <span class="level-name"><%= t('level.' + level) %></span>
+                <span class="tests-empty"><%= t('test.noTests') %></span>
+            </div>
             <% } %>
         </section>
         <% }); %>
     </main>
+    <script>
+    (function () {
+        // Mỗi cấp là một mục thu gọn; nhớ các cấp đang mở. #n5 trên URL mở sẵn cấp đó.
+        var KEY = 'testsOpen';
+        var heads = Array.prototype.slice.call(document.querySelectorAll('.tests-toggle'));
+        var open = [];
+        try { open = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch (e) {}
+        var hash = (location.hash || '').replace('#', '').toLowerCase();
+        if (hash && open.indexOf(hash) < 0) open.push(hash);
+        function set(head, on) {
+            var sec = head.closest('.tests-level');
+            var body = document.getElementById(head.getAttribute('aria-controls'));
+            sec.classList.toggle('is-open', on);
+            head.setAttribute('aria-expanded', on ? 'true' : 'false');
+            if (on) body.removeAttribute('inert'); else body.setAttribute('inert', '');
+        }
+        function save() {
+            var lv = heads.filter(function (h) { return h.getAttribute('aria-expanded') === 'true'; })
+                          .map(function (h) { return h.dataset.level; });
+            try { localStorage.setItem(KEY, JSON.stringify(lv)); } catch (e) {}
+        }
+        heads.forEach(function (h) {
+            if (open.indexOf(h.dataset.level) >= 0) set(h, true);
+            h.addEventListener('click', function () {
+                var on = h.getAttribute('aria-expanded') !== 'true';
+                set(h, on);
+                save();
+                if (on) setTimeout(function () {
+                    var r = h.closest('.tests-level').getBoundingClientRect();
+                    if (r.bottom > window.innerHeight) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 320);
+            });
+        });
+        if (hash) { var t = document.getElementById('lv-head-' + hash); if (t) t.scrollIntoView({ block: 'start' }); }
+    })();
+    </script>
 </body>
 </html>
