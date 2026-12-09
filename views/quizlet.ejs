@@ -138,6 +138,9 @@ const guestSessionKey = `guestSession_${typeKey}_${levelKey}_${modeKey}`;
 
 // Lấy dữ liệu gốc từ Server
 const originalCards = <%- JSON.stringify(cards) %>;
+// Tiến độ + vị trí học server đã lấy sẵn (null = chưa có / lỗi -> tự gọi API như trước)
+let PRELOAD_PROGRESS = <%- jsonForScript(typeof initialProgress !== 'undefined' ? initialProgress : null) %>;
+let PRELOAD_SESSION = <%- jsonForScript(typeof initialSession !== 'undefined' ? initialSession : null) %>;
 
 // ==== Gọi API ====
 async function api(method, url, body, extra) {
@@ -526,6 +529,7 @@ async function loadSession() {
     if (!isLoggedIn) {
         try { return JSON.parse(localStorage.getItem(guestSessionKey) || 'null'); } catch (e) { return null; }
     }
+    if (PRELOAD_SESSION) { const row = PRELOAD_SESSION.row; PRELOAD_SESSION = null; return row; }
     try { return await api('GET', `/api/session/${typeKey}/${levelKey}/${modeKey}`); }
     catch (e) { console.error('Lỗi tải vị trí học:', e); return null; }
 }
@@ -724,7 +728,6 @@ function renderCard() {
         document.getElementById('card-nav-wrapper').style.display = 'none';
         document.getElementById('action-btns').style.display = 'none';
         document.getElementById('srs-btns').style.display = 'none';
-        document.getElementById('counter-stats').style.display = 'none';
         document.getElementById('complete-screen').style.display = 'none';
         document.getElementById('srs-empty-screen').style.display = 'block';
         document.getElementById('stats').innerText = '';
@@ -736,7 +739,6 @@ function renderCard() {
         document.getElementById('card-nav-wrapper').style.display = 'none';
         document.getElementById('action-btns').style.display = 'none';
         document.getElementById('srs-btns').style.display = 'none';
-        document.getElementById('counter-stats').style.display = 'none';
 
         if (currentQueue && currentQueue.length > 0) {
             document.getElementById('stats').innerText = ''; // bỏ dòng "Thẻ N / N" cũ
@@ -920,7 +922,6 @@ function undoLast() {
 
     currentIndex = entry.index;
     document.getElementById('card-nav-wrapper').style.display = 'flex';
-    document.getElementById('counter-stats').style.display = 'flex';
     document.getElementById('complete-screen').style.display = 'none';
     document.getElementById('srs-empty-screen').style.display = 'none';
     updateSrsToggleUI();
@@ -961,7 +962,6 @@ function toggleSrs(forceValue) {
     actionHistory = [];
     updateSrsToggleUI();
     document.getElementById('card-nav-wrapper').style.display = 'flex';
-    document.getElementById('counter-stats').style.display = 'flex';
     document.getElementById('complete-screen').style.display = 'none';
     updateCounters();
     renderCard();
@@ -993,7 +993,6 @@ function restart(onlyUnlearned) {
     document.getElementById('card-nav-wrapper').style.display = 'flex';
     document.getElementById('srs-empty-screen').style.display = 'none';
     updateSrsToggleUI();
-    document.getElementById('counter-stats').style.display = 'flex';
     document.getElementById('complete-screen').style.display = 'none';
     renderCard();
 }
@@ -1259,7 +1258,8 @@ async function init() {
 
     if (isLoggedIn) {
         try {
-            const rows = await api('GET', `/api/progress/${typeKey}/${levelKey}`);
+            const rows = PRELOAD_PROGRESS || await api('GET', `/api/progress/${typeKey}/${levelKey}`);
+            PRELOAD_PROGRESS = null; // chỉ dùng 1 lần (lần sau tải lại thì lấy mới)
             rows.forEach(r => { progressMap[String(r.card_id)] = r.status; });
             await migrateLocalToDb();
         } catch (e) {

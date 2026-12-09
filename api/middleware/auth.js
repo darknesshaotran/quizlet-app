@@ -34,6 +34,36 @@ function refreshOnce(refreshToken) {
     return promise;
 }
 
+// Nhớ tạm user theo access token (trong bộ nhớ của instance đang chạy) để mỗi request không phải
+// hỏi lại Supabase Auth: server ở xa Supabase nên mỗi lần getUser() mất vài trăm ms, mà mở 1 trang
+// học kéo theo 2-3 request. Giữ tối đa 60 giây và không quá hạn của chính token; đăng xuất thì xoá.
+const USER_CACHE_MS = 60 * 1000;
+const USER_CACHE_MAX = 500;
+const userCache = new Map(); // access token -> { user, until }
+
+function tokenExpiryMs(token) {
+    try {
+        const payload = JSON.parse(Buffer.from(String(token).split('.')[1], 'base64url').toString('utf8'));
+        return payload && payload.exp ? payload.exp * 1000 : 0;
+    } catch (e) { return 0; }
+}
+function cachedUser(token) {
+    const e = userCache.get(token);
+    if (!e) return null;
+    if (e.until > Date.now()) return e.user;
+    userCache.delete(token);
+    return null;
+}
+function rememberUser(token, user) {
+    if (!token || !user) return;
+    const exp = tokenExpiryMs(token);
+    const until = Math.min(Date.now() + USER_CACHE_MS, exp || Infinity);
+    if (until <= Date.now()) return;
+    if (userCache.size >= USER_CACHE_MAX) userCache.delete(userCache.keys().next().value); // bỏ mục cũ nhất
+    userCache.set(token, { user, until });
+}
+function forgetUser(token) { if (token) userCache.delete(token); }
+
 // Gắn req.user + res.locals.user nếu có session hợp lệ. KHÔNG chặn request nếu chưa đăng nhập
 // -> dùng làm middleware toàn cục để mọi trang (kể cả trang public) đều biết ai đang đăng nhập.
 async function attachUser(req, res, next) {
@@ -43,9 +73,17 @@ async function attachUser(req, res, next) {
     const accessToken = req.cookies[ACCESS_COOKIE];
     if (!accessToken) return next();
 
+    const known = cachedUser(accessToken);
+    if (known) {
+        req.user = known;
+        res.locals.user = known;
+        return next();
+    }
+
     try {
         const { data, error } = await supabase.auth.getUser(accessToken);
         if (data && data.user && !error) {
+            rememberUser(accessToken, data.user);
             req.user = data.user;
             res.locals.user = data.user;
             return next();
@@ -61,6 +99,7 @@ async function attachUser(req, res, next) {
             const { data, error } = await refreshOnce(refreshToken);
             if (data && data.session && !error) {
                 setSessionCookies(res, data.session);
+                rememberUser(data.session.access_token, data.session.user);
                 req.user = data.session.user;
                 res.locals.user = data.session.user;
             } else {
@@ -93,4 +132,4 @@ function safeNext(next) {
     return next;
 }
 
-module.exports = { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext };
+module.exports = { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext, forgetUser };

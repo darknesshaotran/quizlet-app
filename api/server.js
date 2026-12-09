@@ -7,7 +7,7 @@ const cookieParser = require('cookie-parser');
 
 const supabase = require('./config/supabaseClient');
 const supabaseAdmin = require('./config/supabaseAdmin');
-const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext } = require('./middleware/auth');
+const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNext, forgetUser } = require('./middleware/auth');
 const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
 const jlpt = require('./jlpt');
 const testHistory = require('./testHistory');
@@ -189,9 +189,91 @@ app.get('/auth/callback', async (req, res) => {
 });
 
 app.post('/logout', (req, res) => {
+    forgetUser(req.cookies.sb_access_token);
     clearSessionCookies(res);
     res.redirect('/');
 });
+
+// ---- Dữ liệu học của tài khoản: dùng chung cho API và để nhúng sẵn vào trang ----
+// (nhúng sẵn = trình duyệt không phải gọi thêm API rồi mới vẽ: server ở xa Supabase nên mỗi lượt mất vài trăm ms)
+async function loadProgressRows(userId, type, level) {
+    const PAGE = 1000; // Supabase mặc định chỉ trả tối đa 1000 dòng/truy vấn -> đọc theo từng trang
+    let all = [];
+    for (let from = 0; ; from += PAGE) {
+        const { data, error } = await supabaseAdmin
+            .from('user_progress')
+            .select('card_id, status, updated_at')
+            .eq('user_id', userId)
+            .eq('type', type)
+            .eq('level', level)
+            .order('card_id')
+            .range(from, from + PAGE - 1);
+        if (error) throw error;
+        all = all.concat(data);
+        if (data.length < PAGE) break;
+    }
+    return all;
+}
+
+async function loadSessionRow(userId, type, level, mode) {
+    const { data, error } = await supabaseAdmin
+        .from('user_session_state')
+        .select('order_ids, current_index, session_verdict, srs_on, updated_at')
+        .eq('user_id', userId)
+        .eq('type', type)
+        .eq('level', level)
+        .eq('mode', mode)
+        .maybeSingle();
+    if (error) throw error;
+    return data || null;
+}
+
+// Số thẻ đã thuộc (detail: cả chưa thuộc) của từng type/cấp
+async function loadProgressSummary(userId, detail) {
+    const statuses = detail ? ['learned', 'unlearned'] : ['learned']; // phải khớp STATUS_* trong quizlet.ejs
+    const result = {};
+    const jobs = [];
+    DECK_TYPES.forEach(type => {
+        result[type] = {};
+        DECK_LEVELS.forEach(level => {
+            if (detail) result[type][level] = { learned: 0, unlearned: 0 };
+            statuses.forEach(status => {
+                jobs.push(
+                    supabaseAdmin
+                        .from('user_progress')
+                        .select('card_id', { count: 'exact', head: true })
+                        .eq('user_id', userId)
+                        .eq('type', type)
+                        .eq('level', level)
+                        .eq('status', status)
+                        .then(({ count, error }) => {
+                            if (error) throw error;
+                            if (detail) result[type][level][status] = count || 0;
+                            else result[type][level] = count || 0;
+                        })
+                );
+            });
+        });
+    });
+    await Promise.all(jobs);
+    return result;
+}
+
+// Tổng số thẻ từng cấp (dữ liệu chỉ đổi khi deploy -> đọc từ cache)
+function deckCounts() {
+    const result = {};
+    DECK_TYPES.forEach(type => {
+        result[type] = {};
+        DECK_LEVELS.forEach(level => { result[type][level] = readDeckCached(type, level).length; });
+    });
+    return result;
+}
+
+// JSON an toàn để nhúng vào <script> (không để chuỗi "</script>" trong dữ liệu đóng thẻ sớm)
+function jsonForScript(v) {
+    return JSON.stringify(v === undefined ? null : v).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+}
+app.locals.jsonForScript = jsonForScript;
 
 // Trang Học Quizlet (Chung cho cả bài mới lẫn bài Chưa Thuộc)
 // Chỉ cho phép đúng các bộ thẻ có thật (chặn kiểu /quizlet/..%2f..%2fpackage để đọc file ngoài thư mục data)
@@ -202,7 +284,7 @@ function isValidDeck(type, level) {
 }
 
 // Học flashcard KHÔNG cần đăng nhập (khách lưu tiến độ trên thiết bị; có tài khoản thì lưu lên DB)
-app.get('/quizlet/:type/:level', (req, res) => {
+app.get('/quizlet/:type/:level', async (req, res) => {
     const { type, level } = req.params;
     if (!isValidDeck(type, level)) return res.status(404).send(req.t('err.deckNotFound'));
     const mode = req.query.mode;
@@ -220,7 +302,20 @@ app.get('/quizlet/:type/:level', (req, res) => {
         }
     }
 
-    res.render('quizlet', { type, level, cards: localizeCards(cards, req.lang), isUnlearned, isLearned });
+    // Đã đăng nhập: lấy sẵn tiến độ + vị trí đang học (song song) để trang vẽ thẻ ngay, không chờ thêm API.
+    // Lỗi thì để null -> trang tự gọi API như trước.
+    let initialProgress = null, initialSession = null;
+    if (req.user) {
+        const modeKey = isLearned ? 'learned' : (isUnlearned ? 'unlearned' : 'normal');
+        const [p, sess] = await Promise.all([
+            loadProgressRows(req.user.id, type, level).catch(e => { console.error('preload progress:', e.message); return null; }),
+            loadSessionRow(req.user.id, type, level, modeKey).then(r => ({ row: r })).catch(e => { console.error('preload session:', e.message); return null; })
+        ]);
+        initialProgress = p;
+        initialSession = sess;
+    }
+
+    res.render('quizlet', { type, level, cards: localizeCards(cards, req.lang), isUnlearned, isLearned, initialProgress, initialSession });
 });
 
 // Trang Quiz trắc nghiệm (chọn nghĩa đúng trong 4 đáp án)
@@ -311,34 +406,19 @@ app.get('/dashboard', requireAuth, async (req, res) => {
         tests[level] = all[level].map(t => ({ slug: t.slug, title: t.title, questionCount: t.questionCount,
                                                timeLimitMin: t.timeLimitMin, passScore: t.passScore }));
     });
-    let testSummary = {};
-    try { testSummary = await testHistory.summary(req.user.id); }
-    catch (e) { console.error('dashboard test summary:', e.message); }
-    res.render('dashboard', { tests, testSummary });
+    // Tóm tắt điểm + tiến độ đã thuộc lấy song song, nhúng sẵn vào trang (trình duyệt không phải gọi thêm API)
+    const [testSummary, initialProgress] = await Promise.all([
+        testHistory.summary(req.user.id).catch(e => { console.error('dashboard test summary:', e.message); return {}; }),
+        loadProgressSummary(req.user.id, true).catch(e => { console.error('dashboard progress:', e.message); return null; })
+    ]);
+    res.render('dashboard', { tests, testSummary, initialCounts: deckCounts(), initialProgress });
 });
 
 // API: Lấy toàn bộ tiến trình (Đã thuộc/Chưa thuộc) của TÀI KHOẢN ĐANG ĐĂNG NHẬP
 // cho 1 type+level. FE dùng để đồng bộ lại localStorage khi vào trang trên thiết bị khác.
 app.get('/api/progress/:type/:level', requireAuth, async (req, res) => {
-    const { type, level } = req.params;
-    const PAGE = 1000; // Supabase mặc định chỉ trả tối đa 1000 dòng/truy vấn -> đọc theo từng trang
-    let all = [];
-
-    for (let from = 0; ; from += PAGE) {
-        const { data, error } = await supabaseAdmin
-            .from('user_progress')
-            .select('card_id, status, updated_at')
-            .eq('user_id', req.user.id)
-            .eq('type', type)
-            .eq('level', level)
-            .order('card_id')
-            .range(from, from + PAGE - 1);
-
-        if (error) return res.status(500).json({ error: error.message });
-        all = all.concat(data);
-        if (data.length < PAGE) break;
-    }
-    res.json(all);
+    try { res.json(await loadProgressRows(req.user.id, req.params.type, req.params.level)); }
+    catch (e) { res.status(500).json({ error: e.message }); }
 });
 
 // API: Lưu (upsert) trạng thái Đã thuộc/Chưa thuộc của 1 thẻ cho tài khoản đang đăng nhập.
@@ -411,42 +491,8 @@ app.delete('/api/progress/:type/:level/:cardId', requireAuth, async (req, res) =
 // -> { 'tu-vung': { n1: 12, ... }, 'ngu-phap': { ... } }  (dùng cho Dashboard + thanh % ở navbar)
 // ?detail=1 -> { 'tu-vung': { n1: { learned: 12, unlearned: 3 }, ... } } cho trang chủ.
 app.get('/api/progress-summary', requireAuth, async (req, res) => {
-    const types = ['tu-vung', 'ngu-phap'];
-    const levels = ['n1', 'n2', 'n3', 'n4', 'n5'];
-    const detail = req.query.detail === '1';
-    const statuses = detail ? ['learned', 'unlearned'] : ['learned']; // phải khớp STATUS_* trong quizlet.ejs
-    const result = {};
-    const jobs = [];
-
-    types.forEach(type => {
-        result[type] = {};
-        levels.forEach(level => {
-            if (detail) result[type][level] = { learned: 0, unlearned: 0 };
-            statuses.forEach(status => {
-                jobs.push(
-                    supabaseAdmin
-                        .from('user_progress')
-                        .select('card_id', { count: 'exact', head: true })
-                        .eq('user_id', req.user.id)
-                        .eq('type', type)
-                        .eq('level', level)
-                        .eq('status', status)
-                        .then(({ count, error }) => {
-                            if (error) throw error;
-                            if (detail) result[type][level][status] = count || 0;
-                            else result[type][level] = count || 0;
-                        })
-                );
-            });
-        });
-    });
-
-    try {
-        await Promise.all(jobs);
-        res.json(result);
-    } catch (e) {
-        res.status(500).json({ error: e.message });
-    }
+    try { res.json(await loadProgressSummary(req.user.id, req.query.detail === '1')); }
+    catch (e) { res.status(500).json({ error: e.message }); }
 });
 
 // API: Xoá toàn bộ tiến độ (Đã thuộc/Chưa thuộc) của 1 type+level cho tài khoản đang đăng nhập.
@@ -467,17 +513,8 @@ app.delete('/api/progress/:type/:level', requireAuth, async (req, res) => {
 // riêng cho từng mode (normal / unlearned / learned) của tài khoản đang đăng nhập.
 app.get('/api/session/:type/:level/:mode', requireAuth, async (req, res) => {
     const { type, level, mode } = req.params;
-    const { data, error } = await supabaseAdmin
-        .from('user_session_state')
-        .select('order_ids, current_index, session_verdict, srs_on, updated_at')
-        .eq('user_id', req.user.id)
-        .eq('type', type)
-        .eq('level', level)
-        .eq('mode', mode)
-        .maybeSingle();
-
-    if (error) return res.status(500).json({ error: error.message });
-    res.json(data || null);
+    try { res.json(await loadSessionRow(req.user.id, type, level, mode)); }
+    catch (e) { res.status(500).json({ error: e.message }); }
 });
 
 // API: Lưu (upsert) vị trí đang học hiện tại.
@@ -508,29 +545,8 @@ app.post('/api/session', requireAuth, async (req, res) => {
 // API: Trả về tổng số thẻ (từ vựng / ngữ pháp) của từng cấp N1-N5
 // Dùng để FE tính % tiến độ học (đã thuộc / tổng số * 100)
 app.get('/api/counts', (req, res) => {
-    const types = ['tu-vung', 'ngu-phap'];
-    const levels = ['n1', 'n2', 'n3', 'n4', 'n5'];
-    const result = {};
-
-    types.forEach(type => {
-        result[type] = {};
-        levels.forEach(level => {
-            const filePath = path.join(__dirname, '../data', type, `${level}.json`);
-            let count = 0;
-            if (fs.existsSync(filePath)) {
-                try {
-                    const fileData = fs.readFileSync(filePath, 'utf-8').trim();
-                    const arr = fileData ? JSON.parse(fileData) : [];
-                    count = Array.isArray(arr) ? arr.length : 0;
-                } catch (e) {
-                    count = 0;
-                }
-            }
-            result[type][level] = count;
-        });
-    });
-
-    res.json(result);
+    res.set('Cache-Control', 'private, max-age=300'); // chỉ đổi khi deploy
+    res.json(deckCounts());
 });
 
 // API Convert File TXT -> JSON
