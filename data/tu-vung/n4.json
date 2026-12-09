@@ -1,1 +1,7479 @@
-[]
+[
+  {
+    "id": "1",
+    "kanji": "本物",
+    "furigana": "ほんもの",
+    "hanviet": "BẢN VẬT",
+    "example": "",
+    "meaning": "hàng thật, đồ thật",
+    "meaning_en": "Genuine article, the real thing"
+  },
+  {
+    "id": "2",
+    "kanji": "彼",
+    "furigana": "かれ",
+    "hanviet": "BỈ",
+    "example": "",
+    "meaning": "anh ấy, ông ấy…; bạn trai",
+    "meaning_en": "He, him; boyfriend"
+  },
+  {
+    "id": "3",
+    "kanji": "台風",
+    "furigana": "たいふう",
+    "hanviet": "ĐÀI PHONG",
+    "example": "",
+    "meaning": "cơn bão",
+    "meaning_en": "Typhoon"
+  },
+  {
+    "id": "4",
+    "kanji": "洗濯物",
+    "furigana": "せんたくもの",
+    "hanviet": "TẨY TRẠC VẬT",
+    "example": "",
+    "meaning": "đồ bẩn cần giặt/ đồ đã giặt",
+    "meaning_en": "Laundry (to be washed / washed)"
+  },
+  {
+    "id": "5",
+    "kanji": "遊園地",
+    "furigana": "ゆうえんち",
+    "hanviet": "DU VIÊN ĐỊA",
+    "example": "",
+    "meaning": "khu giải trí",
+    "meaning_en": "Amusement park"
+  },
+  {
+    "id": "6",
+    "kanji": "ハイキング",
+    "furigana": "ハイキング",
+    "hanviet": "",
+    "example": "",
+    "meaning": "leo núi dã ngoại",
+    "meaning_en": "Hiking"
+  },
+  {
+    "id": "7",
+    "kanji": "厳しい",
+    "furigana": "きびしい",
+    "hanviet": "NGHIÊM",
+    "example": "",
+    "meaning": "nghiêm khắc, khắt khe",
+    "meaning_en": "Strict, severe"
+  },
+  {
+    "id": "8",
+    "kanji": "込む",
+    "furigana": "こむ",
+    "hanviet": "VÀO",
+    "example": "",
+    "meaning": "đông đúc, chen lấn",
+    "meaning_en": "To be crowded"
+  },
+  {
+    "id": "9",
+    "kanji": "上がる",
+    "furigana": "あがる",
+    "hanviet": "THƯỢNG",
+    "example": "",
+    "meaning": "leo lên; tăng lên",
+    "meaning_en": "To go up; to rise"
+  },
+  {
+    "id": "10",
+    "kanji": "下がる",
+    "furigana": "さがる",
+    "hanviet": "HẠ",
+    "example": "",
+    "meaning": "giảm xuống; hạ xuống",
+    "meaning_en": "To go down; to fall, to drop"
+  },
+  {
+    "id": "11",
+    "kanji": "乾く",
+    "furigana": "かわく",
+    "hanviet": "CAN",
+    "example": "",
+    "meaning": "khô (quần áo, không khí...)",
+    "meaning_en": "To dry, to become dry (clothes, air...)"
+  },
+  {
+    "id": "12",
+    "kanji": "止む",
+    "furigana": "やむ",
+    "hanviet": "CHỈ",
+    "example": "",
+    "meaning": "dừng; tạnh (mưa)",
+    "meaning_en": "To stop; to let up (rain)"
+  },
+  {
+    "id": "13",
+    "kanji": "叶う",
+    "furigana": "かなう",
+    "hanviet": "HIỆP",
+    "example": "",
+    "meaning": "(ước mơ) thành hiện thực",
+    "meaning_en": "To come true (a dream)"
+  },
+  {
+    "id": "14",
+    "kanji": "（～を）楽しむ",
+    "furigana": "たのしむ",
+    "hanviet": "LẠC",
+    "example": "",
+    "meaning": "tận hưởng; mong chờ",
+    "meaning_en": "To enjoy; to look forward to"
+  },
+  {
+    "id": "15",
+    "kanji": "（～を）返す",
+    "furigana": "かえす",
+    "hanviet": "PHẢN",
+    "example": "",
+    "meaning": "trả lại",
+    "meaning_en": "To return, to give back"
+  },
+  {
+    "id": "16",
+    "kanji": "（～を）中止（する）",
+    "furigana": "ちゅうし（する）",
+    "hanviet": "TRUNG CHỈ",
+    "example": "",
+    "meaning": "dừng, hoãn",
+    "meaning_en": "Cancellation; to cancel, to call off"
+  },
+  {
+    "id": "17",
+    "kanji": "成功（する）",
+    "furigana": "せいこう（する）",
+    "hanviet": "THÀNH CÔNG",
+    "example": "",
+    "meaning": "thành công",
+    "meaning_en": "Success; to succeed"
+  },
+  {
+    "id": "18",
+    "kanji": "失敗（する）",
+    "furigana": "しっぱい（する）",
+    "hanviet": "THẤT BẠI",
+    "example": "",
+    "meaning": "thất bại",
+    "meaning_en": "Failure; to fail"
+  },
+  {
+    "id": "19",
+    "kanji": "きっと",
+    "furigana": "きっと",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhất định, chắc chắn",
+    "meaning_en": "Surely, certainly"
+  },
+  {
+    "id": "20",
+    "kanji": "ただいま",
+    "furigana": "ただいま",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Con/anh/em,.. đã về rồi đây. (lời chào khi trở về, quay lại đâu đó)",
+    "meaning_en": "I'm home. (greeting when returning somewhere)"
+  },
+  {
+    "id": "21",
+    "kanji": "おかえり（なさい）",
+    "furigana": "おかえり（なさい）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Con/anh/em,.. đã về rồi đấy à! (lời chào đón ai đó quay trở về)",
+    "meaning_en": "Welcome back! (greeting someone who has returned)"
+  },
+  {
+    "id": "22",
+    "kanji": "風邪",
+    "furigana": "かぜ",
+    "hanviet": "PHONG TÀ",
+    "example": "",
+    "meaning": "cảm lạnh, cảm cúm",
+    "meaning_en": "Cold, flu"
+  },
+  {
+    "id": "23",
+    "kanji": "救急車",
+    "furigana": "きゅうきゅうしゃ",
+    "hanviet": "CỨU CẤP XA",
+    "example": "",
+    "meaning": "xe cấp cứu",
+    "meaning_en": "Ambulance"
+  },
+  {
+    "id": "24",
+    "kanji": "事故",
+    "furigana": "じこ",
+    "hanviet": "SỰ CỐ",
+    "example": "",
+    "meaning": "tai nạn",
+    "meaning_en": "Accident"
+  },
+  {
+    "id": "25",
+    "kanji": "雷",
+    "furigana": "かみなり",
+    "hanviet": "LÔI",
+    "example": "",
+    "meaning": "sấm sét",
+    "meaning_en": "Thunder, lightning"
+  },
+  {
+    "id": "26",
+    "kanji": "留守",
+    "furigana": "るす",
+    "hanviet": "LƯU THỦ",
+    "example": "",
+    "meaning": "vắng nhà",
+    "meaning_en": "Being away from home"
+  },
+  {
+    "id": "27",
+    "kanji": "旅館",
+    "furigana": "りょかん",
+    "hanviet": "LỮ QUÁN",
+    "example": "",
+    "meaning": "lữ quán, nhà trọ kiểu Nhật",
+    "meaning_en": "Japanese-style inn, ryokan"
+  },
+  {
+    "id": "28",
+    "kanji": "旅行客",
+    "furigana": "りょこうきゃく",
+    "hanviet": "LỮ HÀNH KHÁCH",
+    "example": "",
+    "meaning": "khách du lịch",
+    "meaning_en": "Tourist, traveler"
+  },
+  {
+    "id": "29",
+    "kanji": "入り口",
+    "furigana": "いりぐち",
+    "hanviet": "NHẬP KHẨU",
+    "example": "",
+    "meaning": "lối vào",
+    "meaning_en": "Entrance"
+  },
+  {
+    "id": "30",
+    "kanji": "有名人",
+    "furigana": "ゆうめいじん",
+    "hanviet": "HỮU DANH NHÂN",
+    "example": "",
+    "meaning": "người nổi tiếng",
+    "meaning_en": "Celebrity, famous person"
+  },
+  {
+    "id": "31",
+    "kanji": "調味料",
+    "furigana": "ちょうみりょう",
+    "hanviet": "ĐIỀU VỊ LIỆU",
+    "example": "",
+    "meaning": "gia vị",
+    "meaning_en": "Seasoning, condiment"
+  },
+  {
+    "id": "32",
+    "kanji": "平日",
+    "furigana": "へいじつ",
+    "hanviet": "BÌNH NHẬT",
+    "example": "",
+    "meaning": "ngày thường",
+    "meaning_en": "Weekday"
+  },
+  {
+    "id": "33",
+    "kanji": "ガソリン",
+    "furigana": "ガソリン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "xăng dầu",
+    "meaning_en": "Gasoline, petrol"
+  },
+  {
+    "id": "34",
+    "kanji": "真っ暗",
+    "furigana": "まっくら",
+    "hanviet": "CHÂN ÁM",
+    "example": "",
+    "meaning": "tối om",
+    "meaning_en": "Pitch-dark"
+  },
+  {
+    "id": "35",
+    "kanji": "同じ",
+    "furigana": "おなじ",
+    "hanviet": "ĐỒNG",
+    "example": "* Tính từ đặc biệt, kết hợp thẳng với Danh từ mà không có 「な」phía sau. 例：同じ人",
+    "meaning": "giống, giống nhau",
+    "meaning_en": "Same, identical",
+    "example_en": "* A special adjective that attaches directly to a noun without 「な」. Example: 同じ人 (the same person)"
+  },
+  {
+    "id": "36",
+    "kanji": "（風邪を）引く",
+    "furigana": "ひく",
+    "hanviet": "DẪN",
+    "example": "",
+    "meaning": "bị (cảm lạnh), trúng (gió)",
+    "meaning_en": "To catch (a cold)"
+  },
+  {
+    "id": "37",
+    "kanji": "集まる",
+    "furigana": "あつまる",
+    "hanviet": "TẬP",
+    "example": "",
+    "meaning": "tập trung",
+    "meaning_en": "To gather, to assemble"
+  },
+  {
+    "id": "38",
+    "kanji": "（傘を）差す",
+    "furigana": "さす",
+    "hanviet": "SAI",
+    "example": "",
+    "meaning": "giương (ô)",
+    "meaning_en": "To put up (an umbrella)"
+  },
+  {
+    "id": "39",
+    "kanji": "届く",
+    "furigana": "とどく",
+    "hanviet": "GIỚI",
+    "example": "",
+    "meaning": "được gửi đến/ đưa đến",
+    "meaning_en": "To be delivered, to arrive"
+  },
+  {
+    "id": "40",
+    "kanji": "なくなる",
+    "furigana": "なくなる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mất, biến mất, hết",
+    "meaning_en": "To be lost, to disappear, to run out"
+  },
+  {
+    "id": "41",
+    "kanji": "（～に/～と）ぶつかる",
+    "furigana": "ぶつかる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "va phải, đụng phải",
+    "meaning_en": "To bump into, to collide with"
+  },
+  {
+    "id": "42",
+    "kanji": "できる",
+    "furigana": "できる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hoàn thành; đã xong, đã chín (đồ ăn, sản phẩm)",
+    "meaning_en": "To be completed; to be done, to be ready (food, products)"
+  },
+  {
+    "id": "43",
+    "kanji": "（を）怪我（する）",
+    "furigana": "けが（する）",
+    "hanviet": "QUÁI NGÃ",
+    "example": "",
+    "meaning": "bị thương",
+    "meaning_en": "Injury; to get injured"
+  },
+  {
+    "id": "44",
+    "kanji": "すぐに",
+    "furigana": "すぐに",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ngay lập tức, lập tức",
+    "meaning_en": "Immediately, right away"
+  },
+  {
+    "id": "45",
+    "kanji": "だいぶ",
+    "furigana": "だいぶ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khá là, đáng kể",
+    "meaning_en": "Considerably, quite a lot"
+  },
+  {
+    "id": "46",
+    "kanji": "もしかしたら",
+    "furigana": "もしかしたら",
+    "hanviet": "",
+    "example": "",
+    "meaning": "có lẽ",
+    "meaning_en": "Perhaps, maybe"
+  },
+  {
+    "id": "47",
+    "kanji": "（お）花見",
+    "furigana": "（お）はなみ/はなみ",
+    "hanviet": "HOA KIẾN",
+    "example": "",
+    "meaning": "sự ngắm hoa",
+    "meaning_en": "Flower viewing (cherry blossom viewing)"
+  },
+  {
+    "id": "48",
+    "kanji": "最初",
+    "furigana": "さいしょ",
+    "hanviet": "TỐI SƠ",
+    "example": "",
+    "meaning": "đầu tiên",
+    "meaning_en": "First, beginning; at first"
+  },
+  {
+    "id": "49",
+    "kanji": "今週末",
+    "furigana": "こんしゅうまつ",
+    "hanviet": "KIM CHU MẠT",
+    "example": "",
+    "meaning": "cuối tuần này",
+    "meaning_en": "This weekend"
+  },
+  {
+    "id": "50",
+    "kanji": "地震",
+    "furigana": "じしん",
+    "hanviet": "ĐỊA CHẤN",
+    "example": "",
+    "meaning": "động đất",
+    "meaning_en": "Earthquake"
+  },
+  {
+    "id": "51",
+    "kanji": "昼寝",
+    "furigana": "ひるね",
+    "hanviet": "TRÚ TẨM",
+    "example": "",
+    "meaning": "ngủ trưa",
+    "meaning_en": "Nap, afternoon nap"
+  },
+  {
+    "id": "52",
+    "kanji": "嘘",
+    "furigana": "うそ",
+    "hanviet": "HƯ",
+    "example": "",
+    "meaning": "lời nói dối",
+    "meaning_en": "Lie"
+  },
+  {
+    "id": "53",
+    "kanji": "赤ちゃん",
+    "furigana": "あかちゃん",
+    "hanviet": "XÍCH",
+    "example": "",
+    "meaning": "em bé, trẻ sơ sinh",
+    "meaning_en": "Baby, newborn"
+  },
+  {
+    "id": "54",
+    "kanji": "火事",
+    "furigana": "かじ",
+    "hanviet": "HỎA SỰ",
+    "example": "",
+    "meaning": "hoả hoạn",
+    "meaning_en": "Fire (accidental), blaze"
+  },
+  {
+    "id": "55",
+    "kanji": "教科書",
+    "furigana": "きょうかしょ",
+    "hanviet": "GIÁO KHOA THƯ",
+    "example": "",
+    "meaning": "sách giáo khoa",
+    "meaning_en": "Textbook"
+  },
+  {
+    "id": "56",
+    "kanji": "イギリス",
+    "furigana": "イギリス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước Anh",
+    "meaning_en": "The United Kingdom, Britain"
+  },
+  {
+    "id": "57",
+    "kanji": "オリンピック",
+    "furigana": "オリンピック",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thế vận hội Olympic",
+    "meaning_en": "The Olympic Games"
+  },
+  {
+    "id": "58",
+    "kanji": "ボーナス",
+    "furigana": "ボーナス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tiền thưởng, phần thưởng",
+    "meaning_en": "Bonus, reward"
+  },
+  {
+    "id": "59",
+    "kanji": "羨ましい",
+    "furigana": "うらやましい",
+    "hanviet": "TIỆN",
+    "example": "",
+    "meaning": "ngưỡng mộ, ghen tị",
+    "meaning_en": "Envious, jealous"
+  },
+  {
+    "id": "60",
+    "kanji": "（～に）勝つ",
+    "furigana": "かつ",
+    "hanviet": "THẮNG",
+    "example": "",
+    "meaning": "thắng, chiến thắng",
+    "meaning_en": "To win, to beat"
+  },
+  {
+    "id": "61",
+    "kanji": "（人を）（場所・イベントに）誘う",
+    "furigana": "さそう",
+    "hanviet": "DỤ",
+    "example": "",
+    "meaning": "rủ, mời (ai đó) đến (địa điểm / sự kiện)",
+    "meaning_en": "To invite (someone) to (a place / an event)"
+  },
+  {
+    "id": "62",
+    "kanji": "亡くなる",
+    "furigana": "なくなる",
+    "hanviet": "VONG",
+    "example": "",
+    "meaning": "mất, qua đời",
+    "meaning_en": "To pass away, to die"
+  },
+  {
+    "id": "63",
+    "kanji": "（～と）別れる",
+    "furigana": "わかれる",
+    "hanviet": "BIỆT",
+    "example": "",
+    "meaning": "chia tay",
+    "meaning_en": "To part, to break up (with)"
+  },
+  {
+    "id": "64",
+    "kanji": "（～に）負ける",
+    "furigana": "まける",
+    "hanviet": "PHỤ",
+    "example": "",
+    "meaning": "thua, bại trận",
+    "meaning_en": "To lose, to be defeated"
+  },
+  {
+    "id": "65",
+    "kanji": "売れる",
+    "furigana": "うれる",
+    "hanviet": "MẠI",
+    "example": "",
+    "meaning": "① bán đắt hàng, bán chạy ② nổi tiếng",
+    "meaning_en": "① To sell well ② To become popular"
+  },
+  {
+    "id": "66",
+    "kanji": "生まれる",
+    "furigana": "うまれる",
+    "hanviet": "SINH",
+    "example": "",
+    "meaning": "được sinh ra",
+    "meaning_en": "To be born"
+  },
+  {
+    "id": "67",
+    "kanji": "（～を）辞める",
+    "furigana": "やめる",
+    "hanviet": "TỪ",
+    "example": "",
+    "meaning": "từ bỏ; nghỉ (việc), bỏ (học)",
+    "meaning_en": "To quit; to resign (a job), to drop out (of school)"
+  },
+  {
+    "id": "68",
+    "kanji": "優勝（する）",
+    "furigana": "ゆうしょう（する）",
+    "hanviet": "ƯU THẮNG",
+    "example": "",
+    "meaning": "vô địch",
+    "meaning_en": "Championship victory; to win the championship"
+  },
+  {
+    "id": "69",
+    "kanji": "びっくり（する）",
+    "furigana": "びっくり（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "giật mình",
+    "meaning_en": "Surprise; to be surprised, to be startled"
+  },
+  {
+    "id": "70",
+    "kanji": "しかも",
+    "furigana": "しかも",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hơn nữa",
+    "meaning_en": "Moreover, what is more"
+  },
+  {
+    "id": "71",
+    "kanji": "まじで",
+    "furigana": "まじで",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Thật á? Thật sao? (lối nói suồng sã của 本当に)",
+    "meaning_en": "Seriously? Really? (casual form of 本当に)"
+  },
+  {
+    "id": "72",
+    "kanji": "やばい",
+    "furigana": "やばい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Chết rồi! (lời giới trẻ thường nói khi gặp chuyện giật mình/ lo lắng…)",
+    "meaning_en": "Oh no! / Crap! (slang young people use when surprised or worried)"
+  },
+  {
+    "id": "73",
+    "kanji": "エイプリル・フール",
+    "furigana": "エイプリル・フール",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Ngày Cá tháng Tư (April Fool)",
+    "meaning_en": "April Fools' Day"
+  },
+  {
+    "id": "74",
+    "kanji": "お礼",
+    "furigana": "おれい",
+    "hanviet": "LỄ",
+    "example": "",
+    "meaning": "lời/ quà cảm ơn",
+    "meaning_en": "Thanks, words or gift of thanks"
+  },
+  {
+    "id": "75",
+    "kanji": "用事",
+    "furigana": "ようじ",
+    "hanviet": "DỤNG SỰ",
+    "example": "",
+    "meaning": "việc bận",
+    "meaning_en": "Errand, something to do"
+  },
+  {
+    "id": "76",
+    "kanji": "電池",
+    "furigana": "でんち",
+    "hanviet": "ĐIỆN TRÌ",
+    "example": "",
+    "meaning": "cục pin",
+    "meaning_en": "Battery"
+  },
+  {
+    "id": "77",
+    "kanji": "天気予報",
+    "furigana": "てんきよほう",
+    "hanviet": "THIÊN KHÍ DỰ BÁO",
+    "example": "",
+    "meaning": "dự báo thời tiết",
+    "meaning_en": "Weather forecast"
+  },
+  {
+    "id": "78",
+    "kanji": "交通",
+    "furigana": "こうつう",
+    "hanviet": "GIAO THÔNG",
+    "example": "",
+    "meaning": "giao thông",
+    "meaning_en": "Traffic, transportation"
+  },
+  {
+    "id": "79",
+    "kanji": "形",
+    "furigana": "かたち",
+    "hanviet": "HÌNH",
+    "example": "",
+    "meaning": "hình dáng",
+    "meaning_en": "Shape, form"
+  },
+  {
+    "id": "80",
+    "kanji": "将来",
+    "furigana": "しょうらい",
+    "hanviet": "TƯƠNG LAI",
+    "example": "",
+    "meaning": "tương lai",
+    "meaning_en": "Future; in the future"
+  },
+  {
+    "id": "81",
+    "kanji": "痛い",
+    "furigana": "いたい",
+    "hanviet": "THỐNG",
+    "example": "",
+    "meaning": "đau, đau đớn",
+    "meaning_en": "Painful, sore"
+  },
+  {
+    "id": "82",
+    "kanji": "危ない",
+    "furigana": "あぶない",
+    "hanviet": "NGUY",
+    "example": "",
+    "meaning": "nguy hiểm",
+    "meaning_en": "Dangerous"
+  },
+  {
+    "id": "83",
+    "kanji": "（～に）引っ越す",
+    "furigana": "ひっこす",
+    "hanviet": "DẪN VIỆT",
+    "example": "",
+    "meaning": "chuyển nhà đến ～",
+    "meaning_en": "To move (house) to ~"
+  },
+  {
+    "id": "84",
+    "kanji": "引越し（する）",
+    "furigana": "ひっこしする",
+    "hanviet": "DẪN VIỆT",
+    "example": "",
+    "meaning": "chuyển nhà",
+    "meaning_en": "Moving house; to move (house)"
+  },
+  {
+    "id": "85",
+    "kanji": "おすすめ（する）",
+    "furigana": "おすすめ（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "giới thiệu, đề xuất, gợi ý, khuyến nghị",
+    "meaning_en": "Recommendation; to recommend, to suggest"
+  },
+  {
+    "id": "86",
+    "kanji": "こうやって",
+    "furigana": "こうやって",
+    "hanviet": "",
+    "example": "",
+    "meaning": "làm như thế này, như thế này thì...",
+    "meaning_en": "Like this, in this way"
+  },
+  {
+    "id": "87",
+    "kanji": "興味",
+    "furigana": "きょうみ",
+    "hanviet": "HỨNG VỊ",
+    "example": "",
+    "meaning": "hứng thú",
+    "meaning_en": "Interest"
+  },
+  {
+    "id": "88",
+    "kanji": "意味",
+    "furigana": "いみ",
+    "hanviet": "Ý VỊ",
+    "example": "",
+    "meaning": "ý nghĩa",
+    "meaning_en": "Meaning"
+  },
+  {
+    "id": "89",
+    "kanji": "場所",
+    "furigana": "ばしょ",
+    "hanviet": "TRƯỜNG SỞ",
+    "example": "",
+    "meaning": "địa điểm, nơi",
+    "meaning_en": "Place, location"
+  },
+  {
+    "id": "90",
+    "kanji": "知り合い",
+    "furigana": "しりあい",
+    "hanviet": "TRI HỢP",
+    "example": "",
+    "meaning": "người quen",
+    "meaning_en": "Acquaintance"
+  },
+  {
+    "id": "91",
+    "kanji": "選手",
+    "furigana": "せんしゅ",
+    "hanviet": "TUYỂN THỦ",
+    "example": "",
+    "meaning": "tuyển thủ",
+    "meaning_en": "Athlete, player"
+  },
+  {
+    "id": "92",
+    "kanji": "調子（がいい/悪い）",
+    "furigana": "ちょうし",
+    "hanviet": "ĐIỀU TỬ",
+    "example": "",
+    "meaning": "tình trạng (tốt/ xấu)",
+    "meaning_en": "Condition (good / bad)"
+  },
+  {
+    "id": "93",
+    "kanji": "ミュージカル",
+    "furigana": "ミュージカル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhạc kịch",
+    "meaning_en": "Musical"
+  },
+  {
+    "id": "94",
+    "kanji": "チャット",
+    "furigana": "チャット",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chat, tán gẫu",
+    "meaning_en": "Chat, chatting"
+  },
+  {
+    "id": "95",
+    "kanji": "遠い",
+    "furigana": "とおい",
+    "hanviet": "VIỄN",
+    "example": "",
+    "meaning": "xa",
+    "meaning_en": "Far"
+  },
+  {
+    "id": "96",
+    "kanji": "よろしい",
+    "furigana": "よろしい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "được, tốt (dạng lịch sự của 良い)",
+    "meaning_en": "Good, all right (polite form of 良い)"
+  },
+  {
+    "id": "97",
+    "kanji": "苦い",
+    "furigana": "にがい",
+    "hanviet": "KHỔ",
+    "example": "",
+    "meaning": "(vị) đắng",
+    "meaning_en": "Bitter (taste)"
+  },
+  {
+    "id": "98",
+    "kanji": "大きな",
+    "furigana": "おおきな",
+    "hanviet": "ĐẠI",
+    "example": "",
+    "meaning": "to, lớn",
+    "meaning_en": "Big, large"
+  },
+  {
+    "id": "99",
+    "kanji": "（～に）似合う",
+    "furigana": "にあう",
+    "hanviet": "TỰ HỢP",
+    "example": "",
+    "meaning": "hợp với ～",
+    "meaning_en": "To suit, to look good on"
+  },
+  {
+    "id": "100",
+    "kanji": "（～に）興味がある",
+    "furigana": "きょうみがある",
+    "hanviet": "HỨNG VỊ",
+    "example": "",
+    "meaning": "có hứng thú với ～",
+    "meaning_en": "To be interested in"
+  },
+  {
+    "id": "101",
+    "kanji": "（～を）始める",
+    "furigana": "はじめる",
+    "hanviet": "THỦY",
+    "example": "",
+    "meaning": "bắt đầu",
+    "meaning_en": "To begin, to start"
+  },
+  {
+    "id": "102",
+    "kanji": "注文（する）",
+    "furigana": "ちゅうもん（する）",
+    "hanviet": "CHÚ VĂN",
+    "example": "",
+    "meaning": "gọi món, đặt mua",
+    "meaning_en": "Order; to order"
+  },
+  {
+    "id": "103",
+    "kanji": "確か",
+    "furigana": "たしか",
+    "hanviet": "XÁC",
+    "example": "",
+    "meaning": "hình như, nếu không nhầm thì ～",
+    "meaning_en": "If I remember correctly, I believe"
+  },
+  {
+    "id": "104",
+    "kanji": "お大事に（してください）",
+    "furigana": "おだいじに（おだいじにしてください）",
+    "hanviet": "ĐẠI SỰ",
+    "example": "",
+    "meaning": "Hãy chú ý giữ gìn sức khoẻ (câu nói với người đang bị ốm, không được khoẻ)",
+    "meaning_en": "Take care of yourself (said to someone who is sick or unwell)"
+  },
+  {
+    "id": "105",
+    "kanji": "実は",
+    "furigana": "じつは",
+    "hanviet": "THỰC",
+    "example": "",
+    "meaning": "thật ra ～",
+    "meaning_en": "Actually, to tell the truth"
+  },
+  {
+    "id": "106",
+    "kanji": "～市",
+    "furigana": "～し",
+    "hanviet": "THỊ",
+    "example": "",
+    "meaning": "thành phố",
+    "meaning_en": "… City"
+  },
+  {
+    "id": "107",
+    "kanji": "同僚",
+    "furigana": "どうりょう",
+    "hanviet": "ĐỒNG LIÊU",
+    "example": "",
+    "meaning": "đồng nghiệp",
+    "meaning_en": "Colleague, coworker"
+  },
+  {
+    "id": "108",
+    "kanji": "貿易",
+    "furigana": "ぼうえき",
+    "hanviet": "MẬU DỊCH",
+    "example": "",
+    "meaning": "ngoại thương, thương mại",
+    "meaning_en": "Trade, foreign trade"
+  },
+  {
+    "id": "109",
+    "kanji": "着物",
+    "furigana": "きもの",
+    "hanviet": "TRƯỚC VẬT",
+    "example": "",
+    "meaning": "kimono",
+    "meaning_en": "Kimono"
+  },
+  {
+    "id": "110",
+    "kanji": "具合",
+    "furigana": "ぐあい",
+    "hanviet": "CỤ HỢP",
+    "example": "",
+    "meaning": "tình trạng sức khoẻ",
+    "meaning_en": "Health condition"
+  },
+  {
+    "id": "111",
+    "kanji": "気分",
+    "furigana": "きぶん",
+    "hanviet": "KHÍ PHÂN",
+    "example": "",
+    "meaning": "tâm trạng",
+    "meaning_en": "Mood, feeling"
+  },
+  {
+    "id": "112",
+    "kanji": "デート",
+    "furigana": "デート",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hẹn hò, buổi hẹn",
+    "meaning_en": "Date (romantic)"
+  },
+  {
+    "id": "113",
+    "kanji": "（～を）利用（する）",
+    "furigana": "りよう（する）",
+    "hanviet": "LỢI DỤNG",
+    "example": "",
+    "meaning": "sử dụng",
+    "meaning_en": "Use; to use, to make use of"
+  },
+  {
+    "id": "114",
+    "kanji": "（～を）（～人に）紹介（する）",
+    "furigana": "しょうかい（する）",
+    "hanviet": "THIỆU GIỚI",
+    "example": "",
+    "meaning": "giới thiệu ～ (với ai đó)",
+    "meaning_en": "Introduction; to introduce (to someone)"
+  },
+  {
+    "id": "115",
+    "kanji": "（～を）カット（する）",
+    "furigana": "カット（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cắt, chia",
+    "meaning_en": "Cut; to cut"
+  },
+  {
+    "id": "116",
+    "kanji": "（○○円も）する",
+    "furigana": "する",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tốn (○○ yên)",
+    "meaning_en": "To cost (as much as ○○ yen)"
+  },
+  {
+    "id": "117",
+    "kanji": "なんで",
+    "furigana": "なんで",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tại sao",
+    "meaning_en": "Why"
+  },
+  {
+    "id": "118",
+    "kanji": "だから",
+    "furigana": "だから",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bởi vậy, vậy nên...",
+    "meaning_en": "So, therefore"
+  },
+  {
+    "id": "119",
+    "kanji": "どうやって",
+    "furigana": "どうやって",
+    "hanviet": "",
+    "example": "",
+    "meaning": "làm thế nào ～",
+    "meaning_en": "How, in what way"
+  },
+  {
+    "id": "120",
+    "kanji": "砂",
+    "furigana": "すな",
+    "hanviet": "SA",
+    "example": "",
+    "meaning": "cát",
+    "meaning_en": "Sand"
+  },
+  {
+    "id": "121",
+    "kanji": "（お）風呂",
+    "furigana": "ふろ/おふろ",
+    "hanviet": "PHONG LỮ",
+    "example": "",
+    "meaning": "bồn tắm",
+    "meaning_en": "Bath, bathtub"
+  },
+  {
+    "id": "122",
+    "kanji": "敬語",
+    "furigana": "けいご",
+    "hanviet": "KÍNH NGỮ",
+    "example": "",
+    "meaning": "kính ngữ",
+    "meaning_en": "Honorific language, keigo"
+  },
+  {
+    "id": "123",
+    "kanji": "ひも",
+    "furigana": "ひも",
+    "hanviet": "",
+    "example": "",
+    "meaning": "sợi dây",
+    "meaning_en": "String, cord"
+  },
+  {
+    "id": "124",
+    "kanji": "コンセント",
+    "furigana": "コンセント",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ổ cắm",
+    "meaning_en": "Power outlet, socket"
+  },
+  {
+    "id": "125",
+    "kanji": "うれしい",
+    "furigana": "うれしい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "vui vẻ",
+    "meaning_en": "Happy, glad"
+  },
+  {
+    "id": "126",
+    "kanji": "強い",
+    "furigana": "つよい",
+    "hanviet": "CƯỜNG",
+    "example": "",
+    "meaning": "mạnh, mạnh mẽ",
+    "meaning_en": "Strong, powerful"
+  },
+  {
+    "id": "127",
+    "kanji": "弱い",
+    "furigana": "よわい",
+    "hanviet": "NHƯỢC",
+    "example": "",
+    "meaning": "yếu, yếu đuối",
+    "meaning_en": "Weak"
+  },
+  {
+    "id": "128",
+    "kanji": "優しい",
+    "furigana": "やさしい",
+    "hanviet": "ƯU",
+    "example": "",
+    "meaning": "tử tế, tốt bụng",
+    "meaning_en": "Kind, gentle"
+  },
+  {
+    "id": "129",
+    "kanji": "悲しい",
+    "furigana": "かなしい",
+    "hanviet": "BI",
+    "example": "",
+    "meaning": "buồn bã",
+    "meaning_en": "Sad"
+  },
+  {
+    "id": "130",
+    "kanji": "幸せ",
+    "furigana": "しあわせ",
+    "hanviet": "HẠNH",
+    "example": "",
+    "meaning": "hạnh phúc",
+    "meaning_en": "Happy; happiness"
+  },
+  {
+    "id": "131",
+    "kanji": "真面目",
+    "furigana": "まじめ",
+    "hanviet": "CHÂN DIỆN MỤC",
+    "example": "",
+    "meaning": "nghiêm túc, chăm chỉ",
+    "meaning_en": "Serious, diligent"
+  },
+  {
+    "id": "132",
+    "kanji": "（を）間違える",
+    "furigana": "（～を）まちがえる",
+    "hanviet": "GIAN VI",
+    "example": "",
+    "meaning": "nhầm ～, sai",
+    "meaning_en": "To mistake, to get wrong"
+  },
+  {
+    "id": "133",
+    "kanji": "切れる",
+    "furigana": "きれる",
+    "hanviet": "THIẾT",
+    "example": "",
+    "meaning": "bị gãy, bị đứt, ～",
+    "meaning_en": "To break, to snap, to be cut"
+  },
+  {
+    "id": "134",
+    "kanji": "取れる",
+    "furigana": "とれる",
+    "hanviet": "THỦ",
+    "example": "",
+    "meaning": "bung ra",
+    "meaning_en": "To come off"
+  },
+  {
+    "id": "135",
+    "kanji": "折れる",
+    "furigana": "おれる",
+    "hanviet": "CHIẾT",
+    "example": "",
+    "meaning": "gãy",
+    "meaning_en": "To break, to snap (bend and break)"
+  },
+  {
+    "id": "136",
+    "kanji": "消える",
+    "furigana": "きえる",
+    "hanviet": "TIÊU",
+    "example": "",
+    "meaning": "(điện, đèn,...) tắt",
+    "meaning_en": "To go out, to turn off (lights, etc.)"
+  },
+  {
+    "id": "137",
+    "kanji": "ゴール（する）",
+    "furigana": "ゴール（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ghi bàn, ghi điểm",
+    "meaning_en": "Goal; to score a goal"
+  },
+  {
+    "id": "138",
+    "kanji": "もう少しで",
+    "furigana": "もうすこしで",
+    "hanviet": "THIỂU",
+    "example": "",
+    "meaning": "thêm một chút",
+    "meaning_en": "Almost, nearly; a little more"
+  },
+  {
+    "id": "139",
+    "kanji": "気持ち",
+    "furigana": "きもち",
+    "hanviet": "KHÍ TRÌ",
+    "example": "",
+    "meaning": "tâm trạng",
+    "meaning_en": "Feeling, mood"
+  },
+  {
+    "id": "140",
+    "kanji": "前髪",
+    "furigana": "まえがみ",
+    "hanviet": "TIỀN PHÁT",
+    "example": "",
+    "meaning": "tóc mái",
+    "meaning_en": "Bangs, fringe"
+  },
+  {
+    "id": "141",
+    "kanji": "くちびる",
+    "furigana": "くちびる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đôi môi",
+    "meaning_en": "Lips"
+  },
+  {
+    "id": "142",
+    "kanji": "砂糖",
+    "furigana": "さとう",
+    "hanviet": "SA ĐƯỜNG",
+    "example": "",
+    "meaning": "đường, đường ăn",
+    "meaning_en": "Sugar"
+  },
+  {
+    "id": "143",
+    "kanji": "電気",
+    "furigana": "でんき",
+    "hanviet": "ĐIỆN KHÍ",
+    "example": "",
+    "meaning": "điện",
+    "meaning_en": "Electricity; light"
+  },
+  {
+    "id": "144",
+    "kanji": "牛乳",
+    "furigana": "ぎゅうにゅう",
+    "hanviet": "NGƯU NHŨ",
+    "example": "",
+    "meaning": "sữa bò",
+    "meaning_en": "Cow's milk"
+  },
+  {
+    "id": "145",
+    "kanji": "黒板",
+    "furigana": "こくばん",
+    "hanviet": "HẮC BẢN",
+    "example": "",
+    "meaning": "bảng đen",
+    "meaning_en": "Blackboard"
+  },
+  {
+    "id": "146",
+    "kanji": "壁",
+    "furigana": "かべ",
+    "hanviet": "BÍCH",
+    "example": "",
+    "meaning": "bức tường",
+    "meaning_en": "Wall"
+  },
+  {
+    "id": "147",
+    "kanji": "温度",
+    "furigana": "おんど",
+    "hanviet": "ÔN ĐỘ",
+    "example": "",
+    "meaning": "nhiệt độ",
+    "meaning_en": "Temperature"
+  },
+  {
+    "id": "148",
+    "kanji": "冷房",
+    "furigana": "れいぼう",
+    "hanviet": "LÃNH PHÒNG",
+    "example": "",
+    "meaning": "chế độ lạnh của điều hoà",
+    "meaning_en": "Air conditioning (cooling)"
+  },
+  {
+    "id": "149",
+    "kanji": "チラシ",
+    "furigana": "チラシ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tờ rơi quảng cáo",
+    "meaning_en": "Flyer, leaflet"
+  },
+  {
+    "id": "150",
+    "kanji": "エアコン",
+    "furigana": "エアコン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "điều hòa",
+    "meaning_en": "Air conditioner"
+  },
+  {
+    "id": "151",
+    "kanji": "暗い",
+    "furigana": "くらい",
+    "hanviet": "ÁM",
+    "example": "",
+    "meaning": "tối, u ám",
+    "meaning_en": "Dark, gloomy"
+  },
+  {
+    "id": "152",
+    "kanji": "暖かい",
+    "furigana": "あたたかい",
+    "hanviet": "NOÃN",
+    "example": "",
+    "meaning": "ấm",
+    "meaning_en": "Warm"
+  },
+  {
+    "id": "153",
+    "kanji": "薄い",
+    "furigana": "うすい",
+    "hanviet": "BẠC",
+    "example": "",
+    "meaning": "mỏng, nông",
+    "meaning_en": "Thin, light (shallow)"
+  },
+  {
+    "id": "154",
+    "kanji": "厚い",
+    "furigana": "あつい",
+    "hanviet": "HẬU",
+    "example": "",
+    "meaning": "dày",
+    "meaning_en": "Thick"
+  },
+  {
+    "id": "155",
+    "kanji": "白い",
+    "furigana": "しろい",
+    "hanviet": "BẠCH",
+    "example": "",
+    "meaning": "màu trắng, trắng",
+    "meaning_en": "White"
+  },
+  {
+    "id": "156",
+    "kanji": "うるさい",
+    "furigana": "うるさい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ầm ỹ, ồn ào",
+    "meaning_en": "Noisy, loud"
+  },
+  {
+    "id": "157",
+    "kanji": "（～を）切る",
+    "furigana": "きる",
+    "hanviet": "THIẾT",
+    "example": "",
+    "meaning": "cắt ～",
+    "meaning_en": "To cut"
+  },
+  {
+    "id": "158",
+    "kanji": "（～を）塗る",
+    "furigana": "ぬる",
+    "hanviet": "ĐỒ",
+    "example": "",
+    "meaning": "bôi (thuốc), quét (sơn)",
+    "meaning_en": "To apply (medicine), to paint"
+  },
+  {
+    "id": "159",
+    "kanji": "（～を）折る",
+    "furigana": "おる",
+    "hanviet": "CHIẾT",
+    "example": "",
+    "meaning": "bẻ, gập",
+    "meaning_en": "To break, to fold"
+  },
+  {
+    "id": "160",
+    "kanji": "（～を）冷やす",
+    "furigana": "ひやす",
+    "hanviet": "LÃNH",
+    "example": "",
+    "meaning": "làm lạnh",
+    "meaning_en": "To cool, to chill"
+  },
+  {
+    "id": "161",
+    "kanji": "（～を）分ける",
+    "furigana": "わける",
+    "hanviet": "PHÂN",
+    "example": "",
+    "meaning": "chia, phân loại",
+    "meaning_en": "To divide, to sort"
+  },
+  {
+    "id": "162",
+    "kanji": "（～を）換える",
+    "furigana": "かえる",
+    "hanviet": "HOÁN",
+    "example": "",
+    "meaning": "đổi",
+    "meaning_en": "To exchange, to replace"
+  },
+  {
+    "id": "163",
+    "kanji": "（～を）温める/暖める",
+    "furigana": "あたためる",
+    "hanviet": "ÔN / NOÃN",
+    "example": "",
+    "meaning": "làm ấm",
+    "meaning_en": "To warm up, to heat"
+  },
+  {
+    "id": "164",
+    "kanji": "もっと",
+    "furigana": "もっと",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hơn, nữa",
+    "meaning_en": "More"
+  },
+  {
+    "id": "165",
+    "kanji": "なかなか",
+    "furigana": "なかなか",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mãi mà (không) ～",
+    "meaning_en": "(Not) easily, (not) readily"
+  },
+  {
+    "id": "166",
+    "kanji": "～度",
+    "furigana": "～ど",
+    "hanviet": "ĐỘ",
+    "example": "",
+    "meaning": "độ C",
+    "meaning_en": "… degrees (Celsius)"
+  },
+  {
+    "id": "167",
+    "kanji": "～おめでとう",
+    "furigana": "おめでとう",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chúc mừng (về ～)",
+    "meaning_en": "Congratulations (on …)"
+  },
+  {
+    "id": "168",
+    "kanji": "（～と）比べて",
+    "furigana": "くらべて",
+    "hanviet": "TỶ",
+    "example": "",
+    "meaning": "so với ～",
+    "meaning_en": "Compared with"
+  },
+  {
+    "id": "169",
+    "kanji": "寝室",
+    "furigana": "しんしつ",
+    "hanviet": "TẨM THẤT",
+    "example": "",
+    "meaning": "phòng ngủ",
+    "meaning_en": "Bedroom"
+  },
+  {
+    "id": "170",
+    "kanji": "棚",
+    "furigana": "たな",
+    "hanviet": "BẰNG",
+    "example": "",
+    "meaning": "tủ, giá...",
+    "meaning_en": "Shelf, rack"
+  },
+  {
+    "id": "171",
+    "kanji": "パズル",
+    "furigana": "パズル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đồ chơi xếp hình",
+    "meaning_en": "Puzzle"
+  },
+  {
+    "id": "172",
+    "kanji": "データ",
+    "furigana": "データ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dữ liệu",
+    "meaning_en": "Data"
+  },
+  {
+    "id": "173",
+    "kanji": "タイマー",
+    "furigana": "タイマー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hẹn giờ",
+    "meaning_en": "Timer"
+  },
+  {
+    "id": "174",
+    "kanji": "アイドル",
+    "furigana": "アイドル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thần tượng",
+    "meaning_en": "Idol (pop star)"
+  },
+  {
+    "id": "175",
+    "kanji": "大切",
+    "furigana": "たいせつ",
+    "hanviet": "ĐẠI THIẾT",
+    "example": "",
+    "meaning": "quan trọng",
+    "meaning_en": "Important, precious"
+  },
+  {
+    "id": "176",
+    "kanji": "育つ",
+    "furigana": "そだつ",
+    "hanviet": "DỤC",
+    "example": "",
+    "meaning": "được nuôi nấng",
+    "meaning_en": "To be raised, to grow up"
+  },
+  {
+    "id": "177",
+    "kanji": "暖まる・温まる",
+    "furigana": "あたたまる",
+    "hanviet": "NOÃN / ÔN",
+    "example": "",
+    "meaning": "ấm lên, nóng lên",
+    "meaning_en": "To warm up, to get warm"
+  },
+  {
+    "id": "178",
+    "kanji": "つく",
+    "furigana": "つく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "(điện, đèn…) bật",
+    "meaning_en": "To come on, to be turned on (lights, etc.)"
+  },
+  {
+    "id": "179",
+    "kanji": "（お風呂・お湯を）沸かす",
+    "furigana": "わかす",
+    "hanviet": "PHÍ",
+    "example": "",
+    "meaning": "làm nóng, đun nóng (bồn tắm, nước ấm)",
+    "meaning_en": "To heat (a bath, hot water), to boil"
+  },
+  {
+    "id": "180",
+    "kanji": "（お風呂・お湯が）沸く",
+    "furigana": "わく",
+    "hanviet": "PHÍ",
+    "example": "",
+    "meaning": "(nước bồn tắm, nước ấm) sôi lên",
+    "meaning_en": "To boil, to get hot (bath water, hot water)"
+  },
+  {
+    "id": "181",
+    "kanji": "治る",
+    "furigana": "なおる",
+    "hanviet": "TRỊ",
+    "example": "",
+    "meaning": "khỏi (bệnh, ốm)",
+    "meaning_en": "To recover, to get well"
+  },
+  {
+    "id": "182",
+    "kanji": "（～を）治す",
+    "furigana": "なおす",
+    "hanviet": "TRỊ",
+    "example": "",
+    "meaning": "chữa khỏi",
+    "meaning_en": "To cure, to heal"
+  },
+  {
+    "id": "183",
+    "kanji": "（～を）落とす",
+    "furigana": "おとす",
+    "hanviet": "LẠC",
+    "example": "",
+    "meaning": "làm rơi, đánh rơi",
+    "meaning_en": "To drop, to lose"
+  },
+  {
+    "id": "184",
+    "kanji": "（～を）汚す",
+    "furigana": "よごす",
+    "hanviet": "Ô",
+    "example": "",
+    "meaning": "làm bẩn",
+    "meaning_en": "To make dirty, to soil"
+  },
+  {
+    "id": "185",
+    "kanji": "（～を）消す",
+    "furigana": "けす",
+    "hanviet": "TIÊU",
+    "example": "",
+    "meaning": "tắt / xóa",
+    "meaning_en": "To turn off / to erase"
+  },
+  {
+    "id": "186",
+    "kanji": "（～を）乾かす",
+    "furigana": "かわかす",
+    "hanviet": "CAN",
+    "example": "",
+    "meaning": "làm khô, hong khô",
+    "meaning_en": "To dry"
+  },
+  {
+    "id": "187",
+    "kanji": "（～を）破る",
+    "furigana": "やぶる",
+    "hanviet": "PHÁ",
+    "example": "",
+    "meaning": "làm rách",
+    "meaning_en": "To tear, to rip"
+  },
+  {
+    "id": "188",
+    "kanji": "（～を）売る",
+    "furigana": "うる",
+    "hanviet": "MẠI",
+    "example": "",
+    "meaning": "bán",
+    "meaning_en": "To sell"
+  },
+  {
+    "id": "189",
+    "kanji": "（～を）壊す",
+    "furigana": "こわす",
+    "hanviet": "HOẠI",
+    "example": "",
+    "meaning": "làm hỏng",
+    "meaning_en": "To break, to destroy"
+  },
+  {
+    "id": "190",
+    "kanji": "（～を）割る",
+    "furigana": "わる",
+    "hanviet": "CÁT",
+    "example": "",
+    "meaning": "làm vỡ",
+    "meaning_en": "To break, to smash"
+  },
+  {
+    "id": "191",
+    "kanji": "（～を）倒す",
+    "furigana": "たおす",
+    "hanviet": "ĐẢO",
+    "example": "",
+    "meaning": "① chặt đổ, đốn ngã… ② đánh gục, hạ gục (ai đó)",
+    "meaning_en": "① To knock down, to fell ② To defeat, to bring down (someone)"
+  },
+  {
+    "id": "192",
+    "kanji": "冷える",
+    "furigana": "ひえる",
+    "hanviet": "LÃNH",
+    "example": "",
+    "meaning": "lạnh",
+    "meaning_en": "To get cold, to cool down"
+  },
+  {
+    "id": "193",
+    "kanji": "（～を）捨てる",
+    "furigana": "すてる",
+    "hanviet": "XẢ",
+    "example": "",
+    "meaning": "vứt",
+    "meaning_en": "To throw away"
+  },
+  {
+    "id": "194",
+    "kanji": "（～を）助ける",
+    "furigana": "たすける",
+    "hanviet": "TRỢ",
+    "example": "",
+    "meaning": "giúp đỡ, cứu",
+    "meaning_en": "To help, to save"
+  },
+  {
+    "id": "195",
+    "kanji": "（～を）止める",
+    "furigana": "とめる",
+    "hanviet": "CHỈ",
+    "example": "",
+    "meaning": "cản, ngăn, đỗ",
+    "meaning_en": "To stop, to prevent; to park"
+  },
+  {
+    "id": "196",
+    "kanji": "緊張（する）",
+    "furigana": "きんちょう（する）",
+    "hanviet": "KHẨN TRƯƠNG",
+    "example": "",
+    "meaning": "căng thẳng",
+    "meaning_en": "Nervousness; to be nervous, to be tense"
+  },
+  {
+    "id": "197",
+    "kanji": "結構",
+    "furigana": "けっこう",
+    "hanviet": "KẾT CẤU",
+    "example": "",
+    "meaning": "khá ～, tương đối ～",
+    "meaning_en": "Quite, fairly"
+  },
+  {
+    "id": "198",
+    "kanji": "だって",
+    "furigana": "だって",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bởi vì…",
+    "meaning_en": "Because, but"
+  },
+  {
+    "id": "199",
+    "kanji": "予定",
+    "furigana": "よてい",
+    "hanviet": "DỰ ĐỊNH",
+    "example": "",
+    "meaning": "dự định, kế hoạch",
+    "meaning_en": "Plan, schedule"
+  },
+  {
+    "id": "200",
+    "kanji": "変わる",
+    "furigana": "かわる",
+    "hanviet": "BIẾN",
+    "example": "",
+    "meaning": "được thay đổi",
+    "meaning_en": "To change, to be changed"
+  },
+  {
+    "id": "201",
+    "kanji": "（～を）貼る",
+    "furigana": "はる",
+    "hanviet": "THIẾP",
+    "example": "",
+    "meaning": "dán",
+    "meaning_en": "To stick, to paste"
+  },
+  {
+    "id": "202",
+    "kanji": "（～を）飾る",
+    "furigana": "かざる",
+    "hanviet": "SỨC",
+    "example": "",
+    "meaning": "trang trí",
+    "meaning_en": "To decorate"
+  },
+  {
+    "id": "203",
+    "kanji": "植わる",
+    "furigana": "うわる",
+    "hanviet": "THỰC",
+    "example": "",
+    "meaning": "được trồng",
+    "meaning_en": "To be planted"
+  },
+  {
+    "id": "204",
+    "kanji": "（～を）植える",
+    "furigana": "うえる",
+    "hanviet": "THỰC",
+    "example": "",
+    "meaning": "trồng (cây)",
+    "meaning_en": "To plant (a tree)"
+  },
+  {
+    "id": "205",
+    "kanji": "（～を）並べる",
+    "furigana": "ならべる",
+    "hanviet": "TỊNH",
+    "example": "",
+    "meaning": "sắp xếp",
+    "meaning_en": "To line up, to arrange"
+  },
+  {
+    "id": "206",
+    "kanji": "（～を）変える",
+    "furigana": "かえる",
+    "hanviet": "BIẾN",
+    "example": "",
+    "meaning": "thay đổi, đổi",
+    "meaning_en": "To change, to alter"
+  },
+  {
+    "id": "207",
+    "kanji": "（～を）開始（する）",
+    "furigana": "（～を）かいし（する）",
+    "hanviet": "KHAI THỦY",
+    "example": "",
+    "meaning": "bắt đầu",
+    "meaning_en": "Start; to start, to begin"
+  },
+  {
+    "id": "208",
+    "kanji": "ちゃんと",
+    "furigana": "ちゃんと",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đầy đủ",
+    "meaning_en": "Properly, fully"
+  },
+  {
+    "id": "209",
+    "kanji": "そのままで",
+    "furigana": "そのままで",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Để nguyên, giữ nguyên như thế ～",
+    "meaning_en": "Leave it as it is, keep it that way"
+  },
+  {
+    "id": "210",
+    "kanji": "っけ",
+    "furigana": "っけ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "～ ấy nhỉ? (đặt ở cuối câu để xác nhận lại việc mình đã từng nghe nhưng không nhớ rõ)",
+    "meaning_en": "… was it? (sentence-ending particle to confirm something you heard before but don't remember clearly)"
+  },
+  {
+    "id": "211",
+    "kanji": "子",
+    "furigana": "こ",
+    "hanviet": "TỬ",
+    "example": "",
+    "meaning": "đứa trẻ/ con",
+    "meaning_en": "Child, kid"
+  },
+  {
+    "id": "212",
+    "kanji": "研究者",
+    "furigana": "けんきゅうしゃ",
+    "hanviet": "NGHIÊN CỨU GIẢ",
+    "example": "",
+    "meaning": "nhà nghiên cứu",
+    "meaning_en": "Researcher"
+  },
+  {
+    "id": "213",
+    "kanji": "美術館",
+    "furigana": "びじゅつかん",
+    "hanviet": "MỸ THUẬT QUÁN",
+    "example": "",
+    "meaning": "bảo tàng mỹ thuật",
+    "meaning_en": "Art museum"
+  },
+  {
+    "id": "214",
+    "kanji": "歴史",
+    "furigana": "れきし",
+    "hanviet": "LỊCH SỬ",
+    "example": "",
+    "meaning": "lịch sử",
+    "meaning_en": "History"
+  },
+  {
+    "id": "215",
+    "kanji": "看護師",
+    "furigana": "かんごし",
+    "hanviet": "KHÁN HỘ SƯ",
+    "example": "",
+    "meaning": "y tá",
+    "meaning_en": "Nurse"
+  },
+  {
+    "id": "216",
+    "kanji": "絵本",
+    "furigana": "えほん",
+    "hanviet": "HỘI BẢN",
+    "example": "",
+    "meaning": "truyện tranh, truyện ehon",
+    "meaning_en": "Picture book"
+  },
+  {
+    "id": "217",
+    "kanji": "化粧品",
+    "furigana": "けしょうひん",
+    "hanviet": "HÓA TRANG PHẨM",
+    "example": "",
+    "meaning": "mỹ phẩm",
+    "meaning_en": "Cosmetics"
+  },
+  {
+    "id": "218",
+    "kanji": "法律",
+    "furigana": "ほうりつ",
+    "hanviet": "PHÁP LUẬT",
+    "example": "",
+    "meaning": "pháp luật",
+    "meaning_en": "Law"
+  },
+  {
+    "id": "219",
+    "kanji": "お金持ち",
+    "furigana": "おかねもち",
+    "hanviet": "KIM TRÌ",
+    "example": "",
+    "meaning": "người giàu, đại gia",
+    "meaning_en": "Rich person, wealthy person"
+  },
+  {
+    "id": "220",
+    "kanji": "メイド",
+    "furigana": "メイド",
+    "hanviet": "",
+    "example": "",
+    "meaning": "người giúp việc",
+    "meaning_en": "Maid, housekeeper"
+  },
+  {
+    "id": "221",
+    "kanji": "ドラッグストア",
+    "furigana": "ドラッグストア",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hiệu thuốc",
+    "meaning_en": "Drugstore, pharmacy"
+  },
+  {
+    "id": "222",
+    "kanji": "（～を）見つける",
+    "furigana": "みつける",
+    "hanviet": "KIẾN",
+    "example": "",
+    "meaning": "tìm thấy",
+    "meaning_en": "To find, to discover"
+  },
+  {
+    "id": "223",
+    "kanji": "（コーヒーを）入れる/淹れる",
+    "furigana": "いれる",
+    "hanviet": "NHẬP / YÊM",
+    "example": "",
+    "meaning": "pha (cà phê)",
+    "meaning_en": "To make (coffee), to brew"
+  },
+  {
+    "id": "224",
+    "kanji": "（～を）研究（する）",
+    "furigana": "けんきゅう（する）",
+    "hanviet": "NGHIÊN CỨU",
+    "example": "",
+    "meaning": "nghiên cứu",
+    "meaning_en": "Research, to research"
+  },
+  {
+    "id": "225",
+    "kanji": "（～を）輸入（する）",
+    "furigana": "ゆにゅう（する）",
+    "hanviet": "THÂU NHẬP",
+    "example": "",
+    "meaning": "nhập khẩu",
+    "meaning_en": "Import, to import"
+  },
+  {
+    "id": "226",
+    "kanji": "（～を）輸出（する）",
+    "furigana": "ゆしゅつ（する）",
+    "hanviet": "THÂU XUẤT",
+    "example": "",
+    "meaning": "xuất khẩu",
+    "meaning_en": "Export, to export"
+  },
+  {
+    "id": "227",
+    "kanji": "ねえ",
+    "furigana": "ねえ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "này (từ để gọi người thân quen)",
+    "meaning_en": "Hey (to call someone close)"
+  },
+  {
+    "id": "228",
+    "kanji": "後で",
+    "furigana": "あとで",
+    "hanviet": "HẬU",
+    "example": "",
+    "meaning": "chốc nữa, lát nữa",
+    "meaning_en": "Later, in a moment"
+  },
+  {
+    "id": "229",
+    "kanji": "もしかして",
+    "furigana": "もしかして",
+    "hanviet": "",
+    "example": "",
+    "meaning": "có khi nào, có lẽ nào",
+    "meaning_en": "Perhaps, by any chance"
+  },
+  {
+    "id": "230",
+    "kanji": "茶色",
+    "furigana": "ちゃいろ",
+    "hanviet": "TRÀ SẮC",
+    "example": "",
+    "meaning": "màu nâu",
+    "meaning_en": "Brown (color)"
+  },
+  {
+    "id": "231",
+    "kanji": "お年寄り",
+    "furigana": "おとしより",
+    "hanviet": "NIÊN KÝ",
+    "example": "",
+    "meaning": "người cao tuổi",
+    "meaning_en": "Elderly person"
+  },
+  {
+    "id": "232",
+    "kanji": "帽子",
+    "furigana": "ぼうし",
+    "hanviet": "MẠO TỬ",
+    "example": "",
+    "meaning": "cái mũ",
+    "meaning_en": "Hat, cap"
+  },
+  {
+    "id": "233",
+    "kanji": "上着",
+    "furigana": "うわぎ",
+    "hanviet": "THƯỢNG TRƯỚC",
+    "example": "",
+    "meaning": "áo khoác",
+    "meaning_en": "Jacket, coat"
+  },
+  {
+    "id": "234",
+    "kanji": "靴下",
+    "furigana": "くつした",
+    "hanviet": "NGOA HẠ",
+    "example": "",
+    "meaning": "tất",
+    "meaning_en": "Socks"
+  },
+  {
+    "id": "235",
+    "kanji": "ネックレス",
+    "furigana": "ネックレス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "vòng cổ",
+    "meaning_en": "Necklace"
+  },
+  {
+    "id": "236",
+    "kanji": "サングラス",
+    "furigana": "サングラス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "kính râm, kính mát",
+    "meaning_en": "Sunglasses"
+  },
+  {
+    "id": "237",
+    "kanji": "ピアス",
+    "furigana": "ピアス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khuyên tai",
+    "meaning_en": "Earrings (pierced)"
+  },
+  {
+    "id": "238",
+    "kanji": "若い",
+    "furigana": "わかい",
+    "hanviet": "NHƯỢC",
+    "example": "",
+    "meaning": "trẻ",
+    "meaning_en": "Young"
+  },
+  {
+    "id": "239",
+    "kanji": "茶色い",
+    "furigana": "ちゃいろい",
+    "hanviet": "TRÀ SẮC",
+    "example": "",
+    "meaning": "(màu) nâu",
+    "meaning_en": "Brown"
+  },
+  {
+    "id": "240",
+    "kanji": "黄色い",
+    "furigana": "きいろい",
+    "hanviet": "HOÀNG SẮC",
+    "example": "",
+    "meaning": "(màu) vàng",
+    "meaning_en": "Yellow"
+  },
+  {
+    "id": "241",
+    "kanji": "青い",
+    "furigana": "あおい",
+    "hanviet": "THANH",
+    "example": "",
+    "meaning": "(màu) xanh da trời",
+    "meaning_en": "Blue"
+  },
+  {
+    "id": "242",
+    "kanji": "（～を）外す",
+    "furigana": "はずす",
+    "hanviet": "NGOẠI",
+    "example": "",
+    "meaning": "tháo ～",
+    "meaning_en": "To take off, to remove"
+  },
+  {
+    "id": "243",
+    "kanji": "（～を）取る",
+    "furigana": "とる",
+    "hanviet": "THỦ",
+    "example": "",
+    "meaning": "tháo, bỏ ～; lấy, bắt, biểu thị ～",
+    "meaning_en": "To take off, to remove; to take, to catch, to get"
+  },
+  {
+    "id": "244",
+    "kanji": "（～を）履く",
+    "furigana": "はく",
+    "hanviet": "LÝ",
+    "example": "",
+    "meaning": "mặc (quần, váy...)",
+    "meaning_en": "To put on, to wear (trousers, skirt, shoes...)"
+  },
+  {
+    "id": "245",
+    "kanji": "（～を）巻く",
+    "furigana": "まく",
+    "hanviet": "QUYỂN",
+    "example": "",
+    "meaning": "quàng, quấn",
+    "meaning_en": "To wrap, to wind (scarf...)"
+  },
+  {
+    "id": "246",
+    "kanji": "（～を）被る",
+    "furigana": "かぶる",
+    "hanviet": "BỊ",
+    "example": "",
+    "meaning": "đội ～",
+    "meaning_en": "To put on, to wear (on the head)"
+  },
+  {
+    "id": "247",
+    "kanji": "（～を）かける",
+    "furigana": "かける",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đeo (kính)",
+    "meaning_en": "To put on, to wear (glasses)"
+  },
+  {
+    "id": "248",
+    "kanji": "（～を）つける",
+    "furigana": "つける",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đeo (trang sức)",
+    "meaning_en": "To put on, to wear (jewelry)"
+  },
+  {
+    "id": "249",
+    "kanji": "増える",
+    "furigana": "ふえる",
+    "hanviet": "TĂNG",
+    "example": "",
+    "meaning": "tăng lên",
+    "meaning_en": "To increase"
+  },
+  {
+    "id": "250",
+    "kanji": "減る",
+    "furigana": "へる",
+    "hanviet": "GIẢM",
+    "example": "",
+    "meaning": "giảm xuống",
+    "meaning_en": "To decrease"
+  },
+  {
+    "id": "251",
+    "kanji": "仕方（が）ない",
+    "furigana": "しかた（が）ない",
+    "hanviet": "SĨ PHƯƠNG",
+    "example": "",
+    "meaning": "không có cách nào",
+    "meaning_en": "It can't be helped"
+  },
+  {
+    "id": "252",
+    "kanji": "～について",
+    "furigana": "～について",
+    "hanviet": "",
+    "example": "",
+    "meaning": "về ～ (chủ đề, vấn đề nào đó)",
+    "meaning_en": "About ~, concerning ~"
+  },
+  {
+    "id": "253",
+    "kanji": "音",
+    "furigana": "おと",
+    "hanviet": "ÂM",
+    "example": "",
+    "meaning": "âm thanh",
+    "meaning_en": "Sound"
+  },
+  {
+    "id": "254",
+    "kanji": "におい",
+    "furigana": "におい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mùi",
+    "meaning_en": "Smell, odor"
+  },
+  {
+    "id": "255",
+    "kanji": "味",
+    "furigana": "あじ",
+    "hanviet": "VỊ",
+    "example": "",
+    "meaning": "vị",
+    "meaning_en": "Taste, flavor"
+  },
+  {
+    "id": "256",
+    "kanji": "感じ",
+    "furigana": "かんじ",
+    "hanviet": "CẢM",
+    "example": "",
+    "meaning": "cảm giác",
+    "meaning_en": "Feeling, sensation"
+  },
+  {
+    "id": "257",
+    "kanji": "塩",
+    "furigana": "しお",
+    "hanviet": "DIÊM",
+    "example": "",
+    "meaning": "muối",
+    "meaning_en": "Salt"
+  },
+  {
+    "id": "258",
+    "kanji": "石",
+    "furigana": "いし",
+    "hanviet": "THẠCH",
+    "example": "",
+    "meaning": "cục đá",
+    "meaning_en": "Stone, rock"
+  },
+  {
+    "id": "259",
+    "kanji": "声",
+    "furigana": "こえ",
+    "hanviet": "THANH",
+    "example": "",
+    "meaning": "giọng nói, tiếng kêu",
+    "meaning_en": "Voice, cry"
+  },
+  {
+    "id": "260",
+    "kanji": "花火",
+    "furigana": "はなび",
+    "hanviet": "HOA HỎA",
+    "example": "",
+    "meaning": "pháo hoa",
+    "meaning_en": "Fireworks"
+  },
+  {
+    "id": "261",
+    "kanji": "背中",
+    "furigana": "せなか",
+    "hanviet": "BỐI TRUNG",
+    "example": "",
+    "meaning": "lưng",
+    "meaning_en": "Back (of the body)"
+  },
+  {
+    "id": "262",
+    "kanji": "動物園",
+    "furigana": "どうぶつえん",
+    "hanviet": "ĐỘNG VẬT VIÊN",
+    "example": "",
+    "meaning": "vườn bách thú",
+    "meaning_en": "Zoo"
+  },
+  {
+    "id": "263",
+    "kanji": "船",
+    "furigana": "ふね",
+    "hanviet": "THUYỀN",
+    "example": "",
+    "meaning": "thuyền",
+    "meaning_en": "Boat, ship"
+  },
+  {
+    "id": "264",
+    "kanji": "川",
+    "furigana": "かわ",
+    "hanviet": "XUYÊN",
+    "example": "",
+    "meaning": "dòng sông",
+    "meaning_en": "River"
+  },
+  {
+    "id": "265",
+    "kanji": "材料",
+    "furigana": "ざいりょう",
+    "hanviet": "TÀI LIỆU",
+    "example": "",
+    "meaning": "vật liệu",
+    "meaning_en": "Material, ingredient"
+  },
+  {
+    "id": "266",
+    "kanji": "けんか",
+    "furigana": "けんか",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cãi nhau",
+    "meaning_en": "Quarrel, fight"
+  },
+  {
+    "id": "267",
+    "kanji": "くさい",
+    "furigana": "くさい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hôi, thối",
+    "meaning_en": "Smelly, stinky"
+  },
+  {
+    "id": "268",
+    "kanji": "変",
+    "furigana": "へん",
+    "hanviet": "BIẾN",
+    "example": "",
+    "meaning": "lạ, kỳ quặc",
+    "meaning_en": "Strange, weird"
+  },
+  {
+    "id": "269",
+    "kanji": "（～を）焼く",
+    "furigana": "やく",
+    "hanviet": "THIÊU",
+    "example": "",
+    "meaning": "nướng",
+    "meaning_en": "To grill, to bake"
+  },
+  {
+    "id": "270",
+    "kanji": "聞こえる",
+    "furigana": "きこえる",
+    "hanviet": "VĂN",
+    "example": "",
+    "meaning": "nghe thấy",
+    "meaning_en": "To be audible, can hear"
+  },
+  {
+    "id": "271",
+    "kanji": "見える",
+    "furigana": "みえる",
+    "hanviet": "KIẾN",
+    "example": "",
+    "meaning": "nhìn thấy",
+    "meaning_en": "To be visible, can see"
+  },
+  {
+    "id": "272",
+    "kanji": "どうぞ、あがって（ください）",
+    "furigana": "どうぞ、あがって/どうぞ、あがってください",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Mời bạn vào nhà.",
+    "meaning_en": "Please come in."
+  },
+  {
+    "id": "273",
+    "kanji": "お邪魔します。",
+    "furigana": "おじゃまします",
+    "hanviet": "TÀ MA",
+    "example": "",
+    "meaning": "Tôi xin phép làm phiền nhé. (Lời nói khi vào phòng/ vào nhà… của người khác)",
+    "meaning_en": "Excuse me for intruding. (said when entering someone else's room/home)"
+  },
+  {
+    "id": "274",
+    "kanji": "なるほど",
+    "furigana": "なるほど",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Thì ra là vậy!",
+    "meaning_en": "I see!"
+  },
+  {
+    "id": "275",
+    "kanji": "日本食",
+    "furigana": "にほんしょく",
+    "hanviet": "NHẬT BẢN THỰC",
+    "example": "",
+    "meaning": "món ăn Nhật",
+    "meaning_en": "Japanese food"
+  },
+  {
+    "id": "276",
+    "kanji": "文",
+    "furigana": "ぶん",
+    "hanviet": "VĂN",
+    "example": "",
+    "meaning": "câu văn",
+    "meaning_en": "Sentence"
+  },
+  {
+    "id": "277",
+    "kanji": "歯医者",
+    "furigana": "はいしゃ",
+    "hanviet": "XỈ Y GIẢ",
+    "example": "",
+    "meaning": "nha sĩ",
+    "meaning_en": "Dentist"
+  },
+  {
+    "id": "278",
+    "kanji": "道路",
+    "furigana": "どうろ",
+    "hanviet": "ĐẠO LỘ",
+    "example": "",
+    "meaning": "con đường",
+    "meaning_en": "Road"
+  },
+  {
+    "id": "279",
+    "kanji": "イタリア",
+    "furigana": "イタリア",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước Ý",
+    "meaning_en": "Italy"
+  },
+  {
+    "id": "280",
+    "kanji": "ビジネス",
+    "furigana": "ビジネス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "kinh doanh",
+    "meaning_en": "Business"
+  },
+  {
+    "id": "281",
+    "kanji": "メニュー",
+    "furigana": "メニュー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thực đơn",
+    "meaning_en": "Menu"
+  },
+  {
+    "id": "282",
+    "kanji": "つまらない",
+    "furigana": "つまらない",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chán",
+    "meaning_en": "Boring"
+  },
+  {
+    "id": "283",
+    "kanji": "すばらしい",
+    "furigana": "すばらしい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tuyệt vời",
+    "meaning_en": "Wonderful, splendid"
+  },
+  {
+    "id": "284",
+    "kanji": "恥ずかしい",
+    "furigana": "はずかしい",
+    "hanviet": "SỈ",
+    "example": "",
+    "meaning": "xấu hổ",
+    "meaning_en": "Embarrassed, ashamed"
+  },
+  {
+    "id": "285",
+    "kanji": "もったいない",
+    "furigana": "もったいない",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lãng phí, phí hoài",
+    "meaning_en": "Wasteful"
+  },
+  {
+    "id": "286",
+    "kanji": "面倒",
+    "furigana": "めんどう",
+    "hanviet": "DIỆN ĐẢO",
+    "example": "",
+    "meaning": "phiền phức",
+    "meaning_en": "Troublesome, bothersome"
+  },
+  {
+    "id": "287",
+    "kanji": "無理",
+    "furigana": "むり",
+    "hanviet": "VÔ LÝ",
+    "example": "",
+    "meaning": "không thể, quá sức",
+    "meaning_en": "Impossible, too much"
+  },
+  {
+    "id": "288",
+    "kanji": "ラッキー",
+    "furigana": "ラッキー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "may mắn",
+    "meaning_en": "Lucky"
+  },
+  {
+    "id": "289",
+    "kanji": "（～を）喜ぶ",
+    "furigana": "よろこぶ",
+    "hanviet": "HỶ",
+    "example": "",
+    "meaning": "vui mừng, phấn khởi",
+    "meaning_en": "To be glad, to be delighted"
+  },
+  {
+    "id": "290",
+    "kanji": "（～を）しゃべる",
+    "furigana": "しゃべる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nói chuyện",
+    "meaning_en": "To chat, to talk"
+  },
+  {
+    "id": "291",
+    "kanji": "考える",
+    "furigana": "かんがえる",
+    "hanviet": "KHẢO",
+    "example": "",
+    "meaning": "suy nghĩ",
+    "meaning_en": "To think"
+  },
+  {
+    "id": "292",
+    "kanji": "（～を）続ける",
+    "furigana": "つづける",
+    "hanviet": "TỤC",
+    "example": "",
+    "meaning": "tiếp tục",
+    "meaning_en": "To continue"
+  },
+  {
+    "id": "293",
+    "kanji": "半額",
+    "furigana": "はんがく",
+    "hanviet": "BÁN NGẠCH",
+    "example": "",
+    "meaning": "nửa giá",
+    "meaning_en": "Half price"
+  },
+  {
+    "id": "294",
+    "kanji": "奥さん",
+    "furigana": "おくさん",
+    "hanviet": "ÁO",
+    "example": "",
+    "meaning": "vợ (người khác)",
+    "meaning_en": "(Someone else's) wife"
+  },
+  {
+    "id": "295",
+    "kanji": "島",
+    "furigana": "しま",
+    "hanviet": "ĐẢO",
+    "example": "",
+    "meaning": "hòn đảo",
+    "meaning_en": "Island"
+  },
+  {
+    "id": "296",
+    "kanji": "森",
+    "furigana": "もり",
+    "hanviet": "SÂM",
+    "example": "",
+    "meaning": "rừng rậm",
+    "meaning_en": "Forest"
+  },
+  {
+    "id": "297",
+    "kanji": "林",
+    "furigana": "はやし",
+    "hanviet": "LÂM",
+    "example": "",
+    "meaning": "khu rừng",
+    "meaning_en": "Woods, grove"
+  },
+  {
+    "id": "298",
+    "kanji": "番組",
+    "furigana": "ばんぐみ",
+    "hanviet": "PHIÊN TỔ",
+    "example": "",
+    "meaning": "chương trình (truyền hình)",
+    "meaning_en": "(TV) program"
+  },
+  {
+    "id": "299",
+    "kanji": "セール",
+    "furigana": "セール",
+    "hanviet": "",
+    "example": "",
+    "meaning": "giảm giá, sale",
+    "meaning_en": "Sale"
+  },
+  {
+    "id": "300",
+    "kanji": "詳しい",
+    "furigana": "くわしい",
+    "hanviet": "TƯỜNG",
+    "example": "",
+    "meaning": "chi tiết, tường tận",
+    "meaning_en": "Detailed, knowledgeable"
+  },
+  {
+    "id": "301",
+    "kanji": "見つかる",
+    "furigana": "みつかる",
+    "hanviet": "KIẾN",
+    "example": "",
+    "meaning": "tìm thấy",
+    "meaning_en": "To be found"
+  },
+  {
+    "id": "302",
+    "kanji": "鳴く",
+    "furigana": "なく",
+    "hanviet": "MINH",
+    "example": "",
+    "meaning": "kêu, hót, hú",
+    "meaning_en": "To cry, to sing, to howl (animals)"
+  },
+  {
+    "id": "303",
+    "kanji": "さわぐ",
+    "furigana": "さわぐ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "làm ồn, huyên náo",
+    "meaning_en": "To make noise, to be noisy"
+  },
+  {
+    "id": "304",
+    "kanji": "光る",
+    "furigana": "ひかる",
+    "hanviet": "QUANG",
+    "example": "",
+    "meaning": "tỏa sáng, phát sáng",
+    "meaning_en": "To shine, to glow"
+  },
+  {
+    "id": "305",
+    "kanji": "（～を）盗む",
+    "furigana": "ぬすむ",
+    "hanviet": "ĐẠO",
+    "example": "",
+    "meaning": "ăn cắp, lấy trộm",
+    "meaning_en": "To steal"
+  },
+  {
+    "id": "306",
+    "kanji": "（～を）諦める",
+    "furigana": "あきらめる",
+    "hanviet": "ĐẾ",
+    "example": "",
+    "meaning": "bỏ cuộc, từ bỏ",
+    "meaning_en": "To give up"
+  },
+  {
+    "id": "307",
+    "kanji": "（～を）録画（する）",
+    "furigana": "ろくが（する）",
+    "hanviet": "LỤC HỌA",
+    "example": "",
+    "meaning": "băng ghi hình, sự ghi hình",
+    "meaning_en": "Video recording, to record (video)"
+  },
+  {
+    "id": "308",
+    "kanji": "ちなみに",
+    "furigana": "ちなみに",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhân tiện, tiện thể",
+    "meaning_en": "By the way, incidentally"
+  },
+  {
+    "id": "309",
+    "kanji": "熱中症",
+    "furigana": "ねっちゅうしょう",
+    "hanviet": "NHIỆT TRUNG CHỨNG",
+    "example": "",
+    "meaning": "say nắng, cảm nắng",
+    "meaning_en": "Heatstroke"
+  },
+  {
+    "id": "310",
+    "kanji": "逆",
+    "furigana": "ぎゃく",
+    "hanviet": "NGHỊCH",
+    "example": "",
+    "meaning": "ngược lại",
+    "meaning_en": "Opposite, reverse"
+  },
+  {
+    "id": "311",
+    "kanji": "出口",
+    "furigana": "でぐち",
+    "hanviet": "XUẤT KHẨU",
+    "example": "",
+    "meaning": "lối ra",
+    "meaning_en": "Exit"
+  },
+  {
+    "id": "312",
+    "kanji": "見合わせ",
+    "furigana": "みあわせ",
+    "hanviet": "KIẾN HỢP",
+    "example": "",
+    "meaning": "tạm dừng để quan sát",
+    "meaning_en": "Suspension (pending observation)"
+  },
+  {
+    "id": "313",
+    "kanji": "税込み",
+    "furigana": "ぜいこみ",
+    "hanviet": "THUẾ VÀO",
+    "example": "",
+    "meaning": "gồm cả thuế",
+    "meaning_en": "Tax included"
+  },
+  {
+    "id": "314",
+    "kanji": "税抜き",
+    "furigana": "ぜいぬき",
+    "hanviet": "THUẾ BẠT",
+    "example": "",
+    "meaning": "không gồm thuế",
+    "meaning_en": "Tax excluded"
+  },
+  {
+    "id": "315",
+    "kanji": "消費税",
+    "furigana": "しょうひぜい",
+    "hanviet": "TIÊU PHÍ THUẾ",
+    "example": "",
+    "meaning": "thuế tiêu thụ",
+    "meaning_en": "Consumption tax"
+  },
+  {
+    "id": "316",
+    "kanji": "熱い",
+    "furigana": "あつい",
+    "hanviet": "NHIỆT",
+    "example": "",
+    "meaning": "nóng (dùng cho cảm giác)",
+    "meaning_en": "Hot (to the touch)"
+  },
+  {
+    "id": "317",
+    "kanji": "安全",
+    "furigana": "あんぜん",
+    "hanviet": "AN TOÀN",
+    "example": "",
+    "meaning": "an toàn",
+    "meaning_en": "Safe, safety"
+  },
+  {
+    "id": "318",
+    "kanji": "（～を）流す",
+    "furigana": "ながす",
+    "hanviet": "LƯU",
+    "example": "",
+    "meaning": "xả, làm chảy đi",
+    "meaning_en": "To flush, to let flow"
+  },
+  {
+    "id": "319",
+    "kanji": "（～に）近づく",
+    "furigana": "ちかづく",
+    "hanviet": "CẬN",
+    "example": "",
+    "meaning": "lại gần, đến gần",
+    "meaning_en": "To approach, to get close"
+  },
+  {
+    "id": "320",
+    "kanji": "（～に）合う",
+    "furigana": "あう",
+    "hanviet": "HỢP",
+    "example": "",
+    "meaning": "khớp, đúng",
+    "meaning_en": "To match, to fit"
+  },
+  {
+    "id": "321",
+    "kanji": "逃げる",
+    "furigana": "にげる",
+    "hanviet": "ĐÀO",
+    "example": "",
+    "meaning": "chạy trốn",
+    "meaning_en": "To run away, to escape"
+  },
+  {
+    "id": "322",
+    "kanji": "火傷（する）",
+    "furigana": "やけど（する）",
+    "hanviet": "HỎA THƯƠNG",
+    "example": "",
+    "meaning": "bị bỏng",
+    "meaning_en": "Burn, to get burned"
+  },
+  {
+    "id": "323",
+    "kanji": "（～を）飲食（する）",
+    "furigana": "いんしょく（する）",
+    "hanviet": "ẨM THỰC",
+    "example": "",
+    "meaning": "ăn uống",
+    "meaning_en": "Eating and drinking, to eat and drink"
+  },
+  {
+    "id": "324",
+    "kanji": "（～を）禁止（する）",
+    "furigana": "きんし（する）",
+    "hanviet": "CẤM CHỈ",
+    "example": "",
+    "meaning": "cấm",
+    "meaning_en": "Prohibition, to prohibit"
+  },
+  {
+    "id": "325",
+    "kanji": "避難（する）",
+    "furigana": "ひなん（する）",
+    "hanviet": "TỊ NẠN",
+    "example": "",
+    "meaning": "lánh nạn, tránh nạn",
+    "meaning_en": "Evacuation, to evacuate"
+  },
+  {
+    "id": "326",
+    "kanji": "遅延（する）",
+    "furigana": "ちえん（する）",
+    "hanviet": "TRÌ DIÊN",
+    "example": "",
+    "meaning": "chậm trễ, trì hoãn",
+    "meaning_en": "Delay, to be delayed"
+  },
+  {
+    "id": "327",
+    "kanji": "無理（する）",
+    "furigana": "むり（する）",
+    "hanviet": "VÔ LÝ",
+    "example": "",
+    "meaning": "gắng sức, cố sức",
+    "meaning_en": "To overdo it, to push oneself"
+  },
+  {
+    "id": "328",
+    "kanji": "わざわざ",
+    "furigana": "わざわざ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cất công",
+    "meaning_en": "Going out of one's way, specially"
+  },
+  {
+    "id": "329",
+    "kanji": "どういう",
+    "furigana": "どういう",
+    "hanviet": "",
+    "example": "",
+    "meaning": "như thế nào",
+    "meaning_en": "What kind of, how"
+  },
+  {
+    "id": "330",
+    "kanji": "強い言葉",
+    "furigana": "つよいことば",
+    "hanviet": "CƯỜNG NGÔN DIỆP",
+    "example": "",
+    "meaning": "nặng lời",
+    "meaning_en": "Harsh words"
+  },
+  {
+    "id": "331",
+    "kanji": "～ぞ",
+    "furigana": "～ぞ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "～ đấy! (vĩ tố có ý nghĩa giống「よ」, thường được nam giới sử dụng)",
+    "meaning_en": "~, you know! (sentence-ending particle like 「よ」, mostly used by men)"
+  },
+  {
+    "id": "332",
+    "kanji": "男性",
+    "furigana": "だんせい",
+    "hanviet": "NAM TÍNH",
+    "example": "",
+    "meaning": "nam giới",
+    "meaning_en": "Man, male"
+  },
+  {
+    "id": "333",
+    "kanji": "女性",
+    "furigana": "じょせい",
+    "hanviet": "NỮ TÍNH",
+    "example": "",
+    "meaning": "nữ giới",
+    "meaning_en": "Woman, female"
+  },
+  {
+    "id": "334",
+    "kanji": "伝統的",
+    "furigana": "でんとうてき",
+    "hanviet": "TRUYỀN THỐNG ĐÍCH",
+    "example": "",
+    "meaning": "tính truyền thống",
+    "meaning_en": "Traditional"
+  },
+  {
+    "id": "335",
+    "kanji": "方言",
+    "furigana": "ほうげん",
+    "hanviet": "PHƯƠNG NGÔN",
+    "example": "",
+    "meaning": "tiếng địa phương",
+    "meaning_en": "Dialect"
+  },
+  {
+    "id": "336",
+    "kanji": "道具",
+    "furigana": "どうぐ",
+    "hanviet": "ĐẠO CỤ",
+    "example": "",
+    "meaning": "dụng cụ",
+    "meaning_en": "Tool, utensil"
+  },
+  {
+    "id": "337",
+    "kanji": "神社",
+    "furigana": "じんじゃ",
+    "hanviet": "THẦN XÃ",
+    "example": "",
+    "meaning": "ngôi đền",
+    "meaning_en": "Shinto shrine"
+  },
+  {
+    "id": "338",
+    "kanji": "寺",
+    "furigana": "てら",
+    "hanviet": "TỰ",
+    "example": "",
+    "meaning": "ngôi chùa",
+    "meaning_en": "Buddhist temple"
+  },
+  {
+    "id": "339",
+    "kanji": "しょうゆ",
+    "furigana": "しょうゆ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước tương shoyu",
+    "meaning_en": "Soy sauce"
+  },
+  {
+    "id": "340",
+    "kanji": "カレンダー",
+    "furigana": "カレンダー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tờ lịch, lịch",
+    "meaning_en": "Calendar"
+  },
+  {
+    "id": "341",
+    "kanji": "セロテープ",
+    "furigana": "セロテープ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "băng dính trong",
+    "meaning_en": "Scotch tape, clear tape"
+  },
+  {
+    "id": "342",
+    "kanji": "ソース",
+    "furigana": "ソース",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước xốt",
+    "meaning_en": "Sauce"
+  },
+  {
+    "id": "343",
+    "kanji": "フォーク",
+    "furigana": "フォーク",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cái nĩa, dĩa",
+    "meaning_en": "Fork"
+  },
+  {
+    "id": "344",
+    "kanji": "バンジージャンプ",
+    "furigana": "バンジージャンプ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhảy bungee",
+    "meaning_en": "Bungee jumping"
+  },
+  {
+    "id": "345",
+    "kanji": "しょっぱい",
+    "furigana": "しょっぱい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mặn",
+    "meaning_en": "Salty"
+  },
+  {
+    "id": "346",
+    "kanji": "（～を）検索（する）",
+    "furigana": "けんさく（する）",
+    "hanviet": "KIỂM SÁCH",
+    "example": "",
+    "meaning": "tìm kiếm, tra cứu",
+    "meaning_en": "Search, to search, to look up"
+  },
+  {
+    "id": "347",
+    "kanji": "（～を）ラッピング（する）",
+    "furigana": "ラッピング（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bao, gói",
+    "meaning_en": "Wrapping, to wrap"
+  },
+  {
+    "id": "348",
+    "kanji": "（～を）お祝い（する）",
+    "furigana": "おいわい（する）",
+    "hanviet": "CHÚC",
+    "example": "",
+    "meaning": "chúc mừng",
+    "meaning_en": "Celebration, to celebrate, to congratulate"
+  },
+  {
+    "id": "349",
+    "kanji": "（人に）（～を）感謝（する）",
+    "furigana": "かんしゃ（する）",
+    "hanviet": "CẢM TẠ",
+    "example": "",
+    "meaning": "cảm ơn, biết ơn (ai) về (điều gì đó)",
+    "meaning_en": "Gratitude, to thank (someone) for (something)"
+  },
+  {
+    "id": "350",
+    "kanji": "～用",
+    "furigana": "～よう",
+    "hanviet": "DỤNG",
+    "example": "",
+    "meaning": "dùng cho/ dành cho ～",
+    "meaning_en": "For ~, intended for ~"
+  },
+  {
+    "id": "351",
+    "kanji": "男性用",
+    "furigana": "だんせいよう",
+    "hanviet": "NAM TÍNH DỤNG",
+    "example": "",
+    "meaning": "dùng cho nam giới",
+    "meaning_en": "For men"
+  },
+  {
+    "id": "352",
+    "kanji": "女性用",
+    "furigana": "じょせいよう",
+    "hanviet": "NỮ TÍNH DỤNG",
+    "example": "",
+    "meaning": "dùng cho nữ giới",
+    "meaning_en": "For women"
+  },
+  {
+    "id": "353",
+    "kanji": "プレゼント用",
+    "furigana": "プレゼントよう",
+    "hanviet": "DỤNG",
+    "example": "",
+    "meaning": "dùng để làm quà",
+    "meaning_en": "For a gift, gift-wrapped"
+  },
+  {
+    "id": "354",
+    "kanji": "奥様",
+    "furigana": "おくさま",
+    "hanviet": "ÁO DẠNG",
+    "example": "",
+    "meaning": "vợ, phu nhân (người khác) (Cách gọi lịch sự hơn 奥さん)",
+    "meaning_en": "(Someone else's) wife, madam (more polite than 奥さん)"
+  },
+  {
+    "id": "355",
+    "kanji": "夫",
+    "furigana": "おっと",
+    "hanviet": "PHU",
+    "example": "",
+    "meaning": "chồng (mình)",
+    "meaning_en": "(My) husband"
+  },
+  {
+    "id": "356",
+    "kanji": "妻",
+    "furigana": "つま",
+    "hanviet": "THÊ",
+    "example": "",
+    "meaning": "vợ (mình)",
+    "meaning_en": "(My) wife"
+  },
+  {
+    "id": "357",
+    "kanji": "甥/甥っ子",
+    "furigana": "おい/おいっこ",
+    "hanviet": "SANH / SANH TỬ",
+    "example": "Cháu trai của người khác: 甥っ子さん",
+    "meaning": "cháu trai (con của anh chị em)",
+    "meaning_en": "Nephew",
+    "example_en": "Someone else's nephew: 甥っ子さん"
+  },
+  {
+    "id": "358",
+    "kanji": "姪/姪っ子",
+    "furigana": "めい/めいっこ",
+    "hanviet": "ĐIỆT / ĐIỆT TỬ",
+    "example": "Cháu gái của người khác: 姪っ子さん",
+    "meaning": "cháu gái (con của anh chị em)",
+    "meaning_en": "Niece",
+    "example_en": "Someone else's niece: 姪っ子さん"
+  },
+  {
+    "id": "359",
+    "kanji": "手袋",
+    "furigana": "てぶくろ",
+    "hanviet": "THỦ ĐẠI",
+    "example": "",
+    "meaning": "găng tay",
+    "meaning_en": "Gloves"
+  },
+  {
+    "id": "360",
+    "kanji": "おもちゃ",
+    "furigana": "おもちゃ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đồ chơi",
+    "meaning_en": "Toy"
+  },
+  {
+    "id": "361",
+    "kanji": "ぬいぐるみ",
+    "furigana": "ぬいぐるみ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thú nhồi bông",
+    "meaning_en": "Stuffed animal, plush toy"
+  },
+  {
+    "id": "362",
+    "kanji": "みかん",
+    "furigana": "みかん",
+    "hanviet": "",
+    "example": "",
+    "meaning": "quả quýt",
+    "meaning_en": "Mandarin orange"
+  },
+  {
+    "id": "363",
+    "kanji": "～方",
+    "furigana": "～かた",
+    "hanviet": "PHƯƠNG",
+    "example": "",
+    "meaning": "ngài, vị",
+    "meaning_en": "Person (polite)"
+  },
+  {
+    "id": "364",
+    "kanji": "こちらの方",
+    "furigana": "こちらのかた",
+    "hanviet": "PHƯƠNG",
+    "example": "",
+    "meaning": "vị này",
+    "meaning_en": "This person (polite)"
+  },
+  {
+    "id": "365",
+    "kanji": "あの方",
+    "furigana": "あのかた",
+    "hanviet": "PHƯƠNG",
+    "example": "",
+    "meaning": "vị đó (cách gọi người khác một cách lịch sự, trang trọng)",
+    "meaning_en": "That person (polite, formal way to refer to someone)"
+  },
+  {
+    "id": "366",
+    "kanji": "近所",
+    "furigana": "きんじょ",
+    "hanviet": "CẬN SỞ",
+    "example": "",
+    "meaning": "lân cận, hàng xóm",
+    "meaning_en": "Neighborhood, neighbors"
+  },
+  {
+    "id": "367",
+    "kanji": "作文",
+    "furigana": "さくぶん",
+    "hanviet": "TÁC VĂN",
+    "example": "",
+    "meaning": "bài văn",
+    "meaning_en": "Essay, composition"
+  },
+  {
+    "id": "368",
+    "kanji": "作業",
+    "furigana": "さぎょう",
+    "hanviet": "TÁC NGHIỆP",
+    "example": "",
+    "meaning": "công việc",
+    "meaning_en": "Work, task"
+  },
+  {
+    "id": "369",
+    "kanji": "コーヒーカップ",
+    "furigana": "コーヒーカップ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cốc cà phê",
+    "meaning_en": "Coffee cup"
+  },
+  {
+    "id": "370",
+    "kanji": "シャーペン",
+    "furigana": "シャーペン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bút chì kim",
+    "meaning_en": "Mechanical pencil"
+  },
+  {
+    "id": "371",
+    "kanji": "セーター",
+    "furigana": "セーター",
+    "hanviet": "",
+    "example": "",
+    "meaning": "áo len",
+    "meaning_en": "Sweater"
+  },
+  {
+    "id": "372",
+    "kanji": "ティッシュ",
+    "furigana": "ティッシュ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khăn giấy",
+    "meaning_en": "Tissue"
+  },
+  {
+    "id": "373",
+    "kanji": "メロン",
+    "furigana": "メロン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "quả dưa lưới",
+    "meaning_en": "Melon"
+  },
+  {
+    "id": "374",
+    "kanji": "（～を）配る",
+    "furigana": "くばる",
+    "hanviet": "PHỐI",
+    "example": "",
+    "meaning": "phân phát, phân phối",
+    "meaning_en": "To hand out, to distribute"
+  },
+  {
+    "id": "375",
+    "kanji": "（～を）直す",
+    "furigana": "なおす",
+    "hanviet": "TRỰC",
+    "example": "",
+    "meaning": "sửa ～",
+    "meaning_en": "To fix, to repair, to correct"
+  },
+  {
+    "id": "376",
+    "kanji": "親切にする",
+    "furigana": "しんせつにする",
+    "hanviet": "THÂN THIẾT",
+    "example": "",
+    "meaning": "đối xử tử tế (với ai)",
+    "meaning_en": "To be kind (to someone)"
+  },
+  {
+    "id": "377",
+    "kanji": "承知しました",
+    "furigana": "しょうちしました",
+    "hanviet": "THỪA TRI",
+    "example": "",
+    "meaning": "Tôi hiểu rồi/ Tôi biết rồi ạ. (cách nói lịch sự với người bề trên)",
+    "meaning_en": "Certainly, understood. (polite, to a superior)"
+  },
+  {
+    "id": "378",
+    "kanji": "よろしく（ね）",
+    "furigana": "よろしく（ね）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Nhờ bạn nhé! (cách nhờ vả thân mật với người bề dưới, hoặc bạn bè, đồng nghiệp thân…)",
+    "meaning_en": "I'm counting on you! (casual request to juniors, friends, close colleagues...)"
+  },
+  {
+    "id": "379",
+    "kanji": "給料",
+    "furigana": "きゅうりょう",
+    "hanviet": "CẤP LIỆU",
+    "example": "",
+    "meaning": "tiền lương",
+    "meaning_en": "Salary, pay"
+  },
+  {
+    "id": "380",
+    "kanji": "折り紙",
+    "furigana": "おりがみ",
+    "hanviet": "CHIẾT CHỈ",
+    "example": "",
+    "meaning": "gấp giấy, origami",
+    "meaning_en": "Origami, paper folding"
+  },
+  {
+    "id": "381",
+    "kanji": "値段",
+    "furigana": "ねだん",
+    "hanviet": "TRỊ ĐOẠN",
+    "example": "",
+    "meaning": "giá tiền",
+    "meaning_en": "Price"
+  },
+  {
+    "id": "382",
+    "kanji": "締め切り",
+    "furigana": "しめきり",
+    "hanviet": "ĐẾ THIẾT",
+    "example": "",
+    "meaning": "hạn chót, deadline",
+    "meaning_en": "Deadline"
+  },
+  {
+    "id": "383",
+    "kanji": "都合",
+    "furigana": "つごう",
+    "hanviet": "ĐÔ HỢP",
+    "example": "",
+    "meaning": "sự thuận tiện về hoàn cảnh",
+    "meaning_en": "Convenience, circumstances"
+  },
+  {
+    "id": "384",
+    "kanji": "文句",
+    "furigana": "もんく",
+    "hanviet": "VĂN CÚ",
+    "example": "",
+    "meaning": "lời phàn nàn",
+    "meaning_en": "Complaint"
+  },
+  {
+    "id": "385",
+    "kanji": "保育園",
+    "furigana": "ほいくえん",
+    "hanviet": "BẢO DỤC VIÊN",
+    "example": "",
+    "meaning": "nhà trẻ",
+    "meaning_en": "Nursery school, daycare"
+  },
+  {
+    "id": "386",
+    "kanji": "アドバイス",
+    "furigana": "アドバイス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lời khuyên",
+    "meaning_en": "Advice"
+  },
+  {
+    "id": "387",
+    "kanji": "スピーチ",
+    "furigana": "スピーチ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bài phát biểu",
+    "meaning_en": "Speech"
+  },
+  {
+    "id": "388",
+    "kanji": "（～を）教わる",
+    "furigana": "おそわる",
+    "hanviet": "GIÁO",
+    "example": "",
+    "meaning": "được dạy",
+    "meaning_en": "To be taught, to learn (from)"
+  },
+  {
+    "id": "389",
+    "kanji": "（～を）預かる",
+    "furigana": "あずかる",
+    "hanviet": "DỰ",
+    "example": "",
+    "meaning": "giữ, trông (giữ hộ người khác)",
+    "meaning_en": "To keep, to look after (for someone)"
+  },
+  {
+    "id": "390",
+    "kanji": "太る",
+    "furigana": "ふとる",
+    "hanviet": "THÁI",
+    "example": "",
+    "meaning": "béo, mập",
+    "meaning_en": "To gain weight, to get fat"
+  },
+  {
+    "id": "391",
+    "kanji": "痩せる",
+    "furigana": "やせる",
+    "hanviet": "SẤU",
+    "example": "",
+    "meaning": "gầy",
+    "meaning_en": "To lose weight, to get thin"
+  },
+  {
+    "id": "392",
+    "kanji": "（A語を）（B語に）翻訳（する）",
+    "furigana": "ほんやく（する）",
+    "hanviet": "PHIÊN DỊCH",
+    "example": "",
+    "meaning": "biên dịch (ngôn ngữ A) sang (ngôn ngữ B)",
+    "meaning_en": "Translation, to translate (language A) into (language B)"
+  },
+  {
+    "id": "393",
+    "kanji": "（～を）交換（する）",
+    "furigana": "こうかん（する）",
+    "hanviet": "GIAO HOÁN",
+    "example": "",
+    "meaning": "đổi, trao đổi",
+    "meaning_en": "Exchange, to exchange"
+  },
+  {
+    "id": "394",
+    "kanji": "長生き（する）",
+    "furigana": "ながいき（する）",
+    "hanviet": "TRƯỜNG SINH",
+    "example": "",
+    "meaning": "sống thọ",
+    "meaning_en": "Long life, to live long"
+  },
+  {
+    "id": "395",
+    "kanji": "おわび",
+    "furigana": "おわび",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lời xin lỗi",
+    "meaning_en": "Apology"
+  },
+  {
+    "id": "396",
+    "kanji": "建築家",
+    "furigana": "けんちくか",
+    "hanviet": "KIẾN TRÚC GIA",
+    "example": "",
+    "meaning": "kiến trúc sư",
+    "meaning_en": "Architect"
+  },
+  {
+    "id": "397",
+    "kanji": "物語",
+    "furigana": "ものがたり",
+    "hanviet": "VẬT NGỮ",
+    "example": "",
+    "meaning": "truyện cổ tích",
+    "meaning_en": "Tale, story"
+  },
+  {
+    "id": "398",
+    "kanji": "チーム",
+    "furigana": "チーム",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đội, team",
+    "meaning_en": "Team"
+  },
+  {
+    "id": "399",
+    "kanji": "（～を）かむ",
+    "furigana": "かむ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cắn",
+    "meaning_en": "To bite"
+  },
+  {
+    "id": "400",
+    "kanji": "（～を）なぐる",
+    "furigana": "なぐる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đấm",
+    "meaning_en": "To punch, to hit"
+  },
+  {
+    "id": "401",
+    "kanji": "（～を）叱る",
+    "furigana": "しかる",
+    "hanviet": "SẤT",
+    "example": "",
+    "meaning": "mắng mỏ",
+    "meaning_en": "To scold"
+  },
+  {
+    "id": "402",
+    "kanji": "（～を）行う",
+    "furigana": "おこなう",
+    "hanviet": "HÀNH",
+    "example": "",
+    "meaning": "tiến hành, tổ chức",
+    "meaning_en": "To carry out, to hold"
+  },
+  {
+    "id": "403",
+    "kanji": "（～を）怒る",
+    "furigana": "おこる",
+    "hanviet": "NỘ",
+    "example": "",
+    "meaning": "nổi giận, tức giận",
+    "meaning_en": "To get angry"
+  },
+  {
+    "id": "404",
+    "kanji": "（～を）踏む",
+    "furigana": "ふむ",
+    "hanviet": "ĐẠP",
+    "example": "",
+    "meaning": "giẫm",
+    "meaning_en": "To step on"
+  },
+  {
+    "id": "405",
+    "kanji": "ほえる",
+    "furigana": "ほえる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "sủa",
+    "meaning_en": "To bark"
+  },
+  {
+    "id": "406",
+    "kanji": "（～を）いじめる",
+    "furigana": "いじめる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bắt nạt",
+    "meaning_en": "To bully"
+  },
+  {
+    "id": "407",
+    "kanji": "（～を）リサイクル（する）",
+    "furigana": "リサイクル（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tái chế",
+    "meaning_en": "Recycling, to recycle"
+  },
+  {
+    "id": "408",
+    "kanji": "（～を）発見（する）",
+    "furigana": "はっけん（する）",
+    "hanviet": "PHÁT KIẾN",
+    "example": "",
+    "meaning": "phát hiện",
+    "meaning_en": "Discovery, to discover"
+  },
+  {
+    "id": "409",
+    "kanji": "（～を）発明（する）",
+    "furigana": "はつめい（する）",
+    "hanviet": "PHÁT MINH",
+    "example": "",
+    "meaning": "phát minh",
+    "meaning_en": "Invention, to invent"
+  },
+  {
+    "id": "410",
+    "kanji": "（～を）開催（する）",
+    "furigana": "かいさい（する）",
+    "hanviet": "KHAI THÔI",
+    "example": "",
+    "meaning": "tổ chức",
+    "meaning_en": "To hold (an event)"
+  },
+  {
+    "id": "411",
+    "kanji": "（～を）発売（する）",
+    "furigana": "はつばい（する）",
+    "hanviet": "PHÁT MẠI",
+    "example": "",
+    "meaning": "mở bán; bắt đầu bán, phát hành ～",
+    "meaning_en": "To put on sale, to release, to launch"
+  },
+  {
+    "id": "412",
+    "kanji": "勝手に",
+    "furigana": "かってに",
+    "hanviet": "THẮNG THỦ",
+    "example": "",
+    "meaning": "tự ý, tự tiện (làm gì đó)",
+    "meaning_en": "Without permission, as one pleases"
+  },
+  {
+    "id": "413",
+    "kanji": "目玉焼き",
+    "furigana": "めだまやき",
+    "hanviet": "MỤC NGỌC THIÊU",
+    "example": "",
+    "meaning": "trứng ốp-la",
+    "meaning_en": "Fried egg (sunny-side up)"
+  },
+  {
+    "id": "414",
+    "kanji": "咳",
+    "furigana": "せき",
+    "hanviet": "KHÁI",
+    "example": "",
+    "meaning": "ho, cơn ho",
+    "meaning_en": "Cough"
+  },
+  {
+    "id": "415",
+    "kanji": "戦争",
+    "furigana": "せんそう",
+    "hanviet": "CHIẾN TRANH",
+    "example": "",
+    "meaning": "chiến tranh",
+    "meaning_en": "War"
+  },
+  {
+    "id": "416",
+    "kanji": "熱",
+    "furigana": "ねつ",
+    "hanviet": "NHIỆT",
+    "example": "",
+    "meaning": "cơn sốt",
+    "meaning_en": "Fever"
+  },
+  {
+    "id": "417",
+    "kanji": "結果",
+    "furigana": "けっか",
+    "hanviet": "KẾT QUẢ",
+    "example": "",
+    "meaning": "kết quả",
+    "meaning_en": "Result"
+  },
+  {
+    "id": "418",
+    "kanji": "階段",
+    "furigana": "かいだん",
+    "hanviet": "GIAI ĐOẠN",
+    "example": "",
+    "meaning": "cầu thang",
+    "meaning_en": "Stairs"
+  },
+  {
+    "id": "419",
+    "kanji": "エスカレーター",
+    "furigana": "エスカレーター",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cầu thang cuốn",
+    "meaning_en": "Escalator"
+  },
+  {
+    "id": "420",
+    "kanji": "ストレス",
+    "furigana": "ストレス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "căng thẳng",
+    "meaning_en": "Stress"
+  },
+  {
+    "id": "421",
+    "kanji": "真っ黒",
+    "furigana": "まっくろ",
+    "hanviet": "CHÂN HẮC",
+    "example": "",
+    "meaning": "đen thui, đen sì",
+    "meaning_en": "Pitch-black"
+  },
+  {
+    "id": "422",
+    "kanji": "ひどい",
+    "furigana": "ひどい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "quá đáng, quá quắt",
+    "meaning_en": "Terrible, cruel"
+  },
+  {
+    "id": "423",
+    "kanji": "偉い",
+    "furigana": "えらい",
+    "hanviet": "VĨ",
+    "example": "",
+    "meaning": "siêu, đỉnh, vĩ đại",
+    "meaning_en": "Great, admirable"
+  },
+  {
+    "id": "424",
+    "kanji": "（嘘を）つく",
+    "furigana": "うそをつく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nói (dối)",
+    "meaning_en": "To tell (a lie)"
+  },
+  {
+    "id": "425",
+    "kanji": "転ぶ",
+    "furigana": "ころぶ",
+    "hanviet": "CHUYỂN",
+    "example": "",
+    "meaning": "ngã, lăn",
+    "meaning_en": "To fall over, to tumble"
+  },
+  {
+    "id": "426",
+    "kanji": "驚く",
+    "furigana": "おどろく",
+    "hanviet": "KINH",
+    "example": "",
+    "meaning": "ngạc nhiên",
+    "meaning_en": "To be surprised"
+  },
+  {
+    "id": "427",
+    "kanji": "気になる",
+    "furigana": "きになる",
+    "hanviet": "KHÍ",
+    "example": "",
+    "meaning": "để ý, bận tâm; thích",
+    "meaning_en": "To be on one's mind, to be curious about; to be attracted to"
+  },
+  {
+    "id": "428",
+    "kanji": "焼ける",
+    "furigana": "やける",
+    "hanviet": "THIÊU",
+    "example": "",
+    "meaning": "cháy",
+    "meaning_en": "To burn, to be burned"
+  },
+  {
+    "id": "429",
+    "kanji": "（鍵を）掛ける",
+    "furigana": "かける",
+    "hanviet": "QUẢI",
+    "example": "",
+    "meaning": "khoá (chìa khoá)",
+    "meaning_en": "To lock (with a key)"
+  },
+  {
+    "id": "430",
+    "kanji": "（ソースを）掛ける",
+    "furigana": "かける",
+    "hanviet": "QUẢI",
+    "example": "",
+    "meaning": "rưới (nước xốt)",
+    "meaning_en": "To pour (sauce) on"
+  },
+  {
+    "id": "431",
+    "kanji": "（～に）（～を）質問（する）",
+    "furigana": "しつもん（する）",
+    "hanviet": "CHẤT VẤN",
+    "example": "",
+    "meaning": "hỏi, đặt câu hỏi",
+    "meaning_en": "Question, to ask a question"
+  },
+  {
+    "id": "432",
+    "kanji": "入院（する）",
+    "furigana": "にゅういん（する）",
+    "hanviet": "NHẬP VIỆN",
+    "example": "",
+    "meaning": "nhập viện",
+    "meaning_en": "Hospitalization, to be hospitalized"
+  },
+  {
+    "id": "433",
+    "kanji": "故障（する）",
+    "furigana": "こしょう（する）",
+    "hanviet": "CỐ CHƯỚNG",
+    "example": "",
+    "meaning": "bị hỏng",
+    "meaning_en": "Breakdown, to break down"
+  },
+  {
+    "id": "434",
+    "kanji": "貯金（する）",
+    "furigana": "ちょきん（する）",
+    "hanviet": "TRỮ KIM",
+    "example": "",
+    "meaning": "tiết kiệm tiền",
+    "meaning_en": "Savings, to save money"
+  },
+  {
+    "id": "435",
+    "kanji": "自分で",
+    "furigana": "じぶんで",
+    "hanviet": "TỰ PHÂN",
+    "example": "",
+    "meaning": "tự mình",
+    "meaning_en": "By oneself"
+  },
+  {
+    "id": "436",
+    "kanji": "おかげさまで",
+    "furigana": "おかげさまで",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ơn trời, nhờ trời",
+    "meaning_en": "Thanks to you, fortunately"
+  },
+  {
+    "id": "437",
+    "kanji": "ご心配をおかけする",
+    "furigana": "ごしんぱいをおかけする",
+    "hanviet": "TÂM PHỐI",
+    "example": "",
+    "meaning": "khiến ai đó lo lắng (cách nói khiêm nhường)",
+    "meaning_en": "To cause (someone) worry (humble)"
+  },
+  {
+    "id": "438",
+    "kanji": "空気",
+    "furigana": "くうき",
+    "hanviet": "KHÔNG KHÍ",
+    "example": "",
+    "meaning": "không khí",
+    "meaning_en": "Air"
+  },
+  {
+    "id": "439",
+    "kanji": "家賃",
+    "furigana": "やちん",
+    "hanviet": "GIA NHẪM",
+    "example": "",
+    "meaning": "tiền nhà",
+    "meaning_en": "Rent"
+  },
+  {
+    "id": "440",
+    "kanji": "季節",
+    "furigana": "きせつ",
+    "hanviet": "QUÝ TIẾT",
+    "example": "",
+    "meaning": "mùa",
+    "meaning_en": "Season"
+  },
+  {
+    "id": "441",
+    "kanji": "画面",
+    "furigana": "がめん",
+    "hanviet": "HỌA DIỆN",
+    "example": "",
+    "meaning": "màn hình",
+    "meaning_en": "Screen"
+  },
+  {
+    "id": "442",
+    "kanji": "しわ",
+    "furigana": "しわ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nếp nhăn",
+    "meaning_en": "Wrinkle, crease"
+  },
+  {
+    "id": "443",
+    "kanji": "疲れ",
+    "furigana": "つかれ",
+    "hanviet": "BÌ",
+    "example": "",
+    "meaning": "sự mệt mỏi",
+    "meaning_en": "Tiredness, fatigue"
+  },
+  {
+    "id": "444",
+    "kanji": "汗",
+    "furigana": "あせ",
+    "hanviet": "HÃN",
+    "example": "",
+    "meaning": "mồ hôi",
+    "meaning_en": "Sweat"
+  },
+  {
+    "id": "445",
+    "kanji": "骨",
+    "furigana": "ほね",
+    "hanviet": "CỐT",
+    "example": "",
+    "meaning": "xương",
+    "meaning_en": "Bone"
+  },
+  {
+    "id": "446",
+    "kanji": "持ち運び",
+    "furigana": "もちはこび",
+    "hanviet": "TRÌ VẬN",
+    "example": "",
+    "meaning": "mang theo",
+    "meaning_en": "Carrying, portability"
+  },
+  {
+    "id": "447",
+    "kanji": "二日酔い",
+    "furigana": "ふつかよい",
+    "hanviet": "NHỊ NHẬT TÚY",
+    "example": "",
+    "meaning": "say nguội (cảm giác nôn nao, khó chịu do say rượu vào hôm sau)",
+    "meaning_en": "Hangover"
+  },
+  {
+    "id": "448",
+    "kanji": "ガラス",
+    "furigana": "ガラス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "kính",
+    "meaning_en": "Glass"
+  },
+  {
+    "id": "449",
+    "kanji": "ココナッツオイル",
+    "furigana": "ココナッツオイル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dầu dừa",
+    "meaning_en": "Coconut oil"
+  },
+  {
+    "id": "450",
+    "kanji": "コンクリート",
+    "furigana": "コンクリート",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bê tông",
+    "meaning_en": "Concrete"
+  },
+  {
+    "id": "451",
+    "kanji": "ゴム",
+    "furigana": "ゴム",
+    "hanviet": "",
+    "example": "",
+    "meaning": "gôm, cao su",
+    "meaning_en": "Rubber"
+  },
+  {
+    "id": "452",
+    "kanji": "ハンバーガー",
+    "furigana": "ハンバーガー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bánh hamburger",
+    "meaning_en": "Hamburger"
+  },
+  {
+    "id": "453",
+    "kanji": "ヒール",
+    "furigana": "ヒール",
+    "hanviet": "",
+    "example": "",
+    "meaning": "gót giày",
+    "meaning_en": "Heel (of a shoe), high heels"
+  },
+  {
+    "id": "454",
+    "kanji": "プラスチック",
+    "furigana": "プラスチック",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhựa",
+    "meaning_en": "Plastic"
+  },
+  {
+    "id": "455",
+    "kanji": "最高",
+    "furigana": "さいこう",
+    "hanviet": "TỐI CAO",
+    "example": "",
+    "meaning": "cao nhất; tuyệt vời",
+    "meaning_en": "Highest; the best, wonderful"
+  },
+  {
+    "id": "456",
+    "kanji": "やわらかい",
+    "furigana": "やわらかい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mềm",
+    "meaning_en": "Soft"
+  },
+  {
+    "id": "457",
+    "kanji": "（乗り物に）酔う",
+    "furigana": "よう",
+    "hanviet": "TÚY",
+    "example": "",
+    "meaning": "say (tàu, xe...)",
+    "meaning_en": "To get motion sickness (car, ship...)"
+  },
+  {
+    "id": "458",
+    "kanji": "燃える",
+    "furigana": "もえる",
+    "hanviet": "NHIÊN",
+    "example": "",
+    "meaning": "cháy được, bốc cháy",
+    "meaning_en": "To burn, to catch fire"
+  },
+  {
+    "id": "459",
+    "kanji": "滑る",
+    "furigana": "すべる",
+    "hanviet": "HOẠT",
+    "example": "",
+    "meaning": "trơn trượt",
+    "meaning_en": "To slip, to slide"
+  },
+  {
+    "id": "460",
+    "kanji": "冷める",
+    "furigana": "さめる",
+    "hanviet": "LÃNH",
+    "example": "",
+    "meaning": "nguội đi, lạnh đi",
+    "meaning_en": "To cool down, to get cold"
+  },
+  {
+    "id": "461",
+    "kanji": "何（を）やってるの/何（を）やって（い）るんですか",
+    "furigana": "なに（を）やってるの/なに（を）やって（い）るんですか",
+    "hanviet": "HÀ",
+    "example": "",
+    "meaning": "(bạn) đang làm cái gì thế! (lời nói thể hiện sự ngạc nhiên trước hành động của đối phương)",
+    "meaning_en": "What are you doing?! (expressing surprise at the other person's action)"
+  },
+  {
+    "id": "462",
+    "kanji": "目が悪い",
+    "furigana": "めがわるい",
+    "hanviet": "MỤC ÁC",
+    "example": "",
+    "meaning": "mắt kém",
+    "meaning_en": "To have poor eyesight"
+  },
+  {
+    "id": "463",
+    "kanji": "再来週",
+    "furigana": "さらいしゅう",
+    "hanviet": "TÁI LAI CHU",
+    "example": "",
+    "meaning": "tuần sau nữa",
+    "meaning_en": "The week after next"
+  },
+  {
+    "id": "464",
+    "kanji": "新年会",
+    "furigana": "しんねんかい",
+    "hanviet": "TÂN NIÊN HỘI",
+    "example": "",
+    "meaning": "tiệc đầu năm",
+    "meaning_en": "New Year's party"
+  },
+  {
+    "id": "465",
+    "kanji": "石けん",
+    "furigana": "せっけん",
+    "hanviet": "THẠCH",
+    "example": "",
+    "meaning": "xà phòng, xà bông",
+    "meaning_en": "Soap"
+  },
+  {
+    "id": "466",
+    "kanji": "不足",
+    "furigana": "ふそく",
+    "hanviet": "BẤT TÚC",
+    "example": "",
+    "meaning": "thiếu, không đủ",
+    "meaning_en": "Shortage, insufficiency"
+  },
+  {
+    "id": "467",
+    "kanji": "ネクタイ",
+    "furigana": "ネクタイ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cà-vạt",
+    "meaning_en": "Necktie"
+  },
+  {
+    "id": "468",
+    "kanji": "テーマ",
+    "furigana": "テーマ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chủ đề",
+    "meaning_en": "Theme, topic"
+  },
+  {
+    "id": "469",
+    "kanji": "スパゲッティ",
+    "furigana": "スパゲッティ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mỳ spaghetti",
+    "meaning_en": "Spaghetti"
+  },
+  {
+    "id": "470",
+    "kanji": "パスタ",
+    "furigana": "パスタ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mì pasta",
+    "meaning_en": "Pasta"
+  },
+  {
+    "id": "471",
+    "kanji": "ステーキ",
+    "furigana": "ステーキ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "steak, bít-tết",
+    "meaning_en": "Steak"
+  },
+  {
+    "id": "472",
+    "kanji": "サンドイッチ",
+    "furigana": "サンドイッチ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "san-uých",
+    "meaning_en": "Sandwich"
+  },
+  {
+    "id": "473",
+    "kanji": "冷たい",
+    "furigana": "つめたい",
+    "hanviet": "LÃNH",
+    "example": "",
+    "meaning": "lạnh (cảm giác)",
+    "meaning_en": "Cold (to the touch)"
+  },
+  {
+    "id": "474",
+    "kanji": "急",
+    "furigana": "きゅう",
+    "hanviet": "CẤP",
+    "example": "",
+    "meaning": "đột ngột, đột nhiên",
+    "meaning_en": "Sudden, abrupt"
+  },
+  {
+    "id": "475",
+    "kanji": "大事",
+    "furigana": "だいじ",
+    "hanviet": "ĐẠI SỰ",
+    "example": "",
+    "meaning": "quan trọng",
+    "meaning_en": "Important"
+  },
+  {
+    "id": "476",
+    "kanji": "（～を）決める",
+    "furigana": "きめる",
+    "hanviet": "QUYẾT",
+    "example": "",
+    "meaning": "quyết định",
+    "meaning_en": "To decide"
+  },
+  {
+    "id": "477",
+    "kanji": "禁煙（する）",
+    "furigana": "きんえん（する）",
+    "hanviet": "CẤM YÊN",
+    "example": "",
+    "meaning": "cấm hút thuốc",
+    "meaning_en": "No smoking; to quit smoking"
+  },
+  {
+    "id": "478",
+    "kanji": "早起き（する）",
+    "furigana": "はやおき（する）",
+    "hanviet": "TẢO KHỞI",
+    "example": "",
+    "meaning": "dậy sớm",
+    "meaning_en": "To get up early"
+  },
+  {
+    "id": "479",
+    "kanji": "（～に）賛成（する）",
+    "furigana": "さんせい（する）",
+    "hanviet": "TÁN THÀNH",
+    "example": "",
+    "meaning": "tán thành",
+    "meaning_en": "To agree with, to approve of"
+  },
+  {
+    "id": "480",
+    "kanji": "（～と）離婚（する）",
+    "furigana": "りこん（する）",
+    "hanviet": "LY HÔN",
+    "example": "",
+    "meaning": "ly hôn",
+    "meaning_en": "To divorce"
+  },
+  {
+    "id": "481",
+    "kanji": "以前から",
+    "furigana": "いぜんから",
+    "hanviet": "DĨ TIỀN",
+    "example": "",
+    "meaning": "từ hồi trước",
+    "meaning_en": "Since before, for a long time"
+  },
+  {
+    "id": "482",
+    "kanji": "～かな（あ）？",
+    "furigana": "～かな（あ）？",
+    "hanviet": "",
+    "example": "",
+    "meaning": "có khi mình sẽ... (thể hiện ý định có tính chắc chắn thấp của người nói)",
+    "meaning_en": "Maybe I'll..., I wonder if I should... (expresses the speaker's uncertain intention)"
+  },
+  {
+    "id": "483",
+    "kanji": "納豆",
+    "furigana": "なっとう",
+    "hanviet": "NẠP ĐẬU",
+    "example": "",
+    "meaning": "Natto, đậu tương lên men",
+    "meaning_en": "Natto, fermented soybeans"
+  },
+  {
+    "id": "484",
+    "kanji": "暖房",
+    "furigana": "だんぼう",
+    "hanviet": "NOÃN PHÒNG",
+    "example": "",
+    "meaning": "máy sưởi",
+    "meaning_en": "Heater, heating"
+  },
+  {
+    "id": "485",
+    "kanji": "水道",
+    "furigana": "すいどう",
+    "hanviet": "THỦY ĐẠO",
+    "example": "",
+    "meaning": "nước máy",
+    "meaning_en": "Tap water, water supply"
+  },
+  {
+    "id": "486",
+    "kanji": "睡眠",
+    "furigana": "すいみん",
+    "hanviet": "THỤY MIÊN",
+    "example": "",
+    "meaning": "giấc ngủ",
+    "meaning_en": "Sleep"
+  },
+  {
+    "id": "487",
+    "kanji": "アイデア",
+    "furigana": "アイデア",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ý tưởng",
+    "meaning_en": "Idea"
+  },
+  {
+    "id": "488",
+    "kanji": "～代",
+    "furigana": "～だい",
+    "hanviet": "ĐẠI",
+    "example": "電気代（でんきだい）/水道代（すいどうだい）",
+    "meaning": "tiền (điện, nước…) (đứng sau Danh từ, và hoạt động như 1 danh từ)",
+    "meaning_en": "Charge, bill, fee (electricity, water...) (follows a noun)",
+    "example_en": "Electricity bill / water bill"
+  },
+  {
+    "id": "489",
+    "kanji": "無駄",
+    "furigana": "むだ",
+    "hanviet": "VÔ ĐÀ",
+    "example": "",
+    "meaning": "lãng phí",
+    "meaning_en": "Wasteful, useless"
+  },
+  {
+    "id": "490",
+    "kanji": "（～を）踊る",
+    "furigana": "おどる",
+    "hanviet": "DŨNG",
+    "example": "",
+    "meaning": "nhảy múa",
+    "meaning_en": "To dance"
+  },
+  {
+    "id": "491",
+    "kanji": "（年を）取る",
+    "furigana": "としをとる",
+    "hanviet": "THỦ",
+    "example": "",
+    "meaning": "già đi",
+    "meaning_en": "To grow old, to age"
+  },
+  {
+    "id": "492",
+    "kanji": "（～に）あいさつ（する）",
+    "furigana": "あいさつ（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chào hỏi",
+    "meaning_en": "To greet"
+  },
+  {
+    "id": "493",
+    "kanji": "（～に）チャレンジ（する）",
+    "furigana": "チャレンジ（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thử sức",
+    "meaning_en": "To challenge oneself, to try"
+  },
+  {
+    "id": "494",
+    "kanji": "（～を）チェック（する）",
+    "furigana": "チェック（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "kiểm tra; soát lại",
+    "meaning_en": "To check"
+  },
+  {
+    "id": "495",
+    "kanji": "（～を）録音（する）",
+    "furigana": "ろくおん（する）",
+    "hanviet": "LỤC ÂM",
+    "example": "",
+    "meaning": "ghi âm",
+    "meaning_en": "To record (audio)"
+  },
+  {
+    "id": "496",
+    "kanji": "（～を）予習（する）",
+    "furigana": "よしゅう（する）",
+    "hanviet": "DỰ TẬP",
+    "example": "",
+    "meaning": "soạn bài, chuẩn bị bài trước",
+    "meaning_en": "To prepare lessons in advance"
+  },
+  {
+    "id": "497",
+    "kanji": "大体",
+    "furigana": "だいたい",
+    "hanviet": "ĐẠI THỂ",
+    "example": "",
+    "meaning": "đại khái",
+    "meaning_en": "Roughly, mostly"
+  },
+  {
+    "id": "498",
+    "kanji": "すっかり",
+    "furigana": "すっかり",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hoàn toàn",
+    "meaning_en": "Completely, entirely"
+  },
+  {
+    "id": "499",
+    "kanji": "できるだけ",
+    "furigana": "できるだけ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "trong phạm vi có thể, trong khả năng",
+    "meaning_en": "As much as possible"
+  },
+  {
+    "id": "500",
+    "kanji": "なるべく",
+    "furigana": "なるべく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "trong phạm vi có thể, trong khả năng",
+    "meaning_en": "As much as possible, if possible"
+  },
+  {
+    "id": "501",
+    "kanji": "最初は",
+    "furigana": "さいしょは",
+    "hanviet": "TỐI SƠ",
+    "example": "",
+    "meaning": "đầu tiên thì…, ban đầu thì…",
+    "meaning_en": "At first..."
+  },
+  {
+    "id": "502",
+    "kanji": "大統領",
+    "furigana": "だいとうりょう",
+    "hanviet": "ĐẠI THỐNG LÃNH",
+    "example": "",
+    "meaning": "tổng thống",
+    "meaning_en": "President (of a country)"
+  },
+  {
+    "id": "503",
+    "kanji": "大学院",
+    "furigana": "だいがくいん",
+    "hanviet": "ĐẠI HỌC VIỆN",
+    "example": "",
+    "meaning": "cao học",
+    "meaning_en": "Graduate school"
+  },
+  {
+    "id": "504",
+    "kanji": "奨学金",
+    "furigana": "しょうがくきん",
+    "hanviet": "TƯỞNG HỌC KIM",
+    "example": "",
+    "meaning": "học bổng",
+    "meaning_en": "Scholarship"
+  },
+  {
+    "id": "505",
+    "kanji": "郊外",
+    "furigana": "こうがい",
+    "hanviet": "GIAO NGOẠI",
+    "example": "",
+    "meaning": "ngoại thành, ngoại ô",
+    "meaning_en": "Suburbs, outskirts"
+  },
+  {
+    "id": "506",
+    "kanji": "連休",
+    "furigana": "れんきゅう",
+    "hanviet": "LIÊN HƯU",
+    "example": "",
+    "meaning": "kỳ nghỉ, nghỉ liền nhiều ngày",
+    "meaning_en": "Consecutive holidays"
+  },
+  {
+    "id": "507",
+    "kanji": "山登り",
+    "furigana": "やまのぼり",
+    "hanviet": "SƠN ĐĂNG",
+    "example": "",
+    "meaning": "sự leo núi",
+    "meaning_en": "Mountain climbing"
+  },
+  {
+    "id": "508",
+    "kanji": "食べ放題",
+    "furigana": "たべほうだい",
+    "hanviet": "THỰC PHÓNG ĐỀ",
+    "example": "",
+    "meaning": "ăn thoải mái, ăn buffet",
+    "meaning_en": "All-you-can-eat, buffet"
+  },
+  {
+    "id": "509",
+    "kanji": "食材",
+    "furigana": "しょくざい",
+    "hanviet": "THỰC TÀI",
+    "example": "",
+    "meaning": "nguyên liệu nấu ăn",
+    "meaning_en": "Cooking ingredients"
+  },
+  {
+    "id": "510",
+    "kanji": "説明会",
+    "furigana": "せつめいかい",
+    "hanviet": "THUYẾT MINH HỘI",
+    "example": "",
+    "meaning": "buổi giải thích (về 1 vấn đề gì đó)",
+    "meaning_en": "Briefing, information session"
+  },
+  {
+    "id": "511",
+    "kanji": "忘年会",
+    "furigana": "ぼうねんかい",
+    "hanviet": "VONG NIÊN HỘI",
+    "example": "",
+    "meaning": "tiệc tất niên",
+    "meaning_en": "Year-end party"
+  },
+  {
+    "id": "512",
+    "kanji": "ピンク",
+    "furigana": "ピンク",
+    "hanviet": "",
+    "example": "",
+    "meaning": "màu hồng",
+    "meaning_en": "Pink"
+  },
+  {
+    "id": "513",
+    "kanji": "（～を）思い出す",
+    "furigana": "おもいだす",
+    "hanviet": "TƯ XUẤT",
+    "example": "",
+    "meaning": "nhớ ra",
+    "meaning_en": "To remember, to recall"
+  },
+  {
+    "id": "514",
+    "kanji": "（～を）渡す",
+    "furigana": "わたす",
+    "hanviet": "ĐỘ",
+    "example": "",
+    "meaning": "trao, đưa ～",
+    "meaning_en": "To hand over, to give"
+  },
+  {
+    "id": "515",
+    "kanji": "（～に）乗り換える",
+    "furigana": "のりかえる",
+    "hanviet": "THỪA HOÁN",
+    "example": "",
+    "meaning": "đổi (tàu, chuyến xe ～)",
+    "meaning_en": "To transfer, to change (trains, buses)"
+  },
+  {
+    "id": "516",
+    "kanji": "（試験を）受ける",
+    "furigana": "うける",
+    "hanviet": "THỤ",
+    "example": "",
+    "meaning": "tham dự (kỳ thi)",
+    "meaning_en": "To take (an exam)"
+  },
+  {
+    "id": "517",
+    "kanji": "（～に）進学（する）",
+    "furigana": "しんがく（する）",
+    "hanviet": "TIẾN HỌC",
+    "example": "",
+    "meaning": "học lên ～ (trình độ cao hơn)",
+    "meaning_en": "To go on to (a higher level of education)"
+  },
+  {
+    "id": "518",
+    "kanji": "（～を）キャンセル（する）",
+    "furigana": "キャンセル（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "huỷ bỏ",
+    "meaning_en": "To cancel"
+  },
+  {
+    "id": "519",
+    "kanji": "（～に）就職する",
+    "furigana": "しゅうしょく（する）",
+    "hanviet": "TỰU CHỨC",
+    "example": "",
+    "meaning": "bắt đầu công việc ở ～, có được công việc ở ～",
+    "meaning_en": "To find employment at, to get a job at"
+  },
+  {
+    "id": "520",
+    "kanji": "ひさしぶりに～",
+    "furigana": "ひさしぶりに～",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lâu lắm mới ～",
+    "meaning_en": "For the first time in a long while"
+  },
+  {
+    "id": "521",
+    "kanji": "～、よろしく",
+    "furigana": "～、よろしく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hãy ～ / nhớ (làm gì đó)",
+    "meaning_en": "Please (do something), don't forget to..."
+  },
+  {
+    "id": "522",
+    "kanji": "警察",
+    "furigana": "けいさつ",
+    "hanviet": "CẢNH SÁT",
+    "example": "",
+    "meaning": "cảnh sát",
+    "meaning_en": "Police"
+  },
+  {
+    "id": "523",
+    "kanji": "論文",
+    "furigana": "ろんぶん",
+    "hanviet": "LUẬN VĂN",
+    "example": "",
+    "meaning": "bài luận, luận văn",
+    "meaning_en": "Thesis, paper"
+  },
+  {
+    "id": "524",
+    "kanji": "豚肉",
+    "furigana": "ぶたにく",
+    "hanviet": "ĐỒN NHỤC",
+    "example": "",
+    "meaning": "thịt lợn",
+    "meaning_en": "Pork"
+  },
+  {
+    "id": "525",
+    "kanji": "午前中",
+    "furigana": "ごぜんちゅう",
+    "hanviet": "NGỌ TIỀN TRUNG",
+    "example": "",
+    "meaning": "trong buổi sáng",
+    "meaning_en": "During the morning"
+  },
+  {
+    "id": "526",
+    "kanji": "現金",
+    "furigana": "げんきん",
+    "hanviet": "HIỆN KIM",
+    "example": "",
+    "meaning": "tiền mặt",
+    "meaning_en": "Cash"
+  },
+  {
+    "id": "527",
+    "kanji": "腰",
+    "furigana": "こし",
+    "hanviet": "YÊU",
+    "example": "",
+    "meaning": "eo lưng, hông",
+    "meaning_en": "Lower back, hips"
+  },
+  {
+    "id": "528",
+    "kanji": "カーテン",
+    "furigana": "カーテン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "rèm",
+    "meaning_en": "Curtain"
+  },
+  {
+    "id": "529",
+    "kanji": "混む",
+    "furigana": "こむ",
+    "hanviet": "HỖN",
+    "example": "",
+    "meaning": "đông đúc, đông",
+    "meaning_en": "To be crowded"
+  },
+  {
+    "id": "530",
+    "kanji": "（目が）覚める",
+    "furigana": "めがさめる",
+    "hanviet": "GIÁC",
+    "example": "",
+    "meaning": "tỉnh dậy, thức dậy",
+    "meaning_en": "To wake up"
+  },
+  {
+    "id": "531",
+    "kanji": "（～を）知らせる",
+    "furigana": "しらせる",
+    "hanviet": "TRI",
+    "example": "",
+    "meaning": "cho biết, thông báo",
+    "meaning_en": "To inform, to notify"
+  },
+  {
+    "id": "532",
+    "kanji": "（～を）出発（する）",
+    "furigana": "しゅっぱつ（する）",
+    "hanviet": "XUẤT PHÁT",
+    "example": "",
+    "meaning": "xuất phát",
+    "meaning_en": "To depart, to set off"
+  },
+  {
+    "id": "533",
+    "kanji": "（～を）実験（する）",
+    "furigana": "じっけん（する）",
+    "hanviet": "THỰC NGHIỆM",
+    "example": "",
+    "meaning": "thực nghiệm",
+    "meaning_en": "To experiment"
+  },
+  {
+    "id": "534",
+    "kanji": "（～を）整理（する）",
+    "furigana": "せいり（する）",
+    "hanviet": "CHỈNH LÝ",
+    "example": "",
+    "meaning": "chỉnh lý, sắp xếp lại",
+    "meaning_en": "To sort out, to put in order"
+  },
+  {
+    "id": "535",
+    "kanji": "ジョギング（する）",
+    "furigana": "ジョギング（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chạy bộ",
+    "meaning_en": "To jog"
+  },
+  {
+    "id": "536",
+    "kanji": "しっかり",
+    "furigana": "しっかり",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hẳn hoi, chắc chắn, kỹ càng",
+    "meaning_en": "Firmly, properly, thoroughly"
+  },
+  {
+    "id": "537",
+    "kanji": "旅行会社",
+    "furigana": "りょこうがいしゃ",
+    "hanviet": "LỮ HÀNH HỘI XÃ",
+    "example": "",
+    "meaning": "công ty du lịch",
+    "meaning_en": "Travel agency"
+  },
+  {
+    "id": "538",
+    "kanji": "眠る",
+    "furigana": "ねむる",
+    "hanviet": "MIÊN",
+    "example": "",
+    "meaning": "ngủ",
+    "meaning_en": "To sleep"
+  },
+  {
+    "id": "539",
+    "kanji": "（～を）迎えに行く",
+    "furigana": "むかえにいく",
+    "hanviet": "NGHÊNH HÀNH",
+    "example": "",
+    "meaning": "đi đón",
+    "meaning_en": "To go to pick up, to go to meet"
+  },
+  {
+    "id": "540",
+    "kanji": "（～を）選ぶ",
+    "furigana": "えらぶ",
+    "hanviet": "TUYỂN",
+    "example": "",
+    "meaning": "lựa chọn",
+    "meaning_en": "To choose"
+  },
+  {
+    "id": "541",
+    "kanji": "（～に）向かう",
+    "furigana": "むかう",
+    "hanviet": "HƯỚNG",
+    "example": "",
+    "meaning": "hướng đến, đi đến ～",
+    "meaning_en": "To head for, to go toward"
+  },
+  {
+    "id": "542",
+    "kanji": "（～に）戻る",
+    "furigana": "もどる",
+    "hanviet": "LỆ",
+    "example": "",
+    "meaning": "trở về, quay lại",
+    "meaning_en": "To return, to go back"
+  },
+  {
+    "id": "543",
+    "kanji": "（～に）申し込む",
+    "furigana": "もうしこむ",
+    "hanviet": "THÂN VÀO",
+    "example": "",
+    "meaning": "đăng ký",
+    "meaning_en": "To apply for, to sign up"
+  },
+  {
+    "id": "544",
+    "kanji": "（～を）降りる",
+    "furigana": "おりる",
+    "hanviet": "GIÁNG",
+    "example": "",
+    "meaning": "xuống (tàu, xe...)",
+    "meaning_en": "To get off (a train, bus...)"
+  },
+  {
+    "id": "545",
+    "kanji": "（～を）修理（する）",
+    "furigana": "しゅうり（する）",
+    "hanviet": "TU LÝ",
+    "example": "",
+    "meaning": "sửa, chỉnh sửa",
+    "meaning_en": "To repair, to fix"
+  },
+  {
+    "id": "546",
+    "kanji": "支度（する）",
+    "furigana": "したく（する）",
+    "hanviet": "CHI ĐỘ",
+    "example": "",
+    "meaning": "chuẩn bị",
+    "meaning_en": "To prepare, to get ready"
+  },
+  {
+    "id": "547",
+    "kanji": "ちょうど",
+    "furigana": "ちょうど",
+    "hanviet": "",
+    "example": "",
+    "meaning": "vừa đủ, vừa khéo",
+    "meaning_en": "Exactly, just right"
+  },
+  {
+    "id": "548",
+    "kanji": "お気をつけて",
+    "furigana": "おきをつけて",
+    "hanviet": "KHÍ",
+    "example": "",
+    "meaning": "xin hãy cẩn thận. (cách nói lịch sự của「気をつけて」)",
+    "meaning_en": "Please take care (polite form of 気をつけて)"
+  },
+  {
+    "id": "549",
+    "kanji": "元の場所/元の所",
+    "furigana": "もとのばしょ/もとのところ",
+    "hanviet": "NGUYÊN TRƯỜNG SỞ / NGUYÊN SỞ",
+    "example": "",
+    "meaning": "chỗ cũ",
+    "meaning_en": "The original place"
+  },
+  {
+    "id": "550",
+    "kanji": "講義",
+    "furigana": "こうぎ",
+    "hanviet": "GIẢNG NGHĨA",
+    "example": "",
+    "meaning": "bài giảng (trình độ đại học trở lên)",
+    "meaning_en": "Lecture (university level)"
+  },
+  {
+    "id": "551",
+    "kanji": "意見",
+    "furigana": "いけん",
+    "hanviet": "Ý KIẾN",
+    "example": "",
+    "meaning": "ý kiến",
+    "meaning_en": "Opinion"
+  },
+  {
+    "id": "552",
+    "kanji": "蓋",
+    "furigana": "ふた",
+    "hanviet": "CÁI",
+    "example": "",
+    "meaning": "nắp",
+    "meaning_en": "Lid, cover"
+  },
+  {
+    "id": "553",
+    "kanji": "缶",
+    "furigana": "かん",
+    "hanviet": "PHẪU",
+    "example": "",
+    "meaning": "cái lon",
+    "meaning_en": "Can, tin"
+  },
+  {
+    "id": "554",
+    "kanji": "悪口",
+    "furigana": "わるぐち",
+    "hanviet": "ÁC KHẨU",
+    "example": "",
+    "meaning": "nói xấu",
+    "meaning_en": "Bad-mouthing, speaking ill of others"
+  },
+  {
+    "id": "555",
+    "kanji": "ルール",
+    "furigana": "ルール",
+    "hanviet": "",
+    "example": "",
+    "meaning": "quy tắc, quy định",
+    "meaning_en": "Rule"
+  },
+  {
+    "id": "556",
+    "kanji": "ラベル",
+    "furigana": "ラベル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhãn mác",
+    "meaning_en": "Label"
+  },
+  {
+    "id": "557",
+    "kanji": "ヘルメット",
+    "furigana": "ヘルメット",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mũ bảo hiểm",
+    "meaning_en": "Helmet"
+  },
+  {
+    "id": "558",
+    "kanji": "ペットボトル",
+    "furigana": "ペットボトル",
+    "hanviet": "",
+    "example": "",
+    "meaning": "chai nhựa",
+    "meaning_en": "Plastic bottle"
+  },
+  {
+    "id": "559",
+    "kanji": "サービス",
+    "furigana": "サービス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dịch vụ",
+    "meaning_en": "Service"
+  },
+  {
+    "id": "560",
+    "kanji": "～以下",
+    "furigana": "～いか",
+    "hanviet": "DĨ HẠ",
+    "example": "3回以下（さんかいいか）: 3 lần trở xuống; 110センチ以下（ひゃくじゅっせんちいか）: 110 cm trở xuống",
+    "meaning": "từ ～ trở xuống",
+    "meaning_en": "... or less, ... and below",
+    "example_en": "3 times or less; 110 cm or less"
+  },
+  {
+    "id": "561",
+    "kanji": "～以上",
+    "furigana": "いじょう",
+    "hanviet": "DĨ THƯỢNG",
+    "example": "3回以上（さんかいいじょう）: 3 lần trở lên; 110センチ以上（ひゃくじゅっせんちいじょう）: 110 cm trở lên",
+    "meaning": "từ ～ trở lên",
+    "meaning_en": "... or more, ... and above",
+    "example_en": "3 times or more; 110 cm or more"
+  },
+  {
+    "id": "562",
+    "kanji": "～以内",
+    "furigana": "いない",
+    "hanviet": "DĨ NỘI",
+    "example": "3日以内（みっかいない）: trong 3 ngày; 3カ月以内（さんかげついない）: trong vòng 3 tháng",
+    "meaning": "trong vòng ～",
+    "meaning_en": "Within ...",
+    "example_en": "Within 3 days; within 3 months"
+  },
+  {
+    "id": "563",
+    "kanji": "（場所を）渡る",
+    "furigana": "わたる",
+    "hanviet": "ĐỘ",
+    "example": "",
+    "meaning": "đi qua, băng qua (1 địa điểm)",
+    "meaning_en": "To cross, to go across (a place)"
+  },
+  {
+    "id": "564",
+    "kanji": "（～を）戻す",
+    "furigana": "もどす",
+    "hanviet": "LỆ",
+    "example": "",
+    "meaning": "để/ cất trở lại",
+    "meaning_en": "To put back, to return"
+  },
+  {
+    "id": "565",
+    "kanji": "（～を）剥がす",
+    "furigana": "はがす",
+    "hanviet": "BÁC",
+    "example": "",
+    "meaning": "bóc",
+    "meaning_en": "To peel off, to tear off"
+  },
+  {
+    "id": "566",
+    "kanji": "はっきり",
+    "furigana": "はっきり",
+    "hanviet": "",
+    "example": "",
+    "meaning": "rõ ràng",
+    "meaning_en": "Clearly"
+  },
+  {
+    "id": "567",
+    "kanji": "もう",
+    "furigana": "もう",
+    "hanviet": "",
+    "example": "(Lời cảm thán khi muốn nhấn mạnh cảm xúc (thất vọng, chán chường, ngạc nhiên…) hoặc phán đoán nào đó của bản thân)",
+    "meaning": "Thật là…",
+    "meaning_en": "Honestly...!, Geez... (exclamation)",
+    "example_en": "(An exclamation used to emphasise one's own feelings (disappointment, weariness, surprise...) or a judgement)"
+  },
+  {
+    "id": "568",
+    "kanji": "充電器",
+    "furigana": "じゅうでんき",
+    "hanviet": "SUNG ĐIỆN KHÍ",
+    "example": "",
+    "meaning": "củ sạc, ổ sạc",
+    "meaning_en": "Charger"
+  },
+  {
+    "id": "569",
+    "kanji": "暗証番号",
+    "furigana": "あんしょうばんごう",
+    "hanviet": "ÁM CHỨNG PHIÊN HIỆU",
+    "example": "",
+    "meaning": "mật khẩu",
+    "meaning_en": "PIN, password"
+  },
+  {
+    "id": "570",
+    "kanji": "乗り場",
+    "furigana": "のりば",
+    "hanviet": "THỪA TRƯỜNG",
+    "example": "",
+    "meaning": "điểm bắt xe (buýt, taxi…)",
+    "meaning_en": "Boarding point, stop (bus, taxi...)"
+  },
+  {
+    "id": "571",
+    "kanji": "シャンプー",
+    "furigana": "シャンプー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dầu gội",
+    "meaning_en": "Shampoo"
+  },
+  {
+    "id": "572",
+    "kanji": "リンス",
+    "furigana": "リンス",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dầu xả",
+    "meaning_en": "Hair conditioner"
+  },
+  {
+    "id": "573",
+    "kanji": "ドイツ",
+    "furigana": "ドイツ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước Đức",
+    "meaning_en": "Germany"
+  },
+  {
+    "id": "574",
+    "kanji": "ペット",
+    "furigana": "ペット",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thú nuôi",
+    "meaning_en": "Pet"
+  },
+  {
+    "id": "575",
+    "kanji": "最悪",
+    "furigana": "さいあく",
+    "hanviet": "TỐI ÁC",
+    "example": "",
+    "meaning": "tồi tệ, tệ nhất, xấu nhất",
+    "meaning_en": "The worst, terrible"
+  },
+  {
+    "id": "576",
+    "kanji": "（道に）迷う",
+    "furigana": "まよう",
+    "hanviet": "MÊ",
+    "example": "",
+    "meaning": "lạc (đường)",
+    "meaning_en": "To get lost (on the way)"
+  },
+  {
+    "id": "577",
+    "kanji": "残る",
+    "furigana": "のこる",
+    "hanviet": "TÀN",
+    "example": "",
+    "meaning": "còn lại, sót lại",
+    "meaning_en": "To remain, to be left over"
+  },
+  {
+    "id": "578",
+    "kanji": "（～を）終わらせる",
+    "furigana": "おわらせる",
+    "hanviet": "CHUNG",
+    "example": "",
+    "meaning": "kết thúc",
+    "meaning_en": "To finish, to bring to an end"
+  },
+  {
+    "id": "579",
+    "kanji": "（～を）充電（する）",
+    "furigana": "じゅうでん（する）",
+    "hanviet": "SUNG ĐIỆN",
+    "example": "",
+    "meaning": "sạc điện",
+    "meaning_en": "To charge (a battery)"
+  },
+  {
+    "id": "580",
+    "kanji": "（～を）復習（する）",
+    "furigana": "ふくしゅう（する）",
+    "hanviet": "PHỤC TẬP",
+    "example": "",
+    "meaning": "ôn tập",
+    "meaning_en": "To review (lessons)"
+  },
+  {
+    "id": "581",
+    "kanji": "（～を）そのままにする",
+    "furigana": "そのままにする",
+    "hanviet": "",
+    "example": "",
+    "meaning": "để nguyên như thế",
+    "meaning_en": "To leave as it is"
+  },
+  {
+    "id": "582",
+    "kanji": "つい",
+    "furigana": "つい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lỡ, trót",
+    "meaning_en": "Accidentally, unintentionally"
+  },
+  {
+    "id": "583",
+    "kanji": "疑問",
+    "furigana": "ぎもん",
+    "hanviet": "NGHI VẤN",
+    "example": "",
+    "meaning": "nghi vấn, câu hỏi",
+    "meaning_en": "Doubt, question"
+  },
+  {
+    "id": "584",
+    "kanji": "駐車場",
+    "furigana": "ちゅうしゃじょう",
+    "hanviet": "TRÚ XA TRƯỜNG",
+    "example": "",
+    "meaning": "chỗ gửi xe",
+    "meaning_en": "Parking lot"
+  },
+  {
+    "id": "585",
+    "kanji": "様子",
+    "furigana": "ようす",
+    "hanviet": "DẠNG TỬ",
+    "example": "",
+    "meaning": "trạng thái",
+    "meaning_en": "State, condition, appearance"
+  },
+  {
+    "id": "586",
+    "kanji": "物価",
+    "furigana": "ぶっか",
+    "hanviet": "VẬT GIÁ",
+    "example": "",
+    "meaning": "vật giá",
+    "meaning_en": "Prices (of goods), cost of living"
+  },
+  {
+    "id": "587",
+    "kanji": "数",
+    "furigana": "かず",
+    "hanviet": "SỐ",
+    "example": "",
+    "meaning": "con số",
+    "meaning_en": "Number"
+  },
+  {
+    "id": "588",
+    "kanji": "世界中",
+    "furigana": "せかいじゅう",
+    "hanviet": "THẾ GIỚI TRUNG",
+    "example": "",
+    "meaning": "trên toàn thế giới",
+    "meaning_en": "All over the world"
+  },
+  {
+    "id": "589",
+    "kanji": "留学生",
+    "furigana": "りゅうがくせい",
+    "hanviet": "LƯU HỌC SINH",
+    "example": "",
+    "meaning": "lưu học sinh, du học sinh",
+    "meaning_en": "International student"
+  },
+  {
+    "id": "590",
+    "kanji": "健康",
+    "furigana": "けんこう",
+    "hanviet": "KIỆN KHANG",
+    "example": "",
+    "meaning": "sức khoẻ",
+    "meaning_en": "Health"
+  },
+  {
+    "id": "591",
+    "kanji": "会場",
+    "furigana": "かいじょう",
+    "hanviet": "HỘI TRƯỜNG",
+    "example": "",
+    "meaning": "hội trường",
+    "meaning_en": "Venue, hall"
+  },
+  {
+    "id": "592",
+    "kanji": "和食",
+    "furigana": "わしょく",
+    "hanviet": "HÒA THỰC",
+    "example": "",
+    "meaning": "đồ ăn Nhật",
+    "meaning_en": "Japanese food"
+  },
+  {
+    "id": "593",
+    "kanji": "筆箱",
+    "furigana": "ふでばこ",
+    "hanviet": "BÚT TƯƠNG",
+    "example": "",
+    "meaning": "hộp bút",
+    "meaning_en": "Pencil case"
+  },
+  {
+    "id": "594",
+    "kanji": "ストーブ",
+    "furigana": "ストーブ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "lò sưởi",
+    "meaning_en": "Heater, stove"
+  },
+  {
+    "id": "595",
+    "kanji": "ガイドブック",
+    "furigana": "ガイドブック",
+    "hanviet": "",
+    "example": "",
+    "meaning": "sách hướng dẫn",
+    "meaning_en": "Guidebook"
+  },
+  {
+    "id": "596",
+    "kanji": "インフルエンザ",
+    "furigana": "インフルエンザ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "bệnh cúm",
+    "meaning_en": "Influenza, flu"
+  },
+  {
+    "id": "597",
+    "kanji": "アラーム",
+    "furigana": "アラーム",
+    "hanviet": "",
+    "example": "",
+    "meaning": "báo thức",
+    "meaning_en": "Alarm"
+  },
+  {
+    "id": "598",
+    "kanji": "（～に）気がつく",
+    "furigana": "きがつく",
+    "hanviet": "KHÍ",
+    "example": "",
+    "meaning": "để ý đến, nhận ra",
+    "meaning_en": "To notice, to realise"
+  },
+  {
+    "id": "599",
+    "kanji": "決まる",
+    "furigana": "きまる",
+    "hanviet": "QUYẾT",
+    "example": "",
+    "meaning": "được quyết định",
+    "meaning_en": "To be decided"
+  },
+  {
+    "id": "600",
+    "kanji": "離れる",
+    "furigana": "はなれる",
+    "hanviet": "LY",
+    "example": "",
+    "meaning": "rời xa, cách xa",
+    "meaning_en": "To leave, to be apart from"
+  },
+  {
+    "id": "601",
+    "kanji": "（～を）用意（する）",
+    "furigana": "ようい（する）",
+    "hanviet": "DỤNG Ý",
+    "example": "",
+    "meaning": "chuẩn bị",
+    "meaning_en": "To prepare"
+  },
+  {
+    "id": "602",
+    "kanji": "少しずつ",
+    "furigana": "すこしずつ",
+    "hanviet": "THIỂU",
+    "example": "",
+    "meaning": "từng chút một",
+    "meaning_en": "Little by little"
+  },
+  {
+    "id": "603",
+    "kanji": "どんどん",
+    "furigana": "どんどん",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhanh chóng",
+    "meaning_en": "Rapidly, steadily"
+  },
+  {
+    "id": "604",
+    "kanji": "だんだん",
+    "furigana": "だんだん",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dần dần",
+    "meaning_en": "Gradually"
+  },
+  {
+    "id": "605",
+    "kanji": "課題",
+    "furigana": "かだい",
+    "hanviet": "KHÓA ĐỀ",
+    "example": "",
+    "meaning": "bài tập; nhiệm vụ",
+    "meaning_en": "Assignment; task"
+  },
+  {
+    "id": "606",
+    "kanji": "生徒",
+    "furigana": "せいと",
+    "hanviet": "SINH ĐỒ",
+    "example": "",
+    "meaning": "học sinh",
+    "meaning_en": "Pupil, student"
+  },
+  {
+    "id": "607",
+    "kanji": "教育",
+    "furigana": "きょういく",
+    "hanviet": "GIÁO DỤC",
+    "example": "",
+    "meaning": "giáo dục",
+    "meaning_en": "Education"
+  },
+  {
+    "id": "608",
+    "kanji": "塾",
+    "furigana": "じゅく",
+    "hanviet": "THỤC",
+    "example": "",
+    "meaning": "trường luyện thi, lớp học thêm",
+    "meaning_en": "Cram school"
+  },
+  {
+    "id": "609",
+    "kanji": "技術",
+    "furigana": "ぎじゅつ",
+    "hanviet": "KỸ THUẬT",
+    "example": "",
+    "meaning": "kỹ thuật",
+    "meaning_en": "Technology, technique"
+  },
+  {
+    "id": "610",
+    "kanji": "息子",
+    "furigana": "むすこ",
+    "hanviet": "TỨC TỬ",
+    "example": "",
+    "meaning": "con trai",
+    "meaning_en": "Son"
+  },
+  {
+    "id": "611",
+    "kanji": "娘",
+    "furigana": "むすめ",
+    "hanviet": "NƯƠNG",
+    "example": "",
+    "meaning": "con gái",
+    "meaning_en": "Daughter"
+  },
+  {
+    "id": "612",
+    "kanji": "後輩",
+    "furigana": "こうはい",
+    "hanviet": "HẬU BỐI",
+    "example": "",
+    "meaning": "đàn em",
+    "meaning_en": "Junior (at school or work)"
+  },
+  {
+    "id": "613",
+    "kanji": "会議室",
+    "furigana": "かいぎしつ",
+    "hanviet": "HỘI NGHỊ THẤT",
+    "example": "",
+    "meaning": "phòng họp",
+    "meaning_en": "Meeting room"
+  },
+  {
+    "id": "614",
+    "kanji": "自由",
+    "furigana": "じゆう",
+    "hanviet": "TỰ DO",
+    "example": "",
+    "meaning": "tự do",
+    "meaning_en": "Freedom; free"
+  },
+  {
+    "id": "615",
+    "kanji": "悲しむ",
+    "furigana": "かなしむ",
+    "hanviet": "BI",
+    "example": "",
+    "meaning": "đau buồn",
+    "meaning_en": "To grieve, to be sad"
+  },
+  {
+    "id": "616",
+    "kanji": "（～を）拾う",
+    "furigana": "ひろう",
+    "hanviet": "THẬP",
+    "example": "",
+    "meaning": "nhặt",
+    "meaning_en": "To pick up"
+  },
+  {
+    "id": "617",
+    "kanji": "（～を）学ぶ",
+    "furigana": "まなぶ",
+    "hanviet": "HỌC",
+    "example": "",
+    "meaning": "học",
+    "meaning_en": "To learn, to study"
+  },
+  {
+    "id": "618",
+    "kanji": "（（人）を（場所）に/まで）迎えに来る",
+    "furigana": "むかえにくる",
+    "hanviet": "NGHÊNH LAI",
+    "example": "",
+    "meaning": "đến ～ đón ai đó",
+    "meaning_en": "To come to pick (someone) up (at/to a place)"
+  },
+  {
+    "id": "619",
+    "kanji": "（～を）経験（する）",
+    "furigana": "けいけん（する）",
+    "hanviet": "KINH NGHIỆM",
+    "example": "",
+    "meaning": "trải nghiệm",
+    "meaning_en": "To experience"
+  },
+  {
+    "id": "620",
+    "kanji": "～部",
+    "furigana": "～ぶ",
+    "hanviet": "BỘ",
+    "example": "",
+    "meaning": "～ bản, bộ",
+    "meaning_en": "Counter for copies (of documents, publications)"
+  },
+  {
+    "id": "621",
+    "kanji": "上司",
+    "furigana": "じょうし",
+    "hanviet": "THƯỢNG TY",
+    "example": "",
+    "meaning": "cấp trên",
+    "meaning_en": "Boss, superior"
+  },
+  {
+    "id": "622",
+    "kanji": "体育",
+    "furigana": "たいいく",
+    "hanviet": "THỂ DỤC",
+    "example": "",
+    "meaning": "thể dục",
+    "meaning_en": "Physical education"
+  },
+  {
+    "id": "623",
+    "kanji": "バイオリン",
+    "furigana": "バイオリン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đàn vĩ cầm, violin",
+    "meaning_en": "Violin"
+  },
+  {
+    "id": "624",
+    "kanji": "バレエ",
+    "furigana": "バレエ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "múa ba lê",
+    "meaning_en": "Ballet"
+  },
+  {
+    "id": "625",
+    "kanji": "高級",
+    "furigana": "こうきゅう",
+    "hanviet": "CAO CẤP",
+    "example": "",
+    "meaning": "cao cấp",
+    "meaning_en": "High-class, luxury"
+  },
+  {
+    "id": "626",
+    "kanji": "（（人）に～を）頼む",
+    "furigana": "たのむ",
+    "hanviet": "LẠI",
+    "example": "",
+    "meaning": "nhờ ai đó làm gì",
+    "meaning_en": "To ask (someone) to do something"
+  },
+  {
+    "id": "627",
+    "kanji": "（～を）写す",
+    "furigana": "うつす",
+    "hanviet": "TẢ",
+    "example": "",
+    "meaning": "sao chép, chép bài",
+    "meaning_en": "To copy, to copy down"
+  },
+  {
+    "id": "628",
+    "kanji": "感動（する）",
+    "furigana": "かんどう（する）",
+    "hanviet": "CẢM ĐỘNG",
+    "example": "",
+    "meaning": "cảm động",
+    "meaning_en": "To be moved, to be touched"
+  },
+  {
+    "id": "629",
+    "kanji": "まず",
+    "furigana": "まず",
+    "hanviet": "",
+    "example": "",
+    "meaning": "trước tiên, trước hết",
+    "meaning_en": "First of all"
+  },
+  {
+    "id": "630",
+    "kanji": "他にも",
+    "furigana": "ほかにも",
+    "hanviet": "THA",
+    "example": "",
+    "meaning": "ngoài ra",
+    "meaning_en": "Besides, in addition"
+  },
+  {
+    "id": "631",
+    "kanji": "発表会",
+    "furigana": "はっぴょうかい",
+    "hanviet": "PHÁT BIỂU HỘI",
+    "example": "",
+    "meaning": "buổi trình diễn (của học viên)",
+    "meaning_en": "Recital, presentation (by students)"
+  },
+  {
+    "id": "632",
+    "kanji": "工場",
+    "furigana": "こうじょう",
+    "hanviet": "CÔNG TRƯỜNG",
+    "example": "",
+    "meaning": "nhà máy, công xưởng",
+    "meaning_en": "Factory, plant"
+  },
+  {
+    "id": "633",
+    "kanji": "連絡先",
+    "furigana": "れんらくさき",
+    "hanviet": "LIÊN LẠC TIÊN",
+    "example": "",
+    "meaning": "địa chỉ liên lạc",
+    "meaning_en": "Contact address, contact details"
+  },
+  {
+    "id": "634",
+    "kanji": "ニックネーム",
+    "furigana": "ニックネーム",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nickname, biệt danh",
+    "meaning_en": "Nickname"
+  },
+  {
+    "id": "635",
+    "kanji": "フロント",
+    "furigana": "フロント",
+    "hanviet": "",
+    "example": "",
+    "meaning": "quầy lễ tân",
+    "meaning_en": "Front desk, reception"
+  },
+  {
+    "id": "636",
+    "kanji": "ポスター",
+    "furigana": "ポスター",
+    "hanviet": "",
+    "example": "",
+    "meaning": "poster, áp-phích",
+    "meaning_en": "Poster"
+  },
+  {
+    "id": "637",
+    "kanji": "コート",
+    "furigana": "コート",
+    "hanviet": "",
+    "example": "",
+    "meaning": "áo khoác",
+    "meaning_en": "Coat"
+  },
+  {
+    "id": "638",
+    "kanji": "～名",
+    "furigana": "～めい",
+    "hanviet": "DANH",
+    "example": "",
+    "meaning": "～ người (đếm người)",
+    "meaning_en": "~ people (counter for people)"
+  },
+  {
+    "id": "639",
+    "kanji": "一名",
+    "furigana": "いちめい",
+    "hanviet": "NHẤT DANH",
+    "example": "",
+    "meaning": "1 người",
+    "meaning_en": "1 person"
+  },
+  {
+    "id": "640",
+    "kanji": "二名",
+    "furigana": "にめい",
+    "hanviet": "NHỊ DANH",
+    "example": "",
+    "meaning": "2 người",
+    "meaning_en": "2 people"
+  },
+  {
+    "id": "641",
+    "kanji": "三名",
+    "furigana": "さんめい",
+    "hanviet": "TAM DANH",
+    "example": "",
+    "meaning": "3 người",
+    "meaning_en": "3 people"
+  },
+  {
+    "id": "642",
+    "kanji": "（～を）支払う",
+    "furigana": "しはらう",
+    "hanviet": "CHI PHẤT",
+    "example": "",
+    "meaning": "chi trả, thanh toán",
+    "meaning_en": "To pay"
+  },
+  {
+    "id": "643",
+    "kanji": "（～を）発表（する）",
+    "furigana": "はっぴょう（する）",
+    "hanviet": "PHÁT BIỂU",
+    "example": "",
+    "meaning": "phát biểu",
+    "meaning_en": "Presentation; to present, to announce"
+  },
+  {
+    "id": "644",
+    "kanji": "（～を）自慢する",
+    "furigana": "じまん（する）",
+    "hanviet": "TỰ MẠN",
+    "example": "",
+    "meaning": "tự mãn",
+    "meaning_en": "To boast, to be proud of"
+  },
+  {
+    "id": "645",
+    "kanji": "おつり",
+    "furigana": "おつり",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tiền thừa",
+    "meaning_en": "Change (money returned)"
+  },
+  {
+    "id": "646",
+    "kanji": "金額",
+    "furigana": "きんがく",
+    "hanviet": "KIM NGẠCH",
+    "example": "",
+    "meaning": "khoản tiền, số tiền",
+    "meaning_en": "Amount of money, sum"
+  },
+  {
+    "id": "647",
+    "kanji": "お客様",
+    "furigana": "おきゃくさま",
+    "hanviet": "KHÁCH DẠNG",
+    "example": "",
+    "meaning": "quý khách",
+    "meaning_en": "Customer, guest (honorific)"
+  },
+  {
+    "id": "648",
+    "kanji": "保険証",
+    "furigana": "ほけんしょう",
+    "hanviet": "BẢO HIỂM CHỨNG",
+    "example": "",
+    "meaning": "thẻ bảo hiểm, sổ bảo hiểm",
+    "meaning_en": "Health insurance card"
+  },
+  {
+    "id": "649",
+    "kanji": "満席",
+    "furigana": "まんせき",
+    "hanviet": "MÃN TỊCH",
+    "example": "",
+    "meaning": "kín chỗ, hết chỗ",
+    "meaning_en": "Fully booked, no seats available"
+  },
+  {
+    "id": "650",
+    "kanji": "丸",
+    "furigana": "まる",
+    "hanviet": "HOÀN",
+    "example": "",
+    "meaning": "hình tròn, khoanh tròn",
+    "meaning_en": "Circle"
+  },
+  {
+    "id": "651",
+    "kanji": "答え",
+    "furigana": "こたえ",
+    "hanviet": "ĐÁP",
+    "example": "",
+    "meaning": "câu trả lời",
+    "meaning_en": "Answer"
+  },
+  {
+    "id": "652",
+    "kanji": "正しい",
+    "furigana": "ただしい",
+    "hanviet": "CHÍNH",
+    "example": "",
+    "meaning": "chính xác",
+    "meaning_en": "Correct, right"
+  },
+  {
+    "id": "653",
+    "kanji": "（～を）しまう",
+    "furigana": "しまう",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cất đi",
+    "meaning_en": "To put away"
+  },
+  {
+    "id": "654",
+    "kanji": "（～に）泊まる",
+    "furigana": "とまる",
+    "hanviet": "BẠC",
+    "example": "",
+    "meaning": "trú lại, trọ lại",
+    "meaning_en": "To stay overnight, to lodge"
+  },
+  {
+    "id": "655",
+    "kanji": "（～を）過ごす",
+    "furigana": "すごす",
+    "hanviet": "QUÁ",
+    "example": "",
+    "meaning": "trải qua",
+    "meaning_en": "To spend (time), to pass"
+  },
+  {
+    "id": "656",
+    "kanji": "（～を）確かめる",
+    "furigana": "たしかめる",
+    "hanviet": "XÁC",
+    "example": "",
+    "meaning": "xác nhận",
+    "meaning_en": "To confirm, to check"
+  },
+  {
+    "id": "657",
+    "kanji": "（丸を）つける",
+    "furigana": "つける",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khoanh (tròn)",
+    "meaning_en": "To draw (a circle), to circle"
+  },
+  {
+    "id": "658",
+    "kanji": "（～に）相談（する）",
+    "furigana": "そうだん（する）",
+    "hanviet": "TƯƠNG ĐÀM",
+    "example": "",
+    "meaning": "bàn bạc",
+    "meaning_en": "Consultation; to consult, to discuss"
+  },
+  {
+    "id": "659",
+    "kanji": "（～を）見学（する）",
+    "furigana": "けんがく（する）",
+    "hanviet": "KIẾN HỌC",
+    "example": "",
+    "meaning": "kiến tập, đi đâu đó với mục đích học tập",
+    "meaning_en": "Study visit, tour; to visit for study"
+  },
+  {
+    "id": "660",
+    "kanji": "（～を）契約（する）",
+    "furigana": "けいやく（する）",
+    "hanviet": "KHẾ ƯỚC",
+    "example": "",
+    "meaning": "hợp đồng",
+    "meaning_en": "Contract; to sign a contract"
+  },
+  {
+    "id": "661",
+    "kanji": "（～を）購入（する）",
+    "furigana": "こうにゅう（する）",
+    "hanviet": "CẤU NHẬP",
+    "example": "",
+    "meaning": "mua",
+    "meaning_en": "Purchase; to purchase, to buy"
+  },
+  {
+    "id": "662",
+    "kanji": "少々",
+    "furigana": "しょうしょう",
+    "hanviet": "THIỂU THIỂU",
+    "example": "",
+    "meaning": "một chút",
+    "meaning_en": "A little, a moment"
+  },
+  {
+    "id": "663",
+    "kanji": "恐れ入ります。",
+    "furigana": "おそれいります。",
+    "hanviet": "KHỦNG NHẬP",
+    "example": "",
+    "meaning": "Tôi xin cảm ơn ạ. (Cách nói khiêm nhường)",
+    "meaning_en": "Thank you very much. (humble expression)"
+  },
+  {
+    "id": "664",
+    "kanji": "小学校",
+    "furigana": "しょうがっこう",
+    "hanviet": "TIỂU HỌC HIỆU",
+    "example": "",
+    "meaning": "trường tiểu học",
+    "meaning_en": "Elementary school"
+  },
+  {
+    "id": "665",
+    "kanji": "小学生",
+    "furigana": "しょうがくせい",
+    "hanviet": "TIỂU HỌC SINH",
+    "example": "",
+    "meaning": "học sinh tiểu học",
+    "meaning_en": "Elementary school student"
+  },
+  {
+    "id": "666",
+    "kanji": "中学校",
+    "furigana": "ちゅうがっこう",
+    "hanviet": "TRUNG HỌC HIỆU",
+    "example": "",
+    "meaning": "trường trung học cơ sở",
+    "meaning_en": "Junior high school"
+  },
+  {
+    "id": "667",
+    "kanji": "中学生",
+    "furigana": "ちゅうがくせい",
+    "hanviet": "TRUNG HỌC SINH",
+    "example": "",
+    "meaning": "học sinh trung học cơ sở",
+    "meaning_en": "Junior high school student"
+  },
+  {
+    "id": "668",
+    "kanji": "高校",
+    "furigana": "こうこう",
+    "hanviet": "CAO HIỆU",
+    "example": "",
+    "meaning": "trường trung học phổ thông",
+    "meaning_en": "High school"
+  },
+  {
+    "id": "669",
+    "kanji": "高校生",
+    "furigana": "こうこうせい",
+    "hanviet": "CAO HIỆU SINH",
+    "example": "",
+    "meaning": "học sinh trung học phổ thông",
+    "meaning_en": "High school student"
+  },
+  {
+    "id": "670",
+    "kanji": "耳",
+    "furigana": "みみ",
+    "hanviet": "NHĨ",
+    "example": "",
+    "meaning": "tai",
+    "meaning_en": "Ear"
+  },
+  {
+    "id": "671",
+    "kanji": "電卓",
+    "furigana": "でんたく",
+    "hanviet": "ĐIỆN TRÁC",
+    "example": "",
+    "meaning": "máy tính cầm tay",
+    "meaning_en": "Calculator"
+  },
+  {
+    "id": "672",
+    "kanji": "ゆかた",
+    "furigana": "ゆかた",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Yukata (1 trang phục truyền thống Nhật Bản)",
+    "meaning_en": "Yukata (a traditional Japanese garment)"
+  },
+  {
+    "id": "673",
+    "kanji": "コピー機",
+    "furigana": "コピーき",
+    "hanviet": "CƠ",
+    "example": "",
+    "meaning": "máy phô-tô",
+    "meaning_en": "Photocopier"
+  },
+  {
+    "id": "674",
+    "kanji": "エレベーター",
+    "furigana": "エレベーター",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thang máy",
+    "meaning_en": "Elevator, lift"
+  },
+  {
+    "id": "675",
+    "kanji": "（汗を）かく",
+    "furigana": "あせをかく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "đổ/ toát (mồ hôi)",
+    "meaning_en": "To sweat"
+  },
+  {
+    "id": "676",
+    "kanji": "隠れる",
+    "furigana": "かくれる",
+    "hanviet": "ẨN",
+    "example": "",
+    "meaning": "trốn",
+    "meaning_en": "To hide"
+  },
+  {
+    "id": "677",
+    "kanji": "（～に）入学（する）",
+    "furigana": "にゅうがくする",
+    "hanviet": "NHẬP HỌC",
+    "example": "",
+    "meaning": "nhập học",
+    "meaning_en": "School enrollment; to enter a school"
+  },
+  {
+    "id": "678",
+    "kanji": "屋上",
+    "furigana": "おくじょう",
+    "hanviet": "ỐC THƯỢNG",
+    "example": "",
+    "meaning": "sân thượng",
+    "meaning_en": "Rooftop"
+  },
+  {
+    "id": "679",
+    "kanji": "筋トレ",
+    "furigana": "きんトレ",
+    "hanviet": "CÂN",
+    "example": "",
+    "meaning": "luyện tập cơ bắp",
+    "meaning_en": "Strength training, muscle training"
+  },
+  {
+    "id": "680",
+    "kanji": "電気屋",
+    "furigana": "でんきや",
+    "hanviet": "ĐIỆN KHÍ ỐC",
+    "example": "",
+    "meaning": "cửa hàng đồ điện",
+    "meaning_en": "Electronics store"
+  },
+  {
+    "id": "681",
+    "kanji": "代金",
+    "furigana": "だいきん",
+    "hanviet": "ĐẠI KIM",
+    "example": "",
+    "meaning": "tiền mua đồ, tiền phải thanh toán",
+    "meaning_en": "Price, payment"
+  },
+  {
+    "id": "682",
+    "kanji": "次",
+    "furigana": "つぎ",
+    "hanviet": "THỨ",
+    "example": "",
+    "meaning": "tiếp theo",
+    "meaning_en": "Next"
+  },
+  {
+    "id": "683",
+    "kanji": "ロシア",
+    "furigana": "ロシア",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nước Nga",
+    "meaning_en": "Russia"
+  },
+  {
+    "id": "684",
+    "kanji": "アフリカ",
+    "furigana": "アフリカ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "châu Phi",
+    "meaning_en": "Africa"
+  },
+  {
+    "id": "685",
+    "kanji": "（～年、～日）前",
+    "furigana": "まえ",
+    "hanviet": "TIỀN",
+    "example": "",
+    "meaning": "～ trước (Trước 前 là từ chỉ khoảng thời gian)",
+    "meaning_en": "~ ago (before 前 comes a period of time)"
+  },
+  {
+    "id": "686",
+    "kanji": "一年前",
+    "furigana": "いちねんまえ",
+    "hanviet": "NHẤT NIÊN TIỀN",
+    "example": "",
+    "meaning": "1 năm trước",
+    "meaning_en": "1 year ago"
+  },
+  {
+    "id": "687",
+    "kanji": "一日前",
+    "furigana": "いちにちまえ",
+    "hanviet": "NHẤT NHẬT TIỀN",
+    "example": "",
+    "meaning": "1 ngày trước",
+    "meaning_en": "1 day ago"
+  },
+  {
+    "id": "688",
+    "kanji": "二日前",
+    "furigana": "ふつかまえ",
+    "hanviet": "NHỊ NHẬT TIỀN",
+    "example": "",
+    "meaning": "2 ngày trước",
+    "meaning_en": "2 days ago"
+  },
+  {
+    "id": "689",
+    "kanji": "三日前",
+    "furigana": "みっかまえ",
+    "hanviet": "TAM NHẬT TIỀN",
+    "example": "",
+    "meaning": "3 ngày trước",
+    "meaning_en": "3 days ago"
+  },
+  {
+    "id": "690",
+    "kanji": "いつごろ",
+    "furigana": "いつごろ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khoảng khi nào?",
+    "meaning_en": "About when?"
+  },
+  {
+    "id": "691",
+    "kanji": "生きる",
+    "furigana": "いきる",
+    "hanviet": "SINH",
+    "example": "",
+    "meaning": "sống",
+    "meaning_en": "To live"
+  },
+  {
+    "id": "692",
+    "kanji": "（～を）（人に）任せる",
+    "furigana": "まかせる",
+    "hanviet": "NHIỆM",
+    "example": "",
+    "meaning": "giao phó, bàn giao... (cho ai đó)",
+    "meaning_en": "To entrust, to leave (something) to (someone)"
+  },
+  {
+    "id": "693",
+    "kanji": "ところで",
+    "furigana": "ところで",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhân tiện, à này (từ nối chuyển chủ đề)",
+    "meaning_en": "By the way (changing the subject)"
+  },
+  {
+    "id": "694",
+    "kanji": "玄関",
+    "furigana": "げんかん",
+    "hanviet": "HUYỀN QUAN",
+    "example": "",
+    "meaning": "khu lối vào, khu vực cửa ra vào",
+    "meaning_en": "Entrance hall, entryway"
+  },
+  {
+    "id": "695",
+    "kanji": "相撲",
+    "furigana": "すもう",
+    "hanviet": "TƯƠNG PHÁC",
+    "example": "",
+    "meaning": "môn đấu vật sumo",
+    "meaning_en": "Sumo wrestling"
+  },
+  {
+    "id": "696",
+    "kanji": "生け花",
+    "furigana": "いけばな",
+    "hanviet": "SINH HOA",
+    "example": "",
+    "meaning": "nghệ thuật cắm hoa",
+    "meaning_en": "Ikebana, flower arrangement"
+  },
+  {
+    "id": "697",
+    "kanji": "茶道",
+    "furigana": "さどう",
+    "hanviet": "TRÀ ĐẠO",
+    "example": "",
+    "meaning": "trà đạo",
+    "meaning_en": "Tea ceremony"
+  },
+  {
+    "id": "698",
+    "kanji": "宝くじ",
+    "furigana": "たからくじ",
+    "hanviet": "BẢO",
+    "example": "",
+    "meaning": "xổ số",
+    "meaning_en": "Lottery"
+  },
+  {
+    "id": "699",
+    "kanji": "不安",
+    "furigana": "ふあん",
+    "hanviet": "BẤT AN",
+    "example": "",
+    "meaning": "bất an, lo lắng",
+    "meaning_en": "Anxious, uneasy"
+  },
+  {
+    "id": "700",
+    "kanji": "直る",
+    "furigana": "なおる",
+    "hanviet": "TRỰC",
+    "example": "",
+    "meaning": "được sửa",
+    "meaning_en": "To be fixed, to be repaired"
+  },
+  {
+    "id": "701",
+    "kanji": "話し合う",
+    "furigana": "はなしあう",
+    "hanviet": "THOẠI HỢP",
+    "example": "",
+    "meaning": "nói chuyện với nhau",
+    "meaning_en": "To talk together, to discuss"
+  },
+  {
+    "id": "702",
+    "kanji": "要る",
+    "furigana": "いる",
+    "hanviet": "YẾU",
+    "example": "",
+    "meaning": "cần thiết",
+    "meaning_en": "To need, to be necessary"
+  },
+  {
+    "id": "703",
+    "kanji": "（宝くじに/が）当たる",
+    "furigana": "あたる",
+    "hanviet": "ĐƯƠNG",
+    "example": "",
+    "meaning": "trúng (xổ số)",
+    "meaning_en": "To win (the lottery)"
+  },
+  {
+    "id": "704",
+    "kanji": "絶対（に）",
+    "furigana": "ぜったい（に）",
+    "hanviet": "TUYỆT ĐỐI",
+    "example": "",
+    "meaning": "tuyệt đối",
+    "meaning_en": "Absolutely, definitely"
+  },
+  {
+    "id": "705",
+    "kanji": "成績",
+    "furigana": "せいせき",
+    "hanviet": "THÀNH TÍCH",
+    "example": "",
+    "meaning": "thành tích",
+    "meaning_en": "Results, grades"
+  },
+  {
+    "id": "706",
+    "kanji": "有休",
+    "furigana": "ゆうきゅう",
+    "hanviet": "HỮU HƯU",
+    "example": "",
+    "meaning": "nghỉ phép có lương",
+    "meaning_en": "Paid leave"
+  },
+  {
+    "id": "707",
+    "kanji": "お見舞い",
+    "furigana": "おみまい",
+    "hanviet": "KIẾN VŨ",
+    "example": "",
+    "meaning": "đi thăm",
+    "meaning_en": "Visiting a sick person"
+  },
+  {
+    "id": "708",
+    "kanji": "キャンプ",
+    "furigana": "キャンプ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cắm trại",
+    "meaning_en": "Camping"
+  },
+  {
+    "id": "709",
+    "kanji": "ボタン",
+    "furigana": "ボタン",
+    "hanviet": "",
+    "example": "",
+    "meaning": "khuy áo, nút bấm",
+    "meaning_en": "Button"
+  },
+  {
+    "id": "710",
+    "kanji": "細い",
+    "furigana": "ほそい",
+    "hanviet": "TẾ",
+    "example": "",
+    "meaning": "thon, mảnh mai",
+    "meaning_en": "Thin, slender"
+  },
+  {
+    "id": "711",
+    "kanji": "危険",
+    "furigana": "きけん",
+    "hanviet": "NGUY HIỂM",
+    "example": "",
+    "meaning": "sự nguy hiểm",
+    "meaning_en": "Danger; dangerous"
+  },
+  {
+    "id": "712",
+    "kanji": "（～を）押す",
+    "furigana": "おす",
+    "hanviet": "ÁP",
+    "example": "",
+    "meaning": "ấn; nhấn; bấm",
+    "meaning_en": "To push, to press"
+  },
+  {
+    "id": "713",
+    "kanji": "（熱を）出す",
+    "furigana": "だす",
+    "hanviet": "XUẤT",
+    "example": "",
+    "meaning": "bị (sốt), cho ra khỏi",
+    "meaning_en": "To run (a fever); to take out"
+  },
+  {
+    "id": "714",
+    "kanji": "（～を）楽しみにする",
+    "furigana": "たのしみにする",
+    "hanviet": "LẠC",
+    "example": "",
+    "meaning": "mong chờ, mong đợi",
+    "meaning_en": "To look forward to"
+  },
+  {
+    "id": "715",
+    "kanji": "屋根",
+    "furigana": "やね",
+    "hanviet": "ỐC CĂN",
+    "example": "",
+    "meaning": "mái nhà",
+    "meaning_en": "Roof"
+  },
+  {
+    "id": "716",
+    "kanji": "理由",
+    "furigana": "りゆう",
+    "hanviet": "LÝ DO",
+    "example": "",
+    "meaning": "nguyên nhân, lý do",
+    "meaning_en": "Reason, cause"
+  },
+  {
+    "id": "717",
+    "kanji": "キャンプ場",
+    "furigana": "キャンプじょう",
+    "hanviet": "TRƯỜNG",
+    "example": "",
+    "meaning": "nơi cắm trại",
+    "meaning_en": "Campsite"
+  },
+  {
+    "id": "718",
+    "kanji": "メーカー",
+    "furigana": "メーカー",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nhà sản xuất",
+    "meaning_en": "Manufacturer, maker"
+  },
+  {
+    "id": "719",
+    "kanji": "タイプ",
+    "furigana": "タイプ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "kiểu, loại, chủng loại",
+    "meaning_en": "Type, kind"
+  },
+  {
+    "id": "720",
+    "kanji": "点/～点",
+    "furigana": "てん",
+    "hanviet": "ĐIỂM",
+    "example": "",
+    "meaning": "điểm (điểm số bài kiểm tra)",
+    "meaning_en": "Point, score (test score)"
+  },
+  {
+    "id": "721",
+    "kanji": "１５点",
+    "furigana": "じゅうごてん",
+    "hanviet": "ĐIỂM",
+    "example": "",
+    "meaning": "15 điểm",
+    "meaning_en": "15 points"
+  },
+  {
+    "id": "722",
+    "kanji": "５０点",
+    "furigana": "ごじゅってん",
+    "hanviet": "ĐIỂM",
+    "example": "",
+    "meaning": "50 điểm",
+    "meaning_en": "50 points"
+  },
+  {
+    "id": "723",
+    "kanji": "１００点",
+    "furigana": "ひゃくてん",
+    "hanviet": "ĐIỂM",
+    "example": "",
+    "meaning": "100 điểm",
+    "meaning_en": "100 points"
+  },
+  {
+    "id": "724",
+    "kanji": "いい点",
+    "furigana": "いいてん",
+    "hanviet": "ĐIỂM",
+    "example": "",
+    "meaning": "điểm tốt",
+    "meaning_en": "A good score"
+  },
+  {
+    "id": "725",
+    "kanji": "平気",
+    "furigana": "へいき",
+    "hanviet": "BÌNH KHÍ",
+    "example": "",
+    "meaning": "bình thản, bình tĩnh",
+    "meaning_en": "Calm, unconcerned, fine"
+  },
+  {
+    "id": "726",
+    "kanji": "（点/～点を）取る",
+    "furigana": "てんをとる",
+    "hanviet": "THỦ",
+    "example": "",
+    "meaning": "được ～ điểm",
+    "meaning_en": "To get (a score of ~ points)"
+  },
+  {
+    "id": "727",
+    "kanji": "１００点を取る",
+    "furigana": "ひゃくてんをとる",
+    "hanviet": "ĐIỂM THỦ",
+    "example": "",
+    "meaning": "được 100 điểm",
+    "meaning_en": "To get 100 points"
+  },
+  {
+    "id": "728",
+    "kanji": "いい点を取る",
+    "furigana": "いいてんをとる",
+    "hanviet": "ĐIỂM THỦ",
+    "example": "",
+    "meaning": "được điểm tốt",
+    "meaning_en": "To get a good score"
+  },
+  {
+    "id": "729",
+    "kanji": "（～を）許す",
+    "furigana": "ゆるす",
+    "hanviet": "HỨA",
+    "example": "",
+    "meaning": "tha thứ; cho phép",
+    "meaning_en": "To forgive; to permit"
+  },
+  {
+    "id": "730",
+    "kanji": "（～を）謝る",
+    "furigana": "あやまる",
+    "hanviet": "TẠ",
+    "example": "",
+    "meaning": "xin lỗi",
+    "meaning_en": "To apologize"
+  },
+  {
+    "id": "731",
+    "kanji": "帰国（する）",
+    "furigana": "きこく（する）",
+    "hanviet": "QUY QUỐC",
+    "example": "",
+    "meaning": "về nước",
+    "meaning_en": "Returning to one's country; to return home"
+  },
+  {
+    "id": "732",
+    "kanji": "どんなに",
+    "furigana": "どんなに",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cho dù có… đến mức nào thì…",
+    "meaning_en": "No matter how (much)"
+  },
+  {
+    "id": "733",
+    "kanji": "いくら",
+    "furigana": "いくら",
+    "hanviet": "",
+    "example": "",
+    "meaning": "dù có… bao nhiêu đi nữa thì vẫn…",
+    "meaning_en": "No matter how much"
+  },
+  {
+    "id": "734",
+    "kanji": "もし",
+    "furigana": "もし",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nếu, nếu như",
+    "meaning_en": "If, in case"
+  },
+  {
+    "id": "735",
+    "kanji": "つまみ",
+    "furigana": "つまみ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "cái núm, nút điều khiển",
+    "meaning_en": "Knob, dial"
+  },
+  {
+    "id": "736",
+    "kanji": "不動産屋",
+    "furigana": "ふどうさんや",
+    "hanviet": "BẤT ĐỘNG SẢN ỐC",
+    "example": "",
+    "meaning": "công ty/ người làm bất động sản",
+    "meaning_en": "Real estate agency, real estate agent"
+  },
+  {
+    "id": "737",
+    "kanji": "春",
+    "furigana": "はる",
+    "hanviet": "XUÂN",
+    "example": "",
+    "meaning": "mùa xuân",
+    "meaning_en": "Spring"
+  },
+  {
+    "id": "738",
+    "kanji": "夏",
+    "furigana": "なつ",
+    "hanviet": "HẠ",
+    "example": "",
+    "meaning": "mùa hè",
+    "meaning_en": "Summer"
+  },
+  {
+    "id": "739",
+    "kanji": "秋",
+    "furigana": "あき",
+    "hanviet": "THU",
+    "example": "",
+    "meaning": "mùa thu",
+    "meaning_en": "Autumn, fall"
+  },
+  {
+    "id": "740",
+    "kanji": "冬",
+    "furigana": "ふゆ",
+    "hanviet": "ĐÔNG",
+    "example": "",
+    "meaning": "mùa đông",
+    "meaning_en": "Winter"
+  },
+  {
+    "id": "741",
+    "kanji": "紅葉",
+    "furigana": "こうよう",
+    "hanviet": "HỒNG DIỆP",
+    "example": "",
+    "meaning": "cây thích/ cây phong",
+    "meaning_en": "Maple; autumn leaves"
+  },
+  {
+    "id": "742",
+    "kanji": "機会",
+    "furigana": "きかい",
+    "hanviet": "CƠ HỘI",
+    "example": "",
+    "meaning": "cơ hội",
+    "meaning_en": "Opportunity, chance"
+  },
+  {
+    "id": "743",
+    "kanji": "角",
+    "furigana": "かど",
+    "hanviet": "GIÁC",
+    "example": "",
+    "meaning": "góc",
+    "meaning_en": "Corner"
+  },
+  {
+    "id": "744",
+    "kanji": "橋",
+    "furigana": "はし",
+    "hanviet": "KIỀU",
+    "example": "",
+    "meaning": "cây cầu",
+    "meaning_en": "Bridge"
+  },
+  {
+    "id": "745",
+    "kanji": "踏み切り",
+    "furigana": "ふみきり",
+    "hanviet": "ĐẠP THIẾT",
+    "example": "",
+    "meaning": "đoạn đường giao với đường sắt",
+    "meaning_en": "Railroad crossing"
+  },
+  {
+    "id": "746",
+    "kanji": "忘れ物",
+    "furigana": "わすれもの",
+    "hanviet": "VONG VẬT",
+    "example": "",
+    "meaning": "đồ bỏ quên",
+    "meaning_en": "Lost item, something left behind"
+  },
+  {
+    "id": "747",
+    "kanji": "夕方",
+    "furigana": "ゆうがた",
+    "hanviet": "TỊCH PHƯƠNG",
+    "example": "",
+    "meaning": "chiều tối",
+    "meaning_en": "Evening"
+  },
+  {
+    "id": "748",
+    "kanji": "信号",
+    "furigana": "しんごう",
+    "hanviet": "TÍN HIỆU",
+    "example": "",
+    "meaning": "tín hiệu đèn giao thông",
+    "meaning_en": "Traffic light"
+  },
+  {
+    "id": "749",
+    "kanji": "葉/葉っぱ",
+    "furigana": "は/はっぱ",
+    "hanviet": "DIỆP",
+    "example": "",
+    "meaning": "lá",
+    "meaning_en": "Leaf"
+  },
+  {
+    "id": "750",
+    "kanji": "ぬるい",
+    "furigana": "ぬるい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "âm ấm",
+    "meaning_en": "Lukewarm"
+  },
+  {
+    "id": "751",
+    "kanji": "（～を）減らす",
+    "furigana": "へらす",
+    "hanviet": "GIẢM",
+    "example": "",
+    "meaning": "giảm đi",
+    "meaning_en": "To reduce, to decrease"
+  },
+  {
+    "id": "752",
+    "kanji": "貯まる",
+    "furigana": "たまる",
+    "hanviet": "TRỮ",
+    "example": "",
+    "meaning": "tích lại",
+    "meaning_en": "To accumulate, to be saved (money)"
+  },
+  {
+    "id": "753",
+    "kanji": "曲がる",
+    "furigana": "まがる",
+    "hanviet": "KHÚC",
+    "example": "",
+    "meaning": "rẽ",
+    "meaning_en": "To turn"
+  },
+  {
+    "id": "754",
+    "kanji": "お茶をする",
+    "furigana": "おちゃをする",
+    "hanviet": "TRÀ",
+    "example": "",
+    "meaning": "uống trà",
+    "meaning_en": "To have tea"
+  },
+  {
+    "id": "755",
+    "kanji": "（～を）交渉（する）",
+    "furigana": "こうしょう（する）",
+    "hanviet": "GIAO THIỆP",
+    "example": "",
+    "meaning": "đàm phán, thương lượng",
+    "meaning_en": "Negotiation; to negotiate"
+  },
+  {
+    "id": "756",
+    "kanji": "（～を）マッサージ（する）",
+    "furigana": "マッサージ（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "mát xa",
+    "meaning_en": "Massage; to massage"
+  },
+  {
+    "id": "757",
+    "kanji": "まっすぐ",
+    "furigana": "まっすぐ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "thẳng tắp",
+    "meaning_en": "Straight"
+  },
+  {
+    "id": "758",
+    "kanji": "～億",
+    "furigana": "～おく",
+    "hanviet": "ỨC",
+    "example": "",
+    "meaning": "～ trăm triệu",
+    "meaning_en": "~ hundred million"
+  },
+  {
+    "id": "759",
+    "kanji": "一億",
+    "furigana": "いちおく",
+    "hanviet": "NHẤT ỨC",
+    "example": "",
+    "meaning": "một trăm triệu",
+    "meaning_en": "One hundred million"
+  },
+  {
+    "id": "760",
+    "kanji": "二億",
+    "furigana": "におく",
+    "hanviet": "NHỊ ỨC",
+    "example": "",
+    "meaning": "hai trăm triệu",
+    "meaning_en": "Two hundred million"
+  },
+  {
+    "id": "761",
+    "kanji": "～側",
+    "furigana": "～がわ",
+    "hanviet": "TRẮC",
+    "example": "",
+    "meaning": "phía ～",
+    "meaning_en": "~ side"
+  },
+  {
+    "id": "762",
+    "kanji": "右側",
+    "furigana": "みぎがわ",
+    "hanviet": "HỮU TRẮC",
+    "example": "",
+    "meaning": "phía bên phải",
+    "meaning_en": "Right side"
+  },
+  {
+    "id": "763",
+    "kanji": "左側",
+    "furigana": "ひだりがわ",
+    "hanviet": "TẢ TRẮC",
+    "example": "",
+    "meaning": "phía bên trái",
+    "meaning_en": "Left side"
+  },
+  {
+    "id": "764",
+    "kanji": "～目",
+    "furigana": "～つめ",
+    "hanviet": "MỤC",
+    "example": "",
+    "meaning": "thứ (tự) ～",
+    "meaning_en": "~th (ordinal)"
+  },
+  {
+    "id": "765",
+    "kanji": "一つ目",
+    "furigana": "ひとつめ",
+    "hanviet": "NHẤT MỤC",
+    "example": "",
+    "meaning": "thứ nhất",
+    "meaning_en": "The first"
+  },
+  {
+    "id": "766",
+    "kanji": "二つ目",
+    "furigana": "ふたつめ",
+    "hanviet": "NHỊ MỤC",
+    "example": "",
+    "meaning": "thứ hai",
+    "meaning_en": "The second"
+  },
+  {
+    "id": "767",
+    "kanji": "ほら",
+    "furigana": "ほら",
+    "hanviet": "",
+    "example": "",
+    "meaning": "Đấy! Kìa!",
+    "meaning_en": "Look! There!"
+  },
+  {
+    "id": "768",
+    "kanji": "110番",
+    "furigana": "ひゃくとおばん",
+    "hanviet": "PHIÊN",
+    "example": "",
+    "meaning": "110 (số điện thoại cảnh sát bên Nhật)",
+    "meaning_en": "110 (police emergency number in Japan)"
+  },
+  {
+    "id": "769",
+    "kanji": "119番",
+    "furigana": "ひゃくじゅうきゅうばん",
+    "hanviet": "PHIÊN",
+    "example": "",
+    "meaning": "119 (số điện thoại cứu hỏa bên Nhật)",
+    "meaning_en": "119 (fire/ambulance emergency number in Japan)"
+  },
+  {
+    "id": "770",
+    "kanji": "たまねぎ",
+    "furigana": "たまねぎ",
+    "hanviet": "",
+    "example": "",
+    "meaning": "hành tây",
+    "meaning_en": "Onion"
+  },
+  {
+    "id": "771",
+    "kanji": "乗り換え",
+    "furigana": "のりかえ",
+    "hanviet": "THỪA HOÁN",
+    "example": "",
+    "meaning": "đổi (tàu/ xe)",
+    "meaning_en": "Transfer (trains/buses)"
+  },
+  {
+    "id": "772",
+    "kanji": "数字",
+    "furigana": "すうじ",
+    "hanviet": "SỐ TỰ",
+    "example": "",
+    "meaning": "chữ số, con số",
+    "meaning_en": "Number, digit"
+  },
+  {
+    "id": "773",
+    "kanji": "図",
+    "furigana": "ず",
+    "hanviet": "ĐỒ",
+    "example": "(trợ từ đi sau 図 sẽ lên giọng)",
+    "meaning": "hình vẽ, biểu đồ...",
+    "meaning_en": "Figure, diagram, chart",
+    "example_en": "(the particle after 図 is pronounced with a rising pitch)"
+  },
+  {
+    "id": "774",
+    "kanji": "図がある",
+    "furigana": "ずがある",
+    "hanviet": "ĐỒ",
+    "example": "",
+    "meaning": "có hình",
+    "meaning_en": "There is a figure"
+  },
+  {
+    "id": "775",
+    "kanji": "図を描く",
+    "furigana": "ずをかく",
+    "hanviet": "ĐỒ MIÊU",
+    "example": "",
+    "meaning": "vẽ hình",
+    "meaning_en": "To draw a figure"
+  },
+  {
+    "id": "776",
+    "kanji": "線",
+    "furigana": "せん",
+    "hanviet": "TUYẾN",
+    "example": "",
+    "meaning": "đường kẻ, đường thẳng",
+    "meaning_en": "Line"
+  },
+  {
+    "id": "777",
+    "kanji": "うまい",
+    "furigana": "うまい",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ngon",
+    "meaning_en": "Delicious, tasty"
+  },
+  {
+    "id": "778",
+    "kanji": "（～を）測る",
+    "furigana": "はかる",
+    "hanviet": "TRẮC",
+    "example": "* Nếu đo cân nặng thì ta sẽ dùng「量る」",
+    "meaning": "đo đạc (chiều dài, diện tích...)*",
+    "meaning_en": "To measure (length, area...)",
+    "example_en": "* To measure weight, use「量る」"
+  },
+  {
+    "id": "779",
+    "kanji": "（事故などを）起こす",
+    "furigana": "おこす",
+    "hanviet": "KHỞI",
+    "example": "",
+    "meaning": "gây ra (tai nạn)",
+    "meaning_en": "To cause (an accident)"
+  },
+  {
+    "id": "780",
+    "kanji": "進む",
+    "furigana": "すすむ",
+    "hanviet": "TIẾN",
+    "example": "",
+    "meaning": "tiến lên",
+    "meaning_en": "To advance, to move forward"
+  },
+  {
+    "id": "781",
+    "kanji": "（～を）混ぜる",
+    "furigana": "まぜる",
+    "hanviet": "HỖN",
+    "example": "",
+    "meaning": "trộn lẫn",
+    "meaning_en": "To mix"
+  },
+  {
+    "id": "782",
+    "kanji": "（～に）満足（する）",
+    "furigana": "まんぞく（する）",
+    "hanviet": "MÃN TÚC",
+    "example": "",
+    "meaning": "mãn nguyện, thỏa mãn",
+    "meaning_en": "Satisfaction; to be satisfied"
+  },
+  {
+    "id": "783",
+    "kanji": "（～を）計画（する）",
+    "furigana": "けいかく（する）",
+    "hanviet": "KẾ HOẠCH",
+    "example": "",
+    "meaning": "lên kế hoạch",
+    "meaning_en": "Plan; to plan"
+  },
+  {
+    "id": "784",
+    "kanji": "（～を）希望（する）",
+    "furigana": "きぼう（する）",
+    "hanviet": "HY VỌNG",
+    "example": "",
+    "meaning": "mong muốn, ước muốn",
+    "meaning_en": "Hope, wish; to hope for"
+  },
+  {
+    "id": "785",
+    "kanji": "（～を）想像（する）",
+    "furigana": "そうぞう（する）",
+    "hanviet": "TƯỞNG TƯỢNG",
+    "example": "",
+    "meaning": "tưởng tượng",
+    "meaning_en": "Imagination; to imagine"
+  },
+  {
+    "id": "786",
+    "kanji": "（～を）予想（する）",
+    "furigana": "よそう（する）",
+    "hanviet": "DỰ TƯỞNG",
+    "example": "",
+    "meaning": "dự đoán",
+    "meaning_en": "Prediction; to predict, to expect"
+  },
+  {
+    "id": "787",
+    "kanji": "少なくとも",
+    "furigana": "すくなくとも",
+    "hanviet": "THIỂU",
+    "example": "",
+    "meaning": "ít nhất thì",
+    "meaning_en": "At least"
+  },
+  {
+    "id": "788",
+    "kanji": "最低でも",
+    "furigana": "さいていでも",
+    "hanviet": "TỐI ĐÊ",
+    "example": "",
+    "meaning": "tối thiểu, bét nhất thì cũng phải (cụm từ này được sử dụng như 1 Adv.)",
+    "meaning_en": "At the very least (used as an adverb)"
+  },
+  {
+    "id": "789",
+    "kanji": "お子さん",
+    "furigana": "おこさん",
+    "hanviet": "TỬ",
+    "example": "",
+    "meaning": "con (của người khác)",
+    "meaning_en": "(Someone else's) child"
+  },
+  {
+    "id": "790",
+    "kanji": "先方",
+    "furigana": "せんぽう",
+    "hanviet": "TIÊN PHƯƠNG",
+    "example": "",
+    "meaning": "đối tác",
+    "meaning_en": "The other party, counterpart"
+  },
+  {
+    "id": "791",
+    "kanji": "欠航",
+    "furigana": "けっこう",
+    "hanviet": "KHIẾM HÀNG",
+    "example": "",
+    "meaning": "huỷ chuyến bay",
+    "meaning_en": "Flight cancellation"
+  },
+  {
+    "id": "792",
+    "kanji": "国際",
+    "furigana": "こくさい",
+    "hanviet": "QUỐC TẾ",
+    "example": "",
+    "meaning": "quốc tế",
+    "meaning_en": "International"
+  },
+  {
+    "id": "793",
+    "kanji": "大雨",
+    "furigana": "おおあめ",
+    "hanviet": "ĐẠI VŨ",
+    "example": "",
+    "meaning": "cơn mưa to",
+    "meaning_en": "Heavy rain"
+  },
+  {
+    "id": "794",
+    "kanji": "発音",
+    "furigana": "はつおん",
+    "hanviet": "PHÁT ÂM",
+    "example": "",
+    "meaning": "phát âm",
+    "meaning_en": "Pronunciation"
+  },
+  {
+    "id": "795",
+    "kanji": "（～を）やる",
+    "furigana": "やる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "tưới (nước)",
+    "meaning_en": "To give (water), to water"
+  },
+  {
+    "id": "796",
+    "kanji": "（～を）祈る",
+    "furigana": "いのる",
+    "hanviet": "KỲ",
+    "example": "",
+    "meaning": "cầu nguyện",
+    "meaning_en": "To pray, to wish for"
+  },
+  {
+    "id": "797",
+    "kanji": "（～を）貯める",
+    "furigana": "ためる",
+    "hanviet": "TRỮ",
+    "example": "",
+    "meaning": "tiết kiệm",
+    "meaning_en": "To save (money)"
+  },
+  {
+    "id": "798",
+    "kanji": "わくわく（する）",
+    "furigana": "わくわく（する）",
+    "hanviet": "",
+    "example": "",
+    "meaning": "háo hức",
+    "meaning_en": "To be excited, thrilled"
+  },
+  {
+    "id": "799",
+    "kanji": "ご存知",
+    "furigana": "ごぞんじ",
+    "hanviet": "TỒN TRI",
+    "example": "",
+    "meaning": "biết (kính ngữ của 知る)",
+    "meaning_en": "Knowing (honorific of 知る)"
+  },
+  {
+    "id": "800",
+    "kanji": "（～に）寄る",
+    "furigana": "よる",
+    "hanviet": "KÝ",
+    "example": "",
+    "meaning": "ghé qua",
+    "meaning_en": "To drop by, to stop by"
+  },
+  {
+    "id": "801",
+    "kanji": "（～を）ご覧になる",
+    "furigana": "ごらんになる",
+    "hanviet": "LÃM",
+    "example": "",
+    "meaning": "nhìn (kính ngữ của 見る)",
+    "meaning_en": "To see, to look (honorific of 見る)"
+  },
+  {
+    "id": "802",
+    "kanji": "（～を）召し上がる",
+    "furigana": "めしあがる",
+    "hanviet": "TRIỆU THƯỢNG",
+    "example": "",
+    "meaning": "xơi, dùng bữa, uống… (kính ngữ của 食べる、飲む)",
+    "meaning_en": "To eat, to drink (honorific of 食べる, 飲む)"
+  },
+  {
+    "id": "803",
+    "kanji": "おっしゃる",
+    "furigana": "おっしゃる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "nói (kính ngữ của 言う)",
+    "meaning_en": "To say (honorific of 言う)"
+  },
+  {
+    "id": "804",
+    "kanji": "なさる",
+    "furigana": "なさる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "làm (kính ngữ của する)",
+    "meaning_en": "To do (honorific of する)"
+  },
+  {
+    "id": "805",
+    "kanji": "（ようこそ）お越しくださいました",
+    "furigana": "（ようこそ）おこしくださいました",
+    "hanviet": "VIỆT",
+    "example": "",
+    "meaning": "Xin cảm ơn anh/ chị đã đến đây.",
+    "meaning_en": "Thank you for coming. / Welcome."
+  },
+  {
+    "id": "806",
+    "kanji": "（お）刺身定食",
+    "furigana": "さしみていしょく/おさしみていしょく",
+    "hanviet": "THÍCH THÂN ĐỊNH THỰC",
+    "example": "",
+    "meaning": "suất cơm sashimi",
+    "meaning_en": "Sashimi set meal"
+  },
+  {
+    "id": "807",
+    "kanji": "（お）刺身",
+    "furigana": "さしみ/おさしみ",
+    "hanviet": "THÍCH THÂN",
+    "example": "",
+    "meaning": "sashimi",
+    "meaning_en": "Sashimi"
+  },
+  {
+    "id": "808",
+    "kanji": "定食",
+    "furigana": "ていしょく",
+    "hanviet": "ĐỊNH THỰC",
+    "example": "",
+    "meaning": "suất ăn",
+    "meaning_en": "Set meal"
+  },
+  {
+    "id": "809",
+    "kanji": "お手洗い",
+    "furigana": "おてあらい",
+    "hanviet": "THỦ TẨY",
+    "example": "",
+    "meaning": "nhà vệ sinh",
+    "meaning_en": "Restroom, toilet"
+  },
+  {
+    "id": "810",
+    "kanji": "お宅",
+    "furigana": "おたく",
+    "hanviet": "TRẠCH",
+    "example": "",
+    "meaning": "nhà (khi nói đến nhà của người bề trên)",
+    "meaning_en": "(Someone's) home (polite, for a superior's house)"
+  },
+  {
+    "id": "811",
+    "kanji": "さきほど",
+    "furigana": "さきほど",
+    "hanviet": "",
+    "example": "★ cách nói lịch sự của「さっき」",
+    "meaning": "ban nãy, lúc nãy",
+    "meaning_en": "A little while ago, earlier",
+    "example_en": "★ Polite way of saying「さっき」"
+  },
+  {
+    "id": "812",
+    "kanji": "契約書",
+    "furigana": "けいやくしょ",
+    "hanviet": "KHẾ ƯỚC THƯ",
+    "example": "",
+    "meaning": "hợp đồng",
+    "meaning_en": "Contract (document)"
+  },
+  {
+    "id": "813",
+    "kanji": "先日",
+    "furigana": "せんじつ",
+    "hanviet": "TIÊN NHẬT",
+    "example": "",
+    "meaning": "hôm trước",
+    "meaning_en": "The other day"
+  },
+  {
+    "id": "814",
+    "kanji": "部下",
+    "furigana": "ぶか",
+    "hanviet": "BỘ HẠ",
+    "example": "",
+    "meaning": "cấp dưới",
+    "meaning_en": "Subordinate"
+  },
+  {
+    "id": "815",
+    "kanji": "全て",
+    "furigana": "すべて",
+    "hanviet": "TOÀN",
+    "example": "",
+    "meaning": "toàn bộ",
+    "meaning_en": "All, everything"
+  },
+  {
+    "id": "816",
+    "kanji": "のちほど",
+    "furigana": "のちほど",
+    "hanviet": "",
+    "example": "",
+    "meaning": "sau đó",
+    "meaning_en": "Later"
+  },
+  {
+    "id": "817",
+    "kanji": "（～に）お目にかかる",
+    "furigana": "おめにかかる",
+    "hanviet": "MỤC",
+    "example": "",
+    "meaning": "gặp mặt",
+    "meaning_en": "To meet (humble)"
+  },
+  {
+    "id": "818",
+    "kanji": "（～を）いただく",
+    "furigana": "いただく",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ăn, uống, nhận",
+    "meaning_en": "To eat, to drink, to receive (humble)"
+  },
+  {
+    "id": "819",
+    "kanji": "伺う",
+    "furigana": "うかがう",
+    "hanviet": "TÝ",
+    "example": "",
+    "meaning": "hỏi, đến thăm",
+    "meaning_en": "To ask, to visit (humble)"
+  },
+  {
+    "id": "820",
+    "kanji": "おる",
+    "furigana": "おる",
+    "hanviet": "",
+    "example": "",
+    "meaning": "ở (cách nói khiêm tốn của いる)",
+    "meaning_en": "To be, to stay (humble of いる)"
+  },
+  {
+    "id": "821",
+    "kanji": "（～を）いたします（いたす）",
+    "furigana": "いたします/いたす",
+    "hanviet": "",
+    "example": "★ Những động từ này thường chỉ dùng ở thể lịch sự「ます」",
+    "meaning": "(khiêm nhường ngữ của する)",
+    "meaning_en": "To do (humble of する)",
+    "example_en": "★ These verbs are usually only used in the polite「ます」form"
+  },
+  {
+    "id": "822",
+    "kanji": "ございます（ござる）",
+    "furigana": "ございます/ござる",
+    "hanviet": "",
+    "example": "★ Những động từ này thường chỉ dùng ở thể lịch sự「ます」",
+    "meaning": "(khiêm nhường ngữ của「あります」)",
+    "meaning_en": "To be, to have (humble/polite of「あります」)",
+    "example_en": "★ These verbs are usually only used in the polite「ます」form"
+  },
+  {
+    "id": "823",
+    "kanji": "参ります（参る）",
+    "furigana": "まいります/まいる",
+    "hanviet": "THAM",
+    "example": "★ Những động từ này thường chỉ dùng ở thể lịch sự「ます」",
+    "meaning": "đi, đến",
+    "meaning_en": "To go, to come (humble)",
+    "example_en": "★ These verbs are usually only used in the polite「ます」form"
+  },
+  {
+    "id": "824",
+    "kanji": "申します（申す）",
+    "furigana": "もうします/もうす",
+    "hanviet": "THÂN",
+    "example": "★ Những động từ này thường chỉ dùng ở thể lịch sự「ます」",
+    "meaning": "nói",
+    "meaning_en": "To say, to be called (humble)",
+    "example_en": "★ These verbs are usually only used in the polite「ます」form"
+  },
+  {
+    "id": "825",
+    "kanji": "（～を）申し上げる",
+    "furigana": "もうしあげる",
+    "hanviet": "THÂN THƯỢNG",
+    "example": "",
+    "meaning": "(khiêm nhường ngữ「言う」)",
+    "meaning_en": "To say (humble of「言う」)"
+  },
+  {
+    "id": "826",
+    "kanji": "（～を）存じます（存じる）",
+    "furigana": "ぞんじます/ぞんじる",
+    "hanviet": "TỒN",
+    "example": "★ Những động từ này thường chỉ dùng ở thể lịch sự「ます」",
+    "meaning": "(khiêm nhường ngữ của biết「知る」và nghĩ, cảm thấy「思う」)",
+    "meaning_en": "To know, to think (humble of「知る」and「思う」)",
+    "example_en": "★ These verbs are usually only used in the polite「ます」form"
+  },
+  {
+    "id": "827",
+    "kanji": "（～を）存じ上げる",
+    "furigana": "ぞんじあげる",
+    "hanviet": "TỒN THƯỢNG",
+    "example": "",
+    "meaning": "(khiêm nhường ngữ của「知る」「思う」)",
+    "meaning_en": "To know, to think (humble of「知る」「思う」)"
+  },
+  {
+    "id": "828",
+    "kanji": "（～を）伝える",
+    "furigana": "つたえる",
+    "hanviet": "TRUYỀN",
+    "example": "",
+    "meaning": "truyền đạt",
+    "meaning_en": "To convey, to tell"
+  },
+  {
+    "id": "829",
+    "kanji": "おかけください",
+    "furigana": "おかけください",
+    "hanviet": "",
+    "example": "",
+    "meaning": "xin mời ngồi",
+    "meaning_en": "Please have a seat"
+  }
+]
