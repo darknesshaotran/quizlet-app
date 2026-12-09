@@ -24,7 +24,7 @@ async function forTest(userId, level, slug) {
     return data.reverse().map(toEntry);
 }
 
-// Tóm tắt cho trang danh sách đề: { "n2/de-2024-12": { last, best, count } }
+// Tóm tắt cho trang danh sách đề / dashboard: { "n2/de-2024-12": { last, best, count, passed } } (passed = từng đậu)
 async function summary(userId) {
     const out = {};
     for (let from = 0; ; from += PAGE) {
@@ -40,6 +40,7 @@ async function summary(userId) {
             const s = out[key] || (out[key] = { best: r.score, count: 0 });
             s.count++;
             s.best = Math.max(s.best, r.score);
+            s.passed = !!(s.passed || r.passed);
             s.last = { score: r.score, max: r.max_score, passed: r.passed };
         });
         if (data.length < PAGE) break;

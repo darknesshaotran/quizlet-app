@@ -65,6 +65,7 @@ function listTests(lang) {
                 description: pick(t.description, lang),
                 timeLimitMin: t.timeLimitMin || 0,
                 questionCount: t._total,
+                passScore: (t.scoring && t.scoring.passScore) || 0,
                 sections: (t.sections || []).map(s => pick(s.title, lang))
             }));
     });

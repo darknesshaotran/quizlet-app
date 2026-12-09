@@ -259,8 +259,17 @@ app.delete('/api/thi-thu/:level/:slug/history', requireAuth, async (req, res) =>
 });
 
 // Trang Dashboard tổng quan (tiến độ N1-N5, streak, tổng số từ đã học) — BẮT BUỘC đăng nhập
-app.get('/dashboard', requireAuth, (req, res) => {
-    res.render('dashboard');
+app.get('/dashboard', requireAuth, async (req, res) => {
+    // Danh sách đề thi thử + tóm tắt điểm (cho mục "Hôm nay nên làm gì" và huy hiệu)
+    const all = jlpt.listTests(req.lang), tests = {};
+    Object.keys(all).forEach(level => {
+        tests[level] = all[level].map(t => ({ slug: t.slug, title: t.title, questionCount: t.questionCount,
+                                               timeLimitMin: t.timeLimitMin, passScore: t.passScore }));
+    });
+    let testSummary = {};
+    try { testSummary = await testHistory.summary(req.user.id); }
+    catch (e) { console.error('dashboard test summary:', e.message); }
+    res.render('dashboard', { tests, testSummary });
 });
 
 // API: Lấy toàn bộ tiến trình (Đã thuộc/Chưa thuộc) của TÀI KHOẢN ĐANG ĐĂNG NHẬP

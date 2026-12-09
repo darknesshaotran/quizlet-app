@@ -25,6 +25,29 @@
         <h1>📊 Dashboard</h1>
         <p><%= t('dash.sub') %></p>
 
+        <!-- Đếm ngược tới kỳ thi JLPT tiếp theo (Chủ nhật đầu tiên của tháng 7 / tháng 12, tự chuyển kỳ sau khi qua ngày thi) -->
+        <section class="dash-exam" aria-labelledby="dash-exam-kicker">
+            <div class="dash-exam-top">
+                <span class="dash-exam-kicker" id="dash-exam-kicker"><%= t('dash.examKicker') %></span>
+                <div class="dash-target" role="radiogroup" aria-label="<%= t('dash.target') %>">
+                    <span class="dash-target-label"><%= t('dash.target') %></span>
+                    <% ['n5','n4','n3','n2','n1'].forEach(function (lv) { %>
+                    <button type="button" class="dash-target-btn" role="radio" aria-checked="false" data-level="<%= lv %>"><%= lv.toUpperCase() %></button>
+                    <% }); %>
+                </div>
+            </div>
+            <div class="dash-exam-main">
+                <div class="dash-exam-days"><b id="dash-days">–</b><span id="dash-days-unit"><%= t('dash.days') %></span></div>
+                <div class="dash-exam-info">
+                    <div class="dash-exam-date" id="dash-exam-date"></div>
+                    <p class="dash-exam-plan" id="dash-exam-plan">…</p>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="dash-h"><%= t('dash.todoTitle') %></h2>
+        <div class="dash-todo" id="dash-todo"><p class="dash-muted">…</p></div>
+
         <div class="dash-summary-row">
             <div class="dash-summary-card">
                 <div class="dash-summary-num" id="dash-streak">0</div>
@@ -40,6 +63,9 @@
             </div>
         </div>
 
+        <h2 class="dash-h"><%= t('dash.badges') %> <small id="dash-badge-count"></small></h2>
+        <div class="dash-badges" id="dash-badges"></div>
+
         <h2 style="margin-top:36px;"><%= t('dash.vocabByLevel') %></h2>
         <div class="dash-bars" id="dash-bars-tu-vung"></div>
 
@@ -51,12 +77,19 @@
     const TYPES = ['tu-vung', 'ngu-phap'];
     const LEVELS = ['n1', 'n2', 'n3', 'n4', 'n5'];
     const LEVEL_COLORS = { n1: '#8f3b46', n2: '#c9a24d', n3: '#1f6f52', n4: '#2f6fa8', n5: '#6b5aa8' };
+    // Đề thi thử theo cấp { n2: [{ slug, title, questionCount, timeLimitMin, passScore }] } (mới nhất trước)
+    // và tóm tắt điểm của tài khoản { "n2/de-2024-12": { best, count, passed, last } }
+    const TESTS = <%- JSON.stringify(tests).replace(/</g, '\\u003c') %>;
+    const TEST_SUMMARY = <%- JSON.stringify(testSummary || {}).replace(/</g, '\\u003c') %>;
+    const LOCALE = window.LANG === 'en' ? 'en-GB' : 'vi-VN';
+    const num = n => Number(n || 0).toLocaleString(LOCALE);
+    const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-    // Số thẻ ĐÃ THUỘC theo type/level, lấy từ DB: { 'tu-vung': { n1: 12, ... }, ... }
-    let learnedSummary = {};
-    function getLearnedCount(type, level) {
-        return (learnedSummary[type] && learnedSummary[type][level]) || 0;
-    }
+    // Tiến độ từ DB: { 'tu-vung': { n1: { learned, unlearned }, ... }, ... } ; tổng số thẻ: { 'tu-vung': { n1: 1234 } }
+    let progress = {}, counts = {}, loaded = false;
+    const learnedOf = (type, level) => (progress[type] && progress[type][level] && progress[type][level].learned) || 0;
+    const unlearnedOf = (type, level) => (progress[type] && progress[type][level] && progress[type][level].unlearned) || 0;
+    const totalOf = (type, level) => (counts[type] && counts[type][level]) || 0;
 
     function computeStreak() {
         let dates;
@@ -83,12 +116,197 @@
         return streak;
     }
 
-    function renderBars(containerId, type, counts) {
+    // ---------- Cấp mục tiêu (lưu trên máy) ----------
+    const TARGET_KEY = 'jlptTarget';
+    function targetLevel() {
+        try { const v = localStorage.getItem(TARGET_KEY); if (LEVELS.includes(v)) return v; } catch (e) {}
+        // Mặc định: cấp đang học nhiều nhất; chưa học gì thì N2
+        let best = 'n2', most = 0;
+        LEVELS.forEach(lv => {
+            const n = TYPES.reduce((a, t) => a + learnedOf(t, lv) + unlearnedOf(t, lv), 0);
+            if (n > most) { most = n; best = lv; }
+        });
+        return best;
+    }
+    document.querySelectorAll('.dash-target-btn').forEach(b => b.addEventListener('click', () => {
+        try { localStorage.setItem(TARGET_KEY, b.dataset.level); } catch (e) {}
+        renderAll();
+    }));
+
+    // ---------- 1. Đếm ngược kỳ thi ----------
+    // Kỳ thi JLPT: Chủ nhật đầu tiên của tháng 7 và tháng 12. Qua ngày thi thì tự chuyển sang kỳ kế tiếp.
+    function firstSunday(year, month) {
+        const d = new Date(year, month, 1);
+        d.setDate(1 + (7 - d.getDay()) % 7);
+        return d;
+    }
+    function nextExam(now) {
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        for (let y = today.getFullYear(); ; y++) {
+            for (const m of [6, 11]) {
+                const d = firstSunday(y, m);
+                if (d >= today) return { date: d, days: Math.round((d - today) / 86400000) };
+            }
+        }
+    }
+    function renderExam(level) {
+        const ex = nextExam(new Date());
+        const lv = level.toUpperCase();
+        document.getElementById('dash-days').textContent = ex.days === 0 ? '🍀' : num(ex.days);
+        document.getElementById('dash-days-unit').textContent = ex.days === 0 ? T('dash.today') : T('dash.days');
+        document.getElementById('dash-exam-date').textContent =
+            T('dash.examSession', { m: ex.date.getMonth() + 1, y: ex.date.getFullYear() }) + ' · ' +
+            ex.date.toLocaleDateString(LOCALE, { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' });
+        const plan = document.getElementById('dash-exam-plan');
+        if (ex.days === 0) { plan.textContent = T('dash.examToday'); return; }
+        if (!loaded) { plan.textContent = '…'; return; }
+        const v = Math.max(0, totalOf('tu-vung', level) - learnedOf('tu-vung', level));
+        const g = Math.max(0, totalOf('ngu-phap', level) - learnedOf('ngu-phap', level));
+        if (totalOf('tu-vung', level) + totalOf('ngu-phap', level) === 0) {
+            plan.textContent = T((TESTS[level] || []).length ? 'dash.planNoCardsTests' : 'dash.planNoCards', { lv });
+            return;
+        }
+        plan.innerHTML = (v + g === 0)
+            ? esc(T('dash.planDone', { lv }))
+            : esc(T('dash.plan', { v: num(v), g: num(g), lv })) + ' <b>' + esc(T('dash.planDaily', { n: num(Math.ceil((v + g) / ex.days)) })) + '</b>';
+    }
+    function dailyQuota(level) {
+        const ex = nextExam(new Date());
+        const left = TYPES.reduce((a, t) => a + Math.max(0, totalOf(t, level) - learnedOf(t, level)), 0);
+        return ex.days > 0 && left > 0 ? Math.ceil(left / ex.days) : 0;
+    }
+
+    // ---------- 2. Hôm nay nên làm gì ----------
+    function testTitle(level, slug) {
+        const t = (TESTS[level] || []).find(x => x.slug === slug);
+        return t ? t.title : level.toUpperCase() + ' ' + slug;
+    }
+    function inProgressTests() {
+        const out = [];
+        try {
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                const m = /^jlptTest:(n[1-5])\/([a-z0-9-]+)$/.exec(k || '');
+                if (!m) continue;
+                const st = JSON.parse(localStorage.getItem(k) || 'null');
+                if (st && st.answers) out.push({ level: m[1], slug: m[2], n: Object.keys(st.answers).length });
+            }
+        } catch (e) {}
+        return out;
+    }
+    function todoItems(level) {
+        const lv = level.toUpperCase();
+        const testItems = [], reviewItems = [], newItems = [];
+
+        // Đề đang làm dở (ưu tiên cấp mục tiêu)
+        inProgressTests().sort((a, b) => (b.level === level) - (a.level === level)).forEach(p => testItems.push({
+            icon: '⏳', href: '/thi-thu/' + p.level + '/' + p.slug,
+            title: T('dash.todoResume', { title: testTitle(p.level, p.slug) }), sub: T('dash.todoResumeSub', { n: p.n })
+        }));
+        // Đề chưa làm lần nào (mới nhất trước), hoặc đề chưa đậu có điểm cao nhất thấp nhất
+        const tests = TESTS[level] || [];
+        const untried = tests.find(t => !TEST_SUMMARY[level + '/' + t.slug]);
+        if (untried) {
+            testItems.push({ icon: '📝', href: '/thi-thu/' + level + '/' + untried.slug,
+                title: T('dash.todoTryTest', { title: untried.title }),
+                sub: T('dash.todoTryTestSub', { n: untried.questionCount, m: untried.timeLimitMin }) });
+        } else {
+            const notPassed = tests.filter(t => !TEST_SUMMARY[level + '/' + t.slug].passed)
+                .sort((a, b) => TEST_SUMMARY[level + '/' + a.slug].best - TEST_SUMMARY[level + '/' + b.slug].best)[0];
+            if (notPassed) {
+                const s = TEST_SUMMARY[level + '/' + notPassed.slug];
+                testItems.push({ icon: '🔁', href: '/thi-thu/' + level + '/' + notPassed.slug,
+                    title: T('dash.todoRetryTest', { title: notPassed.title }),
+                    sub: T('dash.todoRetryTestSub', { s: s.best, m: s.last ? s.last.max : 120, p: notPassed.passScore }) });
+            }
+        }
+        // Thẻ đã đánh dấu chưa thuộc -> ôn
+        [['tu-vung', 'dash.todoReviewVocab'], ['ngu-phap', 'dash.todoReviewGrammar']].forEach(([type, key]) => {
+            const n = unlearnedOf(type, level);
+            if (n > 0) reviewItems.push({ icon: '🔄', href: '/quizlet/' + type + '/' + level + '?mode=unlearned',
+                title: T(key, { n: num(n), lv }), sub: T('dash.todoReviewSub') });
+        });
+        // Thẻ chưa học lần nào -> học mới
+        const quota = dailyQuota(level);
+        [['tu-vung', 'dash.todoNewVocab'], ['ngu-phap', 'dash.todoNewGrammar']].forEach(([type, key]) => {
+            const n = totalOf(type, level) - learnedOf(type, level) - unlearnedOf(type, level);
+            if (n > 0) newItems.push({ icon: '✨', href: '/quizlet/' + type + '/' + level,
+                title: T(key, { lv }), sub: T('dash.todoNewSub', { n: num(n) }) + (quota ? ' · ' + T('dash.planDaily', { n: num(quota) }) : '') });
+        });
+
+        // Mỗi loại 1 việc trước (thi thử / ôn / học mới), còn chỗ thì thêm, tối đa 3
+        const picked = [testItems, reviewItems, newItems].map(l => l.shift()).filter(Boolean);
+        const rest = [].concat(testItems, reviewItems, newItems);
+        while (picked.length < 3 && rest.length) picked.push(rest.shift());
+        return picked;
+    }
+    function renderTodo(level) {
+        const box = document.getElementById('dash-todo');
+        if (!loaded) return;
+        const items = todoItems(level);
+        box.innerHTML = items.length ? items.map(it =>
+            '<a class="dash-todo-item" href="' + esc(it.href) + '">' +
+                '<span class="dash-todo-icon" aria-hidden="true">' + it.icon + '</span>' +
+                '<span class="dash-todo-text"><b>' + esc(it.title) + '</b><small>' + esc(it.sub) + '</small></span>' +
+                '<span class="dash-todo-go" aria-hidden="true">→</span></a>').join('')
+            : '<p class="dash-muted">' + esc(T('dash.todoAllDone', { lv: level.toUpperCase() })) + '</p>';
+    }
+
+    // ---------- 3. Huy hiệu ----------
+    function badgeList() {
+        const totalLearned = LEVELS.reduce((a, lv) => a + TYPES.reduce((b, t) => b + learnedOf(t, lv), 0), 0);
+        // Cấp gần hoàn thành nhất của 1 loại thẻ -> { cur, max }
+        const bestLevel = type => LEVELS.map(lv => ({ cur: learnedOf(type, lv), max: totalOf(type, lv) }))
+            .filter(x => x.max > 0).sort((a, b) => b.cur / b.max - a.cur / a.max)[0] || { cur: 0, max: 1 };
+        const sums = Object.values(TEST_SUMMARY);
+        const tried = sums.length;
+        const passed = sums.some(s => s.passed);
+        const bestRatio = sums.reduce((a, s) => Math.max(a, s.best / ((s.last && s.last.max) || 120)), 0);
+        // Cấp đã làm được nhiều đề nhất (tính theo tỉ lệ)
+        const testsLevel = LEVELS.filter(lv => (TESTS[lv] || []).length)
+            .map(lv => ({ cur: TESTS[lv].filter(t => TEST_SUMMARY[lv + '/' + t.slug]).length, max: TESTS[lv].length }))
+            .sort((a, b) => b.cur / b.max - a.cur / a.max)[0] || { cur: 0, max: 1 };
+        const vocab = bestLevel('tu-vung'), grammar = bestLevel('ngu-phap');
+        return [
+            { id: 'first10', icon: '🌱', cur: totalLearned, max: 10 },
+            { id: 'cards100', icon: '📗', cur: totalLearned, max: 100 },
+            { id: 'cards500', icon: '📘', cur: totalLearned, max: 500 },
+            { id: 'cards1000', icon: '📙', cur: totalLearned, max: 1000 },
+            { id: 'cards3000', icon: '🏆', cur: totalLearned, max: 3000 },
+            { id: 'vocabLevel', icon: '🎯', cur: vocab.cur, max: vocab.max },
+            { id: 'grammarLevel', icon: '🧩', cur: grammar.cur, max: grammar.max },
+            { id: 'firstTest', icon: '📝', cur: Math.min(tried, 1), max: 1 },
+            { id: 'firstPass', icon: '✅', cur: passed ? 1 : 0, max: 1 },
+            { id: 'highScore', icon: '🔥', cur: Math.round(bestRatio * 120), max: 90 },
+            { id: 'allTests', icon: '📚', cur: testsLevel.cur, max: testsLevel.max }
+        ].map(b => Object.assign(b, { done: b.cur >= b.max, ratio: Math.min(1, b.cur / b.max) }));
+    }
+    function renderBadges() {
+        if (!loaded) return;
+        const list = badgeList();
+        // Huy hiệu chưa mở gần đạt nhất -> làm nổi bật "sắp mở"
+        const next = list.filter(b => !b.done).sort((a, b) => b.ratio - a.ratio)[0];
+        document.getElementById('dash-badge-count').textContent =
+            T('dash.badgeCount', { a: list.filter(b => b.done).length, b: list.length });
+        document.getElementById('dash-badges').innerHTML = list.map(b => {
+            const state = b.done ? 'is-done' : (b === next ? 'is-next' : '');
+            const foot = b.done ? '✓ ' + T('dash.badgeDone')
+                : (b === next ? T('dash.badgeNext') + ' · ' : '') + T('dash.badgeLeft', { n: num(b.max - b.cur) });
+            return '<div class="dash-badge ' + state + '">' +
+                '<span class="dash-badge-icon" aria-hidden="true">' + b.icon + '</span>' +
+                '<b class="dash-badge-name">' + esc(T('dash.badge.' + b.id)) + '</b>' +
+                '<span class="dash-badge-desc">' + esc(T('dash.badge.' + b.id + 'Desc')) + '</span>' +
+                (b.done ? '' : '<span class="dash-badge-bar"><span style="width:' + (b.ratio * 100).toFixed(1) + '%"></span></span>') +
+                '<span class="dash-badge-foot">' + esc(foot) + '</span></div>';
+        }).join('');
+    }
+
+    function renderBars(containerId, type) {
         const el = document.getElementById(containerId);
         el.innerHTML = '';
         LEVELS.forEach(level => {
-            const total = (counts[type] && counts[type][level]) || 0;
-            const learned = getLearnedCount(type, level);
+            const total = totalOf(type, level);
+            const learned = learnedOf(type, level);
             const percent = total > 0 ? Math.round((learned / total) * 100) : 0;
 
             const row = document.createElement('div');
@@ -104,25 +322,41 @@
         });
     }
 
+    function renderAll() {
+        const level = targetLevel();
+        document.querySelectorAll('.dash-target-btn').forEach(b => {
+            const on = b.dataset.level === level;
+            b.classList.toggle('is-on', on);
+            b.setAttribute('aria-checked', on ? 'true' : 'false');
+        });
+        renderExam(level);
+        renderTodo(level);
+        renderBadges();
+    }
+    renderAll();
+
     Promise.all([
         fetch('/api/counts').then(r => r.json()),
-        fetch('/api/progress-summary', { credentials: 'same-origin' })
+        fetch('/api/progress-summary?detail=1', { credentials: 'same-origin' })
             .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
             .catch(e => { console.warn('Không tải được tiến độ đã thuộc:', e); return {}; }) // lỗi -> coi như 0, vẫn hiện tổng số thẻ
-    ]).then(([counts, summary]) => {
-        learnedSummary = summary || {};
-        renderBars('dash-bars-tu-vung', 'tu-vung', counts);
-        renderBars('dash-bars-ngu-phap', 'ngu-phap', counts);
+    ]).then(([c, summary]) => {
+        counts = c || {};
+        progress = summary || {};
+        loaded = true;
+        renderBars('dash-bars-tu-vung', 'tu-vung');
+        renderBars('dash-bars-ngu-phap', 'ngu-phap');
 
         let totalCards = 0, totalLearned = 0;
         TYPES.forEach(type => {
             LEVELS.forEach(level => {
-                totalCards += (counts[type] && counts[type][level]) || 0;
-                totalLearned += getLearnedCount(type, level);
+                totalCards += totalOf(type, level);
+                totalLearned += learnedOf(type, level);
             });
         });
-        document.getElementById('dash-total-cards').innerText = totalCards;
-        document.getElementById('dash-total-learned').innerText = totalLearned;
+        document.getElementById('dash-total-cards').innerText = num(totalCards);
+        document.getElementById('dash-total-learned').innerText = num(totalLearned);
+        renderAll();
     }).catch(() => {});
 
     document.getElementById('dash-streak').innerText = computeStreak();
