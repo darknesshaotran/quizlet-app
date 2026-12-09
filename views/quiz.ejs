@@ -59,7 +59,8 @@
         return card.meaning || card.structure || T('quiz.unknownLabel');
     }
     function promptOf(card) {
-        if (card.kanji) return `${card.kanji}${card.furigana ? ' (' + card.furigana + ')' : ''}`;
+        // Chỉ thêm cách đọc khi khác chữ hiển thị (từ viết bằng kana: どういう -> không ghi (どういう))
+        if (card.kanji) return `${card.kanji}${card.furigana && card.furigana !== card.kanji ? ' (' + card.furigana + ')' : ''}`;
         return card.structure || '';
     }
 

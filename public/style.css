@@ -996,6 +996,8 @@ h1, h2, h3 {
     margin-top: 18px;
 }
 .quiz-option-btn {
+    font-family: inherit; /* nút không tự kế thừa font của trang */
+    line-height: 1.45;
     padding: 16px 14px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border);
@@ -1627,8 +1629,9 @@ h1, h2, h3 {
     letter-spacing: 0.5px;
 }
 .wotd-reading { font-size: 15px; color: var(--lv); font-weight: 700; }
-.wotd-meaning { font-size: 19px; font-weight: 800; color: var(--ink-strong); }
-.wotd-hanviet { font-size: 11.5px; font-weight: 700; letter-spacing: 1px; color: var(--ink-soft); }
+.wotd-meaning { font-size: 17px; font-weight: 700; line-height: 1.4; color: var(--ink-strong); }
+.wotd-pos { margin-top: 4px; font-size: 12.5px; font-weight: 600; color: var(--ink-soft); }
+.wotd-hanviet { display: inline-block; align-self: flex-start; width: fit-content; margin-top: 8px; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: var(--lv); background: var(--lv-soft, rgba(201,162,77,0.12)); }
 .wotd-speak {
     flex-shrink: 0;
     width: 44px;
@@ -1809,7 +1812,7 @@ h1, h2, h3 {
     .continue-title { font-size: 16.5px; }
     .wotd { gap: 14px; padding: 14px; }
     .wotd-kanji { min-width: 76px; padding: 6px 10px 6px 0; }
-    .wotd-meaning { font-size: 17px; }
+    .wotd-meaning { font-size: 16px; }
 }
 
 /* =========================================================

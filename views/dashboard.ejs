@@ -22,7 +22,7 @@
     <%- include('index.ejs') %>
 
     <div class="container dashboard-container">
-        <h1>📊 Dashboard</h1>
+        <h1>Dashboard</h1>
         <p><%= t('dash.sub') %></p>
 
         <!-- Đếm ngược tới kỳ thi JLPT tiếp theo (Chủ nhật đầu tiên của tháng 7 / tháng 12, tự chuyển kỳ sau khi qua ngày thi) -->
@@ -307,6 +307,7 @@
         el.innerHTML = '';
         LEVELS.forEach(level => {
             const total = totalOf(type, level);
+            if (!total) return;   // cấp chưa có dữ liệu (0/0) thì không hiện
             const learned = learnedOf(type, level);
             const percent = total > 0 ? Math.round((learned / total) * 100) : 0;
 

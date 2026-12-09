@@ -91,11 +91,6 @@
             <button class="btn btn-srs btn-srs-easy" onclick="gradeCard(3)"><%= t('study.easy') %> <span class="kbd-hint">4</span></button>
         </div>
 
-        <div id="counter-stats" style="margin-top: 18px; display: flex; justify-content: center; gap: 12px; font-weight: 700;">
-            <span style="color: var(--emerald);"><%= t('study.knownCount') %> <span id="count-known">0</span></span>
-            <span style="color: var(--ruby);"><%= t('study.unknownCount') %> <span id="count-unknown">0</span></span>
-        </div>
-
         <!-- Màn hình không còn thẻ nào cần ôn hôm nay (chế độ SRS) -->
         <div id="srs-empty-screen" style="display: none;">
             <h3><%= t('study.srsEmpty') %></h3>
@@ -565,8 +560,6 @@ function restoreSession(row) {
 
 function updateCounters() {
     const { known, unknown } = computeCounts();
-    document.getElementById('count-known').innerText = known;
-    document.getElementById('count-unknown').innerText = unknown;
     // Trên điện thoại hàng đếm bên dưới được ẩn, số hiện ngay trên 2 nút ở thanh đáy
     document.getElementById('badge-known').innerText = known;
     document.getElementById('badge-unknown').innerText = unknown;

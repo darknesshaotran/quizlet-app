@@ -61,6 +61,19 @@ function readDeckCached(type, level) {
 }
 
 // "Từ của ngày": cùng 1 từ cho mọi người trong cả ngày (theo giờ Việt Nam), sang ngày mới thì đổi
+// Nghĩa gọn cho "Từ của ngày": dữ liệu N2 có dạng "(danh từ) ●1. Nghĩa 1. ●2. Nghĩa 2. □ X suru - ～する ●..."
+// -> { pos: "danh từ", meaning: "Nghĩa 1" }
+function shortMeaning(m) {
+    let s = String(m || '').split('□')[0].trim();
+    let pos = '';
+    const p = s.match(/^\(([^()]{1,30})\)\s*(?=●)/);
+    if (p) { pos = p[1].trim(); s = s.slice(p[0].length); }
+    const senses = s.split('●').map(x => x.replace(/^\s*\d+\.\s*/, '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+    let first = (senses[0] || s).replace(/[.。]\s*$/, '');
+    if (first.length > 80) first = first.slice(0, 78).replace(/[\s,;]+\S*$/, '') + '…';
+    return { pos, meaning: first };
+}
+
 function wordOfTheDay(lang) {
     const pool = [];
     ['n5', 'n4', 'n3', 'n2', 'n1'].forEach(level => {
@@ -77,7 +90,8 @@ function wordOfTheDay(lang) {
         kanji: card.kanji,
         furigana: card.furigana || '',
         hanviet: card.hanviet || '',
-        meaning: card.meaning
+        pos: shortMeaning(card.meaning).pos,
+        meaning: shortMeaning(card.meaning).meaning
     };
 }
 

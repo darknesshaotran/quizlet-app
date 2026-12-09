@@ -186,6 +186,7 @@
                     <div class="wotd-label"><%= t('home.wotd') %> <span class="wotd-level"><%= w.level.toUpperCase() %></span></div>
                     <% if (w.furigana && w.furigana !== w.kanji) { %><div class="wotd-reading" lang="ja"><%= w.furigana %></div><% } %>
                     <div class="wotd-meaning"><%= w.meaning %></div>
+                    <% if (w.pos) { %><div class="wotd-pos"><%= w.pos %></div><% } %>
                     <% if (w.hanviet && lang !== 'en') { %><div class="wotd-hanviet"><%= w.hanviet %></div><% } %>
                 </div>
                 <button type="button" class="wotd-speak" id="wotd-speak" data-text="<%= w.furigana || w.kanji %>" title="<%= t('common.listen') %>" aria-label="<%= t('common.listen') %>" hidden>🔊</button>
