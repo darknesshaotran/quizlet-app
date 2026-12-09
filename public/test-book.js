@@ -153,6 +153,8 @@
         under.style.visibility = 'visible';
         page.style.zIndex = 40;
         under.style.zIndex = 20;
+        // Lật lùi: trang kế tiếp (cur+1) cũng đang z-index 20 và nằm sau trong DOM -> sẽ che mất trang đang xem
+        if (dir === 'prev' && this.pages[cur + 1]) this.pages[cur + 1].style.visibility = 'hidden';
         this.turn = { dir: dir, page: page, under: under, p: 0 };
         this.book.classList.add('is-turning');
         this._setP(0);
@@ -161,7 +163,9 @@
     TestBook.prototype._setP = function (p) {
         var t = this.turn; if (!t) return;
         t.p = p;
-        var deg = t.dir === 'next' ? -180 * p : -180 * (1 - p);
+        // Lật lùi: tờ giấy đi từ -90° (dựng đứng ở gáy) về 0°. Đoạn -180°..-90° nằm bên trái gáy = ngoài màn hình,
+        // nếu đi qua đó thì nửa đầu cú vuốt không thấy gì chuyển động.
+        var deg = t.dir === 'next' ? -180 * p : -90 * (1 - p);
         t.page.style.transform = 'rotateY(' + deg.toFixed(2) + 'deg)';
         var bend = Math.sin(Math.PI * clamp(-deg / 180, 0, 1));    // tối nhất khi trang dựng đứng
         t.page.style.setProperty('--turn', (bend * 0.55).toFixed(3));
