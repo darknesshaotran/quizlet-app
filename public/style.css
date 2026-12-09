@@ -2337,9 +2337,6 @@ h1, h2, h3 {
 }
 .test-timer { white-space: nowrap; }
 
-/* Nút "Chưa thuộc" / "Đã thuộc" trên menu (màu theo theme) */
-.nav-btn.nav-btn-unl { color: var(--nav-unl); font-weight: 700; }
-.nav-btn.nav-btn-lrn { color: var(--nav-lrn); font-weight: 700; }
 
 /* Furigana trong đề thi */
 .test-page ruby rt { font-size: 0.5em; color: var(--ink-soft); font-weight: 500; }
@@ -2542,3 +2539,108 @@ h1, h2, h3 {
 :root[data-theme="dark"] .auth-oauth-btn { background: #131314; color: #e3e3e3; border-color: #5f6368; }
 .auth-divider { display: flex; align-items: center; gap: 12px; margin: 16px 0 4px; color: var(--ink-soft); font-size: 13px; }
 .auth-divider::before, .auth-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+/* =========================================================
+   HEADER: logo trái · menu giữa · tài khoản + nút điều khiển phải
+   ========================================================= */
+.nav-brand {
+    display: flex; align-items: baseline; gap: 7px;
+    margin-right: auto; padding: 10px 6px 10px 0;
+    text-decoration: none; white-space: nowrap; flex-shrink: 0;
+}
+.nav-brand-mark {
+    font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: 19px;
+    color: var(--nav-hover); letter-spacing: 1px;
+}
+.nav-brand-text {
+    font-size: 11.5px; font-weight: 800; letter-spacing: 2px;
+    color: #fff; background: linear-gradient(135deg, var(--gold), #b88a2e);
+    padding: 3px 7px 2px; border-radius: 6px; transform: translateY(-2px);
+}
+.nav-brand:hover .nav-brand-mark { color: var(--nav-accent); }
+
+/* Hai margin auto (logo + khối tài khoản) chia đều chỗ trống -> menu nằm giữa */
+.nav-account { margin-left: auto; }
+.nav-controls { margin-left: 10px; }
+
+/* Mục của trang đang xem */
+.navbar > .nav-item.is-active > a,
+.navbar > .nav-item.is-active > .nav-btn { color: var(--nav-accent); }
+.navbar > .nav-item.is-active > a::after,
+.navbar > .nav-item.is-active > .nav-btn::after { transform: scaleX(1); }
+
+/* Ôn tập: nhãn nhóm trong menu cấp 2 */
+.sub-dropdown .sub-label {
+    padding: 8px 20px 2px; font-size: 11px; font-weight: 800;
+    letter-spacing: 0.8px; text-transform: uppercase;
+}
+.sub-dropdown .sub-label + li a { padding-top: 6px; }
+.sub-dropdown .sub-label-unl { color: var(--nav-unl); }
+.sub-dropdown .sub-label-lrn { color: var(--nav-lrn); margin-top: 6px; border-top: 1px solid var(--nav-line); padding-top: 12px; }
+
+/* Tài khoản: avatar tròn chữ cái đầu, bấm mở menu */
+.navbar > .nav-account > .nav-avatar-btn { padding: 9px 4px; display: flex; align-items: center; gap: 10px; }
+.navbar > .nav-account > .nav-avatar-btn::after { display: none; }
+.nav-avatar {
+    width: 34px; height: 34px; border-radius: 50%; flex: none;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 800; color: #fff;
+    background: linear-gradient(135deg, var(--gold), #b88a2e);
+    box-shadow: 0 0 0 2px var(--nav-bg-1), 0 0 0 3px rgba(201,162,77,0.55);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.nav-avatar-btn:hover .nav-avatar,
+.nav-account.is-open .nav-avatar { box-shadow: 0 0 0 2px var(--nav-bg-1), 0 0 0 4px var(--gold); transform: translateY(-1px); }
+.nav-avatar-email { display: none; }
+.nav-avatar-lg { width: 40px; height: 40px; font-size: 17px; }
+
+.nav-account-menu { left: auto; right: 0; min-width: 250px; padding: 8px; border-radius: 0 0 14px 14px; }
+.nav-account-head { display: flex; align-items: center; gap: 12px; padding: 8px 8px 12px; border-bottom: 1px solid var(--nav-line); margin-bottom: 6px; }
+.nav-account-email { font-size: 13.5px; font-weight: 700; color: var(--nav-hover); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.navbar .nav-account-menu .nav-account-link,
+.navbar .nav-account-menu .nav-logout-btn {
+    display: block; width: 100%; text-align: left; padding: 10px 10px; border-radius: 8px;
+    font-size: 14px; font-weight: 600; color: var(--nav-text);
+}
+.navbar .nav-account-menu .nav-account-link::after { display: none; }
+.navbar .nav-account-menu .nav-account-link:hover,
+.navbar .nav-account-menu .nav-logout-btn:hover { background: rgba(201,162,77,0.12); color: var(--nav-accent); }
+.navbar .nav-account-menu .nav-logout-btn { color: var(--nav-unl); }
+
+/* Chưa đăng nhập: nút Đăng nhập dạng viên thuốc */
+.navbar > .nav-account > .nav-login-btn {
+    padding: 8px 18px; border-radius: 999px; font-weight: 700;
+    color: #fff; background: linear-gradient(135deg, var(--gold), #b88a2e);
+    box-shadow: 0 4px 14px rgba(201,162,77,0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.navbar > .nav-account > .nav-login-btn::after { display: none; }
+.navbar > .nav-account > .nav-login-btn:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 6px 18px rgba(201,162,77,0.45); }
+
+@media (max-width: 1100px) {
+    .nav-brand-mark { font-size: 17px; }
+}
+/* Menu xuống dòng: logo + tài khoản ở hàng trên */
+@media (max-width: 1000px) {
+    .nav-brand { margin-right: 0; }
+    .nav-account { margin-left: 0; position: relative; }
+    .nav-controls { margin-left: 4px; }
+}
+
+/* Điện thoại: menu toàn màn hình */
+@media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
+    .nav-brand { display: none; } /* hàng trên cùng của menu đã có nút ✕ / sáng-tối */
+    .nav-controls { order: -2; margin: 0; }
+    .nav-account { order: -1; margin: 0; }
+    .navbar > .nav-account > .nav-avatar-btn { justify-content: flex-start; padding: 16px 20px; }
+    .nav-avatar-email { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.95rem; }
+    .nav-account-menu { padding: 4px 12px 10px; border-radius: 0; }
+    .nav-account-head { display: none; }
+    /* Cấp 2 thụt sâu hơn N1–N5 cho dễ nhìn */
+    .sub-dropdown li a, .sub-dropdown .sub-label { padding-left: 48px; padding-right: 20px; }
+    .sub-dropdown .progress-item { padding-left: 48px; }
+    .sub-dropdown .progress-item a { padding-left: 0; }
+    .navbar > .nav-account > .nav-login-btn { width: auto; margin: 14px 20px; justify-content: center; }
+    .navbar > .nav-item.is-active > a,
+    .navbar > .nav-item.is-active > .nav-btn { box-shadow: inset 3px 0 0 var(--gold); }
+}

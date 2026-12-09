@@ -17,9 +17,13 @@ const DICT = {
 
         // Navbar
         'nav.textbook': 'textBook',
-        'nav.unlearned': '⚠ Chưa thuộc',
-        'nav.learned': '✓ Đã thuộc',
-        'nav.exam': 'Luyện thi',
+        'nav.unlearned': 'Chưa thuộc',
+        'nav.learned': 'Đã thuộc',
+        'nav.home': 'Trang chủ',
+        'nav.study': 'Học',
+        'nav.review': 'Ôn tập',
+        'nav.account': 'Tài khoản',
+        'nav.myProgress': 'Tiến độ của tôi',
         'nav.login': 'Đăng nhập',
         'nav.logout': 'Đăng xuất',
         'nav.quizTitle': 'Chế độ Quiz trắc nghiệm',
@@ -229,7 +233,7 @@ const DICT = {
         'import.noFile': 'Vui lòng chọn file TXT',
 
         // Thi thử JLPT
-        'nav.mockTest': '📝 Thi thử',
+        'nav.mockTest': 'Thi thử',
         'test.listTitle': 'Thi thử JLPT',
         'test.listSub': 'Đề luyện tập theo cấu trúc JLPT. Làm xong biết điểm ngay, có đáp án và giải thích.',
         'test.noTests': 'Chưa có đề',
@@ -330,9 +334,13 @@ const DICT = {
         'type.ngu-phap': 'Grammar',
 
         'nav.textbook': 'Textbooks',
-        'nav.unlearned': '⚠ Not learned',
-        'nav.learned': '✓ Learned',
-        'nav.exam': 'Practice tests',
+        'nav.unlearned': 'Not learned',
+        'nav.learned': 'Learned',
+        'nav.home': 'Home',
+        'nav.study': 'Study',
+        'nav.review': 'Review',
+        'nav.account': 'Account',
+        'nav.myProgress': 'My progress',
         'nav.login': 'Log in',
         'nav.logout': 'Log out',
         'nav.quizTitle': 'Multiple-choice quiz',
@@ -536,7 +544,7 @@ const DICT = {
         'import.noFile': 'Please choose a TXT file',
 
         // JLPT mock tests
-        'nav.mockTest': '📝 Mock tests',
+        'nav.mockTest': 'Mock tests',
         'test.listTitle': 'JLPT mock tests',
         'test.listSub': 'Practice tests following the JLPT format. Get your score right away, with answers and explanations.',
         'test.noTests': 'No tests yet',

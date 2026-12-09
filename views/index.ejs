@@ -35,14 +35,27 @@
 
     <% var isLoggedIn = (typeof user !== 'undefined' && user) ? true : false; %>
     <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && !/^\/(?:[?#]|$)/.test(currentUrl)) ? '?next=' + encodeURIComponent(currentUrl) : ''); /* từ trang chủ: không gửi next -> đăng nhập xong vào Dashboard */ %>
+    <%
+        // Mục menu của trang đang xem (gạch chân + màu nhấn)
+        var navPath = (typeof currentUrl !== 'undefined' && currentUrl) ? String(currentUrl) : '/';
+        var navActive = /^\/(quizlet|quiz)\//.test(navPath) ? (/[?&]mode=(un)?learned\b/.test(navPath) ? 'review' : 'study')
+            : /^\/thi-thu(\/|\?|$)/.test(navPath) ? 'tests'
+            : /^\/dashboard(\/|\?|$)/.test(navPath) ? 'dash' : '';
+        var userInitial = isLoggedIn && user.email ? user.email.trim().charAt(0).toUpperCase() : '';
+    %>
     <nav class="navbar">
+        <a class="nav-brand" href="/" aria-label="<%= t('nav.home') %>">
+            <span class="nav-brand-mark" lang="ja" aria-hidden="true">日本語</span>
+            <span class="nav-brand-text">JLPT</span>
+        </a>
+
         <div class="nav-item">
-            <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank"><%= t('nav.textbook') %></a>
+            <a href="https://drive.google.com/drive/u/1/folders/1DrSGyGi_NTzeRsGrJYV-iM9wQVmP8iKC" target="_blank" rel="noopener"><%= t('nav.textbook') %></a>
         </div>
-        
-        <!-- Dropdown Bài Học Chính (kèm Progress Bar % đã thuộc) -->
-        <div class="nav-item nav-jlpt">
-            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false">JLPT ▾</button>
+
+        <!-- Học: flashcard + quiz từng cấp (kèm progress bar % đã thuộc) -->
+        <div class="nav-item nav-jlpt<%= navActive === 'study' ? ' is-active' : '' %>">
+            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false"><%= t('nav.study') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
@@ -78,30 +91,18 @@
             </ul>
         </div>
 
-        <!-- Dropdown Từ Chưa Thuộc -->
-        <div class="nav-item">
-            <button type="button" class="nav-btn nav-btn-unl" aria-haspopup="true" aria-expanded="false"><%= t('nav.unlearned') %> ▾</button>
+        <!-- Ôn tập: thẻ chưa thuộc / đã thuộc của từng cấp -->
+        <div class="nav-item<%= navActive === 'review' ? ' is-active' : '' %>">
+            <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false"><%= t('nav.review') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
                         <a href="#" aria-haspopup="true" aria-expanded="false"><%= level.toUpperCase() %> ▸</a>
                         <ul class="sub-dropdown">
+                            <li class="sub-label sub-label-unl"><%= t('nav.unlearned') %></li>
                             <li><a href="/quizlet/tu-vung/<%= level %>?mode=unlearned"><%= t('type.tu-vung') %></a></li>
                             <li><a href="/quizlet/ngu-phap/<%= level %>?mode=unlearned"><%= t('type.ngu-phap') %></a></li>
-                        </ul>
-                    </li>
-                <% }); %>
-            </ul>
-        </div>
-
-        <!-- Dropdown Từ Đã Thuộc -->
-        <div class="nav-item">
-            <button type="button" class="nav-btn nav-btn-lrn" aria-haspopup="true" aria-expanded="false"><%= t('nav.learned') %> ▾</button>
-            <ul class="dropdown-menu">
-                <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
-                    <li class="dropdown-item">
-                        <a href="#" aria-haspopup="true" aria-expanded="false"><%= level.toUpperCase() %> ▸</a>
-                        <ul class="sub-dropdown">
+                            <li class="sub-label sub-label-lrn"><%= t('nav.learned') %></li>
                             <li><a href="/quizlet/tu-vung/<%= level %>?mode=learned"><%= t('type.tu-vung') %></a></li>
                             <li><a href="/quizlet/ngu-phap/<%= level %>?mode=learned"><%= t('type.ngu-phap') %></a></li>
                         </ul>
@@ -110,28 +111,32 @@
             </ul>
         </div>
 
-        <div class="nav-item">
-            <a href="https://drive.google.com/drive/folders/1n3P0RVh_--djt3Pd_f9Huxng1_1eIC5s" target="_blank"><%= t('nav.exam') %></a>
+        <div class="nav-item<%= navActive === 'tests' ? ' is-active' : '' %>">
+            <a href="/thi-thu"<%- navActive === 'tests' ? ' aria-current="page"' : '' %>><%= t('nav.mockTest') %></a>
         </div>
 
-        <div class="nav-item">
-            <a href="/thi-thu"><%= t('nav.mockTest') %></a>
+        <div class="nav-item<%= navActive === 'dash' ? ' is-active' : '' %>">
+            <a href="/dashboard"<%- navActive === 'dash' ? ' aria-current="page"' : '' %>>Dashboard</a>
         </div>
 
-        <div class="nav-item">
-            <a href="/dashboard">📊 Dashboard</a>
-        </div>
-
-        <div class="nav-item">
-            <% if (typeof user !== 'undefined' && user) { %>
-                <div class="nav-user">
-                    <span class="nav-user-email" title="<%= user.email %>">👤 <%= user.email %></span>
+        <div class="nav-item nav-account">
+            <% if (isLoggedIn) { %>
+                <button type="button" class="nav-btn nav-avatar-btn" aria-haspopup="true" aria-expanded="false" title="<%= user.email %>" aria-label="<%= t('nav.account') %>">
+                    <span class="nav-avatar" aria-hidden="true"><%= userInitial %></span>
+                    <span class="nav-avatar-email"><%= user.email %></span>
+                </button>
+                <div class="dropdown-menu nav-account-menu">
+                    <div class="nav-account-head">
+                        <span class="nav-avatar nav-avatar-lg" aria-hidden="true"><%= userInitial %></span>
+                        <span class="nav-account-email" title="<%= user.email %>"><%= user.email %></span>
+                    </div>
+                    <a class="nav-account-link" href="/dashboard"><%= t('nav.myProgress') %></a>
                     <form action="/logout" method="POST" class="nav-logout-form">
                         <button type="submit" class="nav-logout-btn"><%= t('nav.logout') %></button>
                     </form>
                 </div>
             <% } else { %>
-                <a href="<%= loginHref %>"><%= t('nav.login') %></a>
+                <a class="nav-login-btn" href="<%= loginHref %>"><%= t('nav.login') %></a>
             <% } %>
         </div>
 
