@@ -11,6 +11,7 @@ const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNex
 const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
 const jlpt = require('./jlpt');
 const testHistory = require('./testHistory');
+const oauth = require('./oauth');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
@@ -146,6 +147,31 @@ app.post('/login', async (req, res) => {
     }
     setSessionCookies(res, data.session);
     res.redirect(next || '/dashboard');
+});
+
+// Đăng nhập bằng Google (Supabase OAuth, xem api/oauth.js). Không cần xác nhận email.
+app.get('/auth/:provider', (req, res, nextMw) => {
+    if (!oauth.PROVIDERS.includes(req.params.provider)) return nextMw();
+    res.redirect(oauth.startUrl(req, res, req.params.provider, afterLoginNext(req.query.next)));
+});
+
+app.get('/auth/callback', async (req, res) => {
+    const state = oauth.takeState(req, res);
+    const next = state ? afterLoginNext(state.next) : null;
+    const fail = (log) => {
+        if (log) console.error('OAuth login error:', log);
+        res.status(400).render('login', { error: req.t('auth.oauthFailed'), next });
+    };
+    // Người dùng bấm Huỷ trên trang Google, hoặc Supabase báo lỗi
+    if (req.query.error) return fail(req.query.error_description || req.query.error);
+    if (!req.query.code || !state) return fail(!state ? 'missing/expired oauth cookie' : 'missing code');
+    try {
+        const session = await oauth.exchangeCode(String(req.query.code), state.v);
+        setSessionCookies(res, session);
+        res.redirect(next || '/dashboard');
+    } catch (e) {
+        fail(e.message);
+    }
 });
 
 app.post('/logout', (req, res) => {

@@ -217,6 +217,9 @@ const DICT = {
         'auth.wrongCreds': 'Sai email hoặc mật khẩu.',
         'auth.notConfirmed': 'Email chưa được xác nhận. Hãy bấm link xác nhận trong hộp thư rồi đăng nhập lại.',
         'auth.noServer': 'Không kết nối được máy chủ đăng nhập. Vui lòng thử lại sau.',
+        'auth.google': 'Tiếp tục với Google',
+        'auth.or': 'hoặc',
+        'auth.oauthFailed': 'Đăng nhập với Google không thành công. Vui lòng thử lại.',
 
         // Import
         'import.title': 'Import Dữ Liệu',
@@ -522,6 +525,9 @@ const DICT = {
         'auth.wrongCreds': 'Wrong email or password.',
         'auth.notConfirmed': 'Your email is not confirmed yet. Click the confirmation link in your inbox, then log in again.',
         'auth.noServer': 'Could not reach the login server. Please try again later.',
+        'auth.google': 'Continue with Google',
+        'auth.or': 'or',
+        'auth.oauthFailed': 'Google sign-in did not succeed. Please try again.',
 
         'import.title': 'Import Data',
         'import.heading': 'Import TXT -> JSON',

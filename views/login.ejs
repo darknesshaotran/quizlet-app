@@ -34,6 +34,8 @@
             <p style="color: var(--ruby, #c0392b); font-weight: 600;"><%= error %></p>
         <% } %>
 
+        <%- include('_oauth.ejs', { nextUrl: nextUrl }) %>
+
         <form method="POST" action="/login" class="auth-form">
             <input type="hidden" name="next" value="<%= nextUrl %>">
             <label>
