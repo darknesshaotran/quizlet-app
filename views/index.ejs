@@ -245,6 +245,33 @@
             <span class="test-cta-arrow" aria-hidden="true">→</span>
         </a>
 
+        <% var sp = (typeof suggestedPosts !== 'undefined' && suggestedPosts) || []; %>
+        <% if (sp.length) { %>
+        <!-- Bài viết gợi ý: chọn ngẫu nhiên ở server (api/server.js -> homePosts) -->
+        <section class="home-posts" aria-labelledby="home-posts-title">
+            <div class="home-posts-head">
+                <h2 class="home-posts-title" id="home-posts-title"><%= t('home.postsTitle') %></h2>
+                <a class="home-posts-all" href="/bai-viet"><%= t('home.postsAll') %></a>
+            </div>
+            <div class="home-posts-grid">
+                <% sp.forEach(function (p) { %>
+                <a class="post-card home-post-card<%= p.cover ? ' has-cover' : '' %>" href="/bai-viet/<%= p.slug %>">
+                    <% if (p.cover) { %><img class="post-card-cover" src="<%= p.cover %>" alt="" loading="lazy"><% } %>
+                    <span class="post-card-body">
+                        <span class="post-card-title"><%= p.title %></span>
+                        <% if (p.excerpt) { %><span class="post-card-excerpt"><%= p.excerpt %></span><% } %>
+                        <% if (p.tags.length) { %>
+                        <span class="post-card-meta">
+                            <% p.tags.slice(0, 3).forEach(function (tag) { %><span class="test-tag">#<%= tag %></span><% }); %>
+                        </span>
+                        <% } %>
+                    </span>
+                </a>
+                <% }); %>
+            </div>
+        </section>
+        <% } %>
+
         <% if (soonLevels.length) { %>
         <p class="level-soon-line">
             <%= t('home.soon') %>

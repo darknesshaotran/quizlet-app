@@ -98,13 +98,34 @@ function wordOfTheDay(lang) {
     };
 }
 
-app.get('/', (req, res) => {
+// Vài bài viết ngẫu nhiên cho trang chủ (danh sách đã cache 1 phút trong api/posts.js).
+// Supabase chậm/lỗi thì bỏ qua sau 1.5 giây, trang chủ vẫn hiện bình thường.
+async function homePosts(lang, n = 3) {
+    try {
+        const list = await Promise.race([
+            posts.list(lang),
+            new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 1500))
+        ]);
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr.slice(0, n);
+    } catch (e) {
+        console.error('home posts:', e.message);
+        return [];
+    }
+}
+
+app.get('/', async (req, res) => {
     const homeCounts = {};
     ['tu-vung', 'ngu-phap'].forEach(type => {
         homeCounts[type] = {};
         ['n1', 'n2', 'n3', 'n4', 'n5'].forEach(level => { homeCounts[type][level] = readDeckCached(type, level).length; });
     });
-    res.render('index', { isHome: true, homeCounts, wotd: wordOfTheDay(req.lang) });
+    const suggestedPosts = await homePosts(req.lang);
+    res.render('index', { isHome: true, homeCounts, wotd: wordOfTheDay(req.lang), suggestedPosts });
 });
 
 // Trang Import TXT

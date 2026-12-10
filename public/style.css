@@ -1804,8 +1804,21 @@ h1, h2, h3 {
     opacity: 0.75;
 }
 
+/* Trang chủ: bài viết gợi ý (dùng lại .post-card của /bai-viet) */
+.home-posts { margin: 26px 0 8px; }
+.home-posts-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.home-posts-title { margin: 0; font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--ink-strong); }
+.home-posts-all { font-size: 14px; font-weight: 700; color: var(--gold); text-decoration: none; white-space: nowrap; }
+.home-posts-all:hover { text-decoration: underline; }
+.home-posts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.home-post-card .post-card-body { padding: 14px 16px 16px; }
+.home-post-card .post-card-title { font-size: 1.02rem; }
+.home-post-card .post-card-excerpt { font-size: 13.5px; -webkit-line-clamp: 2; }
+
 @media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-width: 1366px) {
     .home { margin: 4px auto 32px; padding: 0 12px; }
+    .home-posts-grid { grid-template-columns: 1fr; gap: 10px; }
+    .post-card.home-post-card:hover { transform: none; }
     .level-grid { grid-template-columns: 1fr; gap: 12px; }
     .level-card:hover { transform: none; }
     .continue-card { padding: 14px; gap: 12px; }
