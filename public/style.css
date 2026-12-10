@@ -2680,3 +2680,73 @@ h1, h2, h3 {
 }
 :root[data-theme="dark"] .bk-flap-wrap { filter: drop-shadow(0 3px 14px rgba(0,0,0,0.55)); }
 :root[data-theme="dark"] .bk-shadow { background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.2) 30%, rgba(0,0,0,0) 100%); }
+
+/* =========================================================
+   BÀI VIẾT (/bai-viet) — nội dung HTML từ bảng posts, đã lọc ở server
+   ========================================================= */
+.posts-page { max-width: 880px; margin: 36px auto 56px; padding: 0 16px; animation: riseIn 0.45s ease-out; }
+.post-page { max-width: 760px; margin: 28px auto 56px; padding: 0 16px; animation: riseIn 0.45s ease-out; --lv: var(--gold); }
+.posts-page { --lv: var(--gold); }
+.posts-msg { text-align: center; color: var(--ink-soft); padding: 28px 16px; background: var(--paper-alt); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.posts-msg a { color: var(--gold); font-weight: 700; }
+
+.posts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.post-card {
+    display: flex; flex-direction: column; overflow: hidden;
+    background: var(--paper-alt); border: 1px solid var(--border); border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm); color: var(--ink); text-decoration: none;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.post-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+.post-card:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.post-card-cover { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--paper); }
+.post-card-body { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; flex: 1; }
+.post-card-title { font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; line-height: 1.35; color: var(--ink-strong); }
+.post-card-excerpt { font-size: 14px; line-height: 1.6; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.post-card-meta, .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: auto; font-size: 12.5px; font-weight: 600; color: var(--ink-soft); }
+
+.post-article {
+    background: var(--paper-alt); border: 1px solid var(--border); border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm); padding: clamp(20px, 5vw, 44px);
+}
+.post-head { margin-bottom: 22px; }
+.post-title { font-family: var(--font-heading); font-size: clamp(1.6rem, 5vw, 2.3rem); line-height: 1.25; color: var(--ink-strong); margin: 0 0 12px; }
+.post-meta { margin: 0; }
+.post-cover { width: 100%; border-radius: var(--radius-md); margin-bottom: 24px; display: block; }
+.post-back-bottom { margin-top: 18px; }
+
+/* Nội dung bài: chỉ style theo thẻ, không cần class trong HTML */
+.post-body { font-size: 16.5px; line-height: 1.8; color: var(--ink); overflow-wrap: break-word; }
+.post-body > :first-child { margin-top: 0; }
+.post-body > :last-child { margin-bottom: 0; }
+.post-body p { margin: 0 0 1.1em; }
+.post-body h1, .post-body h2, .post-body h3, .post-body h4 { font-family: var(--font-heading); color: var(--ink-strong); line-height: 1.3; margin: 1.8em 0 0.6em; }
+.post-body h1 { font-size: 1.75em; }
+.post-body h2 { font-size: 1.45em; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+.post-body h3 { font-size: 1.2em; }
+.post-body h4 { font-size: 1.05em; font-family: var(--font-body); font-weight: 800; }
+.post-body a { color: var(--nav-accent); font-weight: 600; text-underline-offset: 3px; }
+.post-body ul, .post-body ol { margin: 0 0 1.1em; padding-left: 1.5em; }
+.post-body li { margin: 0.3em 0; }
+.post-body li::marker { color: var(--gold); }
+.post-body strong, .post-body b { color: var(--ink-strong); }
+.post-body mark { background: rgba(201,162,77,0.3); color: inherit; padding: 0 0.15em; border-radius: 3px; }
+.post-body img { max-width: 100%; height: auto; border-radius: var(--radius-sm); display: block; margin: 1.2em auto; }
+.post-body figure { margin: 1.4em 0; }
+.post-body figure img { margin: 0 auto; }
+.post-body figcaption { text-align: center; font-size: 0.85em; color: var(--ink-soft); margin-top: 0.5em; }
+.post-body blockquote { margin: 1.3em 0; padding: 0.8em 1.1em; border-left: 4px solid var(--gold); background: var(--paper); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; color: var(--ink); }
+.post-body blockquote > :last-child { margin-bottom: 0; }
+.post-body hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
+.post-body code { font-family: Consolas, 'Courier New', monospace; font-size: 0.9em; background: var(--paper); border: 1px solid var(--border); border-radius: 5px; padding: 0.1em 0.35em; }
+.post-body pre { background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; overflow-x: auto; line-height: 1.55; }
+.post-body pre code { background: none; border: 0; padding: 0; }
+.post-body table { width: 100%; border-collapse: collapse; margin: 1.3em 0; font-size: 0.95em; display: block; overflow-x: auto; }
+.post-body th, .post-body td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+.post-body th { background: var(--paper); color: var(--ink-strong); font-weight: 800; }
+.post-body [lang="ja"], .post-body ruby { font-family: 'Noto Serif JP', var(--font-body); }
+.post-body rt { font-size: 0.55em; color: var(--ink-soft); }
+.post-body iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: var(--radius-sm); margin: 1.2em 0; }
+.post-body details { margin: 1em 0; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.post-body summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 480px) { .post-body { font-size: 16px; } }

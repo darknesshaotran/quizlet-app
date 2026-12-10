@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+    </script>
+    <title><%= post.title %></title>
+    <% if (post.excerpt) { %><meta name="description" content="<%= post.excerpt %>"><% } %>
+    <meta property="og:title" content="<%= post.title %>">
+    <% if (post.cover) { %><meta property="og:image" content="<%= post.cover %>"><% } %>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-post">
+    <%- include('index.ejs') %>
+    <% var fmtDate = function (d) { if (!d) return ''; try { return new Date(d).toLocaleDateString(lang === 'en' ? 'en-US' : 'vi-VN', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tokyo' }); } catch (e) { return ''; } }; %>
+
+    <main class="post-page">
+        <a class="test-back" href="/bai-viet">← <%= t('post.backList') %></a>
+        <article class="post-article">
+            <header class="post-head">
+                <h1 class="post-title"><%= post.title %></h1>
+                <p class="post-meta">
+                    <% if (post.publishedAt) { %><time datetime="<%= post.publishedAt %>"><%= fmtDate(post.publishedAt) %></time><% } %>
+                    <% post.tags.forEach(function (tag) { %><span class="test-tag">#<%= tag %></span><% }); %>
+                </p>
+            </header>
+            <% if (post.cover) { %><img class="post-cover" src="<%= post.cover %>" alt=""><% } %>
+            <%# body_html đã được lọc bằng sanitize-html ở api/posts.js %>
+            <div class="post-body"><%- post.bodyHtml %></div>
+        </article>
+        <a class="test-back post-back-bottom" href="/bai-viet">← <%= t('post.backList') %></a>
+    </main>
+</body>
+</html>

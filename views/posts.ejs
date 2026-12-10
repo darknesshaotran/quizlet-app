@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+    </script>
+    <title><%= t('post.listTitle') %></title>
+    <meta name="description" content="<%= t('post.listSub') %>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-posts">
+    <%- include('index.ejs') %>
+    <% var fmtDate = function (d) { if (!d) return ''; try { return new Date(d).toLocaleDateString(lang === 'en' ? 'en-US' : 'vi-VN', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tokyo' }); } catch (e) { return ''; } }; %>
+
+    <main class="posts-page">
+        <header class="tests-hero">
+            <p class="home-kicker">読み物 · Blog</p>
+            <h1 class="home-title"><%= t('post.listTitle') %></h1>
+            <p class="home-sub"><%= t('post.listSub') %></p>
+        </header>
+
+        <% if (typeof notFound !== 'undefined' && notFound) { %>
+        <p class="posts-msg"><%= t('post.notFound') %> <a href="/bai-viet"><%= t('post.backList') %></a></p>
+        <% } else if (failed) { %>
+        <p class="posts-msg"><%= t('post.loadError') %></p>
+        <% } else if (!posts.length) { %>
+        <p class="posts-msg"><%= t('post.empty') %></p>
+        <% } else { %>
+        <div class="posts-grid">
+            <% posts.forEach(function (p) { %>
+            <a class="post-card<%= p.cover ? ' has-cover' : '' %>" href="/bai-viet/<%= p.slug %>">
+                <% if (p.cover) { %><img class="post-card-cover" src="<%= p.cover %>" alt="" loading="lazy"><% } %>
+                <span class="post-card-body">
+                    <span class="post-card-title"><%= p.title %></span>
+                    <% if (p.excerpt) { %><span class="post-card-excerpt"><%= p.excerpt %></span><% } %>
+                    <span class="post-card-meta">
+                        <% if (p.publishedAt) { %><time datetime="<%= p.publishedAt %>"><%= fmtDate(p.publishedAt) %></time><% } %>
+                        <% p.tags.forEach(function (tag) { %><span class="test-tag">#<%= tag %></span><% }); %>
+                    </span>
+                </span>
+            </a>
+            <% }); %>
+        </div>
+        <% } %>
+    </main>
+</body>
+</html>

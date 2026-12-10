@@ -40,6 +40,7 @@
         var navPath = (typeof currentUrl !== 'undefined' && currentUrl) ? String(currentUrl) : '/';
         var navActive = /^\/(quizlet|quiz)\//.test(navPath) ? (/[?&]mode=(un)?learned\b/.test(navPath) ? 'review' : 'study')
             : /^\/thi-thu(\/|\?|$)/.test(navPath) ? 'tests'
+            : /^\/bai-viet(\/|\?|$)/.test(navPath) ? 'posts'
             : /^\/dashboard(\/|\?|$)/.test(navPath) ? 'dash' : '';
         var userInitial = isLoggedIn && user.email ? user.email.trim().charAt(0).toUpperCase() : '';
     %>
@@ -113,6 +114,10 @@
 
         <div class="nav-item<%= navActive === 'tests' ? ' is-active' : '' %>">
             <a href="/thi-thu"<%- navActive === 'tests' ? ' aria-current="page"' : '' %>><%= t('nav.mockTest') %></a>
+        </div>
+
+        <div class="nav-item<%= navActive === 'posts' ? ' is-active' : '' %>">
+            <a href="/bai-viet"<%- navActive === 'posts' ? ' aria-current="page"' : '' %>><%= t('nav.posts') %></a>
         </div>
 
         <div class="nav-item<%= navActive === 'dash' ? ' is-active' : '' %>">

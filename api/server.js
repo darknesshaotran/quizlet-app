@@ -11,6 +11,7 @@ const { attachUser, requireAuth, setSessionCookies, clearSessionCookies, safeNex
 const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = require('./i18n');
 const jlpt = require('./jlpt');
 const testHistory = require('./testHistory');
+const posts = require('./posts');
 const oauth = require('./oauth');
 
 const app = express();
@@ -336,6 +337,22 @@ app.get('/quiz/:type/:level', (req, res) => {
     }
 
     res.render('quiz', { type, level, cards: localizeCards(cards, req.lang) });
+});
+
+// ===== Bài viết (bảng posts trên Supabase, xem api/posts.js) =====
+app.get('/bai-viet', async (req, res) => {
+    let list = [], failed = false;
+    try { list = await posts.list(req.lang); }
+    catch (e) { console.error('posts list:', e.message); failed = true; }
+    res.render('posts', { posts: list, failed });
+});
+
+app.get('/bai-viet/:slug', async (req, res) => {
+    let post = null;
+    try { post = await posts.get(req.params.slug, req.lang); }
+    catch (e) { console.error('post:', e.message); return res.status(500).send(req.t('post.loadError')); }
+    if (!post) return res.status(404).render('posts', { posts: [], failed: false, notFound: true });
+    res.render('post', { post });
 });
 
 // ===== Thi thử JLPT (đề + đáp án trong data/de-thi, chấm ở server) =====

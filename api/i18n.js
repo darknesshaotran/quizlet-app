@@ -232,6 +232,14 @@ const DICT = {
 
         // Thi thử JLPT
         'nav.mockTest': 'Thi thử',
+        // Bài viết
+        'nav.posts': 'Bài viết',
+        'post.listTitle': 'Bài viết',
+        'post.listSub': 'Mẹo học, kinh nghiệm thi và kiến thức tiếng Nhật.',
+        'post.empty': 'Chưa có bài viết nào.',
+        'post.notFound': 'Không tìm thấy bài viết này.',
+        'post.loadError': 'Không tải được bài viết, vui lòng thử lại sau.',
+        'post.backList': 'Tất cả bài viết',
         'test.listTitle': 'Thi thử JLPT',
         'test.listSub': 'Đề luyện tập theo cấu trúc JLPT. Làm xong biết điểm ngay, có đáp án và giải thích.',
         'test.noTests': 'Chưa có đề',
@@ -541,6 +549,14 @@ const DICT = {
 
         // JLPT mock tests
         'nav.mockTest': 'Mock tests',
+        // Posts
+        'nav.posts': 'Posts',
+        'post.listTitle': 'Posts',
+        'post.listSub': 'Study tips, exam experience and Japanese know-how.',
+        'post.empty': 'No posts yet.',
+        'post.notFound': 'This post could not be found.',
+        'post.loadError': 'Could not load posts, please try again later.',
+        'post.backList': 'All posts',
         'test.listTitle': 'JLPT mock tests',
         'test.listSub': 'Practice tests following the JLPT format. Get your score right away, with answers and explanations.',
         'test.noTests': 'No tests yet',
