@@ -373,7 +373,7 @@ app.post('/api/comment-uploads', requireAuth, async (req, res) => {
 });
 
 // Tìm GIF (GIPHY) cho ô bình luận; chỉ người đã đăng nhập để không ai dùng chùa API key
-app.get('/api/gifs', requireAuth, async (req, res) => {
+app.get('/api/gif-search', requireAuth, async (req, res) => {
     try {
         res.set('Cache-Control', 'private, max-age=300');
         res.json(await gifs.search(req.query.q, req.query.offset));
@@ -399,7 +399,7 @@ app.post('/api/bai-viet/:slug/comments', requireAuth, async (req, res) => {
     }
 });
 
-app.delete('/api/comments/:id', requireAuth, async (req, res) => {
+app.delete('/api/post-comments/:id', requireAuth, async (req, res) => {
     try {
         await comments.remove(req.user, req.params.id);
         res.json({ ok: true });

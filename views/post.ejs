@@ -235,7 +235,7 @@
                 if (reset) { next = 0; grid.textContent = ''; grid.scrollTop = 0; }
                 if (next == null) return;
                 loading = true; status.textContent = T('comment.gifLoading');
-                fetch('/api/gifs?q=' + encodeURIComponent(query) + '&offset=' + next, { credentials: 'same-origin' })
+                fetch('/api/gif-search?q=' + encodeURIComponent(query) + '&offset=' + next, { credentials: 'same-origin' })
                     .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'gifError'); return d; }); })
                     .then(function (d) {
                         if (my !== seq) return;
@@ -406,7 +406,7 @@
         function removeComment(id, li, btn) {
             if (!confirm(T('comment.confirmDelete'))) return;
             btn.disabled = true;
-            api('DELETE', '/api/comments/' + id).then(function () { li.remove(); refreshCount(); })
+            api('DELETE', '/api/post-comments/' + id).then(function () { li.remove(); refreshCount(); })
                 .catch(function (e) {
                     if (e.message === 'notFound') { li.remove(); refreshCount(); return; }
                     btn.disabled = false; alert(errText(e.message));
