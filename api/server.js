@@ -12,6 +12,8 @@ const { SUPPORTED, LANG_COOKIE, i18nMiddleware, localizeCard, localizeCards } = 
 const jlpt = require('./jlpt');
 const testHistory = require('./testHistory');
 const posts = require('./posts');
+const comments = require('./comments');
+const gifs = require('./gifs');
 const oauth = require('./oauth');
 
 const app = express();
@@ -352,7 +354,60 @@ app.get('/bai-viet/:slug', async (req, res) => {
     try { post = await posts.get(req.params.slug, req.lang); }
     catch (e) { console.error('post:', e.message); return res.status(500).send(req.t('post.loadError')); }
     if (!post) return res.status(404).render('posts', { posts: [], failed: false, notFound: true });
-    res.render('post', { post });
+    // Lỗi tải bình luận không được làm hỏng trang bài viết
+    let commentList = [], commentsFailed = false;
+    try { commentList = await comments.list(post.id, req.user); }
+    catch (e) { console.error('comments list:', e.message); commentsFailed = true; }
+    res.render('post', { post, comments: commentList, commentsFailed, commentMax: comments.MAX_LEN, gifEnabled: gifs.enabled() });
+});
+
+// Ảnh bình luận: cấp link tải lên (dùng 1 lần) để trình duyệt PUT thẳng lên Supabase Storage
+app.post('/api/comment-uploads', requireAuth, async (req, res) => {
+    try {
+        res.json(await comments.uploadTicket(req.user, req.body && req.body.contentType));
+    } catch (e) {
+        if (e instanceof comments.CommentError) return res.status(e.status).json({ error: e.code });
+        console.error('comment upload ticket:', e.message);
+        res.status(500).json({ error: 'error' });
+    }
+});
+
+// Tìm GIF (GIPHY) cho ô bình luận; chỉ người đã đăng nhập để không ai dùng chùa API key
+app.get('/api/gifs', requireAuth, async (req, res) => {
+    try {
+        res.set('Cache-Control', 'private, max-age=300');
+        res.json(await gifs.search(req.query.q, req.query.offset));
+    } catch (e) {
+        if (e instanceof gifs.GifError) return res.status(e.status).json({ error: e.code });
+        console.error('gif search:', e.message);
+        res.status(502).json({ error: 'gifError' });
+    }
+});
+
+// Bình luận: chỉ người đã đăng nhập; server tự gắn user_id + tên hiển thị
+app.post('/api/bai-viet/:slug/comments', requireAuth, async (req, res) => {
+    try {
+        const post = await posts.get(req.params.slug, req.lang);
+        if (!post) return res.status(404).json({ error: 'notFound' });
+        const b = req.body || {};
+        const c = await comments.add(req.user, post.id, { body: b.body, parentId: b.parentId, attachment: b.attachment });
+        res.status(201).json({ comment: c });
+    } catch (e) {
+        if (e instanceof comments.CommentError) return res.status(e.status).json({ error: e.code });
+        console.error('comment add:', e.message);
+        res.status(500).json({ error: 'error' });
+    }
+});
+
+app.delete('/api/comments/:id', requireAuth, async (req, res) => {
+    try {
+        await comments.remove(req.user, req.params.id);
+        res.json({ ok: true });
+    } catch (e) {
+        if (e instanceof comments.CommentError) return res.status(e.status).json({ error: e.code });
+        console.error('comment delete:', e.message);
+        res.status(500).json({ error: 'error' });
+    }
 });
 
 // ===== Thi thử JLPT (đề + đáp án trong data/de-thi, chấm ở server) =====

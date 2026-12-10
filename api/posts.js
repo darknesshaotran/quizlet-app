@@ -98,6 +98,7 @@ async function get(slug, lang) {
     });
     if (!row) return null;
     return Object.assign(summary(row, lang), {
+        id: row.id,
         bodyHtml: pick(row, 'body_html', lang),
         updatedAt: row.updated_at
     });

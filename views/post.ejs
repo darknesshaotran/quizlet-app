@@ -33,7 +33,386 @@
             <%# body_html đã được lọc bằng sanitize-html ở api/posts.js %>
             <div class="post-body"><%- post.bodyHtml %></div>
         </article>
+
+        <section class="cmt" id="comments" aria-labelledby="cmt-title">
+            <h2 class="cmt-title" id="cmt-title"><%= t('comment.title') %> <span class="cmt-count" id="cmt-count"></span></h2>
+            <% if (user) { %>
+            <div id="cmt-form-slot"></div>
+            <% } else { %>
+            <a class="cmt-login" href="/login?next=<%= encodeURIComponent(currentUrl.split('#')[0] + '#comments') %>"><%= t('comment.loginToComment') %></a>
+            <% } %>
+            <% if (commentsFailed) { %><p class="cmt-empty"><%= t('comment.loadError') %></p><% } %>
+            <ol class="cmt-list" id="cmt-list"></ol>
+            <p class="cmt-empty" id="cmt-empty" hidden><%= t('comment.empty') %></p>
+        </section>
+
         <a class="test-back post-back-bottom" href="/bai-viet">← <%= t('post.backList') %></a>
     </main>
+
+    <!-- Ô chọn GIF (dùng chung cho mọi form) -->
+    <% if (user && gifEnabled) { %>
+    <div class="gif-picker" id="gif-picker" role="dialog" aria-label="GIF" hidden>
+        <div class="gif-head">
+            <input type="search" class="gif-q" id="gif-q" placeholder="<%= t('comment.gifSearch') %>" aria-label="<%= t('comment.gifSearch') %>" autocomplete="off">
+            <button type="button" class="cmt-act gif-close" id="gif-close" aria-label="<%= t('comment.cancel') %>">✕</button>
+        </div>
+        <div class="gif-grid" id="gif-grid"></div>
+        <p class="gif-status" id="gif-status" role="status" aria-live="polite"></p>
+        <p class="gif-credit">Powered by GIPHY</p>
+    </div>
+    <% } %>
+
+    <script>
+    (function () {
+        var SLUG = <%- JSON.stringify(post.slug) %>;
+        var LOGGED_IN = <%- user ? 'true' : 'false' %>;
+        var GIF_ON = <%- (user && gifEnabled) ? 'true' : 'false' %>;
+        var MAX = <%- commentMax %>;
+        var IMG_MAX_BYTES = 5 * 1024 * 1024;
+        var IMG_MAX_SIDE = 1600;
+        var items = <%- JSON.stringify(comments).replace(/</g, '\\u003c') %>;
+        var FAILED = <%- commentsFailed ? 'true' : 'false' %>;
+        var list = document.getElementById('cmt-list');
+        var countEl = document.getElementById('cmt-count');
+        var emptyEl = document.getElementById('cmt-empty');
+        var fmt;
+        try { fmt = new Intl.DateTimeFormat(window.LANG === 'en' ? 'en-US' : 'vi-VN', { dateStyle: 'medium', timeStyle: 'short' }); } catch (e) {}
+
+        function el(tag, cls, text) {
+            var e = document.createElement(tag);
+            if (cls) e.className = cls;
+            if (text != null) e.textContent = text; // luôn textContent: nội dung bình luận không bao giờ thành HTML
+            return e;
+        }
+        function errText(code) {
+            var k = 'comment.err.' + (code || 'error');
+            var s = T(k);
+            return s === k ? T('comment.err.error') : s;
+        }
+        function httpsUrl(u) { u = String(u || ''); return (/^https:\/\//.test(u) || u.indexOf(location.origin + '/') === 0) ? u : null; }
+
+        // ===== Hiển thị =====
+        function renderAttachment(a) {
+            var url = a && httpsUrl(a.url);
+            if (!url) return null;
+            var link = el('a', 'cmt-media cmt-media-' + (a.type === 'gif' ? 'gif' : 'image'));
+            link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+            var img = el('img');
+            img.src = url; img.alt = a.type === 'gif' ? 'GIF' : T('comment.image'); img.loading = 'lazy'; img.decoding = 'async';
+            if (a.width && a.height) { img.width = a.width; img.height = a.height; }
+            link.appendChild(img);
+            if (a.type === 'gif') link.appendChild(el('span', 'cmt-gif-badge', 'GIF'));
+            return link;
+        }
+
+        function renderOne(c, isReply) {
+            var li = el('li', 'cmt-item' + (isReply ? ' is-reply' : '') + (c.mine ? ' is-mine' : ''));
+            li.id = 'c' + c.id;
+            var head = el('div', 'cmt-head');
+            var av = el('span', 'cmt-avatar', (c.author || '?').trim().charAt(0).toUpperCase());
+            av.setAttribute('aria-hidden', 'true');
+            head.appendChild(av);
+            head.appendChild(el('span', 'cmt-author', c.author));
+            if (c.mine) head.appendChild(el('span', 'cmt-you', T('comment.you')));
+            var time = el('time', 'cmt-time', fmt ? fmt.format(new Date(c.createdAt)) : c.createdAt);
+            time.setAttribute('datetime', c.createdAt);
+            head.appendChild(time);
+            li.appendChild(head);
+            if (c.body) li.appendChild(el('p', 'cmt-body', c.body));
+            var media = renderAttachment(c.attachment);
+            if (media) li.appendChild(media);
+            var actions = el('div', 'cmt-actions');
+            if (LOGGED_IN) {
+                var rb = el('button', 'cmt-act', T('comment.reply'));
+                rb.type = 'button';
+                rb.addEventListener('click', function () { openReply(li, isReply ? c.parentId : c.id); });
+                actions.appendChild(rb);
+            }
+            if (c.mine) {
+                var db = el('button', 'cmt-act cmt-del', T('comment.delete'));
+                db.type = 'button';
+                db.addEventListener('click', function () { removeComment(c.id, li, db); });
+                actions.appendChild(db);
+            }
+            if (actions.childNodes.length) li.appendChild(actions);
+            if (!isReply) li.appendChild(el('ol', 'cmt-replies'));
+            return li;
+        }
+
+        function refreshCount() {
+            var n = list.querySelectorAll('.cmt-item').length;
+            countEl.textContent = n ? '(' + n + ')' : '';
+            emptyEl.hidden = n > 0 || FAILED;
+        }
+
+        function addToList(c) {
+            if (c.parentId) {
+                var parent = document.getElementById('c' + c.parentId);
+                if (parent) { parent.querySelector('.cmt-replies').appendChild(renderOne(c, true)); return; }
+            }
+            list.appendChild(renderOne(c, false));
+        }
+
+        items.filter(function (c) { return !c.parentId; }).forEach(addToList);
+        items.filter(function (c) { return c.parentId; }).forEach(addToList);
+        refreshCount();
+
+        if (!LOGGED_IN) return;
+
+        // ===== Gọi API =====
+        function api(method, url, body) {
+            var opt = { method: method, credentials: 'same-origin', headers: {} };
+            if (body !== undefined) { opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify(body); }
+            return fetch(url, opt).then(function (r) {
+                return r.json().catch(function () { return {}; }).then(function (d) {
+                    if (r.status === 401) throw new Error('login');
+                    if (!r.ok) throw new Error(d.error || 'error');
+                    return d;
+                });
+            });
+        }
+
+        // ===== Ảnh: thu nhỏ trong trình duyệt rồi tải thẳng lên Storage =====
+        function loadImage(file) {
+            return new Promise(function (resolve, reject) {
+                var url = URL.createObjectURL(file);
+                var img = new Image();
+                img.onload = function () { resolve({ img: img, url: url }); };
+                img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('badImage')); };
+                img.src = url;
+            });
+        }
+        function canvasBlob(canvas, type, q) {
+            return new Promise(function (resolve) { canvas.toBlob(resolve, type, q); });
+        }
+        // -> { blob, width, height, preview } ; GIF giữ nguyên để không mất chuyển động
+        function prepareImage(file) {
+            if (!/^image\//.test(file.type)) return Promise.reject(new Error('badImage'));
+            return loadImage(file).then(function (r) {
+                var w = r.img.naturalWidth, h = r.img.naturalHeight;
+                if (file.type === 'image/gif') {
+                    if (file.size > IMG_MAX_BYTES) { URL.revokeObjectURL(r.url); throw new Error('imageTooBig'); }
+                    return { blob: file, width: w, height: h, preview: r.url };
+                }
+                var scale = Math.min(1, IMG_MAX_SIDE / Math.max(w, h));
+                var cw = Math.max(1, Math.round(w * scale)), ch = Math.max(1, Math.round(h * scale));
+                var canvas = document.createElement('canvas');
+                canvas.width = cw; canvas.height = ch;
+                canvas.getContext('2d').drawImage(r.img, 0, 0, cw, ch);
+                return canvasBlob(canvas, 'image/webp', 0.85).then(function (b) {
+                    return (b && b.type === 'image/webp') ? b : canvasBlob(canvas, 'image/jpeg', 0.85);
+                }).then(function (b) {
+                    URL.revokeObjectURL(r.url);
+                    if (!b) throw new Error('badImage');
+                    if (b.size > IMG_MAX_BYTES) throw new Error('imageTooBig');
+                    return { blob: b, width: cw, height: ch, preview: URL.createObjectURL(b) };
+                });
+            });
+        }
+        function uploadImage(prep) {
+            return api('POST', '/api/comment-uploads', { contentType: prep.blob.type }).then(function (t) {
+                var fd = new FormData();
+                fd.append('cacheControl', '31536000');
+                fd.append('', prep.blob);
+                return fetch(t.signedUrl, { method: 'PUT', headers: { 'x-upsert': 'false' }, body: fd }).then(function (r) {
+                    if (!r.ok) throw new Error('uploadFailed');
+                    return { type: 'image', path: t.path, width: prep.width, height: prep.height };
+                });
+            });
+        }
+
+        // ===== Ô chọn GIF (một ô dùng chung, mở cạnh form đang dùng) =====
+        var gif = (function () {
+            if (!GIF_ON) return null;
+            var box = document.getElementById('gif-picker');
+            var q = document.getElementById('gif-q');
+            var grid = document.getElementById('gif-grid');
+            var status = document.getElementById('gif-status');
+            var onPick = null, next = null, loading = false, seq = 0, timer = null, lastQ = null;
+            function load(reset) {
+                if (loading && !reset) return;
+                var my = ++seq, query = q.value.trim();
+                if (reset) { next = 0; grid.textContent = ''; grid.scrollTop = 0; }
+                if (next == null) return;
+                loading = true; status.textContent = T('comment.gifLoading');
+                fetch('/api/gifs?q=' + encodeURIComponent(query) + '&offset=' + next, { credentials: 'same-origin' })
+                    .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'gifError'); return d; }); })
+                    .then(function (d) {
+                        if (my !== seq) return;
+                        d.items.forEach(function (g) {
+                            var b = el('button', 'gif-item'); b.type = 'button'; b.title = g.title || 'GIF';
+                            var im = el('img'); im.src = g.url; im.alt = g.title || 'GIF'; im.loading = 'lazy';
+                            im.width = g.width; im.height = g.height;
+                            b.appendChild(im);
+                            b.addEventListener('click', function () { var cb = onPick; close(); if (cb) cb(g); });
+                            grid.appendChild(b);
+                        });
+                        next = d.next;
+                        status.textContent = grid.childNodes.length ? '' : T('comment.gifNone');
+                    })
+                    .catch(function (e) { if (my === seq) status.textContent = errText(e.message); })
+                    .then(function () { if (my === seq) loading = false; });
+            }
+            function open(anchorForm, cb) {
+                onPick = cb;
+                anchorForm.appendChild(box);
+                box.hidden = false;
+                if (lastQ === null || grid.childNodes.length === 0) { lastQ = q.value.trim(); load(true); }
+                q.focus();
+            }
+            function close() { box.hidden = true; onPick = null; }
+            q.addEventListener('input', function () {
+                clearTimeout(timer);
+                timer = setTimeout(function () { if (q.value.trim() !== lastQ) { lastQ = q.value.trim(); load(true); } }, 400);
+            });
+            q.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); if (e.key === 'Enter') e.preventDefault(); });
+            grid.addEventListener('scroll', function () {
+                if (grid.scrollTop + grid.clientHeight > grid.scrollHeight - 120) load(false);
+            });
+            document.getElementById('gif-close').addEventListener('click', close);
+            return { open: open, close: close, isOpenIn: function (f) { return !box.hidden && box.parentNode === f; } };
+        })();
+
+        // ===== Form bình luận (form chính + form trả lời dùng chung) =====
+        function buildForm(parentId, opts) {
+            opts = opts || {};
+            var f = el('form', 'cmt-form' + (parentId ? ' cmt-reply-form' : ''));
+            f.noValidate = true;
+            var ta = el('textarea');
+            ta.rows = parentId ? 2 : 3; ta.maxLength = MAX;
+            ta.placeholder = T(parentId ? 'comment.replyPlaceholder' : 'comment.placeholder');
+            ta.setAttribute('aria-label', ta.placeholder);
+            f.appendChild(ta);
+
+            var preview = el('div', 'cmt-attach-preview'); preview.hidden = true;
+            f.appendChild(preview);
+
+            var row = el('div', 'cmt-form-row');
+            var tools = el('div', 'cmt-tools');
+            var file = el('input'); file.type = 'file'; file.accept = 'image/jpeg,image/png,image/webp,image/gif'; file.hidden = true;
+            var imgBtn = el('button', 'cmt-tool'); imgBtn.type = 'button';
+            // Biểu tượng ảnh (chuỗi cố định, không chứa dữ liệu người dùng)
+            imgBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 8"/></svg>';
+            imgBtn.appendChild(document.createTextNode(T('comment.image')));
+            imgBtn.title = T('comment.addImage');
+            tools.appendChild(file); tools.appendChild(imgBtn);
+            var gifBtn = null;
+            if (gif) { gifBtn = el('button', 'cmt-tool', 'GIF'); gifBtn.type = 'button'; gifBtn.title = T('comment.addGif'); tools.appendChild(gifBtn); }
+            row.appendChild(tools);
+            var msg = el('span', 'cmt-msg'); msg.setAttribute('role', 'status'); msg.setAttribute('aria-live', 'polite');
+            row.appendChild(msg);
+            if (opts.onCancel) {
+                var cancel = el('button', 'cmt-act', T('comment.cancel')); cancel.type = 'button';
+                cancel.addEventListener('click', function () { if (gif && gif.isOpenIn(f)) gif.close(); clearAttach(); opts.onCancel(); });
+                row.appendChild(cancel);
+            }
+            var ok = el('button', 'btn btn-primary cmt-submit', T('comment.submit')); ok.type = 'submit';
+            row.appendChild(ok);
+            f.appendChild(row);
+
+            // attach = { kind:'image', prep } | { kind:'gif', gif }
+            var attach = null;
+            function clearAttach() {
+                if (attach && attach.kind === 'image' && attach.prep.preview) URL.revokeObjectURL(attach.prep.preview);
+                attach = null; preview.textContent = ''; preview.hidden = true;
+            }
+            function showAttach(src, w, h, label) {
+                preview.textContent = '';
+                var im = el('img'); im.src = src; im.alt = label;
+                if (w && h) { im.width = w; im.height = h; }
+                var x = el('button', 'cmt-attach-x', '✕'); x.type = 'button'; x.setAttribute('aria-label', T('comment.removeAttach'));
+                x.addEventListener('click', function () { clearAttach(); ta.focus(); });
+                preview.appendChild(im); preview.appendChild(x);
+                preview.hidden = false;
+            }
+            imgBtn.addEventListener('click', function () { file.click(); });
+            file.addEventListener('change', function () {
+                var fl = file.files && file.files[0];
+                file.value = '';
+                if (!fl) return;
+                msg.textContent = T('comment.preparing'); ok.disabled = true;
+                prepareImage(fl).then(function (prep) {
+                    clearAttach();
+                    attach = { kind: 'image', prep: prep };
+                    showAttach(prep.preview, prep.width, prep.height, T('comment.image'));
+                    msg.textContent = '';
+                }).catch(function (e) { msg.textContent = errText(e.message); })
+                  .then(function () { ok.disabled = false; });
+            });
+            if (gifBtn) gifBtn.addEventListener('click', function () {
+                if (gif.isOpenIn(f)) { gif.close(); return; }
+                gif.open(f, function (g) {
+                    clearAttach();
+                    attach = { kind: 'gif', gif: g };
+                    showAttach(g.url, g.width, g.height, 'GIF');
+                    ta.focus();
+                });
+            });
+
+            f.addEventListener('submit', function (ev) {
+                ev.preventDefault();
+                var body = ta.value.trim();
+                if (!body && !attach) { msg.textContent = errText('empty'); ta.focus(); return; }
+                if (body.length > MAX) { msg.textContent = errText('tooLong'); return; }
+                ok.disabled = true; msg.textContent = attach && attach.kind === 'image' ? T('comment.uploading') : '';
+                var step = !attach ? Promise.resolve(null)
+                    : attach.kind === 'gif' ? Promise.resolve({ type: 'gif', id: attach.gif.id })
+                    : uploadImage(attach.prep);
+                step.then(function (a) {
+                    return api('POST', '/api/bai-viet/' + encodeURIComponent(SLUG) + '/comments', { body: body, parentId: parentId || null, attachment: a });
+                }).then(function (d) {
+                    ta.value = ''; msg.textContent = '';
+                    clearAttach();
+                    if (gif && gif.isOpenIn(f)) gif.close();
+                    addToList(d.comment);
+                    refreshCount();
+                    var node = document.getElementById('c' + d.comment.id);
+                    if (node) { node.classList.add('is-new'); node.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+                    if (opts.onDone) opts.onDone();
+                }).catch(function (e) {
+                    if (e.message === 'login') { location.href = '/login?next=' + encodeURIComponent(location.pathname + '#comments'); return; }
+                    msg.textContent = errText(e.message);
+                }).then(function () { ok.disabled = false; });
+            });
+            ta.addEventListener('keydown', function (ev) {
+                if (ev.key === 'Enter' && (ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); f.requestSubmit ? f.requestSubmit() : ok.click(); }
+            });
+            // Dán ảnh từ clipboard (Ctrl+V)
+            ta.addEventListener('paste', function (ev) {
+                var it = ev.clipboardData && Array.prototype.find.call(ev.clipboardData.items || [], function (i) { return i.kind === 'file' && /^image\//.test(i.type); });
+                if (!it) return;
+                ev.preventDefault();
+                var dt = new DataTransfer(); dt.items.add(it.getAsFile()); file.files = dt.files;
+                file.dispatchEvent(new Event('change'));
+            });
+            return { form: f, textarea: ta };
+        }
+
+        var slot = document.getElementById('cmt-form-slot');
+        if (slot) slot.appendChild(buildForm(null).form);
+
+        function openReply(li, parentId) {
+            var existing = li.querySelector(':scope > .cmt-form');
+            if (existing) { existing.querySelector('textarea').focus(); return; }
+            var built = buildForm(parentId, {
+                onCancel: function () { built.form.remove(); },
+                onDone: function () { built.form.remove(); }
+            });
+            var actions = li.querySelector(':scope > .cmt-actions');
+            li.insertBefore(built.form, actions ? actions.nextSibling : null);
+            built.textarea.focus();
+        }
+
+        function removeComment(id, li, btn) {
+            if (!confirm(T('comment.confirmDelete'))) return;
+            btn.disabled = true;
+            api('DELETE', '/api/comments/' + id).then(function () { li.remove(); refreshCount(); })
+                .catch(function (e) {
+                    if (e.message === 'notFound') { li.remove(); refreshCount(); return; }
+                    btn.disabled = false; alert(errText(e.message));
+                });
+        }
+    })();
+    </script>
 </body>
 </html>
