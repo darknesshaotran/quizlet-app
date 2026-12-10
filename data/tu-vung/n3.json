@@ -4,1557 +4,1730 @@
     "kanji": "故郷",
     "furigana": "こきょう",
     "hanviet": "CỐ HƯƠNG",
-    "example": "",
+    "example": "□ お正月に故郷へ帰ります。 - Tết tôi sẽ về quê. □ 故郷の母から手紙が届いた。 - Tôi nhận được thư của mẹ ở quê.",
     "meaning": "Quê hương",
-    "meaning_en": "Hometown, native place"
+    "meaning_en": "Hometown, native place",
+    "example_en": "□ お正月に故郷へ帰ります。 - I'll go back to my hometown for New Year. □ 故郷の母から手紙が届いた。 - A letter arrived from my mother back home."
   },
   {
     "id": "2",
     "kanji": "帰省",
     "furigana": "きせい",
     "hanviet": "QUY TỈNH",
-    "example": "",
+    "example": "□ 夏休みに帰省する予定です。 - Tôi định về quê vào kỳ nghỉ hè. □ お盆は帰省する人で駅が混む。 - Dịp lễ Obon, nhà ga đông nghịt người về quê.",
     "meaning": "Về quê",
-    "meaning_en": "Returning to one's hometown"
+    "meaning_en": "Returning to one's hometown",
+    "example_en": "□ 夏休みに帰省する予定です。 - I plan to go back home during summer vacation. □ お盆は帰省する人で駅が混む。 - During Obon, stations are crowded with people heading home."
   },
   {
     "id": "3",
     "kanji": "怪我",
     "furigana": "けが",
     "hanviet": "QUÁI NGÃ",
-    "example": "",
+    "example": "□ サッカーの試合で足に怪我をした。 - Tôi bị thương ở chân trong trận bóng đá. □ 怪我がなくて本当によかった。 - Thật may là không ai bị thương.",
     "meaning": "Vết thương",
-    "meaning_en": "Injury, wound"
+    "meaning_en": "Injury, wound",
+    "example_en": "□ サッカーの試合で足に怪我をした。 - I hurt my leg during a soccer game. □ 怪我がなくて本当によかった。 - I'm really glad no one was hurt."
   },
   {
     "id": "4",
     "kanji": "我慢",
     "furigana": "がまん",
     "hanviet": "NGÃ MẠN",
-    "example": "",
+    "example": "□ 痛いけど、もう少し我慢してね。 - Đau nhưng con chịu khó thêm chút nữa nhé. □ 彼の態度にはもう我慢できない。 - Tôi không thể chịu đựng thái độ của anh ta nữa.",
     "meaning": "Chịu đựng",
-    "meaning_en": "Endurance, patience; to endure, to put up with"
+    "meaning_en": "Endurance, patience; to endure, to put up with",
+    "example_en": "□ 痛いけど、もう少し我慢してね。 - It hurts, but please bear with it a little longer. □ 彼の態度にはもう我慢できない。 - I can't put up with his attitude anymore."
   },
   {
     "id": "5",
     "kanji": "努力",
     "furigana": "どりょく",
     "hanviet": "NỖ LỰC",
-    "example": "",
+    "example": "□ 努力すれば、きっと合格できる。 - Nếu nỗ lực thì chắc chắn sẽ đỗ. □ 彼女の努力が実を結んだ。 - Nỗ lực của cô ấy đã đơm hoa kết trái.",
     "meaning": "Nỗ lực",
-    "meaning_en": "Effort"
+    "meaning_en": "Effort",
+    "example_en": "□ 努力すれば、きっと合格できる。 - If you make an effort, you'll surely pass. □ 彼女の努力が実を結んだ。 - Her efforts paid off."
   },
   {
     "id": "6",
     "kanji": "皮",
     "furigana": "かわ",
     "hanviet": "BỈ",
-    "example": "",
+    "example": "□ りんごの皮をむいてください。 - Hãy gọt vỏ quả táo giúp tôi. □ この財布は牛の皮で作られている。 - Chiếc ví này được làm từ da bò.",
     "meaning": "Da",
-    "meaning_en": "Skin, hide, peel"
+    "meaning_en": "Skin, hide, peel",
+    "example_en": "□ りんごの皮をむいてください。 - Please peel the apple. □ この財布は牛の皮で作られている。 - This wallet is made of cowhide."
   },
   {
     "id": "7",
     "kanji": "小銭",
     "furigana": "こぜに",
     "hanviet": "TIỂU TIỀN",
-    "example": "",
+    "example": "□ 小銭がないので、お札で払います。 - Tôi không có tiền lẻ nên trả bằng tiền giấy. □ 財布が小銭でいっぱいだ。 - Ví của tôi đầy tiền lẻ.",
     "meaning": "Tiền lẻ",
-    "meaning_en": "Small change, coins"
+    "meaning_en": "Small change, coins",
+    "example_en": "□ 小銭がないので、お札で払います。 - I don't have any coins, so I'll pay with a bill. □ 財布が小銭でいっぱいだ。 - My wallet is full of coins."
   },
   {
     "id": "8",
     "kanji": "征服",
     "furigana": "せいふく",
     "hanviet": "CHINH PHỤC",
-    "example": "",
+    "example": "□ 彼はついに富士山を征服した。 - Cuối cùng anh ấy đã chinh phục được núi Phú Sĩ. □ 昔、その国は隣の国に征服された。 - Ngày xưa, đất nước đó đã bị nước láng giềng chinh phục.",
     "meaning": "Chinh phục",
-    "meaning_en": "Conquest; to conquer"
+    "meaning_en": "Conquest; to conquer",
+    "example_en": "□ 彼はついに富士山を征服した。 - He finally conquered Mount Fuji. □ 昔、その国は隣の国に征服された。 - Long ago, that country was conquered by its neighbor."
   },
   {
     "id": "9",
     "kanji": "坂",
     "furigana": "さか",
     "hanviet": "PHẢN",
-    "example": "",
+    "example": "□ この坂を上ると、駅が見えます。 - Đi lên con dốc này sẽ thấy nhà ga. □ 自転車で急な坂を下りた。 - Tôi đạp xe xuống một con dốc đứng.",
     "meaning": "Dốc",
-    "meaning_en": "Slope, hill"
+    "meaning_en": "Slope, hill",
+    "example_en": "□ この坂を上ると、駅が見えます。 - If you go up this slope, you'll see the station. □ 自転車で急な坂を下りた。 - I rode my bike down a steep hill."
   },
   {
     "id": "10",
     "kanji": "判",
     "furigana": "はん",
     "hanviet": "PHÁN",
-    "example": "",
+    "example": "□ ここに判を押してください。 - Xin hãy đóng dấu vào đây. □ 書類に判をもらうのを忘れた。 - Tôi quên xin đóng dấu vào giấy tờ.",
     "meaning": "Con dấu, phán đoán",
-    "meaning_en": "Seal, stamp; judgment"
+    "meaning_en": "Seal, stamp; judgment",
+    "example_en": "□ ここに判を押してください。 - Please put your seal here. □ 書類に判をもらうのを忘れた。 - I forgot to get the document stamped."
   },
   {
     "id": "11",
     "kanji": "渇く",
     "furigana": "かわく",
     "hanviet": "KHÁT",
-    "example": "",
+    "example": "□ 走ったので、のどが渇いた。 - Vì chạy nên tôi khát nước. □ のどが渇いたら、水を飲んでね。 - Nếu khát thì uống nước nhé.",
     "meaning": "Khát",
-    "meaning_en": "To be thirsty, to become dry"
+    "meaning_en": "To be thirsty, to become dry",
+    "example_en": "□ 走ったので、のどが渇いた。 - I'm thirsty because I ran. □ のどが渇いたら、水を飲んでね。 - If you get thirsty, drink some water."
   },
   {
     "id": "12",
     "kanji": "嗅ぐ",
     "furigana": "かぐ",
     "hanviet": "KHỨU",
-    "example": "",
+    "example": "□ 犬がにおいを嗅いでいる。 - Con chó đang ngửi mùi. □ 花の香りを嗅ぐと落ち着く。 - Ngửi hương hoa làm tôi thấy thư thái.",
     "meaning": "Ngửi",
-    "meaning_en": "To smell, to sniff"
+    "meaning_en": "To smell, to sniff",
+    "example_en": "□ 犬がにおいを嗅いでいる。 - The dog is sniffing around. □ 花の香りを嗅ぐと落ち着く。 - Smelling flowers calms me down."
   },
   {
     "id": "13",
     "kanji": "蹴る",
     "furigana": "ける",
     "hanviet": "XÚC",
-    "example": "",
+    "example": "□ 子どもがボールを強く蹴った。 - Đứa trẻ đá mạnh quả bóng. □ ドアを蹴ってはいけません。 - Không được đá vào cửa.",
     "meaning": "Đá",
-    "meaning_en": "To kick"
+    "meaning_en": "To kick",
+    "example_en": "□ 子どもがボールを強く蹴った。 - The child kicked the ball hard. □ ドアを蹴ってはいけません。 - You must not kick the door."
   },
   {
     "id": "14",
     "kanji": "抱く",
     "furigana": "いだく",
     "hanviet": "BÃO",
-    "example": "",
+    "example": "□ 母親が赤ちゃんを抱いている。 - Người mẹ đang bế đứa bé. □ 彼は大きな夢を抱いて上京した。 - Anh ấy lên Tokyo, ôm ấp một giấc mơ lớn.",
     "meaning": "Ôm",
-    "meaning_en": "To embrace, to hold (in one's arms); to harbor (a feeling)"
+    "meaning_en": "To embrace, to hold (in one's arms); to harbor (a feeling)",
+    "example_en": "□ 母親が赤ちゃんを抱いている。 - The mother is holding her baby. □ 彼は大きな夢を抱いて上京した。 - He came to Tokyo harboring a big dream."
   },
   {
     "id": "15",
     "kanji": "数える",
     "furigana": "かぞえる",
     "hanviet": "SỐ",
-    "example": "",
+    "example": "□ 参加者の数を数えてください。 - Hãy đếm số người tham gia. □ 眠れないとき、羊を数える。 - Khi không ngủ được, tôi đếm cừu.",
     "meaning": "Đếm",
-    "meaning_en": "To count"
+    "meaning_en": "To count",
+    "example_en": "□ 参加者の数を数えてください。 - Please count the number of participants. □ 眠れないとき、羊を数える。 - When I can't sleep, I count sheep."
   },
   {
     "id": "16",
     "kanji": "畳む",
     "furigana": "たたむ",
     "hanviet": "ĐIỆP",
-    "example": "",
+    "example": "□ 洗濯物を畳んでおいてね。 - Gấp quần áo giúp mẹ nhé. □ 朝起きたら、布団を畳みます。 - Sáng dậy tôi gấp chăn đệm.",
     "meaning": "Gấp",
-    "meaning_en": "To fold"
+    "meaning_en": "To fold",
+    "example_en": "□ 洗濯物を畳んでおいてね。 - Please fold the laundry. □ 朝起きたら、布団を畳みます。 - When I get up, I fold my futon."
   },
   {
     "id": "17",
     "kanji": "奢る",
     "furigana": "おごる",
     "hanviet": "XA",
-    "example": "",
+    "example": "□ 今日は私が奢りますよ。 - Hôm nay để tôi khao nhé. □ 先輩に晩ご飯を奢ってもらった。 - Tôi được đàn anh mời bữa tối.",
     "meaning": "Chiêu đãi",
-    "meaning_en": "To treat (someone to a meal or drink)"
+    "meaning_en": "To treat (someone to a meal or drink)",
+    "example_en": "□ 今日は私が奢りますよ。 - Today it's my treat. □ 先輩に晩ご飯を奢ってもらった。 - My senior treated me to dinner."
   },
   {
     "id": "18",
     "kanji": "教わる",
     "furigana": "おそわる",
     "hanviet": "GIÁO",
-    "example": "",
+    "example": "□ 祖母に料理を教わった。 - Tôi được bà dạy nấu ăn. □ 先生に教わったことを忘れない。 - Tôi sẽ không quên những gì thầy đã dạy.",
     "meaning": "Được dạy",
-    "meaning_en": "To be taught, to learn (from someone)"
+    "meaning_en": "To be taught, to learn (from someone)",
+    "example_en": "□ 祖母に料理を教わった。 - I learned cooking from my grandmother. □ 先生に教わったことを忘れない。 - I won't forget what my teacher taught me."
   },
   {
     "id": "19",
     "kanji": "捕まる",
     "furigana": "つかまる",
     "hanviet": "BỘ",
-    "example": "",
+    "example": "□ 犯人はすぐに警察に捕まった。 - Thủ phạm nhanh chóng bị cảnh sát bắt. □ 危ないから、手すりにつかまってね。 - Nguy hiểm đấy, hãy bám vào tay vịn nhé.",
     "meaning": "Bị bắt",
-    "meaning_en": "To be caught, to be arrested; to hold on to"
+    "meaning_en": "To be caught, to be arrested; to hold on to",
+    "example_en": "□ 犯人はすぐに警察に捕まった。 - The criminal was soon caught by the police. □ 危ないから、手すりにつかまってね。 - It's dangerous, so hold on to the handrail."
   },
   {
     "id": "20",
     "kanji": "捕まえる",
     "furigana": "つかまえる",
     "hanviet": "BỘ",
-    "example": "",
+    "example": "□ 子どもたちが虫を捕まえた。 - Bọn trẻ đã bắt được côn trùng. □ 駅前でタクシーを捕まえた。 - Tôi bắt được taxi trước nhà ga.",
     "meaning": "Bắt",
-    "meaning_en": "To catch, to seize, to arrest"
+    "meaning_en": "To catch, to seize, to arrest",
+    "example_en": "□ 子どもたちが虫を捕まえた。 - The children caught some insects. □ 駅前でタクシーを捕まえた。 - I caught a taxi in front of the station."
   },
   {
     "id": "21",
     "kanji": "経つ",
     "furigana": "たつ",
     "hanviet": "KINH",
-    "example": "",
+    "example": "□ 日本に来て、もう三年が経った。 - Đã ba năm trôi qua kể từ khi tôi đến Nhật. □ 時間が経つのは本当に早い。 - Thời gian trôi qua thật nhanh.",
     "meaning": "Trải qua",
-    "meaning_en": "To pass (of time), to elapse"
+    "meaning_en": "To pass (of time), to elapse",
+    "example_en": "□ 日本に来て、もう三年が経った。 - Three years have already passed since I came to Japan. □ 時間が経つのは本当に早い。 - Time really flies."
   },
   {
     "id": "22",
     "kanji": "ぶつかる",
     "furigana": "ぶつかる",
     "hanviet": "ĐẢ",
-    "example": "",
+    "example": "□ 自転車が車にぶつかった。 - Chiếc xe đạp va vào ô tô. □ 急いでいて、人にぶつかってしまった。 - Vì vội nên tôi đã va phải người khác.",
     "meaning": "Bị đâm, va chạm",
-    "meaning_en": "To bump into, to collide with"
+    "meaning_en": "To bump into, to collide with",
+    "example_en": "□ 自転車が車にぶつかった。 - The bicycle collided with a car. □ 急いでいて、人にぶつかってしまった。 - I was in a hurry and bumped into someone."
   },
   {
     "id": "23",
     "kanji": "ぶつける",
     "furigana": "ぶつける",
     "hanviet": "",
-    "example": "",
+    "example": "□ 机の角に頭をぶつけた。 - Tôi bị đập đầu vào góc bàn. □ 車を壁にぶつけてしまった。 - Tôi đã đâm xe vào tường.",
     "meaning": "Đâm, va",
-    "meaning_en": "To hit, to bump (something) against"
+    "meaning_en": "To hit, to bump (something) against",
+    "example_en": "□ 机の角に頭をぶつけた。 - I hit my head on the corner of the desk. □ 車を壁にぶつけてしまった。 - I bumped my car into a wall."
   },
   {
     "id": "24",
     "kanji": "こぼれる",
     "furigana": "こぼれる",
     "hanviet": "",
-    "example": "",
+    "example": "□ コップから水がこぼれた。 - Nước tràn ra khỏi cốc. □ うれしくて涙がこぼれた。 - Tôi vui đến trào nước mắt.",
     "meaning": "Tràn ra, tràn",
-    "meaning_en": "To spill over, to overflow"
+    "meaning_en": "To spill over, to overflow",
+    "example_en": "□ コップから水がこぼれた。 - Water spilled from the glass. □ うれしくて涙がこぼれた。 - I was so happy that tears fell."
   },
   {
     "id": "25",
     "kanji": "拭く",
     "furigana": "ふく",
     "hanviet": "THỨC",
-    "example": "",
+    "example": "□ タオルで顔を拭いた。 - Tôi lau mặt bằng khăn. □ 食事の後、テーブルを拭いてください。 - Sau bữa ăn hãy lau bàn.",
     "meaning": "Lau",
-    "meaning_en": "To wipe"
+    "meaning_en": "To wipe",
+    "example_en": "□ タオルで顔を拭いた。 - I wiped my face with a towel. □ 食事の後、テーブルを拭いてください。 - Please wipe the table after the meal."
   },
   {
     "id": "26",
     "kanji": "張る",
     "furigana": "はる",
     "hanviet": "TRƯƠNG",
-    "example": "",
+    "example": "□ 壁にポスターを張った。 - Tôi dán áp phích lên tường. □ 庭にテントを張って遊んだ。 - Chúng tôi dựng lều ngoài vườn để chơi.",
     "meaning": "Dán",
-    "meaning_en": "To stick, to put up (a poster); to stretch"
+    "meaning_en": "To stick, to put up (a poster); to stretch",
+    "example_en": "□ 壁にポスターを張った。 - I put up a poster on the wall. □ 庭にテントを張って遊んだ。 - We pitched a tent in the yard and played."
   },
   {
     "id": "27",
     "kanji": "剥ける",
     "furigana": "むける",
     "hanviet": "BÁC",
-    "example": "",
+    "example": "□ 日焼けで肩の皮が剥けた。 - Da vai tôi bị bong vì cháy nắng. □ このみかんは皮が剥けやすい。 - Quả quýt này dễ bóc vỏ.",
     "meaning": "Bị lột",
-    "meaning_en": "To peel off, to come off (skin, peel)"
+    "meaning_en": "To peel off, to come off (skin, peel)",
+    "example_en": "□ 日焼けで肩の皮が剥けた。 - The skin on my shoulders peeled from sunburn. □ このみかんは皮が剥けやすい。 - This mandarin peels easily."
   },
   {
     "id": "28",
     "kanji": "飾り",
     "furigana": "かざり",
     "hanviet": "SỨC",
-    "example": "",
+    "example": "□ クリスマスの飾りを買いに行った。 - Tôi đi mua đồ trang trí Giáng sinh. □ 彼は名前だけの飾りの社長だ。 - Ông ta chỉ là giám đốc bù nhìn trên danh nghĩa.",
     "meaning": "Trang trí, giả tạo",
-    "meaning_en": "Decoration, ornament; sham, show"
+    "meaning_en": "Decoration, ornament; sham, show",
+    "example_en": "□ クリスマスの飾りを買いに行った。 - I went to buy Christmas decorations. □ 彼は名前だけの飾りの社長だ。 - He is a president in name only."
   },
   {
     "id": "29",
     "kanji": "騒ぎ",
     "furigana": "さわぎ",
     "hanviet": "TAO",
-    "example": "",
+    "example": "□ 外で何か騒ぎが起きているようだ。 - Hình như bên ngoài đang có náo loạn gì đó. □ その事件は大きな騒ぎになった。 - Vụ việc đó đã gây náo động lớn.",
     "meaning": "Sự ồn ào",
-    "meaning_en": "Uproar, commotion"
+    "meaning_en": "Uproar, commotion",
+    "example_en": "□ 外で何か騒ぎが起きているようだ。 - There seems to be some commotion outside. □ その事件は大きな騒ぎになった。 - That incident caused a big uproar."
   },
   {
     "id": "30",
     "kanji": "暮れ",
     "furigana": "くれ",
     "hanviet": "MỘ",
-    "example": "",
+    "example": "□ 日の暮れが早くなってきた。 - Trời đã tối sớm hơn. □ 年の暮れは何かと忙しい。 - Cuối năm thì bận đủ thứ việc.",
     "meaning": "Hoàng hôn, cuối năm",
-    "meaning_en": "Dusk, nightfall; year-end"
+    "meaning_en": "Dusk, nightfall; year-end",
+    "example_en": "□ 日の暮れが早くなってきた。 - It's been getting dark earlier. □ 年の暮れは何かと忙しい。 - The end of the year is busy in many ways."
   },
   {
     "id": "31",
     "kanji": "夢中な",
     "furigana": "むちゅうな",
     "hanviet": "MỘNG TRUNG",
-    "example": "",
+    "example": "□ 弟はゲームに夢中だ。 - Em trai tôi mê trò chơi điện tử. □ 夢中になって本を読んでいた。 - Tôi đã say mê đọc sách.",
     "meaning": "(tính từ) Nghiện, mê",
-    "meaning_en": "(adjective) Absorbed in, crazy about, obsessed"
+    "meaning_en": "(adjective) Absorbed in, crazy about, obsessed",
+    "example_en": "□ 弟はゲームに夢中だ。 - My younger brother is crazy about video games. □ 夢中になって本を読んでいた。 - I was absorbed in reading a book."
   },
   {
     "id": "32",
     "kanji": "退屈な",
     "furigana": "たいくつな",
     "hanviet": "THỐI KHUẤT",
-    "example": "",
+    "example": "□ 雨で外に出られず、退屈な一日だった。 - Mưa không ra ngoài được, một ngày thật buồn chán. □ 授業が退屈で眠くなった。 - Giờ học chán quá nên tôi buồn ngủ.",
     "meaning": "(tính từ) Buồn chán",
-    "meaning_en": "(adjective) Bored, boring"
+    "meaning_en": "(adjective) Bored, boring",
+    "example_en": "□ 雨で外に出られず、退屈な一日だった。 - It rained and I couldn't go out, so it was a boring day. □ 授業が退屈で眠くなった。 - The class was boring and I got sleepy."
   },
   {
     "id": "33",
     "kanji": "健康な",
     "furigana": "けんこうな",
     "hanviet": "KIỆN KHANG",
-    "example": "",
+    "example": "□ 祖父は九十歳でもとても健康だ。 - Ông tôi dù chín mươi tuổi vẫn rất khỏe mạnh. □ 健康な体を作るために運動する。 - Tôi tập thể dục để có cơ thể khỏe mạnh.",
     "meaning": "(tính từ) Khỏe mạnh",
-    "meaning_en": "(adjective) Healthy"
+    "meaning_en": "(adjective) Healthy",
+    "example_en": "□ 祖父は九十歳でもとても健康だ。 - My grandfather is very healthy even at ninety. □ 健康な体を作るために運動する。 - I exercise to build a healthy body."
   },
   {
     "id": "34",
     "kanji": "平気な",
     "furigana": "へいきな",
     "hanviet": "BÌNH KHÍ",
-    "example": "",
+    "example": "□ 彼は叱られても平気な顔をしている。 - Anh ta bị mắng mà mặt vẫn tỉnh bơ. □ 私は辛い料理でも平気です。 - Đồ ăn cay tôi cũng không sao.",
     "meaning": "(tính từ) Bình thản",
-    "meaning_en": "(adjective) Calm, unconcerned, unfazed"
+    "meaning_en": "(adjective) Calm, unconcerned, unfazed",
+    "example_en": "□ 彼は叱られても平気な顔をしている。 - Even when scolded, he looks unbothered. □ 私は辛い料理でも平気です。 - I'm fine with spicy food."
   },
   {
     "id": "35",
     "kanji": "悔しい",
     "furigana": "くやしい",
     "hanviet": "HỐI",
-    "example": "",
+    "example": "□ 試合に負けて、とても悔しい。 - Thua trận nên tôi rất ấm ức. □ 悔しくて涙が出た。 - Tôi tức đến phát khóc.",
     "meaning": "(tính từ) Ân hận, tiếc nuối",
-    "meaning_en": "(adjective) Regrettable, frustrating, vexing"
+    "meaning_en": "(adjective) Regrettable, frustrating, vexing",
+    "example_en": "□ 試合に負けて、とても悔しい。 - I lost the game and it's really frustrating. □ 悔しくて涙が出た。 - I was so frustrated that I cried."
   },
   {
     "id": "36",
     "kanji": "かゆい",
     "furigana": "かゆい",
     "hanviet": "",
-    "example": "",
+    "example": "□ 蚊に刺されて腕がかゆい。 - Bị muỗi đốt nên tay tôi ngứa. □ かゆくても、かいてはいけません。 - Dù ngứa cũng không được gãi.",
     "meaning": "(tính từ) Ngứa",
-    "meaning_en": "(adjective) Itchy"
+    "meaning_en": "(adjective) Itchy",
+    "example_en": "□ 蚊に刺されて腕がかゆい。 - My arm is itchy from a mosquito bite. □ かゆくても、かいてはいけません。 - Even if it itches, don't scratch it."
   },
   {
     "id": "37",
     "kanji": "正直な",
     "furigana": "しょうじきな",
     "hanviet": "CHÍNH TRỰC",
-    "example": "",
+    "example": "□ 正直に話してくれてありがとう。 - Cảm ơn vì đã nói thật với tôi. □ 彼はとても正直な人です。 - Anh ấy là người rất thật thà.",
     "meaning": "(tính từ) Thành thật",
-    "meaning_en": "(adjective) Honest"
+    "meaning_en": "(adjective) Honest",
+    "example_en": "□ 正直に話してくれてありがとう。 - Thank you for telling me honestly. □ 彼はとても正直な人です。 - He is a very honest person."
   },
   {
     "id": "38",
     "kanji": "けちな",
     "furigana": "けちな",
     "hanviet": "",
-    "example": "",
+    "example": "□ 彼はけちなので、何も買ってくれない。 - Anh ta keo kiệt nên chẳng mua cho tôi gì cả. □ そんなけちなことを言わないで。 - Đừng nói những lời keo kiệt như thế.",
     "meaning": "(tính từ) Keo kiệt",
-    "meaning_en": "(adjective) Stingy"
+    "meaning_en": "(adjective) Stingy",
+    "example_en": "□ 彼はけちなので、何も買ってくれない。 - He's stingy, so he never buys me anything. □ そんなけちなことを言わないで。 - Don't be so stingy."
   },
   {
     "id": "39",
     "kanji": "わがまま",
     "furigana": "わがまま",
     "hanviet": "",
-    "example": "",
+    "example": "□ わがままを言わないでください。 - Xin đừng đòi hỏi ích kỷ như vậy. □ あの子はわがままな性格だ。 - Đứa bé đó có tính ích kỷ, bướng bỉnh.",
     "meaning": "(tính từ) Ích kỷ, bảo thủ",
-    "meaning_en": "(adjective) Selfish, self-willed"
+    "meaning_en": "(adjective) Selfish, self-willed",
+    "example_en": "□ わがままを言わないでください。 - Please don't be selfish. □ あの子はわがままな性格だ。 - That child has a selfish personality."
   },
   {
     "id": "40",
     "kanji": "面倒な",
     "furigana": "めんどうな",
     "hanviet": "DIỆN ĐẢO",
-    "example": "",
+    "example": "□ 毎日料理を作るのは面倒だ。 - Ngày nào cũng nấu ăn thật phiền phức. □ 面倒な手続きがやっと終わった。 - Thủ tục phiền phức cuối cùng cũng xong.",
     "meaning": "(tính từ) Phiền phức",
-    "meaning_en": "(adjective) Troublesome, bothersome"
+    "meaning_en": "(adjective) Troublesome, bothersome",
+    "example_en": "□ 毎日料理を作るのは面倒だ。 - Cooking every day is a hassle. □ 面倒な手続きがやっと終わった。 - The troublesome paperwork is finally done."
   },
   {
     "id": "41",
     "kanji": "意外な",
     "furigana": "いがいな",
     "hanviet": "Ý NGOẠI",
-    "example": "",
+    "example": "□ 試合は意外な結果に終わった。 - Trận đấu kết thúc với kết quả bất ngờ. □ 彼が料理上手なのは意外だった。 - Việc anh ấy nấu ăn giỏi thật ngoài dự đoán.",
     "meaning": "(tính từ) Ngạc nhiên, ngoài dự tính",
-    "meaning_en": "(adjective) Surprising, unexpected"
+    "meaning_en": "(adjective) Surprising, unexpected",
+    "example_en": "□ 試合は意外な結果に終わった。 - The game ended with a surprising result. □ 彼が料理上手なのは意外だった。 - It was unexpected that he was a good cook."
   },
   {
     "id": "42",
     "kanji": "派手な",
     "furigana": "はでな",
     "hanviet": "PHÁI THỦ",
-    "example": "",
+    "example": "□ 彼女はいつも派手な服を着ている。 - Cô ấy lúc nào cũng mặc quần áo lòe loẹt. □ 結婚式を派手にやりたくない。 - Tôi không muốn tổ chức đám cưới linh đình.",
     "meaning": "(tính từ) Lòe loẹt, bảnh",
-    "meaning_en": "(adjective) Flashy, showy, gaudy"
+    "meaning_en": "(adjective) Flashy, showy, gaudy",
+    "example_en": "□ 彼女はいつも派手な服を着ている。 - She always wears flashy clothes. □ 結婚式を派手にやりたくない。 - I don't want a showy wedding."
   },
   {
     "id": "43",
     "kanji": "地味な",
-    "furigana": "じみ h",
+    "furigana": "じみな",
     "hanviet": "ĐỊA Ý",
-    "example": "",
+    "example": "□ 面接には地味な服で行きます。 - Tôi mặc đồ giản dị khi đi phỏng vấn. □ 彼は地味だが、まじめに働く。 - Anh ấy giản dị nhưng làm việc chăm chỉ.",
     "meaning": "(tính từ) Giản dị",
-    "meaning_en": "(adjective) Plain, simple, subdued"
+    "meaning_en": "(adjective) Plain, simple, subdued",
+    "example_en": "□ 面接には地味な服で行きます。 - I'll wear plain clothes to the interview. □ 彼は地味だが、まじめに働く。 - He's low-key, but he works diligently."
   },
   {
     "id": "44",
     "kanji": "ましな",
     "furigana": "ましな",
     "hanviet": "",
-    "example": "",
+    "example": "□ 昨日よりは少しましになった。 - So với hôm qua thì đỡ hơn một chút. □ 何もしないよりはましだ。 - Còn hơn là không làm gì.",
     "meaning": "(tính từ) Tốt hơn, đỡ hơn",
-    "meaning_en": "(adjective) Better, preferable, less bad"
+    "meaning_en": "(adjective) Better, preferable, less bad",
+    "example_en": "□ 昨日よりは少しましになった。 - It's a little better than yesterday. □ 何もしないよりはましだ。 - It's better than doing nothing."
   },
   {
     "id": "45",
     "kanji": "（お）詫び",
     "furigana": "（お）わび",
     "hanviet": "SÁ",
-    "example": "",
+    "example": "□ 遅れたことについてお詫びします。 - Tôi xin lỗi vì đã đến muộn. □ お詫びの手紙を書きました。 - Tôi đã viết thư xin lỗi.",
     "meaning": "Lời xin lỗi",
-    "meaning_en": "Apology"
+    "meaning_en": "Apology",
+    "example_en": "□ 遅れたことについてお詫びします。 - I apologize for being late. □ お詫びの手紙を書きました。 - I wrote a letter of apology."
   },
   {
     "id": "46",
     "kanji": "握手",
     "furigana": "あくしゅ",
     "hanviet": "ÁC THỦ",
-    "example": "",
+    "example": "□ 試合の後、選手たちは握手した。 - Sau trận đấu, các cầu thủ bắt tay nhau. □ 初めて会った人と握手をした。 - Tôi bắt tay người lần đầu gặp.",
     "meaning": "Bắt tay",
-    "meaning_en": "Handshake"
+    "meaning_en": "Handshake",
+    "example_en": "□ 試合の後、選手たちは握手した。 - After the game, the players shook hands. □ 初めて会った人と握手をした。 - I shook hands with someone I met for the first time."
   },
   {
     "id": "47",
     "kanji": "いたずら",
     "furigana": "いたずら",
     "hanviet": "",
-    "example": "",
+    "example": "□ 子どものいたずらに困っている。 - Tôi đang khổ vì trò nghịch ngợm của bọn trẻ. □ いたずら電話がかかってきた。 - Có cuộc điện thoại quấy rối gọi đến.",
     "meaning": "Nghịch ngợm",
-    "meaning_en": "Mischief, prank"
+    "meaning_en": "Mischief, prank",
+    "example_en": "□ 子どものいたずらに困っている。 - I'm troubled by the children's mischief. □ いたずら電話がかかってきた。 - I got a prank call."
   },
   {
     "id": "48",
     "kanji": "節約",
     "furigana": "せつやく",
     "hanviet": "TIẾT ƯỚC",
-    "example": "",
+    "example": "□ お金を節約するために弁当を作る。 - Tôi làm cơm hộp để tiết kiệm tiền. □ 電気を節約しましょう。 - Chúng ta hãy tiết kiệm điện.",
     "meaning": "Tiết kiệm",
-    "meaning_en": "Saving, economizing"
+    "meaning_en": "Saving, economizing",
+    "example_en": "□ お金を節約するために弁当を作る。 - I make my own lunch to save money. □ 電気を節約しましょう。 - Let's save electricity."
   },
   {
     "id": "49",
     "kanji": "反省",
     "furigana": "はんせい",
     "hanviet": "PHẢN TỈNH",
-    "example": "",
+    "example": "□ 自分の失敗を深く反省している。 - Tôi đang tự kiểm điểm sâu sắc về thất bại của mình. □ 試合の後、チームで反省会をした。 - Sau trận đấu, cả đội họp rút kinh nghiệm.",
     "meaning": "Kiểm điểm",
-    "meaning_en": "Reflection, self-examination"
+    "meaning_en": "Reflection, self-examination",
+    "example_en": "□ 自分の失敗を深く反省している。 - I'm deeply reflecting on my mistake. □ 試合の後、チームで反省会をした。 - After the game, the team held a review meeting."
   },
   {
     "id": "50",
     "kanji": "発達",
     "furigana": "はったつ",
     "hanviet": "PHÁT ĐẠT",
-    "example": "",
+    "example": "□ 技術の発達で生活が便利になった。 - Nhờ sự phát triển của công nghệ, cuộc sống trở nên tiện lợi. □ 子どもの心の発達はとても大切だ。 - Sự phát triển tâm lý của trẻ em rất quan trọng.",
     "meaning": "Phát triển",
-    "meaning_en": "Development, growth"
+    "meaning_en": "Development, growth",
+    "example_en": "□ 技術の発達で生活が便利になった。 - Life became convenient thanks to technological development. □ 子どもの心の発達はとても大切だ。 - Children's emotional development is very important."
   },
   {
     "id": "51",
     "kanji": "出場",
     "furigana": "しゅつじょう",
     "hanviet": "XUẤT TRƯỜNG",
-    "example": "",
+    "example": "□ 兄はマラソン大会に出場した。 - Anh trai tôi đã tham gia giải marathon. □ 私たちのチームは全国大会への出場が決まった。 - Đội chúng tôi đã giành quyền tham dự giải toàn quốc.",
     "meaning": "Ra mắt, trình diễn, tham dự",
-    "meaning_en": "Participation, appearing (in a competition or performance)"
+    "meaning_en": "Participation, appearing (in a competition or performance)",
+    "example_en": "□ 兄はマラソン大会に出場した。 - My older brother took part in a marathon. □ 私たちのチームは全国大会への出場が決まった。 - Our team qualified for the national tournament."
   },
   {
     "id": "52",
     "kanji": "活躍",
     "furigana": "かつやく",
     "hanviet": "HOẠT DƯỢC",
-    "example": "",
+    "example": "□ 彼は海外で活躍している。 - Anh ấy đang hoạt động thành công ở nước ngoài. □ 新人選手の活躍でチームが勝った。 - Nhờ màn thể hiện của cầu thủ mới, đội đã thắng.",
     "meaning": "Hoạt động",
-    "meaning_en": "Active role, success, activity"
+    "meaning_en": "Active role, success, activity",
+    "example_en": "□ 彼は海外で活躍している。 - He is doing great work overseas. □ 新人選手の活躍でチームが勝った。 - The team won thanks to the rookie's performance."
   },
   {
     "id": "53",
     "kanji": "競争",
     "furigana": "きょうそう",
     "hanviet": "CẠNH TRANH",
-    "example": "",
+    "example": "□ この業界は競争が激しい。 - Ngành này cạnh tranh rất khốc liệt. □ 兄と競争して宿題をした。 - Tôi thi đua với anh trai để làm bài tập.",
     "meaning": "Cạnh tranh",
-    "meaning_en": "Competition"
+    "meaning_en": "Competition",
+    "example_en": "□ この業界は競争が激しい。 - Competition in this industry is fierce. □ 兄と競争して宿題をした。 - I raced my brother to finish our homework."
   },
   {
     "id": "54",
     "kanji": "応援",
     "furigana": "おうえん",
     "hanviet": "ỨNG VIỆN",
-    "example": "",
+    "example": "□ みんなでチームを応援しよう。 - Mọi người hãy cùng cổ vũ cho đội. □ 家族の応援のおかげで頑張れた。 - Nhờ gia đình ủng hộ mà tôi đã cố gắng được.",
     "meaning": "Cổ vũ",
-    "meaning_en": "Support, cheering"
+    "meaning_en": "Support, cheering",
+    "example_en": "□ みんなでチームを応援しよう。 - Let's all cheer for the team. □ 家族の応援のおかげで頑張れた。 - I was able to keep going thanks to my family's support."
   },
   {
     "id": "55",
     "kanji": "拍手",
     "furigana": "はくしゅ",
     "hanviet": "PHÁCH THỦ",
-    "example": "",
+    "example": "□ 演奏が終わると、大きな拍手が起きた。 - Buổi biểu diễn kết thúc, tiếng vỗ tay vang lên rầm rộ. □ みんなで彼に拍手を送った。 - Mọi người cùng vỗ tay tán thưởng anh ấy.",
     "meaning": "Vỗ tay",
-    "meaning_en": "Applause, clapping"
+    "meaning_en": "Applause, clapping",
+    "example_en": "□ 演奏が終わると、大きな拍手が起きた。 - When the performance ended, there was loud applause. □ みんなで彼に拍手を送った。 - Everyone gave him a round of applause."
   },
   {
     "id": "56",
     "kanji": "噂",
     "furigana": "うわさ",
     "hanviet": "ĐỒN",
-    "example": "",
+    "example": "□ 二人が結婚するという噂を聞いた。 - Tôi nghe đồn hai người họ sắp cưới. □ 噂を信じてはいけない。 - Không nên tin lời đồn.",
     "meaning": "Lời đồn",
-    "meaning_en": "Rumor"
+    "meaning_en": "Rumor",
+    "example_en": "□ 二人が結婚するという噂を聞いた。 - I heard a rumor that the two are getting married. □ 噂を信じてはいけない。 - You shouldn't believe rumors."
   },
   {
     "id": "57",
     "kanji": "流行",
     "furigana": "りゅうこう",
     "hanviet": "LƯU HÀNH",
-    "example": "",
+    "example": "□ 今年はこの色が流行している。 - Năm nay màu này đang thịnh hành. □ 冬はかぜが流行しやすい。 - Mùa đông cảm cúm dễ lây lan.",
     "meaning": "Thịnh hành, lưu hành",
-    "meaning_en": "Fashion, trend, popularity; epidemic"
+    "meaning_en": "Fashion, trend, popularity; epidemic",
+    "example_en": "□ 今年はこの色が流行している。 - This color is in fashion this year. □ 冬はかぜが流行しやすい。 - Colds tend to spread in winter."
   },
   {
     "id": "58",
     "kanji": "宣伝",
     "furigana": "せんでん",
     "hanviet": "TUYÊN TRUYỀN",
-    "example": "",
+    "example": "□ 新商品をテレビで宣伝する。 - Quảng bá sản phẩm mới trên tivi. □ 友達がお店の宣伝を手伝ってくれた。 - Bạn tôi đã giúp quảng bá cho cửa hàng.",
     "meaning": "Tuyên truyền",
-    "meaning_en": "Advertising, publicity, promotion"
+    "meaning_en": "Advertising, publicity, promotion",
+    "example_en": "□ 新商品をテレビで宣伝する。 - They advertise the new product on TV. □ 友達がお店の宣伝を手伝ってくれた。 - My friend helped promote the shop."
   },
   {
     "id": "59",
     "kanji": "広告",
     "furigana": "こうこく",
     "hanviet": "QUẢNG CÁO",
-    "example": "",
+    "example": "□ 新聞の広告を見て応募した。 - Tôi xem quảng cáo trên báo rồi nộp đơn. □ 駅には広告がたくさんある。 - Ở nhà ga có rất nhiều quảng cáo.",
     "meaning": "Quảng cáo",
-    "meaning_en": "Advertisement"
+    "meaning_en": "Advertisement",
+    "example_en": "□ 新聞の広告を見て応募した。 - I saw an ad in the newspaper and applied. □ 駅には広告がたくさんある。 - There are many advertisements at the station."
   },
   {
     "id": "60",
     "kanji": "衝突",
     "furigana": "しょうとつ",
     "hanviet": "XUNG ĐỘT",
-    "example": "",
+    "example": "□ 交差点で車とバスが衝突した。 - Ô tô và xe buýt va chạm ở ngã tư. □ 会議で二人の意見が衝突した。 - Ý kiến của hai người xung đột trong cuộc họp.",
     "meaning": "Xung đột",
-    "meaning_en": "Collision, conflict"
+    "meaning_en": "Collision, conflict",
+    "example_en": "□ 交差点で車とバスが衝突した。 - A car and a bus collided at the intersection. □ 会議で二人の意見が衝突した。 - Their opinions clashed at the meeting."
   },
   {
     "id": "61",
     "kanji": "被害",
     "furigana": "ひがい",
     "hanviet": "BỊ HẠI",
-    "example": "",
+    "example": "□ 台風で大きな被害が出た。 - Cơn bão đã gây thiệt hại lớn. □ 詐欺の被害にあった。 - Tôi đã bị lừa đảo.",
     "meaning": "Thiệt hại",
-    "meaning_en": "Damage"
+    "meaning_en": "Damage",
+    "example_en": "□ 台風で大きな被害が出た。 - The typhoon caused great damage. □ 詐欺の被害にあった。 - I fell victim to a scam."
   },
   {
     "id": "62",
     "kanji": "故障",
     "furigana": "こしょう",
     "hanviet": "CỐ CHƯƠNG",
-    "example": "",
+    "example": "□ エアコンが故障してしまった。 - Máy điều hòa bị hỏng rồi. □ 電車が故障で止まっている。 - Tàu điện đang dừng vì sự cố.",
     "meaning": "Hỏng hóc",
-    "meaning_en": "Breakdown, malfunction"
+    "meaning_en": "Breakdown, malfunction",
+    "example_en": "□ エアコンが故障してしまった。 - The air conditioner broke down. □ 電車が故障で止まっている。 - The train has stopped due to a breakdown."
   },
   {
     "id": "63",
     "kanji": "興奮",
     "furigana": "こうふん",
     "hanviet": "HƯNG PHẤN",
-    "example": "",
+    "example": "□ 試合を見て、みんな興奮していた。 - Xem trận đấu, ai cũng phấn khích. □ 興奮して夜眠れなかった。 - Tôi hồi hộp quá nên đêm không ngủ được.",
     "meaning": "Hưng phấn",
-    "meaning_en": "Excitement"
+    "meaning_en": "Excitement",
+    "example_en": "□ 試合を見て、みんな興奮していた。 - Everyone was excited watching the game. □ 興奮して夜眠れなかった。 - I was so excited that I couldn't sleep."
   },
   {
     "id": "64",
     "kanji": "研究",
     "furigana": "けんきゅう",
     "hanviet": "NGHIÊN CỨU",
-    "example": "",
+    "example": "□ 大学で日本の歴史を研究している。 - Tôi đang nghiên cứu lịch sử Nhật Bản ở đại học. □ 彼の研究は世界で認められた。 - Nghiên cứu của anh ấy được thế giới công nhận.",
     "meaning": "Nghiên cứu",
-    "meaning_en": "Research"
+    "meaning_en": "Research",
+    "example_en": "□ 大学で日本の歴史を研究している。 - I'm researching Japanese history at university. □ 彼の研究は世界で認められた。 - His research was recognized worldwide."
   },
   {
     "id": "65",
     "kanji": "解決",
     "furigana": "かいけつ",
     "hanviet": "GIẢI QUYẾT",
-    "example": "",
+    "example": "□ 話し合いで問題を解決した。 - Chúng tôi đã giải quyết vấn đề bằng cách thảo luận. □ この事件はまだ解決していない。 - Vụ án này vẫn chưa được giải quyết.",
     "meaning": "Giải quyết",
-    "meaning_en": "Solution, resolution"
+    "meaning_en": "Solution, resolution",
+    "example_en": "□ 話し合いで問題を解決した。 - We solved the problem by talking it over. □ この事件はまだ解決していない。 - This case hasn't been solved yet."
   },
   {
     "id": "66",
     "kanji": "団体",
     "furigana": "だんたい",
     "hanviet": "ĐOÀN THỂ",
-    "example": "",
+    "example": "□ 団体で旅行すると安くなる。 - Đi du lịch theo đoàn sẽ rẻ hơn. □ 彼はボランティア団体で働いている。 - Anh ấy làm việc ở một tổ chức tình nguyện.",
     "meaning": "Đoàn thể",
-    "meaning_en": "Group, organization"
+    "meaning_en": "Group, organization",
+    "example_en": "□ 団体で旅行すると安くなる。 - Traveling as a group is cheaper. □ 彼はボランティア団体で働いている。 - He works for a volunteer organization."
   },
   {
     "id": "67",
     "kanji": "題名",
     "furigana": "だいめい",
     "hanviet": "ĐỀ DANH",
-    "example": "",
+    "example": "□ その映画の題名を忘れてしまった。 - Tôi quên mất tên bộ phim đó rồi. □ 作文に題名をつけてください。 - Hãy đặt tiêu đề cho bài văn.",
     "meaning": "Nhan đề, tiêu đề",
-    "meaning_en": "Title (of a work)"
+    "meaning_en": "Title (of a work)",
+    "example_en": "□ その映画の題名を忘れてしまった。 - I forgot the title of that movie. □ 作文に題名をつけてください。 - Please give your essay a title."
   },
   {
     "id": "68",
     "kanji": "くじ",
     "furigana": "くじ",
     "hanviet": "",
-    "example": "",
+    "example": "□ 席はくじで決めましょう。 - Chúng ta hãy rút thăm để chọn chỗ ngồi. □ くじで一等が当たった。 - Tôi trúng giải nhất xổ số.",
     "meaning": "Rút thăm, xổ số",
-    "meaning_en": "Lottery, drawing lots"
+    "meaning_en": "Lottery, drawing lots",
+    "example_en": "□ 席はくじで決めましょう。 - Let's decide the seats by drawing lots. □ くじで一等が当たった。 - I won first prize in the lottery."
   },
   {
     "id": "69",
     "kanji": "辺り",
     "furigana": "あたり",
     "hanviet": "BIÊN",
-    "example": "",
+    "example": "□ この辺りに郵便局はありますか。 - Quanh đây có bưu điện không? □ 辺りが急に暗くなった。 - Xung quanh bỗng tối sầm lại.",
     "meaning": "Vùng lân cận",
-    "meaning_en": "Vicinity, area"
+    "meaning_en": "Vicinity, area",
+    "example_en": "□ この辺りに郵便局はありますか。 - Is there a post office around here? □ 辺りが急に暗くなった。 - It suddenly got dark all around."
   },
   {
     "id": "70",
     "kanji": "幅",
     "furigana": "はば",
     "hanviet": "BỨC",
-    "example": "",
+    "example": "□ この道は幅が狭い。 - Con đường này hẹp. □ 机の幅を測ってください。 - Hãy đo chiều rộng của cái bàn.",
     "meaning": "Chiều rộng",
-    "meaning_en": "Width"
+    "meaning_en": "Width",
+    "example_en": "□ この道は幅が狭い。 - This road is narrow. □ 机の幅を測ってください。 - Please measure the width of the desk."
   },
   {
     "id": "71",
     "kanji": "範囲",
     "furigana": "はんい",
     "hanviet": "PHẠM VI",
-    "example": "",
+    "example": "□ 試験の範囲を教えてください。 - Xin cho biết phạm vi thi. □ できる範囲で手伝います。 - Tôi sẽ giúp trong khả năng có thể.",
     "meaning": "Phạm vi",
-    "meaning_en": "Range, scope"
+    "meaning_en": "Range, scope",
+    "example_en": "□ 試験の範囲を教えてください。 - Please tell me what the exam covers. □ できる範囲で手伝います。 - I'll help as much as I can."
   },
   {
     "id": "72",
     "kanji": "中身",
     "furigana": "なかみ",
     "hanviet": "TRUNG THÂN",
-    "example": "",
+    "example": "□ 箱の中身は何ですか。 - Bên trong hộp là gì vậy? □ この本は中身がとても面白い。 - Nội dung cuốn sách này rất thú vị.",
     "meaning": "Bên trong, nội dung",
-    "meaning_en": "Contents, inside"
+    "meaning_en": "Contents, inside",
+    "example_en": "□ 箱の中身は何ですか。 - What's inside the box? □ この本は中身がとても面白い。 - The content of this book is very interesting."
   },
   {
     "id": "73",
     "kanji": "特徴",
     "furigana": "とくちょう",
     "hanviet": "ĐẶC TRƯNG",
-    "example": "",
+    "example": "□ この車の特徴は燃費がいいことだ。 - Đặc điểm của chiếc xe này là tiết kiệm nhiên liệu. □ 犯人の特徴を教えてください。 - Hãy cho biết đặc điểm nhận dạng của thủ phạm.",
     "meaning": "Đặc trưng",
-    "meaning_en": "Characteristic, feature"
+    "meaning_en": "Characteristic, feature",
+    "example_en": "□ この車の特徴は燃費がいいことだ。 - This car's feature is its good fuel economy. □ 犯人の特徴を教えてください。 - Please describe the criminal's features."
   },
   {
     "id": "74",
     "kanji": "偽",
-    "furigana": "nise / ngụy",
+    "furigana": "にせ",
     "hanviet": "NGỤY",
-    "example": "",
+    "example": "□ このバッグは偽物だった。 - Chiếc túi này là hàng giả. □ 偽のお札が見つかった。 - Người ta đã phát hiện tiền giả.",
     "meaning": "Bắt chước, hàng giả",
-    "meaning_en": "Imitation, fake, counterfeit"
+    "meaning_en": "Imitation, fake, counterfeit",
+    "example_en": "□ このバッグは偽物だった。 - This bag was a fake. □ 偽のお札が見つかった。 - Counterfeit bills were found."
   },
   {
     "id": "75",
     "kanji": "別",
     "furigana": "べつ",
     "hanviet": "BIỆT",
-    "example": "",
+    "example": "□ 別の色はありますか。 - Có màu khác không? □ ごみは別々に捨ててください。 - Hãy vứt rác riêng ra.",
     "meaning": "Khác, riêng biệt",
-    "meaning_en": "Different, separate"
+    "meaning_en": "Different, separate",
+    "example_en": "□ 別の色はありますか。 - Do you have another color? □ ごみは別々に捨ててください。 - Please throw away the garbage separately."
   },
   {
     "id": "76",
     "kanji": "国籍",
     "furigana": "こくせき",
     "hanviet": "QUỐC TỊCH",
-    "example": "",
+    "example": "□ 彼の国籍はベトナムです。 - Anh ấy mang quốc tịch Việt Nam. □ 書類に国籍を書いてください。 - Hãy ghi quốc tịch vào giấy tờ.",
     "meaning": "Quốc tịch",
-    "meaning_en": "Nationality"
+    "meaning_en": "Nationality",
+    "example_en": "□ 彼の国籍はベトナムです。 - His nationality is Vietnamese. □ 書類に国籍を書いてください。 - Please write your nationality on the form."
   },
   {
     "id": "77",
     "kanji": "東洋",
     "furigana": "とうよう",
     "hanviet": "ĐÔNG DƯƠNG",
-    "example": "",
+    "example": "□ 東洋の文化に興味があります。 - Tôi quan tâm đến văn hóa phương Đông. □ 東洋医学を勉強している。 - Tôi đang học y học phương Đông.",
     "meaning": "Đông dương, phương Đông",
-    "meaning_en": "The Orient, the East"
+    "meaning_en": "The Orient, the East",
+    "example_en": "□ 東洋の文化に興味があります。 - I'm interested in Eastern culture. □ 東洋医学を勉強している。 - I'm studying Oriental medicine."
   },
   {
     "id": "78",
     "kanji": "西洋",
     "furigana": "せいよう",
     "hanviet": "TÂY DƯƠNG",
-    "example": "",
+    "example": "□ 明治時代に西洋の文化が入ってきた。 - Văn hóa phương Tây du nhập vào thời Minh Trị. □ 西洋料理のレストランに行った。 - Tôi đã đi nhà hàng món Âu.",
     "meaning": "Tây dương, phương Tây",
-    "meaning_en": "The West, the Occident"
+    "meaning_en": "The West, the Occident",
+    "example_en": "□ 明治時代に西洋の文化が入ってきた。 - Western culture came in during the Meiji era. □ 西洋料理のレストランに行った。 - I went to a Western-style restaurant."
   },
   {
     "id": "79",
     "kanji": "宗教",
     "furigana": "しゅうきょう",
     "hanviet": "TÔN GIÁO",
-    "example": "",
+    "example": "□ 国によって宗教が違う。 - Tôn giáo khác nhau tùy theo quốc gia. □ 彼は宗教について研究している。 - Anh ấy nghiên cứu về tôn giáo.",
     "meaning": "Tôn giáo",
-    "meaning_en": "Religion"
+    "meaning_en": "Religion",
+    "example_en": "□ 国によって宗教が違う。 - Religion differs from country to country. □ 彼は宗教について研究している。 - He researches religion."
   },
   {
     "id": "80",
     "kanji": "つかむ",
     "furigana": "つかむ",
     "hanviet": "",
-    "example": "",
+    "example": "□ 落ちそうになって、ロープをつかんだ。 - Suýt ngã nên tôi chộp lấy sợi dây. □ 話の要点をつかむのは難しい。 - Nắm bắt ý chính câu chuyện thật khó.",
     "meaning": "Tóm, chộp, nắm bắt",
-    "meaning_en": "To grab, to seize, to grasp"
+    "meaning_en": "To grab, to seize, to grasp",
+    "example_en": "□ 落ちそうになって、ロープをつかんだ。 - I almost fell, so I grabbed the rope. □ 話の要点をつかむのは難しい。 - It's hard to grasp the main point of the story."
   },
   {
     "id": "81",
     "kanji": "握る",
     "furigana": "にぎる",
     "hanviet": "ÁC",
-    "example": "",
+    "example": "□ 子どもが母親の手を握った。 - Đứa trẻ nắm tay mẹ. □ ハンドルをしっかり握ってください。 - Hãy nắm chặt tay lái.",
     "meaning": "Nắm, túm",
-    "meaning_en": "To grip, to grasp, to clasp"
+    "meaning_en": "To grip, to grasp, to clasp",
+    "example_en": "□ 子どもが母親の手を握った。 - The child held his mother's hand. □ ハンドルをしっかり握ってください。 - Please grip the steering wheel firmly."
   },
   {
     "id": "82",
     "kanji": "押さえる",
     "furigana": "おさえる",
     "hanviet": "ÁP",
-    "example": "",
+    "example": "□ 傷口をタオルで押さえた。 - Tôi dùng khăn đè lên vết thương. □ 大事なポイントを押さえておこう。 - Hãy nắm vững những điểm quan trọng.",
     "meaning": "Giữ, nắm bắt",
-    "meaning_en": "To hold down, to press; to grasp (a point)"
+    "meaning_en": "To hold down, to press; to grasp (a point)",
+    "example_en": "□ 傷口をタオルで押さえた。 - I pressed a towel against the wound. □ 大事なポイントを押さえておこう。 - Let's make sure we grasp the key points."
   },
   {
     "id": "83",
     "kanji": "譲る",
     "furigana": "ゆずる",
     "hanviet": "NHƯỢNG",
-    "example": "",
+    "example": "□ 電車でお年寄りに席を譲った。 - Tôi nhường ghế cho người già trên tàu. □ 父は店を息子に譲った。 - Bố tôi đã nhượng lại cửa hàng cho con trai.",
     "meaning": "Nhường, nhượng lại",
-    "meaning_en": "To give up (one's seat), to yield; to hand over"
+    "meaning_en": "To give up (one's seat), to yield; to hand over",
+    "example_en": "□ 電車でお年寄りに席を譲った。 - I gave my seat to an elderly person on the train. □ 父は店を息子に譲った。 - My father handed the shop over to his son."
   },
   {
     "id": "84",
     "kanji": "だます",
     "furigana": "だます",
     "hanviet": "",
-    "example": "",
+    "example": "□ お年寄りをだます事件が増えている。 - Những vụ lừa người già đang gia tăng. □ 友達にだまされて悲しかった。 - Bị bạn lừa, tôi rất buồn.",
     "meaning": "Lừa, lừa gạt",
-    "meaning_en": "To deceive, to trick"
+    "meaning_en": "To deceive, to trick",
+    "example_en": "□ お年寄りをだます事件が増えている。 - Cases of scamming elderly people are increasing. □ 友達にだまされて悲しかった。 - I was sad that my friend tricked me."
   },
   {
     "id": "85",
     "kanji": "盗む",
     "furigana": "ぬすむ",
     "hanviet": "ĐẠO",
-    "example": "",
+    "example": "□ 電車の中で財布を盗まれた。 - Tôi bị trộm ví trên tàu. □ 人の物を盗んではいけない。 - Không được ăn trộm đồ của người khác.",
     "meaning": "Ăn cắp, trộm",
-    "meaning_en": "To steal"
+    "meaning_en": "To steal",
+    "example_en": "□ 電車の中で財布を盗まれた。 - My wallet was stolen on the train. □ 人の物を盗んではいけない。 - You must not steal other people's things."
   },
   {
     "id": "86",
     "kanji": "刺さる",
     "furigana": "ささる",
     "hanviet": "THỨ",
-    "example": "",
+    "example": "□ 指にとげが刺さった。 - Tôi bị dằm đâm vào ngón tay. □ 魚の骨がのどに刺さった。 - Tôi bị hóc xương cá.",
     "meaning": "Mắc, hóc, đâm vào",
-    "meaning_en": "To stick in, to get stuck, to pierce"
+    "meaning_en": "To stick in, to get stuck, to pierce",
+    "example_en": "□ 指にとげが刺さった。 - I got a splinter in my finger. □ 魚の骨がのどに刺さった。 - A fish bone got stuck in my throat."
   },
   {
     "id": "87",
     "kanji": "振る",
     "furigana": "ふる",
     "hanviet": "CHẤN",
-    "example": "",
+    "example": "□ 駅で友達に手を振った。 - Tôi vẫy tay chào bạn ở nhà ga. □ 彼女に振られて落ち込んでいる。 - Tôi bị bạn gái đá nên đang buồn.",
     "meaning": "Vẫy, lắc, rắc, phân công, đá (người yêu)",
-    "meaning_en": "To wave, to shake, to sprinkle; to assign; to dump (a lover)"
+    "meaning_en": "To wave, to shake, to sprinkle; to assign; to dump (a lover)",
+    "example_en": "□ 駅で友達に手を振った。 - I waved to my friend at the station. □ 彼女に振られて落ち込んでいる。 - I'm depressed because my girlfriend dumped me."
   },
   {
     "id": "88",
     "kanji": "めくる",
     "furigana": "めくる",
     "hanviet": "",
-    "example": "",
+    "example": "□ 本のページをゆっくりめくった。 - Tôi chậm rãi lật trang sách. □ カレンダーをめくると、もう十二月だった。 - Lật lịch ra thì đã là tháng mười hai rồi.",
     "meaning": "Lật (trang sách)",
-    "meaning_en": "To turn over (pages)"
+    "meaning_en": "To turn over (pages)",
+    "example_en": "□ 本のページをゆっくりめくった。 - I slowly turned the pages of the book. □ カレンダーをめくると、もう十二月だった。 - When I turned the calendar page, it was already December."
   },
   {
     "id": "89",
     "kanji": "試す",
     "furigana": "ためす",
     "hanviet": "THÍ",
-    "example": "",
+    "example": "□ 新しい方法を試してみましょう。 - Hãy thử phương pháp mới xem sao. □ この服が合うかどうか試してもいいですか。 - Tôi có thể thử xem bộ đồ này có vừa không?",
     "meaning": "Thử nghiệm, thử",
-    "meaning_en": "To test, to try out"
+    "meaning_en": "To test, to try out",
+    "example_en": "□ 新しい方法を試してみましょう。 - Let's try out the new method. □ この服が合うかどうか試してもいいですか。 - May I try this on to see if it fits?"
   },
   {
     "id": "90",
     "kanji": "繰り返す",
     "furigana": "くりかえす",
     "hanviet": "SÀO PHẢN",
-    "example": "",
+    "example": "□ 同じ間違いを繰り返さないでください。 - Xin đừng lặp lại cùng một lỗi sai. □ 先生の言葉を何度も繰り返して練習した。 - Tôi đã luyện tập bằng cách lặp lại lời thầy giáo nhiều lần.",
     "meaning": "Lặp lại",
-    "meaning_en": "To repeat"
+    "meaning_en": "To repeat",
+    "example_en": "□ 同じ間違いを繰り返さないでください。 - Please don't repeat the same mistake. □ 先生の言葉を何度も繰り返して練習した。 - I practiced by repeating the teacher's words many times."
   },
   {
     "id": "91",
     "kanji": "生える",
     "furigana": "はえる",
     "hanviet": "SINH",
-    "example": "",
+    "example": "□ 庭に草がたくさん生えている。 - Trong vườn cỏ mọc rất nhiều. □ 赤ちゃんに歯が生えてきた。 - Em bé đã bắt đầu mọc răng.",
     "meaning": "Mọc, nảy nở",
-    "meaning_en": "To grow, to sprout (hair, grass, teeth)"
+    "meaning_en": "To grow, to sprout (hair, grass, teeth)",
+    "example_en": "□ 庭に草がたくさん生えている。 - A lot of grass is growing in the garden. □ 赤ちゃんに歯が生えてきた。 - The baby has started to grow teeth."
   },
   {
     "id": "92",
     "kanji": "生やす",
     "furigana": "はやす",
     "hanviet": "SINH",
-    "example": "",
+    "example": "□ 父はひげを生やしている。 - Bố tôi để râu. □ 兄は最近ひげを生やし始めた。 - Gần đây anh trai tôi bắt đầu để râu.",
     "meaning": "Nuôi, trồng (râu, tóc)",
-    "meaning_en": "To grow (a beard, hair), to let grow"
+    "meaning_en": "To grow (a beard, hair), to let grow",
+    "example_en": "□ 父はひげを生やしている。 - My father has grown a beard. □ 兄は最近ひげを生やし始めた。 - My older brother recently started growing a beard."
   },
   {
     "id": "93",
     "kanji": "揺れる",
     "furigana": "ゆれる",
     "hanviet": "DAO",
-    "example": "",
+    "example": "□ 地震で家が大きく揺れた。 - Nhà rung lắc mạnh vì động đất. □ 彼女の気持ちはまだ揺れている。 - Tâm trạng cô ấy vẫn còn đang dao động.",
     "meaning": "Rung lắc, dao động",
-    "meaning_en": "To shake, to sway, to waver"
+    "meaning_en": "To shake, to sway, to waver",
+    "example_en": "□ 地震で家が大きく揺れた。 - The house shook violently in the earthquake. □ 彼女の気持ちはまだ揺れている。 - Her feelings are still wavering."
   },
   {
     "id": "94",
     "kanji": "揺らす",
     "furigana": "ゆらす",
     "hanviet": "DAO",
-    "example": "",
+    "example": "□ 風が木の枝を揺らしている。 - Gió đang làm đung đưa cành cây. □ 母は赤ちゃんを優しく揺らした。 - Mẹ nhẹ nhàng đung đưa em bé.",
     "meaning": "Đu đưa, rung lắc",
-    "meaning_en": "To swing, to rock, to shake (something)"
+    "meaning_en": "To swing, to rock, to shake (something)",
+    "example_en": "□ 風が木の枝を揺らしている。 - The wind is swaying the tree branches. □ 母は赤ちゃんを優しく揺らした。 - The mother gently rocked the baby."
   },
   {
     "id": "95",
     "kanji": "悩む",
     "furigana": "なやむ",
     "hanviet": "NÃO",
-    "example": "",
+    "example": "□ 進学のことで悩んでいます。 - Tôi đang băn khoăn về chuyện học lên. □ 一人で悩まないで、相談してね。 - Đừng lo lắng một mình, hãy tâm sự với mình nhé.",
     "meaning": "Lo lắng, buồn phiền",
-    "meaning_en": "To worry, to be troubled, to suffer"
+    "meaning_en": "To worry, to be troubled, to suffer",
+    "example_en": "□ 進学のことで悩んでいます。 - I'm troubled about whether to continue my studies. □ 一人で悩まないで、相談してね。 - Don't worry alone; talk to me about it."
   },
   {
     "id": "96",
     "kanji": "慌てる",
-    "furigana": "あわたてる",
+    "furigana": "あわてる",
     "hanviet": "HOẢNG",
-    "example": "",
+    "example": "□ 寝坊して、慌てて家を出た。 - Tôi ngủ quên nên vội vàng ra khỏi nhà. □ 慌てないで、ゆっくり話してください。 - Đừng cuống, hãy nói từ từ thôi.",
     "meaning": "Vội vàng, cuống quýt",
-    "meaning_en": "To panic, to be flustered, to hurry"
+    "meaning_en": "To panic, to be flustered, to hurry",
+    "example_en": "□ 寝坊して、慌てて家を出た。 - I overslept and rushed out of the house. □ 慌てないで、ゆっくり話してください。 - Don't panic; please speak slowly."
   },
   {
     "id": "97",
     "kanji": "チャイム",
     "furigana": "チャイム",
     "hanviet": "",
-    "example": "",
+    "example": "□ チャイムが鳴ったので、ドアを開けた。 - Chuông cửa reo nên tôi mở cửa. □ 授業の終わりのチャイムが鳴った。 - Chuông báo hết giờ học đã reo.",
     "meaning": "Chuông cửa, chuông báo",
-    "meaning_en": "Chime, doorbell"
+    "meaning_en": "Chime, doorbell",
+    "example_en": "□ チャイムが鳴ったので、ドアを開けた。 - The doorbell rang, so I opened the door. □ 授業の終わりのチャイムが鳴った。 - The bell for the end of class rang."
   },
   {
     "id": "98",
     "kanji": "詳しい",
     "furigana": "くわしい",
     "hanviet": "TƯỜNG",
-    "example": "",
+    "example": "□ 詳しいことは後で説明します。 - Chi tiết tôi sẽ giải thích sau. □ 彼は日本の歴史に詳しい。 - Anh ấy am hiểu tường tận lịch sử Nhật Bản.",
     "meaning": "(tính từ) Chi tiết, tường tận",
-    "meaning_en": "(adjective) Detailed, well-informed"
+    "meaning_en": "(adjective) Detailed, well-informed",
+    "example_en": "□ 詳しいことは後で説明します。 - I'll explain the details later. □ 彼は日本の歴史に詳しい。 - He is well-informed about Japanese history."
   },
   {
     "id": "99",
     "kanji": "蒸し暑い",
     "furigana": "むしあつい",
     "hanviet": "CHƯNG THỬ",
-    "example": "",
+    "example": "□ 今日はとても蒸し暑いですね。 - Hôm nay oi bức quá nhỉ. □ 日本の夏は蒸し暑くて苦手だ。 - Mùa hè Nhật Bản nóng ẩm nên tôi không chịu nổi.",
     "meaning": "(tính từ) Nóng nực, oi bức",
-    "meaning_en": "(adjective) Hot and humid, muggy, sultry"
+    "meaning_en": "(adjective) Hot and humid, muggy, sultry",
+    "example_en": "□ 今日はとても蒸し暑いですね。 - It's really hot and humid today, isn't it? □ 日本の夏は蒸し暑くて苦手だ。 - Japanese summers are muggy, and I can't stand them."
   },
   {
     "id": "100",
     "kanji": "清潔な",
     "furigana": "せいけつな",
     "hanviet": "THANH KIẾT",
-    "example": "",
+    "example": "□ 台所はいつも清潔にしておこう。 - Hãy luôn giữ nhà bếp sạch sẽ. □ このホテルの部屋はとても清潔だ。 - Phòng của khách sạn này rất sạch sẽ.",
     "meaning": "(tính từ) Sạch sẽ, tinh khiết",
-    "meaning_en": "(adjective) Clean, hygienic, pure"
+    "meaning_en": "(adjective) Clean, hygienic, pure",
+    "example_en": "□ 台所はいつも清潔にしておこう。 - Let's always keep the kitchen clean. □ このホテルの部屋はとても清潔だ。 - The rooms in this hotel are very clean."
   },
   {
     "id": "101",
     "kanji": "新鮮な",
     "furigana": "しんせんな",
     "hanviet": "TÂN TIÊN",
-    "example": "",
+    "example": "□ この店の魚はいつも新鮮だ。 - Cá ở cửa hàng này lúc nào cũng tươi. □ 朝、新鮮な空気を吸うと気持ちがいい。 - Buổi sáng hít thở không khí trong lành thật dễ chịu.",
     "meaning": "(tính từ) Tươi mới",
-    "meaning_en": "(adjective) Fresh"
+    "meaning_en": "(adjective) Fresh",
+    "example_en": "□ この店の魚はいつも新鮮だ。 - The fish at this shop is always fresh. □ 朝、新鮮な空気を吸うと気持ちがいい。 - Breathing fresh air in the morning feels good."
   },
   {
     "id": "102",
     "kanji": "立派な",
     "furigana": "りっぱな",
     "hanviet": "LẬP PHÁI",
-    "example": "",
+    "example": "□ 息子は立派な大人になった。 - Con trai tôi đã trở thành một người lớn đàng hoàng. □ 駅の前に立派な建物ができた。 - Trước nhà ga đã xây xong một tòa nhà tráng lệ.",
     "meaning": "(tính từ) Hào hoa, đàng hoàng, tuyệt vời",
-    "meaning_en": "(adjective) Splendid, fine, admirable"
+    "meaning_en": "(adjective) Splendid, fine, admirable",
+    "example_en": "□ 息子は立派な大人になった。 - My son has grown into a fine adult. □ 駅の前に立派な建物ができた。 - A splendid building was built in front of the station."
   },
   {
     "id": "103",
     "kanji": "激しい",
     "furigana": "はげしい",
     "hanviet": "KÍCH",
-    "example": "",
+    "example": "□ 夜中に激しい雨が降った。 - Nửa đêm trời mưa rất to. □ 二人は激しく言い争った。 - Hai người đã cãi nhau gay gắt.",
     "meaning": "(tính từ) Gắt, mãnh liệt",
-    "meaning_en": "(adjective) Intense, fierce, violent"
+    "meaning_en": "(adjective) Intense, fierce, violent",
+    "example_en": "□ 夜中に激しい雨が降った。 - It rained heavily in the middle of the night. □ 二人は激しく言い争った。 - The two of them argued fiercely."
   },
   {
     "id": "104",
     "kanji": "急な",
     "furigana": "きゅうな",
     "hanviet": "CẤP",
-    "example": "",
+    "example": "□ 急な用事で会議に出られなくなった。 - Vì có việc đột xuất nên tôi không thể dự họp. □ この坂はとても急だ。 - Con dốc này rất dốc.",
     "meaning": "(tính từ) Vội, nhanh, đột ngột",
-    "meaning_en": "(adjective) Sudden, urgent, abrupt; steep"
+    "meaning_en": "(adjective) Sudden, urgent, abrupt; steep",
+    "example_en": "□ 急な用事で会議に出られなくなった。 - I couldn't attend the meeting because of something urgent. □ この坂はとても急だ。 - This slope is very steep."
   },
   {
     "id": "105",
     "kanji": "様々な",
-    "furigana": "さまざま",
+    "furigana": "さまざまな",
     "hanviet": "DẠNG",
-    "example": "",
+    "example": "□ この町には様々な国の人が住んでいる。 - Ở thị trấn này có người từ nhiều nước khác nhau sinh sống. □ 意見は人によって様々だ。 - Ý kiến thì mỗi người một khác.",
     "meaning": "(tính từ) Đa dạng, phong phú",
-    "meaning_en": "(adjective) Various, diverse"
+    "meaning_en": "(adjective) Various, diverse",
+    "example_en": "□ この町には様々な国の人が住んでいる。 - People from various countries live in this town. □ 意見は人によって様々だ。 - Opinions vary from person to person."
   },
   {
     "id": "106",
     "kanji": "ぼろぼろな",
     "furigana": "ぼろぼろな",
     "hanviet": "",
-    "example": "",
+    "example": "□ この靴はもうぼろぼろだ。 - Đôi giày này đã rách nát rồi. □ 何度も読んだので、辞書がぼろぼろになった。 - Vì đọc nhiều lần nên cuốn từ điển đã te tua.",
     "meaning": "(tính từ) Rách nát, te tua",
-    "meaning_en": "(adjective) Ragged, tattered, worn out"
+    "meaning_en": "(adjective) Ragged, tattered, worn out",
+    "example_en": "□ この靴はもうぼろぼろだ。 - These shoes are already worn out. □ 何度も読んだので、辞書がぼろぼろになった。 - I've used the dictionary so often that it's become tattered."
   },
   {
     "id": "107",
     "kanji": "大体",
     "furigana": "だいたい",
     "hanviet": "ĐẠI THỂ",
-    "example": "",
+    "example": "□ 宿題は大体終わりました。 - Bài tập về nhà tôi đã làm xong đại khái rồi. □ 駅まで大体十分かかります。 - Đến nhà ga mất khoảng mười phút.",
     "meaning": "Đại khái, khoảng",
-    "meaning_en": "Generally, roughly, about"
+    "meaning_en": "Generally, roughly, about",
+    "example_en": "□ 宿題は大体終わりました。 - I've mostly finished my homework. □ 駅まで大体十分かかります。 - It takes about ten minutes to the station."
   },
   {
     "id": "108",
     "kanji": "かなり",
     "furigana": "かなり",
     "hanviet": "",
-    "example": "",
+    "example": "□ 今日はかなり寒いですね。 - Hôm nay khá lạnh nhỉ. □ 彼の日本語はかなり上手になった。 - Tiếng Nhật của anh ấy đã giỏi lên khá nhiều.",
     "meaning": "Kha khá, khá là",
-    "meaning_en": "Fairly, quite, considerably"
+    "meaning_en": "Fairly, quite, considerably",
+    "example_en": "□ 今日はかなり寒いですね。 - It's quite cold today, isn't it? □ 彼の日本語はかなり上手になった。 - His Japanese has gotten considerably better."
   },
   {
     "id": "109",
     "kanji": "ずいぶん",
     "furigana": "ずいぶん",
     "hanviet": "",
-    "example": "",
+    "example": "□ ずいぶん大きくなったね。 - Cháu lớn lên nhiều quá nhỉ. □ 駅までずいぶん歩いた。 - Tôi đã đi bộ khá xa mới đến nhà ga.",
     "meaning": "Cực kỳ, khá nhiều",
-    "meaning_en": "Extremely, quite a lot, very"
+    "meaning_en": "Extremely, quite a lot, very",
+    "example_en": "□ ずいぶん大きくなったね。 - You've grown so much! □ 駅までずいぶん歩いた。 - I walked quite a long way to the station."
   },
   {
     "id": "110",
     "kanji": "大分",
     "furigana": "だいぶ",
     "hanviet": "ĐẠI PHÂN",
-    "example": "",
+    "example": "□ 病気は大分よくなりました。 - Bệnh đã đỡ hơn đáng kể rồi. □ 日本の生活に大分慣れてきた。 - Tôi đã khá quen với cuộc sống ở Nhật.",
     "meaning": "Đáng kể, khá",
-    "meaning_en": "Considerably, a good deal, fairly"
+    "meaning_en": "Considerably, a good deal, fairly",
+    "example_en": "□ 病気は大分よくなりました。 - My illness has gotten a lot better. □ 日本の生活に大分慣れてきた。 - I've gotten fairly used to life in Japan."
   },
   {
     "id": "111",
     "kanji": "すっかり",
     "furigana": "すっかり",
     "hanviet": "",
-    "example": "",
+    "example": "□ 約束をすっかり忘れていた。 - Tôi đã quên hoàn toàn lời hẹn. □ 町の様子がすっかり変わった。 - Diện mạo thị trấn đã thay đổi hoàn toàn.",
     "meaning": "Hoàn toàn",
-    "meaning_en": "Completely, entirely"
+    "meaning_en": "Completely, entirely",
+    "example_en": "□ 約束をすっかり忘れていた。 - I completely forgot about the appointment. □ 町の様子がすっかり変わった。 - The town has changed completely."
   },
   {
     "id": "112",
     "kanji": "前もって",
     "furigana": "まえもって",
     "hanviet": "TIỀN",
-    "example": "",
+    "example": "□ 休むときは前もって連絡してください。 - Khi nghỉ thì hãy liên lạc trước. □ 前もって切符を買っておいた。 - Tôi đã mua vé trước rồi.",
     "meaning": "Trước, chuẩn bị trước",
-    "meaning_en": "In advance, beforehand"
+    "meaning_en": "In advance, beforehand",
+    "example_en": "□ 休むときは前もって連絡してください。 - Please let us know in advance when you'll be absent. □ 前もって切符を買っておいた。 - I bought the tickets beforehand."
   },
   {
     "id": "113",
     "kanji": "突然",
     "furigana": "とつぜん",
     "hanviet": "ĐỘT NHIÊN",
-    "example": "",
+    "example": "□ 突然、電気が消えた。 - Đột nhiên đèn tắt. □ 彼は突然会社を辞めた。 - Anh ấy đột ngột nghỉ việc ở công ty.",
     "meaning": "Đột nhiên",
-    "meaning_en": "Suddenly, abruptly"
+    "meaning_en": "Suddenly, abruptly",
+    "example_en": "□ 突然、電気が消えた。 - Suddenly, the lights went out. □ 彼は突然会社を辞めた。 - He suddenly quit his job."
   },
   {
     "id": "114",
     "kanji": "あっという間に",
     "furigana": "あっというまに",
     "hanviet": "GIAN",
-    "example": "",
+    "example": "□ 夏休みはあっという間に終わった。 - Kỳ nghỉ hè trôi qua trong chớp mắt. □ ケーキはあっという間になくなった。 - Bánh kem hết sạch trong nháy mắt.",
     "meaning": "Trong chớp mắt",
-    "meaning_en": "In an instant, in the blink of an eye"
+    "meaning_en": "In an instant, in the blink of an eye",
+    "example_en": "□ 夏休みはあっという間に終わった。 - Summer vacation was over in the blink of an eye. □ ケーキはあっという間になくなった。 - The cake was gone in an instant."
   },
   {
     "id": "115",
     "kanji": "いつの間にか",
     "furigana": "いつのまにか",
     "hanviet": "GIAN",
-    "example": "",
+    "example": "□ いつの間にか寝てしまった。 - Tôi đã ngủ thiếp đi lúc nào không biết. □ いつの間にか外は暗くなっていた。 - Bên ngoài đã tối lúc nào không hay.",
     "meaning": "Lúc nào không biết",
-    "meaning_en": "Before one knows it, without noticing"
+    "meaning_en": "Before one knows it, without noticing",
+    "example_en": "□ いつの間にか寝てしまった。 - I fell asleep before I knew it. □ いつの間にか外は暗くなっていた。 - It had gotten dark outside without my noticing."
   },
   {
     "id": "116",
     "kanji": "相変わらず",
     "furigana": "あいかわらず",
     "hanviet": "TƯƠNG BIẾN",
-    "example": "",
+    "example": "□ 彼は相変わらず元気だ。 - Anh ấy vẫn khỏe như mọi khi. □ 東京は相変わらず人が多い。 - Tokyo vẫn đông người như mọi khi.",
     "meaning": "Như mọi khi, vẫn thế",
-    "meaning_en": "As usual, as always, still the same"
+    "meaning_en": "As usual, as always, still the same",
+    "example_en": "□ 彼は相変わらず元気だ。 - He is as energetic as ever. □ 東京は相変わらず人が多い。 - Tokyo is as crowded as always."
   },
   {
     "id": "117",
     "kanji": "次々に",
     "furigana": "つぎつぎに",
     "hanviet": "THỨ",
-    "example": "",
+    "example": "□ 客が次々に店に入ってきた。 - Khách lần lượt bước vào cửa hàng. □ 新しい問題が次々に起こる。 - Những vấn đề mới liên tiếp xảy ra.",
     "meaning": "Lần lượt, tiếp theo",
-    "meaning_en": "One after another, successively"
+    "meaning_en": "One after another, successively",
+    "example_en": "□ 客が次々に店に入ってきた。 - Customers came into the shop one after another. □ 新しい問題が次々に起こる。 - New problems keep occurring one after another."
   },
   {
     "id": "118",
     "kanji": "とうとう",
     "furigana": "とうとう",
     "hanviet": "",
-    "example": "",
+    "example": "□ とうとう試験に合格した。 - Cuối cùng thì tôi đã đỗ kỳ thi. □ 待っていたが、彼はとうとう来なかった。 - Tôi đã chờ nhưng rốt cuộc anh ấy không đến.",
     "meaning": "Cuối cùng thì",
-    "meaning_en": "Finally, at last, in the end"
+    "meaning_en": "Finally, at last, in the end",
+    "example_en": "□ とうとう試験に合格した。 - I finally passed the exam. □ 待っていたが、彼はとうとう来なかった。 - I waited, but in the end he never came."
   },
   {
     "id": "119",
     "kanji": "ついに",
     "furigana": "ついに",
     "hanviet": "",
-    "example": "",
+    "example": "□ ついに夢がかなった。 - Cuối cùng giấc mơ đã thành hiện thực. □ 長い工事がついに終わった。 - Công trình kéo dài cuối cùng đã hoàn thành.",
     "meaning": "Cuối cùng",
-    "meaning_en": "Finally, at last, eventually"
+    "meaning_en": "Finally, at last, eventually",
+    "example_en": "□ ついに夢がかなった。 - My dream finally came true. □ 長い工事がついに終わった。 - The long construction work was finally over."
   },
   {
     "id": "120",
     "kanji": "きっと",
     "furigana": "きっと",
     "hanviet": "",
-    "example": "",
+    "example": "□ 明日はきっと晴れるでしょう。 - Ngày mai chắc chắn trời sẽ nắng. □ きっとまた会いに来ます。 - Nhất định tôi sẽ lại đến gặp bạn.",
     "meaning": "Chắc chắn",
-    "meaning_en": "Surely, certainly, without fail"
+    "meaning_en": "Surely, certainly, without fail",
+    "example_en": "□ 明日はきっと晴れるでしょう。 - It will surely be sunny tomorrow. □ きっとまた会いに来ます。 - I'll definitely come to see you again."
   },
   {
     "id": "121",
     "kanji": "なるべく",
     "furigana": "なるべく",
     "hanviet": "",
-    "example": "",
+    "example": "□ なるべく早く来てください。 - Hãy đến càng sớm càng tốt. □ なるべく野菜を食べるようにしている。 - Tôi cố gắng ăn rau nhiều nhất có thể.",
     "meaning": "Càng... càng tốt, cố gắng hết mức có thể",
-    "meaning_en": "As much as possible, if possible"
+    "meaning_en": "As much as possible, if possible",
+    "example_en": "□ なるべく早く来てください。 - Please come as early as possible. □ なるべく野菜を食べるようにしている。 - I try to eat vegetables as much as possible."
   },
   {
     "id": "122",
     "kanji": "案外",
     "furigana": "あんがい",
     "hanviet": "ÁN NGOẠI",
-    "example": "",
+    "example": "□ 試験は案外簡単だった。 - Bài thi dễ không ngờ. □ 彼は案外優しい人だった。 - Anh ấy hóa ra là người tốt bụng không ngờ.",
     "meaning": "Không ngờ đến",
-    "meaning_en": "Unexpectedly, surprisingly"
+    "meaning_en": "Unexpectedly, surprisingly",
+    "example_en": "□ 試験は案外簡単だった。 - The exam was surprisingly easy. □ 彼は案外優しい人だった。 - He turned out to be an unexpectedly kind person."
   },
   {
     "id": "123",
     "kanji": "うっかり",
     "furigana": "うっかり",
     "hanviet": "",
-    "example": "",
+    "example": "□ うっかり傘を電車に忘れた。 - Tôi đãng trí để quên ô trên tàu. □ うっかりして、薬を飲むのを忘れた。 - Tôi lơ đễnh nên quên uống thuốc.",
     "meaning": "Đãng trí, lơ đễnh",
-    "meaning_en": "Carelessly, absent-mindedly, inadvertently"
+    "meaning_en": "Carelessly, absent-mindedly, inadvertently",
+    "example_en": "□ うっかり傘を電車に忘れた。 - I carelessly left my umbrella on the train. □ うっかりして、薬を飲むのを忘れた。 - I absent-mindedly forgot to take my medicine."
   },
   {
     "id": "124",
     "kanji": "つい",
     "furigana": "つい",
     "hanviet": "",
-    "example": "",
+    "example": "□ おいしくて、つい食べすぎてしまった。 - Ngon quá nên tôi lỡ ăn quá nhiều. □ つい本当のことを言ってしまった。 - Tôi lỡ nói ra sự thật mất rồi.",
     "meaning": "Lỡ, vô tình",
-    "meaning_en": "Unintentionally, before one realizes, accidentally"
+    "meaning_en": "Unintentionally, before one realizes, accidentally",
+    "example_en": "□ おいしくて、つい食べすぎてしまった。 - It was so delicious that I ended up overeating. □ つい本当のことを言ってしまった。 - I accidentally told the truth."
   },
   {
     "id": "125",
     "kanji": "思わず",
     "furigana": "おもわず",
     "hanviet": "TƯ",
-    "example": "",
+    "example": "□ おかしくて、思わず笑ってしまった。 - Buồn cười quá nên tôi bất giác bật cười. □ 熱いなべに触って、思わず手を引いた。 - Chạm vào nồi nóng, tôi theo phản xạ rụt tay lại.",
     "meaning": "Bất chợt, theo bản năng",
-    "meaning_en": "Involuntarily, instinctively, in spite of oneself"
+    "meaning_en": "Involuntarily, instinctively, in spite of oneself",
+    "example_en": "□ おかしくて、思わず笑ってしまった。 - It was so funny that I couldn't help laughing. □ 熱いなべに触って、思わず手を引いた。 - I touched the hot pot and instinctively pulled my hand back."
   },
   {
     "id": "126",
     "kanji": "ほっと",
     "furigana": "ほっと",
     "hanviet": "",
-    "example": "",
+    "example": "□ 子供が無事だと聞いて、ほっとした。 - Nghe tin con bình an, tôi thấy nhẹ nhõm. □ 試験が終わって、ほっとしている。 - Kỳ thi kết thúc nên tôi thấy nhẹ cả người.",
     "meaning": "Ung dung, nhẹ nhõm",
-    "meaning_en": "Relieved, with a sigh of relief"
+    "meaning_en": "Relieved, with a sigh of relief",
+    "example_en": "□ 子供が無事だと聞いて、ほっとした。 - I was relieved to hear my child was safe. □ 試験が終わって、ほっとしている。 - I feel relieved now that the exam is over."
   },
   {
     "id": "127",
     "kanji": "いらいら",
     "furigana": "いらいら",
     "hanviet": "",
-    "example": "",
+    "example": "□ バスがなかなか来なくて、いらいらする。 - Xe buýt mãi không đến nên tôi sốt ruột. □ 疲れていると、すぐいらいらしてしまう。 - Khi mệt, tôi rất dễ bực bội.",
     "meaning": "Sốt ruột, bực bội",
-    "meaning_en": "Irritated, impatient, on edge"
+    "meaning_en": "Irritated, impatient, on edge",
+    "example_en": "□ バスがなかなか来なくて、いらいらする。 - The bus isn't coming, and I'm getting irritated. □ 疲れていると、すぐいらいらしてしまう。 - When I'm tired, I get irritated easily."
   },
   {
     "id": "128",
     "kanji": "のんびり",
     "furigana": "のんびり",
     "hanviet": "",
-    "example": "",
+    "example": "□ 休みの日は家でのんびりします。 - Ngày nghỉ tôi thong thả ở nhà. □ 田舎でのんびり暮らしたい。 - Tôi muốn sống thư thái ở vùng quê.",
     "meaning": "Thong thả, thư thái",
-    "meaning_en": "Leisurely, at ease, carefree"
+    "meaning_en": "Leisurely, at ease, carefree",
+    "example_en": "□ 休みの日は家でのんびりします。 - On my days off, I relax at home. □ 田舎でのんびり暮らしたい。 - I want to live a leisurely life in the countryside."
   },
   {
     "id": "129",
     "kanji": "演奏",
     "furigana": "えんそう",
     "hanviet": "DIỄN TẤU",
-    "example": "",
+    "example": "□ 彼女のピアノの演奏はすばらしかった。 - Màn trình diễn piano của cô ấy thật tuyệt vời. □ 週末、公園でギターを演奏した。 - Cuối tuần tôi đã chơi guitar ở công viên.",
     "meaning": "Biểu diễn, diễn tấu",
-    "meaning_en": "Musical performance, playing"
+    "meaning_en": "Musical performance, playing",
+    "example_en": "□ 彼女のピアノの演奏はすばらしかった。 - Her piano performance was wonderful. □ 週末、公園でギターを演奏した。 - I played the guitar in the park on the weekend."
   },
   {
     "id": "130",
     "kanji": "血液",
     "furigana": "けつえき",
     "hanviet": "HUYẾT DỊCH",
-    "example": "",
+    "example": "□ 病院で血液の検査をした。 - Tôi đã xét nghiệm máu ở bệnh viện. □ 血液は体中を流れている。 - Máu chảy khắp cơ thể.",
     "meaning": "Máu, huyết dịch",
-    "meaning_en": "Blood"
+    "meaning_en": "Blood",
+    "example_en": "□ 病院で血液の検査をした。 - I had a blood test at the hospital. □ 血液は体中を流れている。 - Blood flows throughout the body."
   },
   {
     "id": "131",
     "kanji": "症状",
     "furigana": "しょうじょう",
     "hanviet": "CHỨNG TRẠNG",
-    "example": "",
+    "example": "□ 風邪の症状はありますか。 - Bạn có triệu chứng cảm không? □ 薬を飲んだら、症状が軽くなった。 - Uống thuốc xong thì triệu chứng đã nhẹ đi.",
     "meaning": "Triệu chứng",
-    "meaning_en": "Symptom"
+    "meaning_en": "Symptom",
+    "example_en": "□ 風邪の症状はありますか。 - Do you have any cold symptoms? □ 薬を飲んだら、症状が軽くなった。 - After I took the medicine, my symptoms eased."
   },
   {
     "id": "132",
     "kanji": "栄養",
     "furigana": "えいよう",
     "hanviet": "VINH DƯỠNG",
-    "example": "",
+    "example": "□ 栄養のある物を食べてください。 - Hãy ăn những thứ có dinh dưỡng. □ この野菜は栄養が豊富だ。 - Loại rau này giàu dinh dưỡng.",
     "meaning": "Dinh dưỡng",
-    "meaning_en": "Nutrition"
+    "meaning_en": "Nutrition",
+    "example_en": "□ 栄養のある物を食べてください。 - Please eat nutritious food. □ この野菜は栄養が豊富だ。 - This vegetable is rich in nutrients."
   },
   {
     "id": "133",
     "kanji": "誤解",
     "furigana": "ごかい",
     "hanviet": "NGỘ GIẢI",
-    "example": "",
+    "example": "□ 私の言い方が誤解を招いた。 - Cách nói của tôi đã gây ra hiểu lầm. □ それは誤解です。 - Đó là hiểu lầm.",
     "meaning": "Hiểu lầm",
-    "meaning_en": "Misunderstanding"
+    "meaning_en": "Misunderstanding",
+    "example_en": "□ 私の言い方が誤解を招いた。 - The way I said it caused a misunderstanding. □ それは誤解です。 - That's a misunderstanding."
   },
   {
     "id": "134",
     "kanji": "癖",
     "furigana": "くせ",
     "hanviet": "PHÍCH",
-    "example": "",
+    "example": "□ つめをかむ癖を直したい。 - Tôi muốn bỏ tật cắn móng tay. □ 彼には話すときに髪を触る癖がある。 - Anh ấy có thói quen sờ tóc khi nói chuyện.",
     "meaning": "Thói quen, tật xấu",
-    "meaning_en": "Habit, quirk, bad habit"
+    "meaning_en": "Habit, quirk, bad habit",
+    "example_en": "□ つめをかむ癖を直したい。 - I want to break my habit of biting my nails. □ 彼には話すときに髪を触る癖がある。 - He has a habit of touching his hair when he talks."
   },
   {
     "id": "135",
     "kanji": "礼儀",
     "furigana": "れいぎ",
     "hanviet": "LỄ NGHI",
-    "example": "",
+    "example": "□ 彼は礼儀正しい青年だ。 - Cậu ấy là một thanh niên lễ phép. □ 子供に礼儀を教えるのは親の仕事だ。 - Dạy con phép lịch sự là việc của cha mẹ.",
     "meaning": "Lễ nghi, phép lịch sự",
-    "meaning_en": "Etiquette, manners, courtesy"
+    "meaning_en": "Etiquette, manners, courtesy",
+    "example_en": "□ 彼は礼儀正しい青年だ。 - He is a polite young man. □ 子供に礼儀を教えるのは親の仕事だ。 - Teaching children manners is the parents' job."
   },
   {
     "id": "136",
     "kanji": "文句",
     "furigana": "もんく",
     "hanviet": "VĂN CÚ",
-    "example": "",
+    "example": "□ 彼はいつも文句ばかり言っている。 - Anh ta lúc nào cũng chỉ toàn phàn nàn. □ 料理に文句があるなら、自分で作って。 - Nếu có gì phàn nàn về món ăn thì tự nấu đi.",
     "meaning": "Phàn nàn, câu từ",
-    "meaning_en": "Complaint, words"
+    "meaning_en": "Complaint, words",
+    "example_en": "□ 彼はいつも文句ばかり言っている。 - He's always complaining. □ 料理に文句があるなら、自分で作って。 - If you have complaints about the food, make it yourself."
   },
   {
     "id": "137",
     "kanji": "課題",
     "furigana": "かだい",
     "hanviet": "KHÓA ĐỀ",
-    "example": "",
+    "example": "□ 夏休みの課題がまだ終わらない。 - Bài tập hè của tôi vẫn chưa xong. □ 環境問題は世界共通の課題だ。 - Vấn đề môi trường là thách thức chung của thế giới.",
     "meaning": "Chủ đề, bài tập, đề tài",
-    "meaning_en": "Theme, assignment, task, issue"
+    "meaning_en": "Theme, assignment, task, issue",
+    "example_en": "□ 夏休みの課題がまだ終わらない。 - I still haven't finished my summer assignments. □ 環境問題は世界共通の課題だ。 - Environmental problems are an issue common to the whole world."
   },
   {
     "id": "138",
     "kanji": "出来事",
     "furigana": "できごと",
     "hanviet": "XUẤT LAI SỰ",
-    "example": "",
+    "example": "□ 今日の出来事を日記に書いた。 - Tôi đã viết những việc xảy ra hôm nay vào nhật ký. □ それは忘れられない出来事だった。 - Đó là một sự kiện không thể quên.",
     "meaning": "Sự kiện, việc xảy ra",
-    "meaning_en": "Event, happening, incident"
+    "meaning_en": "Event, happening, incident",
+    "example_en": "□ 今日の出来事を日記に書いた。 - I wrote today's events in my diary. □ それは忘れられない出来事だった。 - It was an unforgettable event."
   },
   {
     "id": "139",
     "kanji": "場面",
     "furigana": "ばめん",
     "hanviet": "TRƯỜNG DIỆN",
-    "example": "",
+    "example": "□ この映画の最後の場面で泣いた。 - Tôi đã khóc ở cảnh cuối của bộ phim này. □ 場面に合った言葉を使いましょう。 - Hãy dùng từ ngữ phù hợp với tình huống.",
     "meaning": "Bối cảnh, tình trạng",
-    "meaning_en": "Scene, setting, situation"
+    "meaning_en": "Scene, setting, situation",
+    "example_en": "□ この映画の最後の場面で泣いた。 - I cried at the last scene of this movie. □ 場面に合った言葉を使いましょう。 - Let's use words that suit the situation."
   },
   {
     "id": "140",
     "kanji": "影響",
     "furigana": "えいきょう",
     "hanviet": "ẢNH HƯỞNG",
-    "example": "",
+    "example": "□ 台風の影響で電車が止まった。 - Do ảnh hưởng của bão nên tàu điện đã ngừng chạy. □ 私は父の影響で野球を始めた。 - Tôi bắt đầu chơi bóng chày do ảnh hưởng của bố.",
     "meaning": "Ảnh hưởng",
-    "meaning_en": "Influence, effect"
+    "meaning_en": "Influence, effect",
+    "example_en": "□ 台風の影響で電車が止まった。 - The trains stopped because of the typhoon. □ 私は父の影響で野球を始めた。 - I started playing baseball because of my father's influence."
   },
   {
     "id": "141",
     "kanji": "印",
     "furigana": "しるし",
     "hanviet": "ẤN",
-    "example": "",
+    "example": "□ 大事なところに印をつけた。 - Tôi đã đánh dấu vào chỗ quan trọng. □ これは感謝の印です。 - Đây là chút lòng biết ơn của tôi.",
     "meaning": "Cái dấu, ký hiệu",
-    "meaning_en": "Mark, sign, symbol"
+    "meaning_en": "Mark, sign, symbol",
+    "example_en": "□ 大事なところに印をつけた。 - I put a mark on the important parts. □ これは感謝の印です。 - This is a token of my gratitude."
   },
   {
     "id": "142",
     "kanji": "合図",
     "furigana": "あいず",
     "hanviet": "HỢP ĐỒ",
-    "example": "",
+    "example": "□ 私が手を上げたら、それが合図です。 - Khi tôi giơ tay lên, đó là tín hiệu. □ 先生の合図で、みんな走り出した。 - Theo hiệu lệnh của thầy, mọi người bắt đầu chạy.",
     "meaning": "Dấu hiệu, tín hiệu",
-    "meaning_en": "Signal, sign, cue"
+    "meaning_en": "Signal, sign, cue",
+    "example_en": "□ 私が手を上げたら、それが合図です。 - When I raise my hand, that's the signal. □ 先生の合図で、みんな走り出した。 - At the teacher's signal, everyone started running."
   },
   {
     "id": "143",
     "kanji": "共通",
     "furigana": "きょうつう",
     "hanviet": "CỘNG THÔNG",
-    "example": "",
+    "example": "□ 二人には共通の趣味がある。 - Hai người có sở thích chung. □ 英語は世界の共通語と言われている。 - Tiếng Anh được cho là ngôn ngữ chung của thế giới.",
     "meaning": "Chung, điểm chung",
-    "meaning_en": "Common; commonality, common point"
+    "meaning_en": "Common; commonality, common point",
+    "example_en": "□ 二人には共通の趣味がある。 - The two of them share a common hobby. □ 英語は世界の共通語と言われている。 - English is said to be the world's common language."
   },
   {
     "id": "144",
     "kanji": "省略",
     "furigana": "しょうりゃく",
     "hanviet": "TỈNH LƯỢC",
-    "example": "",
+    "example": "□ 詳しい説明は省略します。 - Tôi xin lược bỏ phần giải thích chi tiết. □ この言葉は省略して使われることが多い。 - Từ này thường được dùng ở dạng rút gọn.",
     "meaning": "Giản lược, rút gọn",
-    "meaning_en": "Omission, abbreviation, abridgment"
+    "meaning_en": "Omission, abbreviation, abridgment",
+    "example_en": "□ 詳しい説明は省略します。 - I'll omit the detailed explanation. □ この言葉は省略して使われることが多い。 - This word is often used in abbreviated form."
   },
   {
     "id": "145",
     "kanji": "挑戦",
     "furigana": "ちょうせん",
     "hanviet": "KHIÊU CHIẾN",
-    "example": "",
+    "example": "□ 来年、フルマラソンに挑戦したい。 - Năm sau tôi muốn thử sức với cuộc chạy marathon. □ 新しいことへの挑戦は楽しい。 - Thử thách bản thân với điều mới thật thú vị.",
     "meaning": "Thách thức, thử sức",
-    "meaning_en": "Challenge; to take on a challenge"
+    "meaning_en": "Challenge; to take on a challenge",
+    "example_en": "□ 来年、フルマラソンに挑戦したい。 - Next year, I want to take on a full marathon. □ 新しいことへの挑戦は楽しい。 - Taking on new challenges is fun."
   },
   {
     "id": "146",
     "kanji": "勇気",
     "furigana": "ゆうき",
     "hanviet": "DŨNG KHÍ",
-    "example": "",
+    "example": "□ 勇気を出して彼女に話しかけた。 - Tôi lấy hết can đảm bắt chuyện với cô ấy. □ 本当のことを言うには勇気がいる。 - Nói ra sự thật cần có dũng khí.",
     "meaning": "Dũng khí, dũng cảm",
-    "meaning_en": "Courage, bravery"
+    "meaning_en": "Courage, bravery",
+    "example_en": "□ 勇気を出して彼女に話しかけた。 - I worked up the courage to talk to her. □ 本当のことを言うには勇気がいる。 - It takes courage to tell the truth."
   },
   {
     "id": "147",
     "kanji": "資格",
     "furigana": "しかく",
     "hanviet": "TƯ CÁCH",
-    "example": "",
+    "example": "□ 仕事のために資格を取りたい。 - Tôi muốn lấy chứng chỉ để phục vụ công việc. □ この仕事には特別な資格が必要だ。 - Công việc này cần có bằng cấp đặc biệt.",
     "meaning": "Bằng cấp, trình độ",
-    "meaning_en": "Qualification, certification"
+    "meaning_en": "Qualification, certification",
+    "example_en": "□ 仕事のために資格を取りたい。 - I want to get a qualification for my job. □ この仕事には特別な資格が必要だ。 - This job requires a special qualification."
   },
   {
     "id": "148",
     "kanji": "商売",
     "furigana": "しょうばい",
     "hanviet": "THƯƠNG MAI",
-    "example": "",
+    "example": "□ 祖父は駅前で商売をしている。 - Ông tôi buôn bán trước nhà ga. □ 最近、商売がうまくいっている。 - Gần đây việc làm ăn đang thuận lợi.",
     "meaning": "Buôn bán, thương mại",
-    "meaning_en": "Business, trade, commerce"
+    "meaning_en": "Business, trade, commerce",
+    "example_en": "□ 祖父は駅前で商売をしている。 - My grandfather runs a business in front of the station. □ 最近、商売がうまくいっている。 - Business has been going well lately."
   },
   {
     "id": "149",
     "kanji": "現代",
     "furigana": "げんだい",
     "hanviet": "HIỆN ĐẠI",
-    "example": "",
+    "example": "□ 現代の若者はスマホをよく使う。 - Giới trẻ ngày nay dùng điện thoại thông minh rất nhiều. □ 現代の生活は便利になった。 - Cuộc sống hiện đại đã trở nên tiện lợi.",
     "meaning": "Hiện đại, ngày nay",
-    "meaning_en": "Modern times, the present day"
+    "meaning_en": "Modern times, the present day",
+    "example_en": "□ 現代の若者はスマホをよく使う。 - Young people today use smartphones a lot. □ 現代の生活は便利になった。 - Modern life has become convenient."
   },
   {
     "id": "150",
     "kanji": "下す",
     "furigana": "くだす",
     "hanviet": "HẠ",
-    "example": "",
+    "example": "□ 社長は最後の決定を下した。 - Giám đốc đã đưa ra quyết định cuối cùng. □ 上の人が部下に命令を下した。 - Cấp trên đã hạ lệnh cho cấp dưới.",
     "meaning": "Đưa ra, hạ (lệnh/quyết định)",
-    "meaning_en": "To make (a decision), to issue (an order), to pass (judgment)"
+    "meaning_en": "To make (a decision), to issue (an order), to pass (judgment)",
+    "example_en": "□ 社長は最後の決定を下した。 - The president made the final decision. □ 上の人が部下に命令を下した。 - The superior issued an order to his subordinates."
   },
   {
     "id": "151",
     "kanji": "超える",
     "furigana": "こえる",
     "hanviet": "SIÊU",
-    "example": "",
+    "example": "□ 今日の気温は三十五度を超えた。 - Nhiệt độ hôm nay đã vượt quá ba mươi lăm độ. □ 参加者は百人を超えた。 - Số người tham gia đã vượt quá một trăm.",
     "meaning": "Vượt qua (giới hạn/số lượng)",
-    "meaning_en": "To exceed, to go beyond (a limit or number)"
+    "meaning_en": "To exceed, to go beyond (a limit or number)",
+    "example_en": "□ 今日の気温は三十五度を超えた。 - Today's temperature went above 35 degrees. □ 参加者は百人を超えた。 - The number of participants exceeded one hundred."
   },
   {
     "id": "152",
     "kanji": "越える",
     "furigana": "こえる",
     "hanviet": "VIỆT",
-    "example": "",
+    "example": "□ 山を越えると、海が見えた。 - Vượt qua ngọn núi thì nhìn thấy biển. □ 二人で多くの困難を越えてきた。 - Hai chúng tôi đã cùng vượt qua nhiều khó khăn.",
     "meaning": "Vượt qua (địa hình/vấn đề)",
-    "meaning_en": "To cross, to get over (terrain or a problem)"
+    "meaning_en": "To cross, to get over (terrain or a problem)",
+    "example_en": "□ 山を越えると、海が見えた。 - When we crossed the mountain, we could see the sea. □ 二人で多くの困難を越えてきた。 - The two of us have overcome many difficulties together."
   },
   {
     "id": "153",
     "kanji": "勧める",
     "furigana": "すすめる",
     "hanviet": "KHUYÊN",
-    "example": "",
+    "example": "□ 医者に運動を勧められた。 - Tôi được bác sĩ khuyên nên tập thể dục. □ 友達にお茶を勧めた。 - Tôi đã mời bạn uống trà.",
     "meaning": "Mời rủ, gợi ý, khuyên",
-    "meaning_en": "To recommend, to advise, to encourage, to invite"
+    "meaning_en": "To recommend, to advise, to encourage, to invite",
+    "example_en": "□ 医者に運動を勧められた。 - The doctor advised me to exercise. □ 友達にお茶を勧めた。 - I offered my friend some tea."
   },
   {
     "id": "154",
     "kanji": "薦める",
     "furigana": "すすめる",
     "hanviet": "TIẾN",
-    "example": "",
+    "example": "□ 先生が薦めてくれた本を読んだ。 - Tôi đã đọc cuốn sách mà thầy giới thiệu. □ 彼をリーダーに薦めたい。 - Tôi muốn tiến cử anh ấy làm trưởng nhóm.",
     "meaning": "Gợi ý, tiến cử",
-    "meaning_en": "To recommend, to nominate"
+    "meaning_en": "To recommend, to nominate",
+    "example_en": "□ 先生が薦めてくれた本を読んだ。 - I read the book my teacher recommended. □ 彼をリーダーに薦めたい。 - I'd like to nominate him as leader."
   },
   {
     "id": "155",
     "kanji": "結ぶ",
     "furigana": "むすぶ",
     "hanviet": "KẾT",
-    "example": "",
+    "example": "□ 靴のひもをしっかり結んだ。 - Tôi đã buộc chặt dây giày. □ この橋は島と町を結んでいる。 - Cây cầu này nối liền hòn đảo với thị trấn.",
     "meaning": "Cột, buộc, kết nối",
-    "meaning_en": "To tie, to bind, to connect"
+    "meaning_en": "To tie, to bind, to connect",
+    "example_en": "□ 靴のひもをしっかり結んだ。 - I tied my shoelaces tightly. □ この橋は島と町を結んでいる。 - This bridge connects the island and the town."
   },
   {
     "id": "156",
     "kanji": "重なる",
     "furigana": "かさなる",
     "hanviet": "TRỌNG",
-    "example": "",
+    "example": "□ 今年は誕生日と日曜日が重なった。 - Năm nay sinh nhật trùng với ngày chủ nhật. □ 机の上に本が重なっている。 - Sách chồng chất trên bàn.",
     "meaning": "Chồng chất, trùng lặp",
-    "meaning_en": "To pile up, to overlap, to coincide"
+    "meaning_en": "To pile up, to overlap, to coincide",
+    "example_en": "□ 今年は誕生日と日曜日が重なった。 - This year my birthday fell on a Sunday. □ 机の上に本が重なっている。 - Books are piled up on the desk."
   },
   {
     "id": "157",
     "kanji": "重ねる",
     "furigana": "かさねる",
     "hanviet": "TRỌNG",
-    "example": "",
+    "example": "□ お皿を重ねて棚にしまった。 - Tôi xếp chồng đĩa lên rồi cất vào kệ. □ 練習を重ねて、上手になった。 - Nhờ luyện tập nhiều lần mà tôi đã giỏi lên.",
     "meaning": "Chồng chất lên, tích lũy",
-    "meaning_en": "To pile up, to stack, to accumulate"
+    "meaning_en": "To pile up, to stack, to accumulate",
+    "example_en": "□ お皿を重ねて棚にしまった。 - I stacked the plates and put them on the shelf. □ 練習を重ねて、上手になった。 - I got better by practicing over and over."
   },
   {
     "id": "158",
     "kanji": "そろう",
     "furigana": "そろう",
     "hanviet": "",
-    "example": "",
+    "example": "□ 全員そろったら、始めましょう。 - Khi mọi người có mặt đầy đủ thì bắt đầu nhé. □ 必要な書類は全部そろっている。 - Giấy tờ cần thiết đã đủ cả.",
     "meaning": "Đầy đủ, tụ họp",
-    "meaning_en": "To be complete, to gather, to be all present"
+    "meaning_en": "To be complete, to gather, to be all present",
+    "example_en": "□ 全員そろったら、始めましょう。 - Let's start once everyone is here. □ 必要な書類は全部そろっている。 - All the necessary documents are ready."
   },
   {
     "id": "159",
     "kanji": "そろえる",
     "furigana": "そろえる",
     "hanviet": "",
-    "example": "",
+    "example": "□ 玄関で靴をそろえてください。 - Hãy xếp giày ngay ngắn ở cửa ra vào. □ 旅行に必要な物をそろえた。 - Tôi đã chuẩn bị đủ những thứ cần cho chuyến du lịch.",
     "meaning": "Thu thập, gom lại, làm cho đều",
-    "meaning_en": "To collect, to gather, to arrange evenly"
+    "meaning_en": "To collect, to gather, to arrange evenly",
+    "example_en": "□ 玄関で靴をそろえてください。 - Please line up your shoes neatly at the entrance. □ 旅行に必要な物をそろえた。 - I gathered everything I need for the trip."
   },
   {
     "id": "160",
     "kanji": "まとまる",
     "furigana": "まとまる",
     "hanviet": "",
-    "example": "",
+    "example": "□ クラスの意見がやっとまとまった。 - Ý kiến của lớp cuối cùng cũng đã thống nhất. □ この作文はよくまとまっている。 - Bài văn này được viết rất mạch lạc.",
     "meaning": "Được tập hợp, được thống nhất",
-    "meaning_en": "To be gathered together, to be settled, to be in order"
+    "meaning_en": "To be gathered together, to be settled, to be in order",
+    "example_en": "□ クラスの意見がやっとまとまった。 - The class finally reached an agreement. □ この作文はよくまとまっている。 - This essay is well organized."
   },
   {
     "id": "161",
     "kanji": "まとめる",
     "furigana": "まとめる",
     "hanviet": "",
-    "example": "",
+    "example": "□ 会議の内容をまとめてください。 - Hãy tóm tắt nội dung cuộc họp. □ ごみを一か所にまとめた。 - Tôi đã gom rác lại một chỗ.",
     "meaning": "Tập hợp, tổng hợp lại",
-    "meaning_en": "To gather, to put together, to summarize"
+    "meaning_en": "To gather, to put together, to summarize",
+    "example_en": "□ 会議の内容をまとめてください。 - Please summarize what was discussed in the meeting. □ ごみを一か所にまとめた。 - I gathered the trash in one place."
   },
   {
     "id": "162",
     "kanji": "明ける",
     "furigana": "あける",
     "hanviet": "MINH",
-    "example": "",
+    "example": "□ 夜が明けるまで話し続けた。 - Chúng tôi nói chuyện mãi đến khi trời sáng. □ もうすぐ梅雨が明ける。 - Sắp hết mùa mưa rồi.",
     "meaning": "Mở ra, rạng sáng, kết thúc (năm/mùa)",
-    "meaning_en": "To open; to dawn; to end (of a year or season)"
+    "meaning_en": "To open; to dawn; to end (of a year or season)",
+    "example_en": "□ 夜が明けるまで話し続けた。 - We kept talking until dawn. □ もうすぐ梅雨が明ける。 - The rainy season will end soon."
   },
   {
     "id": "163",
     "kanji": "蒸す",
     "furigana": "むす",
     "hanviet": "CHƯNG",
-    "example": "",
+    "example": "□ 野菜を蒸して食べるのが好きだ。 - Tôi thích ăn rau hấp. □ 肉まんを十分ぐらい蒸してください。 - Hãy hấp bánh bao nhân thịt khoảng mười phút.",
     "meaning": "Hấp",
-    "meaning_en": "To steam"
+    "meaning_en": "To steam",
+    "example_en": "□ 野菜を蒸して食べるのが好きだ。 - I like eating steamed vegetables. □ 肉まんを十分ぐらい蒸してください。 - Please steam the meat buns for about ten minutes."
   },
   {
     "id": "164",
     "kanji": "しっかり",
     "furigana": "しっかり",
     "hanviet": "",
-    "example": "",
+    "example": "□ ロープをしっかり持ってください。 - Hãy nắm chắc sợi dây. □ 彼女は若いのに、しっかりしている。 - Cô ấy còn trẻ mà rất chín chắn.",
     "meaning": "Chắc chắn, ổn định",
-    "meaning_en": "Firmly, steadily, reliably"
+    "meaning_en": "Firmly, steadily, reliably",
+    "example_en": "□ ロープをしっかり持ってください。 - Please hold the rope firmly. □ 彼女は若いのに、しっかりしている。 - She's young, but very reliable."
   },
   {
     "id": "165",
     "kanji": "じっと",
     "furigana": "じっと",
     "hanviet": "",
-    "example": "",
+    "example": "□ 写真をとるので、じっとしていてね。 - Chụp ảnh đây, đứng yên nhé. □ 彼は私の顔をじっと見ていた。 - Anh ấy chăm chú nhìn mặt tôi.",
     "meaning": "Yên lặng, chăm chú",
-    "meaning_en": "Still, motionless; intently"
+    "meaning_en": "Still, motionless; intently",
+    "example_en": "□ 写真をとるので、じっとしていてね。 - I'm taking a picture, so stay still. □ 彼は私の顔をじっと見ていた。 - He was staring intently at my face."
   },
   {
     "id": "166",
     "kanji": "そっと",
     "furigana": "そっと",
     "hanviet": "",
-    "example": "",
+    "example": "□ 赤ちゃんが寝ているので、そっとドアを閉めた。 - Em bé đang ngủ nên tôi nhẹ nhàng đóng cửa. □ 今は彼をそっとしておこう。 - Bây giờ hãy để anh ấy yên.",
     "meaning": "Len lén, nhẹ nhàng",
-    "meaning_en": "Quietly, gently, stealthily"
+    "meaning_en": "Quietly, gently, stealthily",
+    "example_en": "□ 赤ちゃんが寝ているので、そっとドアを閉めた。 - The baby was sleeping, so I closed the door quietly. □ 今は彼をそっとしておこう。 - Let's leave him alone for now."
   },
   {
     "id": "167",
     "kanji": "それぞれ",
     "furigana": "それぞれ",
     "hanviet": "",
-    "example": "",
+    "example": "□ 人にはそれぞれ考え方がある。 - Mỗi người đều có cách suy nghĩ riêng. □ 子供たちにそれぞれプレゼントをあげた。 - Tôi đã tặng quà cho từng đứa trẻ.",
     "meaning": "Mỗi, từng cái một",
-    "meaning_en": "Each, respectively, individually"
+    "meaning_en": "Each, respectively, individually",
+    "example_en": "□ 人にはそれぞれ考え方がある。 - Each person has their own way of thinking. □ 子供たちにそれぞれプレゼントをあげた。 - I gave each of the children a present."
   },
   {
     "id": "168",
     "kanji": "互いに",
     "furigana": "たがいに",
     "hanviet": "HỖ",
-    "example": "",
+    "example": "□ 私たちは互いに助け合っている。 - Chúng tôi giúp đỡ lẫn nhau. □ 二人は互いに顔を見合わせた。 - Hai người nhìn nhau.",
     "meaning": "Lẫn nhau, cùng nhau",
-    "meaning_en": "Each other, mutually, together"
+    "meaning_en": "Each other, mutually, together",
+    "example_en": "□ 私たちは互いに助け合っている。 - We help each other. □ 二人は互いに顔を見合わせた。 - The two of them looked at each other."
   },
   {
     "id": "169",
     "kanji": "ただ",
     "furigana": "ただ",
     "hanviet": "",
-    "example": "",
+    "example": "□ この店はおいしい。ただ、少し高い。 - Quán này ngon. Có điều hơi đắt. □ ただ見ているだけです。 - Tôi chỉ xem thôi.",
     "meaning": "Thế nhưng, chỉ là",
-    "meaning_en": "However, but; only, just"
+    "meaning_en": "However, but; only, just",
+    "example_en": "□ この店はおいしい。ただ、少し高い。 - This restaurant is good. It's just a little expensive. □ ただ見ているだけです。 - I'm just looking."
   },
   {
     "id": "170",
     "kanji": "少なくとも",
     "furigana": "すくなくとも",
     "hanviet": "THIỂU",
-    "example": "",
+    "example": "□ 少なくとも一日に一時間は勉強する。 - Ít nhất mỗi ngày tôi học một tiếng. □ そこまで少なくとも三十分はかかる。 - Đến đó mất ít nhất ba mươi phút.",
     "meaning": "Chí ít là, ít nhất là",
-    "meaning_en": "At least"
+    "meaning_en": "At least",
+    "example_en": "□ 少なくとも一日に一時間は勉強する。 - I study for at least an hour a day. □ そこまで少なくとも三十分はかかる。 - It takes at least thirty minutes to get there."
   },
   {
     "id": "171",
     "kanji": "少しも",
     "furigana": "すこしも",
     "hanviet": "THIỂU",
-    "example": "",
+    "example": "□ 彼の話は少しも面白くなかった。 - Câu chuyện của anh ấy chẳng thú vị chút nào. □ 私は少しも疲れていません。 - Tôi không mệt chút nào cả.",
     "meaning": "Một chút cũng không",
-    "meaning_en": "Not at all, not in the least"
+    "meaning_en": "Not at all, not in the least",
+    "example_en": "□ 彼の話は少しも面白くなかった。 - His story wasn't interesting at all. □ 私は少しも疲れていません。 - I'm not tired in the least."
   },
   {
     "id": "172",
-    "kanji": "ちょっとも",
-    "furigana": "ちょっとも",
+    "kanji": "ちっとも",
+    "furigana": "ちっとも",
     "hanviet": "",
-    "example": "",
+    "example": "□ この本はちっとも面白くない。 - Cuốn sách này chẳng thú vị chút nào. □ 彼はちっとも手伝ってくれない。 - Anh ta chẳng giúp tôi chút nào.",
     "meaning": "Không một chút nào",
-    "meaning_en": "Not a bit, not in the slightest"
+    "meaning_en": "Not a bit, not in the slightest",
+    "example_en": "□ この本はちっとも面白くない。 - This book isn't interesting in the slightest. □ 彼はちっとも手伝ってくれない。 - He doesn't help me even a little."
   },
   {
     "id": "173",
     "kanji": "全く",
     "furigana": "まったく",
     "hanviet": "TOÀN",
-    "example": "",
+    "example": "□ 英語が全く分かりません。 - Tôi hoàn toàn không hiểu tiếng Anh. □ 全く同じ服を着ている人がいた。 - Có một người mặc bộ đồ giống hệt.",
     "meaning": "Toàn bộ, hoàn toàn (không)",
-    "meaning_en": "Completely, entirely; (not) at all"
+    "meaning_en": "Completely, entirely; (not) at all",
+    "example_en": "□ 英語が全く分かりません。 - I don't understand English at all. □ 全く同じ服を着ている人がいた。 - There was someone wearing exactly the same clothes."
   },
   {
     "id": "174",
