@@ -1,0 +1,1351 @@
+{
+  "id": "n3-de-2024-12",
+  "level": "n3",
+  "title": {
+    "vi": "Đề thi JLPT N3 – Tháng 12/2024",
+    "en": "JLPT N3 – December 2024"
+  },
+  "description": {
+    "vi": "Đề thi JLPT N3 kỳ tháng 12/2024: Kiến thức ngôn ngữ (chữ Hán, từ vựng, ngữ pháp) và Đọc hiểu. Không có phần nghe.",
+    "en": "JLPT N3, December 2024 session: language knowledge (kanji, vocabulary, grammar) and reading. Listening not included."
+  },
+  "timeLimitMin": 100,
+  "scoring": {
+    "passScore": 63,
+    "groups": [
+      {
+        "id": "gengo",
+        "title": {
+          "ja": "言語知識（文字・語彙・文法）",
+          "vi": "Kiến thức ngôn ngữ",
+          "en": "Language knowledge"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "moji-goi",
+          "bunpou"
+        ]
+      },
+      {
+        "id": "dokkai",
+        "title": {
+          "ja": "読解",
+          "vi": "Đọc hiểu",
+          "en": "Reading"
+        },
+        "scaledMax": 60,
+        "minScore": 19,
+        "sections": [
+          "dokkai"
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "moji-goi",
+      "title": {
+        "ja": "言語知識（文字・語彙）",
+        "vi": "Chữ Hán – Từ vựng",
+        "en": "Kanji & Vocabulary"
+      },
+      "mondai": [
+        {
+          "no": 1,
+          "type": "kanji-reading",
+          "instruction": "＿＿＿＿のことばの読み方として最もよいものを、１・２・３・４から一つ{選|えら}びなさい。",
+          "questions": [
+            {
+              "id": "q1",
+              "prompt": "山田さんがチラシを[[配った]]。",
+              "options": [
+                "ひろった",
+                "くばった",
+                "やぶった",
+                "はった"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "配る đọc là くばる (phát, phân phát). ひろう = 拾う (nhặt), やぶる = 破る (xé), はる = 貼る (dán).",
+                "en": "配る is read くばる (\"hand out\"). ひろう = 拾う (pick up), やぶる = 破る (tear), はる = 貼る (stick)."
+              }
+            },
+            {
+              "id": "q2",
+              "prompt": "私の国は[[石油]]を{輸|ゆ}{入|にゅう}しています。",
+              "options": [
+                "いしゅ",
+                "せきう",
+                "せきゆ",
+                "いしう"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "石油 đọc là せきゆ (dầu mỏ). 石 đọc せき, 油 đọc ゆ.",
+                "en": "石油 is read せきゆ (\"petroleum\"): 石 = せき, 油 = ゆ."
+              }
+            },
+            {
+              "id": "q3",
+              "prompt": "卒業式には{生|せい}{徒|と}の[[父母]]もたくさん来ていた。",
+              "options": [
+                "ふば",
+                "ふぼ",
+                "ふうぼ",
+                "ふうば"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "父母 đọc là ふぼ (cha mẹ). 父 đọc ふ (ngắn), 母 đọc ぼ.",
+                "en": "父母 is read ふぼ (\"parents\"): 父 = ふ (short vowel), 母 = ぼ."
+              }
+            },
+            {
+              "id": "q4",
+              "prompt": "この町の[[主要]]な産業は何ですか。",
+              "options": [
+                "じゅうおう",
+                "しゅおう",
+                "じゅうよう",
+                "しゅよう"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "主要 đọc là しゅよう (chủ yếu). Chú ý 主 là しゅ (không phải じゅう như 重要 じゅうよう).",
+                "en": "主要 is read しゅよう (\"main, major\"). 主 = しゅ; don't confuse it with 重要 (じゅうよう)."
+              }
+            },
+            {
+              "id": "q5",
+              "prompt": "これは[[加熱]]してから食べてください。",
+              "options": [
+                "かねつ",
+                "かあつ",
+                "かいねつ",
+                "かいあつ"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "加熱 đọc là かねつ (làm nóng, đun nóng). 加 = か, 熱 = ねつ.",
+                "en": "加熱 is read かねつ (\"heating\"): 加 = か, 熱 = ねつ."
+              }
+            },
+            {
+              "id": "q6",
+              "prompt": "川はこの{辺|あた}りで[[深く]]なっている。",
+              "options": [
+                "ふかく",
+                "あさく",
+                "ひろく",
+                "せまく"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "深い đọc là ふかい (sâu) → 深く = ふかく. あさい = 浅い (nông), ひろい = 広い, せまい = 狭い.",
+                "en": "深い is ふかい (\"deep\") → 深く = ふかく. あさい = 浅い (shallow), ひろい = 広い (wide), せまい = 狭い (narrow)."
+              }
+            },
+            {
+              "id": "q7",
+              "prompt": "文句を言われたので、つい[[感情的]]になってしまった。",
+              "options": [
+                "がんじょうてき",
+                "かんしょうてき",
+                "かんじょうてき",
+                "がんしょうてき"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "感情的 đọc là かんじょうてき (mang tính cảm xúc, nóng nảy). 感 = かん (không đục), 情 = じょう (có đục).",
+                "en": "感情的 is read かんじょうてき (\"emotional\"): 感 = かん (unvoiced), 情 = じょう (voiced)."
+              }
+            },
+            {
+              "id": "q8",
+              "prompt": "これは[[残さないで]]ください。",
+              "options": [
+                "なくさないで",
+                "よごさないで",
+                "こぼさないで",
+                "のこさないで"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "残す đọc là のこす (để thừa, để lại) → 残さないで = のこさないで. なくす = 無くす, よごす = 汚す, こぼす = làm đổ.",
+                "en": "残す is のこす (\"leave over\") → のこさないで. なくす = lose, よごす = make dirty, こぼす = spill."
+              }
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "type": "orthography",
+          "instruction": "＿＿＿＿のことばを漢字で書くとき、最もよいものを、１・２・３・４から一つ{選|えら}びなさい。",
+          "questions": [
+            {
+              "id": "q9",
+              "prompt": "ここから[[じゅんばん]]に見てください。",
+              "options": [
+                "順番",
+                "項番",
+                "順審",
+                "項審"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "じゅんばん = 順番 (thứ tự, lần lượt). 項 đọc こう, 審 đọc しん.",
+                "en": "じゅんばん = 順番 (\"order, turn\"). 項 is こう and 審 is しん."
+              }
+            },
+            {
+              "id": "q10",
+              "prompt": "父は銀行に[[つとめて]]います。",
+              "options": [
+                "勤めて",
+                "働めて",
+                "仕めて",
+                "労めて"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "つとめる (làm việc tại một nơi) viết là 勤める. 働 đọc はたらく, không có 働める.",
+                "en": "つとめる (\"work for, be employed at\") is written 勤める. 働 is はたらく; 働める does not exist."
+              }
+            },
+            {
+              "id": "q11",
+              "prompt": "ポケットが[[さゆう]]にあるんですね。",
+              "options": [
+                "裏表",
+                "右左",
+                "表裏",
+                "左右"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "さゆう = 左右 (trái phải, hai bên). 右左 đọc みぎひだり; 裏表 = うらおもて, 表裏 = ひょうり.",
+                "en": "さゆう = 左右 (\"left and right\"). 右左 is みぎひだり; 裏表 = うらおもて, 表裏 = ひょうり."
+              }
+            },
+            {
+              "id": "q12",
+              "prompt": "昨日の試合は[[まけて]]しまいました。",
+              "options": [
+                "退けて",
+                "負けて",
+                "失けて",
+                "欠けて"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "まける (thua) viết là 負ける. 欠ける = かける (bị sứt, thiếu), 退ける = しりぞける.",
+                "en": "まける (\"lose\") is 負ける. 欠ける = かける (be chipped/missing), 退ける = しりぞける."
+              }
+            },
+            {
+              "id": "q13",
+              "prompt": "[[かこ]]の例も調べてみましょう。",
+              "options": [
+                "適去",
+                "過古",
+                "過去",
+                "適古"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "かこ = 過去 (quá khứ). 過 = か, 去 = こ.",
+                "en": "かこ = 過去 (\"the past\"): 過 = か, 去 = こ."
+              }
+            },
+            {
+              "id": "q14",
+              "prompt": "この{資|し}{料|りょう}はページが[[ぎゃく]]になっていますよ。",
+              "options": [
+                "違",
+                "変",
+                "逆",
+                "別"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "ぎゃく = 逆 (ngược). 違 = ちがう, 変 = へん, 別 = べつ.",
+                "en": "ぎゃく = 逆 (\"reverse, the wrong way round\"). 違 = ちがう, 変 = へん, 別 = べつ."
+              }
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "type": "context",
+          "instruction": "（　　）に入れるのに最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "q15",
+              "prompt": "大雪で朝から電車が（　　）している。",
+              "options": [
+                "{縮|しゅく}{小|しょう}",
+                "{滞|たい}{在|ざい}",
+                "{延|えん}{期|き}",
+                "{運|うん}{休|きゅう}"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "運休 = tàu/xe ngừng chạy. Vì tuyết lớn nên tàu ngừng chạy. 延期 là hoãn (sự kiện), không dùng cho tàu.",
+                "en": "運休 = \"service suspended\" (trains not running). 延期 means postponing an event, not used for trains."
+              }
+            },
+            {
+              "id": "q16",
+              "prompt": "今日は暑かったので、シャツが（　　）でぬれてしまった。",
+              "options": [
+                "いびき",
+                "あくび",
+                "あせ",
+                "いき"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "あせ (汗) = mồ hôi: trời nóng nên áo ướt mồ hôi. いびき = tiếng ngáy, あくび = ngáp, いき = hơi thở.",
+                "en": "あせ (汗) = sweat. いびき = snoring, あくび = yawn, いき = breath."
+              }
+            },
+            {
+              "id": "q17",
+              "prompt": "皆さんに声がよく聞こえるように、（　　）を使って話してください。",
+              "options": [
+                "サイレン",
+                "エンジン",
+                "ノック",
+                "マイク"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "マイク = micro: dùng micro để mọi người nghe rõ.",
+                "en": "マイク = microphone, used so everyone can hear you."
+              }
+            },
+            {
+              "id": "q18",
+              "prompt": "昨日は早く寝たが、夜中に大きな音がして目が（　　）しまった。",
+              "options": [
+                "{嫌|いや}がって",
+                "覚めて",
+                "{驚|おどろ}いて",
+                "怖がって"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "目が覚める = tỉnh giấc. 驚く (giật mình) không đi với 目が.",
+                "en": "目が覚める = \"wake up\". 驚く (be surprised) does not collocate with 目が."
+              }
+            },
+            {
+              "id": "q19",
+              "prompt": "{林|はやし}さんはいつも{冗|じょう}{談|だん}ばかり言うので、その話も本当かどうか（　　）。",
+              "options": [
+                "あやしい",
+                "おそろしい",
+                "にくらしい",
+                "まずしい"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "あやしい = đáng ngờ: anh Hayashi hay đùa nên chuyện đó có thật hay không cũng đáng ngờ.",
+                "en": "あやしい = \"doubtful, suspicious\": since he always jokes, whether it's true is doubtful."
+              }
+            },
+            {
+              "id": "q20",
+              "prompt": "本日の面接の結果は、1週間以内にメールで（　　）します。",
+              "options": [
+                "広告",
+                "合図",
+                "通知",
+                "伝言"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "通知する = thông báo (kết quả, quyết định). 広告 = quảng cáo, 合図 = ra hiệu, 伝言 = lời nhắn.",
+                "en": "通知する = \"notify\" (results, decisions). 広告 = advertisement, 合図 = signal, 伝言 = message left for someone."
+              }
+            },
+            {
+              "id": "q21",
+              "prompt": "兄はいつも（　　）シャツを着ているので、{遠|とお}くにいてもすぐに見つかる。",
+              "options": [
+                "派手な",
+                "盛んな",
+                "わがままな",
+                "身近な"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "派手な = sặc sỡ, nổi bật: mặc áo sặc sỡ nên ở xa cũng nhận ra ngay.",
+                "en": "派手な = \"flashy, loud (colours)\", so he is easy to spot even from far away."
+              }
+            },
+            {
+              "id": "q22",
+              "prompt": "ここに車を止めることは規則で（　　）されていますから、すぐに移動してください。",
+              "options": [
+                "支配",
+                "失敗",
+                "禁止",
+                "{批|ひ}{判|はん}"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "禁止されている = bị cấm: quy định cấm đỗ xe ở đây nên hãy di chuyển ngay.",
+                "en": "禁止されている = \"is prohibited\": parking here is banned by the rules."
+              }
+            },
+            {
+              "id": "q23",
+              "prompt": "このコートは古いがまだ着られるので、捨ててしまうのは（　　）。",
+              "options": [
+                "もったいない",
+                "仕方ない",
+                "可愛らしい",
+                "恋しい"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "もったいない = phí, tiếc: áo còn mặc được mà vứt đi thì phí.",
+                "en": "もったいない = \"wasteful\": it can still be worn, so throwing it away is a waste."
+              }
+            },
+            {
+              "id": "q24",
+              "prompt": "弟への誕生日プレゼントは、誕生日まで弟に見つからないように、たんすの{奥|おく}に（　　）。",
+              "options": [
+                "包んだ",
+                "隠した",
+                "囲んだ",
+                "閉じた"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "隠す = giấu: giấu quà vào sâu trong tủ để em không tìm thấy. 包む = gói.",
+                "en": "隠す = \"hide\": hidden at the back of the chest so the brother won't find it. 包む = wrap."
+              }
+            },
+            {
+              "id": "q25",
+              "prompt": "山口は今度のパーティーには来られないかもしれないが、（　　）誘うつもりだ。",
+              "options": [
+                "十分",
+                "一応",
+                "{結|けっ}{構|こう}",
+                "たいてい"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "一応 = dù sao cũng (làm cho chắc, cho phải phép): có thể không đến nhưng vẫn mời cho có.",
+                "en": "一応 = \"just in case / anyway\": he may not come, but I'll invite him anyway."
+              }
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "type": "paraphrase",
+          "instruction": "＿＿＿＿に意味が最も近いものを、１・２・３・４から一つ{選|えら}びなさい。",
+          "questions": [
+            {
+              "id": "q26",
+              "prompt": "明日までに[[{検|けん}{討|とう}して]]おきます。",
+              "options": [
+                "よく考えて",
+                "よく探して",
+                "よく読んで",
+                "よく数えて"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "検討する = xem xét, cân nhắc kỹ = よく考える.",
+                "en": "検討する = \"consider carefully\" = よく考える."
+              }
+            },
+            {
+              "id": "q27",
+              "prompt": "来週、ここで[[企業]]の説明会があります。",
+              "options": [
+                "旅行",
+                "会社",
+                "大学",
+                "建物"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "企業 = doanh nghiệp = 会社 (công ty).",
+                "en": "企業 = \"enterprise, company\" = 会社."
+              }
+            },
+            {
+              "id": "q28",
+              "prompt": "ちょっと[[バックして]]ください。",
+              "options": [
+                "前に進んで",
+                "後ろに下がって",
+                "横に動いて",
+                "そこで止まって"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "バックする = lùi lại = 後ろに下がる.",
+                "en": "バックする = \"back up\" = 後ろに下がる (move backwards)."
+              }
+            },
+            {
+              "id": "q29",
+              "prompt": "{鈴|すず}{木|き}さんは[[一流]]の選手です。",
+              "options": [
+                "かっこいい",
+                "普通",
+                "人気がある",
+                "{素|す}{晴|ば}らしい"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "一流 = hàng đầu, xuất sắc → gần nghĩa nhất với 素晴らしい (tuyệt vời). 人気がある (được yêu thích) chưa chắc là giỏi.",
+                "en": "一流 = \"first-class, top-level\", closest to 素晴らしい (excellent). 人気がある (popular) is not the same as top-level."
+              }
+            },
+            {
+              "id": "q30",
+              "prompt": "田中さんが[[ようやく]]来てくれました。",
+              "options": [
+                "本当に",
+                "すぐに",
+                "やっと",
+                "初めて"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "ようやく = cuối cùng thì (sau khi chờ lâu) = やっと.",
+                "en": "ようやく = \"at last, finally\" = やっと."
+              }
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "type": "usage",
+          "instruction": "次の{言|こと}{葉|ば}の使い方として最もよいものを、１・２・３・４から一つ{選|えら}びなさい。",
+          "questions": [
+            {
+              "id": "q31",
+              "prompt": "内容",
+              "options": [
+                "修理のため、エアコンの[[内容]]を一度取り出します。",
+                "鍋の中にカレーの[[内容]]を入れて、1時間くらい煮てください。",
+                "古い財布から新しい財布へ[[内容]]を移しました。",
+                "この手紙の[[内容]]は、ほかの人には秘密にしてください。"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "内容 = nội dung (của thư, sách, câu chuyện). Câu 1–3 nói về đồ vật bên trong nên phải dùng 中身 (なかみ) hoặc 材料.",
+                "en": "内容 = \"content\" of a letter, book, talk. Options 1–3 refer to physical contents, which would be 中身 (or 材料 for the curry)."
+              }
+            },
+            {
+              "id": "q32",
+              "prompt": "活動",
+              "options": [
+                "彼は有名なロック歌手だったが、今は[[活動]]していない。",
+                "山に登ると、新鮮な空気が[[活動]]していて気持ちがいい。",
+                "さっきまで[[活動]]していたパソコンが、急に動かなくなった。",
+                "駅前のコンビニは24時間[[活動]]しているので便利だ。"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "活動する = hoạt động (của người/nhóm: nghệ sĩ, câu lạc bộ...). Máy tính thì dùng 動く/作動する, cửa hàng thì dùng 営業する.",
+                "en": "活動する = \"be active\" (people, groups, artists). A PC 動く/作動する; a shop 営業する (is open)."
+              }
+            },
+            {
+              "id": "q33",
+              "prompt": "{落|お}ち{着|つ}く",
+              "options": [
+                "この辺りは、冬になると雪が[[落ち着いて]]、春になるまで溶けません。",
+                "シャツにしみが[[落ち着いて]]しまって、洗ってもきれいになりません。",
+                "あそこの木の上に美しい鳥が[[落ち着いて]]います。",
+                "大好きなこの曲を聞くと、いつも気持ちが[[落ち着きます]]。"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "気持ちが落ち着く = tâm trạng bình tĩnh lại, thấy yên lòng. Tuyết thì 積もる, vết bẩn thì つく, chim thì 止まっている.",
+                "en": "気持ちが落ち着く = \"feel calm\". Snow 積もる (piles up), a stain つく, a bird 止まっている (is perched)."
+              }
+            },
+            {
+              "id": "q34",
+              "prompt": "ぐっすり",
+              "options": [
+                "遠慮しないで、[[ぐっすり]]食べてください。",
+                "優勝できたのは、毎日[[ぐっすり]]練習したからだと思う。",
+                "今日は疲れているので、朝まで[[ぐっすり]]眠れそうだ。",
+                "古い友人と久しぶりに会って、[[ぐっすり]]おしゃべりした。"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "ぐっすり chỉ dùng với ngủ: ngủ say, ngủ ngon (ぐっすり眠る). Ăn nhiều là たくさん/たっぷり, luyện tập chăm chỉ là しっかり.",
+                "en": "ぐっすり is only used for sleep: ぐっすり眠る = sleep soundly. Eat a lot = たくさん, practise hard = しっかり."
+              }
+            },
+            {
+              "id": "q35",
+              "prompt": "性格",
+              "options": [
+                "日本の古い[[性格]]に興味があるので、神社やお寺によく行きます。",
+                "森さんはおとなしい[[性格]]で、自分の意見はあまり言いません。",
+                "値段が高くても、安全で[[性格]]のいい車を買うつもりです。",
+                "音楽の[[性格]]を伸ばすために、5歳から専門家の指導を受けました。"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "性格 = tính cách của con người. Câu 1 nên là 文化/歴史, câu 3 là 性能 (tính năng), câu 4 là 才能 (tài năng).",
+                "en": "性格 = a person's personality. Option 1 needs 文化/歴史, 3 needs 性能 (performance), 4 needs 才能 (talent)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunpou",
+      "numberFrom": 1,
+      "title": {
+        "ja": "言語知識（文法）",
+        "vi": "Ngữ pháp",
+        "en": "Grammar"
+      },
+      "mondai": [
+        {
+          "no": 1,
+          "type": "grammar-form",
+          "instruction": "つぎの文の（　　）に入れるのに最もよいものを、１・２・３・４から一つ{選|えら}びなさい。",
+          "questions": [
+            {
+              "id": "g1",
+              "prompt": "私は、自分の作ったパンをたくさんの人（　　）食べてほしいと思って、パン屋を始めた。",
+              "options": [
+                "は",
+                "に",
+                "まで",
+                "なら"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Mẫu (người) に ～てほしい = muốn ai đó làm gì. Người được mong làm hành động đi với に.",
+                "en": "Pattern (person) に ～てほしい = \"want someone to do\". The person who should act takes に."
+              }
+            },
+            {
+              "id": "g2",
+              "prompt": "（{研|けん}{究|きゅう}{室|しつ}で）\n学生「先生、今、よろしいですか。来週の発表（　　）、ちょっとご相談したいのですが。」\n先生「ええ、いいですよ。」",
+              "options": [
+                "にとって",
+                "によると",
+                "のことで",
+                "のほか"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "N のことで = về chuyện N (dùng khi muốn hỏi/bàn): về bài phát biểu tuần sau, em muốn hỏi ý thầy.",
+                "en": "N のことで = \"about N\" (when consulting/asking): I'd like to consult you about next week's presentation."
+              }
+            },
+            {
+              "id": "g3",
+              "prompt": "いつもは{宿|しゅく}{題|だい}に２時間以上かかるが、今日は１時間（　　）終わりそうだ。",
+              "options": [
+                "ごろに",
+                "ごろで",
+                "ぐらいに",
+                "ぐらいで"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Lượng thời gian + ぐらいで = mất khoảng bao lâu thì xong. ごろ dùng cho thời điểm (3時ごろ), không dùng cho khoảng thời gian.",
+                "en": "Duration + ぐらいで = \"in about (time)\". ごろ is for points in time (3時ごろ), not durations."
+              }
+            },
+            {
+              "id": "g4",
+              "prompt": "息子「ねえ、お母さん、おなかすいた。」\n母「えっ、（　　）ご飯食べたばかりなのに、もうおなかすいたの？」",
+              "options": [
+                "そろそろ",
+                "だんだん",
+                "さっき",
+                "ずっと"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "さっき = vừa nãy, lúc nãy; đi tự nhiên với ～たばかり (vừa mới ăn).",
+                "en": "さっき = \"a moment ago\", fits with ～たばかり (just ate)."
+              }
+            },
+            {
+              "id": "g5",
+              "prompt": "大事なレシートをズボンのポケットに（　　）洗濯してしまった。",
+              "options": [
+                "入れたまま",
+                "入ったまま",
+                "入れている間",
+                "入っている間"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Vた + まま = để nguyên trạng thái. Tôi tự cho vào (tha động từ 入れる có tân ngữ レシートを) → 入れたまま.",
+                "en": "Vた + まま = \"with ... left as is\". レシートを needs the transitive 入れる → 入れたまま."
+              }
+            },
+            {
+              "id": "g6",
+              "prompt": "（駅の近くで）\nA「急げば、９時の電車に間に合うかもしれないよ。走ろうか。」\nB「いや、（　　）もう間に合わないと思うよ。次の電車にしよう。」",
+              "options": [
+                "走ってて",
+                "走ったって",
+                "走らなきゃ",
+                "走っちゃって"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "～たって = ～ても (dù có... cũng), văn nói: dù có chạy cũng không kịp nữa đâu.",
+                "en": "～たって = casual ～ても \"even if\": even if we run, we won't make it."
+              }
+            },
+            {
+              "id": "g7",
+              "prompt": "私はよくインターネットで買い物をするが、洋服は買わない。実際に（　　）買いたいからだ。",
+              "options": [
+                "着てみないと",
+                "着ておかないと",
+                "着てみてから",
+                "着ておいてから"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "～てみてから = thử làm rồi mới...: muốn mặc thử rồi mới mua. ～ておく là làm sẵn, không hợp nghĩa.",
+                "en": "～てみてから = \"after trying\": I want to try clothes on before buying. ～ておく (do in advance) doesn't fit."
+              }
+            },
+            {
+              "id": "g8",
+              "prompt": "（{林|はやし}さんの家で）\n山下「おいしそうなお料理ですね。」\n林　「どうぞたくさん（　　）ください。」\n山下「ありがとうございます。いただきます。」",
+              "options": [
+                "なさって",
+                "おっしゃって",
+                "めしあがって",
+                "いらっしゃって"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "めしあがる là tôn kính ngữ của 食べる/飲む: mời anh ăn nhiều vào.",
+                "en": "めしあがる is the honorific of 食べる/飲む: \"please eat a lot\"."
+              }
+            },
+            {
+              "id": "g9",
+              "prompt": "A「最近、寒くなって（　　）ね。」\nB「ええ。今日は特に冷えますね。」",
+              "options": [
+                "いました",
+                "ありました",
+                "いきました",
+                "きました"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "～てきた = sự thay đổi diễn ra đến hiện tại: dạo này trời đã trở lạnh rồi nhỉ. ～ていく là thay đổi hướng về tương lai.",
+                "en": "～てきた = change up to now: \"it has gotten cold lately\". ～ていく is change going forward."
+              }
+            },
+            {
+              "id": "g10",
+              "prompt": "（大学で）\nA「日曜日の留学生{交|こう}{流|りゅう}{会|かい}、どうだった？」\nB「楽しかったよ。初めてだったからちょっと{緊|きん}{張|ちょう}したけど、新しい友達もできたし、（　　）。」",
+              "options": [
+                "行ってよかったよ",
+                "行こうかと思うよ",
+                "行きたかったなあ",
+                "行けたらいいなあ"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "B đã đi rồi và thấy vui → 行ってよかった (đi thật là đáng). Các đáp án khác nói như chưa đi.",
+                "en": "B already went and enjoyed it → 行ってよかった (\"glad I went\"). The others imply B didn't go."
+              }
+            },
+            {
+              "id": "g11",
+              "prompt": "（大学の事務所で）\n学生「すみません。ペンを（　　）。」\n事務所の人「あ、はい。これを使ってください。」",
+              "options": [
+                "お貸しできますか",
+                "お貸しいたしますか",
+                "貸したらいかがですか",
+                "貸していただけませんか"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Nhờ người khác cho mượn: 貸していただけませんか (anh/chị có thể cho tôi mượn không?). お貸しする là khiêm nhường khi mình cho mượn.",
+                "en": "Asking someone to lend: 貸していただけませんか. お貸しする is humble for when YOU lend."
+              }
+            },
+            {
+              "id": "g12",
+              "prompt": "（家で）\n娘「ちょっと駅前の本屋に行ってくるね。」\n父「雨が降っているし、車で（　　）？」\n娘「いいの？ありがとう。」",
+              "options": [
+                "送ってこない",
+                "送ってこようか",
+                "送ってあげない",
+                "送ってあげようか"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "～てあげようか = đề nghị làm giúp: bố chở con đi nhé? Con gái cảm ơn nên đây là lời đề nghị của bố.",
+                "en": "～てあげようか = offering to do something: \"shall I drive you?\" The daughter thanks him, so it's an offer."
+              }
+            },
+            {
+              "id": "g13",
+              "prompt": "（会社で）\n南「中山さん、今、ちょっといいですか。」\n中山「あ、これからＡＢＣ銀行に（　　）。戻ってきてからでもいいですか。」",
+              "options": [
+                "行くところだからです",
+                "行くところなんです",
+                "行っているところだからです",
+                "行っているところなんです"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Vる + ところ = sắp sửa làm; ～んです để giải thích hoàn cảnh: tôi đang chuẩn bị đi ngân hàng. ～だからです nghe như trả lời câu hỏi \"tại sao\", không tự nhiên.",
+                "en": "Vる + ところ = \"about to\"; ～んです explains the situation. ～だからです sounds like answering \"why?\", which is unnatural here."
+              }
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "type": "sentence-order",
+          "instruction": "つぎの文の ★ に入る最もよいものを、1・2・3・4から一つえらびなさい。",
+          "questions": [
+            {
+              "id": "g14",
+              "prompt": "山川大学では、新入生が ___ ___ _★_ ___ について、毎年4月にアンケート調査を行っている。",
+              "options": [
+                "大学生活",
+                "持っている",
+                "に対して",
+                "イメージ"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: 新入生が大学生活に対して持っているイメージについて… (1-3-2-4). Vị trí ★ là 持っている.",
+                "en": "Correct order: 新入生が大学生活に対して持っているイメージについて… (1-3-2-4). ★ = 持っている."
+              }
+            },
+            {
+              "id": "g15",
+              "prompt": "来週の夫の誕生日には、 ___ ___ _★_ ___ つもりだ。",
+              "options": [
+                "最近",
+                "プレゼントする",
+                "かばんを",
+                "欲しがっている"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "Câu đúng: 最近欲しがっているかばんをプレゼントするつもりだ (1-4-3-2). Vị trí ★ là かばんを.",
+                "en": "Correct order: 最近欲しがっているかばんをプレゼントするつもりだ (1-4-3-2). ★ = かばんを."
+              }
+            },
+            {
+              "id": "g16",
+              "prompt": "私は、健康の ___ ___ _★_ ___ 。",
+              "options": [
+                "している",
+                "ために",
+                "毎日8時間以上寝る",
+                "ように"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "Câu đúng: 健康のために毎日8時間以上寝るようにしている (2-3-4-1). ～ようにしている = cố gắng duy trì thói quen. ★ là ように.",
+                "en": "Correct order: 健康のために毎日8時間以上寝るようにしている (2-3-4-1); ～ようにしている = make a habit of. ★ = ように."
+              }
+            },
+            {
+              "id": "g17",
+              "prompt": "部長が ___ ___ _★_ ___ クッキーがとてもおいしいので、私も東京に行くことがあったら、買おうと思う。",
+              "options": [
+                "たびに",
+                "買ってきてくれる",
+                "お土産の",
+                "東京へ出張に行く"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Câu đúng: 部長が東京へ出張に行くたびに買ってきてくれるお土産のクッキー (4-1-2-3). ～たびに = mỗi lần. ★ là 買ってきてくれる.",
+                "en": "Correct order: 部長が東京へ出張に行くたびに買ってきてくれるお土産のクッキー (4-1-2-3); ～たびに = every time. ★ = 買ってきてくれる."
+              }
+            },
+            {
+              "id": "g18",
+              "prompt": "私はこの図書館が好きだ。広くて本の数が多い ___ ___ _★_ ___ いい。",
+              "options": [
+                "景色を楽しみながら",
+                "大きな窓から海が見えて",
+                "だけではなく",
+                "読書ができるのも"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "Câu đúng: 多いだけではなく、大きな窓から海が見えて景色を楽しみながら読書ができるのもいい (3-2-1-4). ★ là 景色を楽しみながら.",
+                "en": "Correct order: 多いだけではなく大きな窓から海が見えて景色を楽しみながら読書ができるのもいい (3-2-1-4). ★ = 景色を楽しみながら."
+              }
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "type": "text-grammar",
+          "instruction": "つぎの{文|ぶん}{章|しょう}を読んで、{文|ぶん}{章|しょう}全体の内容を考えて、19 から 22 の中に入る最もよいものを、1・2・3・4から一つえらびなさい。",
+          "passage": "以下は、留学生の作文である。\n夏休みの思い出\nスミス　リサ\n夏休みに私は初めて日本人の家に{泊|と}まりました。日本人の友達が{{g19}}。友達は、お父さん、お母さん、中学生の妹さんと住んでいます。日本人の家に{泊|と}まるのは初めてだったので、行く前は少し不安な気持ちもありました。{{g20}}、行ってみたらとても楽しかったです。\n印象に{残|のこ}っているのは、庭の{畑|はたけ}で育てた野菜を使って、みんなで料理を作ったことです。友達のお母さんは、{畑|はたけ}でいろいろな野菜を育てていました。私たちは、その野菜を使ってみんなで料理をしました。私は、お店で売られている野菜{{g21}}食べたことがありませんでした。家で育てた野菜を食べたのは初めてでしたが、とてもおいしかったです。友達に「私も野菜を育ててみたいけど、庭がないから育てられない。」と言ったら、それをきいていたお母さんが、家の中でも育てることができる野菜について教えてくれました。\nお母さんに教えてもらったやり方で、私も野菜を{{g22}}。今、２種類の野菜を育てています。野菜のお世話をしながら、楽しかった夏休みのことをいつも思い出しています。",
+          "questions": [
+            {
+              "id": "g19",
+              "prompt": "",
+              "options": [
+                "招待してくれたのです",
+                "招待してくれたばかりです",
+                "招待してくれたはずです",
+                "招待してくれたそうです"
+              ],
+              "answer": 0,
+              "explanation": {
+                "vi": "～のです dùng để giải thích lý do vì sao được ở nhà người Nhật: là vì bạn đã mời. ～そうです là nghe nói, không hợp vì chính mình được mời.",
+                "en": "～のです explains the background: the friend invited her. ～そうです (hearsay) doesn't fit since she was the one invited."
+              }
+            },
+            {
+              "id": "g20",
+              "prompt": "",
+              "options": [
+                "それで",
+                "でも",
+                "実は",
+                "また"
+              ],
+              "answer": 1,
+              "explanation": {
+                "vi": "Trước: hơi lo lắng; sau: đi rồi thấy rất vui → quan hệ đối lập, dùng でも.",
+                "en": "Before: a bit anxious; after: it was great fun → contrast, so でも."
+              }
+            },
+            {
+              "id": "g21",
+              "prompt": "",
+              "options": [
+                "は",
+                "などを",
+                "しか",
+                "だけ"
+              ],
+              "answer": 2,
+              "explanation": {
+                "vi": "～しか + phủ định = chỉ...: trước đây chỉ ăn rau bán ở cửa hàng. だけ không đi với 食べたことがありません để mang nghĩa này.",
+                "en": "～しか + negative = \"only\": she had only ever eaten shop-bought vegetables. だけ doesn't work with the negative here."
+              }
+            },
+            {
+              "id": "g22",
+              "prompt": "",
+              "options": [
+                "育ててみてほしいです",
+                "育ててみてもいいです",
+                "育ててみようとしました",
+                "育ててみることにしました"
+              ],
+              "answer": 3,
+              "explanation": {
+                "vi": "～ことにしました = quyết định làm; câu sau \"bây giờ đang trồng 2 loại rau\" cho thấy đã quyết định và thực hiện. ～ようとしました gợi ý định làm nhưng không thành.",
+                "en": "～ことにしました = \"decided to\"; she is now growing two kinds, so she decided and did it. ～ようとしました suggests trying without success."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dokkai",
+      "title": {
+        "ja": "読解",
+        "vi": "Đọc hiểu",
+        "en": "Reading"
+      },
+      "mondai": [
+        {
+          "no": 4,
+          "type": "reading-short",
+          "instruction": "つぎの(1)から(4)の{文|ぶん}{章|しょう}を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "これは、今川さんが{後|こう}{輩|はい}のミゲルさんに書いたメールである。"
+                },
+                {
+                  "type": "text",
+                  "text": "ミゲルさん\nメールをありがとう。\n同じ会社で働くことになって、うれしいです。\n住む所についてアドバイスをくださいと書いてあったので、お答えします。\n会社まで歩いて行きたいと書いてありましたが、会社の周りはオフィスばかりで、アパートはほとんどありません。電車通勤になりますが、私が以前住んでいた緑野という町はいいですよ。緑野駅から会社のある北園駅まで電車で15分だし、いろいろなお店があって便利です。\nいい所が見つかるといいですね。会えるのを楽しみにしています。\n今川"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g23",
+                  "prompt": "今川さんは、ミゲルさんの住むところについて、どんなアドバイスをしているか。",
+                  "options": [
+                    "生活に便利な所より、通勤のしやすい所にしたらどうか。",
+                    "会社に歩いて行きたいなら、緑野にしたらどうか。",
+                    "北園駅まで電車で15分で行けるし、店も多いので、緑野にしたらどうか。",
+                    "いろいろな店があって便利なので、北園駅の近くにしたらどうか。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Anh Imagawa nói quanh công ty (ga Kitazono) toàn văn phòng, gần như không có nhà; ông giới thiệu Midorino: đi tàu 15 phút đến ga Kitazono và có nhiều cửa hàng.",
+                    "en": "Imagawa says there are almost no apartments around the office (Kitazono) and recommends Midorino: 15 minutes by train to Kitazono with many shops."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "友達のマキは、いいことがあったという話をよくする。だから私は、マキは{運|うん}がいいのだと思っていた。しかし、最近、そうではないと気づいた。\n先日二人で出かけたとき、事故で電車が止まっていて、何キロも歩いて帰ることになった。{嫌|いや}だなと思っている私に、マキは「知らない町を散歩できるね。」とうれしそうに言った。こんなことでも、マキは楽しめてしまうのだ。今まで私が聞いた話も、マキだから「いいこと」だと感じたのだろうと思う。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g24",
+                  "prompt": "最近、「私」はマキのことをどのような人だと思うようになったか。",
+                  "options": [
+                    "「いいこと」ばかりが起きる、{運|うん}がいい人",
+                    "「私」と一緒に経験したことは、何でも「いいこと」だと思える人",
+                    "ほかの人に起こった「いいこと」を一緒に{喜|よろこ}んであげられる人",
+                    "ほかの人が「いいこと」だと思わないことも「いいこと」だと思える人"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Việc phải đi bộ về khiến \"tôi\" thấy khó chịu nhưng Maki lại vui vì được dạo phố lạ; \"tôi\" nhận ra chuyện \"tốt\" là do Maki cảm nhận như vậy.",
+                    "en": "Walking home annoyed the writer, but Maki enjoyed it; the writer realised things are \"good\" because Maki sees them that way, even when others wouldn't."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "（会社で）\nミンさんが席に戻ると、机の上に、{原|はら}{口|ぐち}課長からのメモが置いてあった。"
+                },
+                {
+                  "type": "text",
+                  "text": "ミンさん\n子どもが{熱|ねつ}を出したので、早退します。午後、明日の会議の進行について確認する約束だったのに、すみません。午後の話し合いのために、予約していた小会議室はキャンセルしてくれますか。席に戻ったら、すぐお{願|ねが}いします。会議の進行については、明日の朝、最初に確認して、そのあとに会議室の準備をしましょう。\nそれから、ミンさんの作った資料ですが、問題ないので、今日中に8人分印刷しておいてください。\nよろしくお{願|ねが}いします。\n9月8日 12:10\n原口"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g25",
+                  "prompt": "このメモを読んで、ミンさんはまず何をしなければならないか。",
+                  "options": [
+                    "会議の進行について{原|はら}{口|ぐち}課長と確認する。",
+                    "小会議室をキャンセルする。",
+                    "会議室の準備をする。",
+                    "会議の資料を8人分印刷する。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Memo ghi \"về chỗ ngồi thì làm ngay\": hủy phòng họp nhỏ. Xác nhận tiến trình là sáng mai, in tài liệu thì trong hôm nay là được.",
+                    "en": "The memo says to cancel the small meeting room \"as soon as you get back\". Confirming the agenda is tomorrow morning; printing just needs to be done today."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "日本のファミリーレストランは、店の壁やソファーなどに、赤やオレンジ色のような{暖|あたた}かさを感じさせる色、つまり、暖色を使うことが多い。\n暖色には食欲を感じさせる{効|こう}{果|か}があるので、暖色に囲まれていると、料理がおいしそうに見える。また、暖色は、時間を実際より長く感じさせる{効|こう}{果|か}もある。客は、店にいた時間が短くても、ゆっくりできたように感じるのだ。\n暖色を多く使うのは、ファミリーレストランの経営の工夫の一つなのである。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g26",
+                  "prompt": "日本のファミリーレストランが、暖色を多く使うのはなぜか。",
+                  "options": [
+                    "店の暖房にあまりお金がかからないようにするため",
+                    "客に、店の料理と店で過ごす時間にいい印象を持ってもらうため",
+                    "店をおしゃれに見せて、客に店に入りたいと思ってもらうため",
+                    "客に長く店にいてもらって、料理をたくさん注文してもらうため"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Màu ấm làm món ăn trông ngon hơn và khiến khách cảm thấy đã thong thả dù ngồi ít thời gian → ấn tượng tốt về món ăn và thời gian ở quán. Không phải để khách ngồi lâu.",
+                    "en": "Warm colours make food look tasty and make a short stay feel relaxed → a good impression of the food and the time spent. It is not about keeping customers longer."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "type": "reading-mid",
+          "instruction": "つぎの(1)と(2)の{文|ぶん}{章|しょう}を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "日本に留学に来る前、母が持っていきなさいと言って、私の国でよく売っている粉の{香|こう}{辛|しん}{料|りょう}をくれました。私が普段あまり使わないものでしたが、役に立つかもしれないと母が言うので、荷物に入れました。最近、それが本当に役に立ちました。\n先月、①[[ちょっと困ったことがありました]]。ある留学生交流会に、国の料理を何か作ってきてほしいと言われたのです。私にも得意な料理はあるのですが、日本では買えない材料を使うので作れません。そのとき、私はあの{香|こう}{辛|しん}{料|りょう}を思い出したのです。\n私は、肉と卵を使ってチャーハンを作り、{香|こう}{辛|しん}{料|りょう}をかけてみました。すると、日本によくある普通のチャーハンが、私の国らしい味と香りの②[[特別なチャーハン]]になったのです。交流会でも、みんな、おいしいおいしいと言って食べてくれて、安心しました。\nあのとき、母はこういうことを予想していたのでしょうか。明日電話するので、③[[母に聞いてみようと思います]]。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g27",
+                  "prompt": "①[[ちょっと困ったことがありました]]とあるが、「私」が困ったのはなぜか。",
+                  "options": [
+                    "母に、普段あまり使わない香辛料を持っていくように言われたから",
+                    "得意な料理がないのに、国の料理を作ってきてほしいと言われたから",
+                    "国の料理を作ってきてほしいと言われたが、日本では得意な料理が作れないから",
+                    "チャーハンが作れないのに、チャーハンを作ってきてほしいと言われたから"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "\"Tôi\" có món sở trường nhưng cần nguyên liệu không mua được ở Nhật nên không nấu được. Đáp án 2 sai vì \"tôi\" có món sở trường.",
+                    "en": "The writer has a specialty dish but can't make it because the ingredients aren't sold in Japan. Option 2 is wrong: the writer does have a specialty."
+                  }
+                },
+                {
+                  "id": "g28",
+                  "prompt": "②[[特別なチャーハン]]とは、どのようなチャーハンか。",
+                  "options": [
+                    "日本で売っている材料でチャーハンを作って、国の香辛料をかけたもの",
+                    "日本で売っている材料でチャーハンを作って、日本の香辛料をかけたもの",
+                    "国から持ってきた材料でチャーハンを作って、国の香辛料をかけたもの",
+                    "国から持ってきた材料でチャーハンを作って、日本の香辛料をかけたもの"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Cơm rang làm từ thịt và trứng (mua ở Nhật) rồi rắc gia vị mẹ gửi từ quê nhà → thành món mang hương vị quê hương.",
+                    "en": "Fried rice made with meat and eggs (available in Japan), sprinkled with the spice from home, giving it a home-country taste."
+                  }
+                },
+                {
+                  "id": "g29",
+                  "prompt": "③[[母に聞いてみようと思います]]とあるが、「私」はどのようなことを聞くと考えられるか。",
+                  "options": [
+                    "国の香辛料がどうして日本で役に立つと思ったのか。",
+                    "どんな料理を作るときに国の香辛料を使えばいいのか。",
+                    "「私」が日本に留学することを予想していたかどうか。",
+                    "次の留学生交流会に、どんな料理を持っていけばいいと思うか。"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Câu trước: \"Lúc đó mẹ đã đoán trước chuyện này sao?\" → muốn hỏi vì sao mẹ nghĩ gia vị sẽ có ích ở Nhật.",
+                    "en": "Just before: \"Did Mom foresee this?\" → the writer wants to ask why she thought the spice would be useful in Japan."
+                  }
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "今、世界中の海でごみが増え続けている。特にプラスチックごみは長期間海に残るので、環境に重大な{影|えい}{響|きょう}が出ている。このような問題に関心を持つ企業や消費者は、日本でも海外でも増えている。\n服や靴を作っている、ある海外のファッションの会社が始めた活動がある。まず、漁師たち、つまり魚をとって生活している人たちと組んで、魚をとるときに一緒にとれるごみを、港に持ち帰ってもらう。そして、会社がそのごみを回収、分別（注1）し、その中のプラスチックを{繊|せん}{維|い}（注2）に変え、服や靴にして売るというリサイクル活動である。\n実は、以前、漁師たちはごみがとれても海に戻していた。港に持ち帰ると捨てるのにお金がかかるからだ。この活動は、漁師にとっても、自分のお金を使わずに海をきれいにできる良さがあるのだ。\nこれらの服や靴は、最近日本でも売られ始めた。デザインも悪くない。消費者の意識が変化している今、日本でもきっと受け入れられるだろう。"
+                },
+                {
+                  "type": "note",
+                  "text": "（注1）分別する：種類ごとに分ける\n（注2）{繊|せん}{維|い}：ここでは、糸の原料"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g30",
+                  "prompt": "「海外のファッションの会社」がしていることとして、合っているのはどれか。",
+                  "options": [
+                    "漁師たちと一緒に、海にごみをとりに行っている。",
+                    "漁師たちから海でごみを受け取って、港に持ち帰っている。",
+                    "漁師たちがプラスチックごみから服や靴を作るのを助けて、それを売っている。",
+                    "漁師たちが海でとったプラスチックごみを利用して、服や靴を作っている。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Ngư dân mang rác vớt được về cảng; công ty thu gom, phân loại, biến nhựa thành sợi rồi làm quần áo, giày. Công ty không ra biển và không phải ngư dân làm quần áo.",
+                    "en": "Fishermen bring the rubbish back to port; the company collects it and turns the plastic into fibre for clothes and shoes. The company doesn't go to sea, and the fishermen don't make the clothes."
+                  }
+                },
+                {
+                  "id": "g31",
+                  "prompt": "漁師たちは、なぜ「海外のファッションの会社」が始めた活動に参加するのか。",
+                  "options": [
+                    "ほかの漁師たちとの協力関係ができるから",
+                    "自分たちのお金をかけずに、海のごみを減らすことができるから",
+                    "魚をとるためにかかっていたお金を減らすことができるから",
+                    "自分たちが少しお金を出すだけで、海をきれいにしてもらえるから"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Bài viết: hoạt động này giúp ngư dân \"làm sạch biển mà không tốn tiền của mình\" (trước đây mang rác về phải trả phí vứt).",
+                    "en": "The text says the activity lets fishermen clean the sea without spending their own money (disposal used to cost them)."
+                  }
+                },
+                {
+                  "id": "g32",
+                  "prompt": "この文章を書いた人は、日本で売られ始めた「海外のファッションの会社」の服や靴について、どのように考えているか。",
+                  "options": [
+                    "海外のファッションに関心を持つ人が増えているので、売れるだろう。",
+                    "環境問題に関心を持つ人が増えているし、デザインも悪くないので、売れるだろう。",
+                    "デザインの良さで{製|せい}{品|ひん}を選ぶ人が増えているので、値段が高くても売れるだろう。",
+                    "{製|せい}{品|ひん}のデザインが日本の消費者には合わないので、あまり売れないだろう。"
+                  ],
+                  "answer": 1,
+                  "explanation": {
+                    "vi": "Tác giả nói \"thiết kế cũng không tệ\" và \"ý thức người tiêu dùng đang thay đổi\" (quan tâm đến môi trường) nên chắc chắn sẽ được đón nhận.",
+                    "en": "The writer says the design is not bad and consumer awareness (of environmental issues) is changing, so they will surely be accepted."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "type": "reading-long",
+          "instruction": "つぎの{文|ぶん}{章|しょう}を読んで、質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "最近、日本では古民家、つまり昔から伝わる{建|けん}{築|ちく}方法で作られた古い家を、直して住む人が増えている。ただ、少し前まで、古民家を直した家に住む人は少なかった。\nしかし、その良さに30年も前に気づいていた外国人がいる。ドイツ人の{建|けん}{築|ちく}{家|か}、Kさんだ。\n冬にたくさんの雪が降るT村には、30年前、住む人のいない壊れた古民家がたくさんあった。あるとき、偶然T村を訪ねたKさんは、一軒の古民家をとても気に入ってすぐに買い、自分が住むために直し始めた。日本の古民家には、丈夫で立派な木の材料が使われている。それを利用して直せば、長く住めるいい家になると考えたのだ。\nKさんの直し方はこうだ。まず、家を一度バラバラにする。そして、材料の悪くなっている部分は取り替えるが、そのまま使える材料はできるだけ使って、前と同じように組み立てる。直しながら壁の色を変えたり、最新の暖房を入れたりもする。この方法なら、古民家が時代に合った住みやすい家になるのだ。\nKさんは、家を直して住み始めたあと、T村にあるほかの古民家もそのままにしておくのはもったいないと思い、友人にお金を借りて直し始めた。自分のように古民家を直した家の良さがわかり、買ってくれる人がいるはずだと信じていたのだ。実際、すぐに[[そのような人]]は見つかった。そして、その後、直した古民家を見学しに全国各地の人がT村に来るようになった。\n日本では、古い家を直すより新しい家を建てたほうがいいという考えが、まだまだ強い。Kさんの行動は、日本人に（　　）を教えてくれているのだと思う。"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g33",
+                  "prompt": "Kさんが住む前のT村は、どのような状態だったか。",
+                  "options": [
+                    "ほとんど壊れていないのに、誰も住んでいない古民家がたくさんあった。",
+                    "住みやすいように直されているのに、誰も住んでいない古民家がたくさんあった。",
+                    "壊れたまま直さずに人が住んでいる古民家がたくさんあった。",
+                    "誰も住んでいない壊れた古民家がたくさんあった。"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "Bài viết: 30 năm trước, làng T có nhiều \"nhà cổ bị hỏng, không có người ở\".",
+                    "en": "The text: 30 years ago village T had many \"broken old houses with nobody living in them\"."
+                  }
+                },
+                {
+                  "id": "g34",
+                  "prompt": "Kさんの方法で直した古民家は、どのような家になるか。",
+                  "options": [
+                    "新しい材料をできるだけ使っていて、壁の色や暖房も新しく変えた家",
+                    "新しい材料をできるだけ使っているが、壁の色や暖房は昔と変わらない家",
+                    "古い材料をできるだけ使っていて、壁の色や暖房も昔と変わらない家",
+                    "古い材料をできるだけ使っているが、壁の色や暖房は新しく変えた家"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "K dùng lại tối đa vật liệu cũ còn tốt, nhưng thay màu tường và lắp hệ thống sưởi mới nhất.",
+                    "en": "K reuses as much of the old material as possible, but changes the wall colours and installs modern heating."
+                  }
+                },
+                {
+                  "id": "g35",
+                  "prompt": "[[そのような人]]とあるが、どのような人か。",
+                  "options": [
+                    "Kさんが直して住み始めた古民家を買ってくれる人",
+                    "T村の古民家を直そうとするKさんに、お金を貸してくれる人",
+                    "T村にある壊れた古民家を買って、Kさんに直してもらおうとする人",
+                    "古民家を直した家の良さがKさんのようにわかって、買ってくれる人"
+                  ],
+                  "answer": 3,
+                  "explanation": {
+                    "vi": "\"そのような人\" chỉ câu ngay trước: người hiểu được cái hay của nhà cổ đã sửa giống như K, và sẽ mua. Đáp án 1 sai vì K tự ở căn nhà đó.",
+                    "en": "\"Such people\" refers to the previous sentence: people who, like K, appreciate renovated old houses and would buy them. Option 1 is wrong: K lives in that house himself."
+                  }
+                },
+                {
+                  "id": "g36",
+                  "prompt": "（　　）に入れるのに最もよいものはどれか。",
+                  "options": [
+                    "古い家を自分で直すことの面白さ",
+                    "古い家にはない、新しい家の素晴らしさ",
+                    "古い家を利用し、直して使っていくことの良さ",
+                    "古い家を変えずに、そのまま残していくことの価値"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Người Nhật vẫn nghĩ xây nhà mới tốt hơn sửa nhà cũ; việc làm của K cho thấy cái hay của việc tận dụng, sửa nhà cũ để dùng tiếp. Đáp án 4 sai vì K có thay đổi (màu tường, sưởi).",
+                    "en": "Japanese people still prefer building new; K shows the value of reusing and renovating old houses. Option 4 is wrong because K does change things."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "type": "info-search",
+          "instruction": "右のページは、ある公園の{掲|けい}{示|じ}{板|ばん}にはってあるポスターである。これを読んで、下の質問に答えなさい。答えは、1・2・3・4から最もよいものを一つえらびなさい。",
+          "passages": [
+            {
+              "content": [
+                {
+                  "type": "image",
+                  "src": "/de-thi/n3/de-2024-12/dokkai-37.png",
+                  "alt": "園内活動の協力者を募集します"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "g37",
+                  "prompt": "コウさんは、園内活動のどれかに応募したいと思っている。午前中に事務所以外で行われる活動で、毎週参加できるものがいい。コウさんの希望に合うのはどれか。",
+                  "options": [
+                    "①",
+                    "②",
+                    "③",
+                    "④"
+                  ],
+                  "answer": 0,
+                  "explanation": {
+                    "vi": "Buổi sáng + hằng tuần: ① và ② (thứ Ba 9–11h). ② làm ở văn phòng nên loại; ③ là buổi chiều, ④ mỗi tháng một lần → ①.",
+                    "en": "Mornings every week: ① and ② (Tue 9–11). ② is in the office; ③ is in the afternoon; ④ is monthly → ①."
+                  }
+                },
+                {
+                  "id": "g38",
+                  "prompt": "園内活動の協力者になりたいと思っている人が、気をつけなければならないことはどれか。",
+                  "options": [
+                    "複数の活動に応募することはできない。",
+                    "説明会は、AとBの両方に参加しなければならない。",
+                    "説明会に参加するために、参加希望日の前日までに電話で連絡しなければならない。",
+                    "応募用紙は、必要な情報を書いて、事務所に持参しなければならない。"
+                  ],
+                  "answer": 2,
+                  "explanation": {
+                    "vi": "Tờ thông báo: phải gọi điện cho văn phòng trước ngày muốn tham dự buổi giới thiệu. Được đăng ký nhiều hoạt động, chỉ cần dự A hoặc B, nộp đơn có thể mang đến hoặc gửi bưu điện.",
+                    "en": "The poster says to phone the office by the day before the session. Multiple activities are allowed, only A or B is needed, and forms can be brought or mailed."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

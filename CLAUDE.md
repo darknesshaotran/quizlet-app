@@ -38,6 +38,7 @@ Blocks: `{"type":"text","text":"..."}` (paragraphs by `\n`), `{"type":"heading",
 
 Question: `{ "id": "q12", "prompt": "...", "options": ["...","...","...","..."], "answer": 0-3, "explanation": {"vi":"...","en":"..."} }`
 - `answer` is 0-based (answer key "3" → 2). Use ids `q<real question number>`; the app numbers questions consecutively across the test, so include every question in order and numbers match the paper.
+- N3/N4/N5 papers restart numbering at 文法 (読解 continues it): put `"numberFrom": 1` on the `bunpou` section; ids `q<n>` for moji-goi and `g<n>` for bunpou + dokkai (e.g. `data/de-thi/n3/de-2025-12.json`).
 - Markup in any text: `[[underlined]]`, `{漢字|かんじ}` furigana (adjacent per-kanji groups are merged automatically), `（　　）` blank, sentence-order blanks `___` and `_★_` (exactly 4 per ★ question).
 - 問題 usage type: prompt = only the target word; options = 4 sentences.
 

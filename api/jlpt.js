@@ -29,13 +29,18 @@ function loadTest(level, slug) {
                     m.passages.forEach((ps, pi) => (ps.questions || []).forEach(q => { q._p = pi; m.questions.push(q); }));
                 }
             }));
-            let n = 0;
+            // section.numberFrom: đánh số lại như đề thật (N3–N5: phần 文法 bắt đầu lại từ 1)
+            let n = 0, total = 0;
             test._index = {};
-            (test.sections || []).forEach(sec => (sec.mondai || []).forEach(m => (m.questions || []).forEach(q => {
-                q.no = ++n;
-                test._index[q.id] = { q, mondai: m, section: sec };
-            })));
-            test._total = n;
+            (test.sections || []).forEach(sec => {
+                if (Number.isInteger(sec.numberFrom)) n = sec.numberFrom - 1;
+                (sec.mondai || []).forEach(m => (m.questions || []).forEach(q => {
+                    q.no = ++n;
+                    total++;
+                    test._index[q.id] = { q, mondai: m, section: sec };
+                }));
+            });
+            test._total = total;
             test.level = level;
             test.slug = slug;
             cache[key] = test;
