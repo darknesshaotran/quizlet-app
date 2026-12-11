@@ -17,6 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
+    <%- include('_pwa.ejs') %>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1/dist/confetti.browser.min.js"></script>
 </head>
 <body class="page-study">
@@ -226,8 +227,7 @@ function setStatus(cardId, status) {
     if (progressMap[id] === status) return;
     progressMap[id] = status;
     if (!isLoggedIn) { saveGuestProgress(); return; }
-    enqueue(() => api('POST', '/api/progress',
-        { type: typeKey, level: levelKey, card_id: id, status }, { keepalive: true }));
+    queueSync(id, status);
 }
 // Chỉ xoá khi thẻ đang đúng trạng thái `onlyIf` (giữ nguyên hành vi của removeFromLearned/Unlearned cũ)
 function clearStatus(cardId, onlyIf) {
@@ -235,9 +235,61 @@ function clearStatus(cardId, onlyIf) {
     if (progressMap[id] !== onlyIf) return;
     delete progressMap[id];
     if (!isLoggedIn) { saveGuestProgress(); return; }
-    enqueue(() => api('DELETE', `/api/progress/${typeKey}/${levelKey}/${encodeURIComponent(id)}`,
-        null, { keepalive: true }));
+    queueSync(id, null);
 }
+
+// ==== Hàng chờ đồng bộ (tài khoản): học được cả khi mất mạng ====
+// Mỗi thao tác Đã thuộc / Chưa thuộc / bỏ trạng thái được ghi vào localStorage trước (mỗi thẻ chỉ giữ thao tác cuối),
+// rồi gửi lần lượt lên server. Mất mạng thì giữ lại, có mạng lại (sự kiện online / lần mở trang sau) thì gửi tiếp.
+// Key theo tài khoản để máy dùng chung không đẩy nhầm tiến độ sang tài khoản khác.
+const OUTBOX_KEY = 'progressOutbox:' + <%- jsonForScript((typeof user !== 'undefined' && user) ? user.id : '') %>;
+function readOutbox() {
+    try { const o = JSON.parse(localStorage.getItem(OUTBOX_KEY) || '[]'); return Array.isArray(o) ? o : []; } catch (e) { return []; }
+}
+function writeOutbox(list) {
+    try { if (list.length) localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); else localStorage.removeItem(OUTBOX_KEY); } catch (e) {}
+}
+function queueSync(id, status) {
+    const list = readOutbox().filter(o => !(o.type === typeKey && o.level === levelKey && o.id === id));
+    list.push({ type: typeKey, level: levelKey, id, status, seq: Date.now() + '-' + Math.random().toString(36).slice(2, 8) });
+    writeOutbox(list);
+    flushOutbox();
+}
+// Áp các thao tác chưa gửi của bộ thẻ này lên tiến độ vừa tải (tiến độ từ server / trang lưu offline có thể cũ hơn)
+function applyOutbox() {
+    readOutbox().forEach(o => {
+        if (o.type !== typeKey || o.level !== levelKey) return;
+        if (o.status) progressMap[o.id] = o.status; else delete progressMap[o.id];
+    });
+}
+let offlineToastShown = false;
+function flushOutbox() {
+    if (!isLoggedIn) return;
+    enqueue(async () => {
+        for (;;) {
+            const op = readOutbox()[0];
+            if (!op) { offlineToastShown = false; return; }
+            try {
+                if (op.status) {
+                    await api('POST', '/api/progress', { type: op.type, level: op.level, card_id: op.id, status: op.status }, { keepalive: true });
+                } else {
+                    await api('DELETE', `/api/progress/${op.type}/${op.level}/${encodeURIComponent(op.id)}`, null, { keepalive: true });
+                }
+            } catch (err) {
+                if (err && err.sessionExpired) throw err;              // giữ lại, đăng nhập lại rồi gửi tiếp
+                if (err instanceof TypeError || navigator.onLine === false) { // mất mạng: giữ lại, chờ có mạng
+                    if (!offlineToastShown) { offlineToastShown = true; showSyncError(T('study.offlineQueued')); }
+                    return;
+                }
+                writeOutbox(readOutbox().filter(o => o.seq !== op.seq)); // server từ chối: bỏ thao tác này
+                throw err;
+            }
+            // Xong: bỏ khỏi hàng chờ (nếu trong lúc gửi thẻ này lại được bấm, thao tác mới có seq khác nên vẫn giữ)
+            writeOutbox(readOutbox().filter(o => o.seq !== op.seq));
+        }
+    });
+}
+window.addEventListener('online', flushOutbox);
 
 function saveToUnlearned(card) { setStatus(card.id, STATUS_UNLEARNED); }
 function removeFromUnlearned(cardId) { clearStatus(cardId, STATUS_UNLEARNED); }
@@ -1264,8 +1316,10 @@ async function init() {
             await migrateLocalToDb();
         } catch (e) {
             console.error('Không tải được tiến trình:', e);
-            showSyncError(T('study.loadError'));
+            showSyncError(T(navigator.onLine === false ? 'study.offlineQueued' : 'study.loadError'));
         }
+        applyOutbox();
+        flushOutbox();
     } else {
         loadGuestProgress();
     }

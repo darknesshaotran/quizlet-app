@@ -2128,6 +2128,16 @@ h1, h2, h3 {
 .test-mode-icon { font-size: 22px; }
 .test-mode-name { font-weight: 800; font-size: 15.5px; color: var(--ink-strong); }
 .test-mode-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
+/* Tuỳ chọn hẹn giờ theo từng tiết (N3–N5) */
+.test-parts-opt {
+    display: flex; gap: 10px; align-items: flex-start; margin-top: 12px; padding: 12px 14px;
+    border: 1px dashed var(--border); border-radius: var(--radius-sm); background: var(--paper-alt);
+    cursor: pointer; line-height: 1.45;
+}
+.test-parts-opt[hidden] { display: none; }
+.test-parts-opt input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--lv); cursor: pointer; }
+.test-parts-opt strong { display: block; font-size: 14.5px; color: var(--ink-strong); }
+.test-parts-opt small { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
 
 .test-bar {
     position: sticky; top: 8px; z-index: 20;

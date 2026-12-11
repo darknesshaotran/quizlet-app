@@ -1,0 +1,22 @@
+    <%# PWA: icon, manifest, màu thanh trạng thái + đăng ký service worker (public/sw.js). Include trong <head> mỗi trang. %>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="JLPT">
+    <meta name="theme-color" content="#fffdf8" id="meta-theme-color">
+    <script>
+        (function () {
+            // Màu thanh trạng thái theo theme sáng/tối của trang (đổi theme thì đổi theo)
+            var meta = document.getElementById('meta-theme-color'), root = document.documentElement;
+            function sync() { meta.setAttribute('content', root.getAttribute('data-theme') === 'dark' ? '#0d1424' : '#fffdf8'); }
+            sync();
+            if (window.MutationObserver) new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+            if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+                window.addEventListener('load', function () {
+                    navigator.serviceWorker.register('/sw.js').catch(function (e) { console.warn('SW:', e); });
+                });
+            }
+        })();
+    </script>

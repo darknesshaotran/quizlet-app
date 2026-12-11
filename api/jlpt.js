@@ -95,6 +95,39 @@ function publicBlocks(blocks) {
     }));
 }
 
+// Giờ thi từng phần như đề thật. N3–N5 thi 2 tiết riêng: 言語知識（文字・語彙） rồi 言語知識（文法）・読解;
+// N1/N2 thi chung 1 tiết nên không chia.
+// - Đề có "timeParts": [{ "sections": ["moji-goi"], "min": 30 }, ...] -> dùng đúng như vậy.
+// - Không có: N3/N4/N5 có phần moji-goi + phần khác và timeLimitMin = tổng giờ thật -> tự chia theo giờ thật.
+// Trả về null nếu không chia (đồng hồ chung timeLimitMin như cũ).
+const DEFAULT_PART_MIN = { n3: [30, 70], n4: [25, 55], n5: [20, 40] };
+function timeParts(test) {
+    const ids = (test.sections || []).map(s => s.id);
+    let parts = null;
+    if (Array.isArray(test.timeParts)) {
+        parts = test.timeParts.map(p => ({ sections: (p.sections || []).filter(id => ids.includes(id)), min: +p.min || 0 }));
+    } else {
+        const d = DEFAULT_PART_MIN[test.level];
+        if (d && ids[0] === 'moji-goi' && ids.length > 1 && test.timeLimitMin === d[0] + d[1]) {
+            parts = [{ sections: ['moji-goi'], min: d[0] }, { sections: ids.slice(1), min: d[1] }];
+        }
+    }
+    if (!parts || parts.length < 2) return null;
+    const covered = [].concat(...parts.map(p => p.sections));
+    // Mỗi phần phải có giờ và có phần thi; mọi phần thi phải thuộc đúng 1 tiết — sai thì bỏ, dùng đồng hồ chung
+    if (parts.some(p => p.min <= 0 || !p.sections.length) || covered.length !== ids.length ||
+        ids.some(id => !covered.includes(id))) return null;
+    return parts.map(p => ({
+        sections: p.sections,
+        min: p.min,
+        // Tên tiết thi: tên tiếng Nhật các phần thi, nối bằng ・ (文字・語彙 / 文法・読解)
+        titleJa: p.sections.map(id => {
+            const sec = test.sections.find(s => s.id === id);
+            return (sec && sec.title && sec.title.ja) || id;
+        }).join('・')
+    }));
+}
+
 // Bản đề gửi xuống trình duyệt: bỏ answer / explanation / cardRef
 function publicTest(test, lang) {
     return {
@@ -102,6 +135,7 @@ function publicTest(test, lang) {
         slug: test.slug,
         title: pick(test.title, lang),
         timeLimitMin: test.timeLimitMin || 0,
+        timeParts: timeParts(test),
         total: test._total,
         sections: (test.sections || []).map(sec => ({
             id: sec.id,

@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
+    <%- include('_pwa.ejs') %>
 </head>
 <body class="page-test">
     <%- include('index.ejs') %>
@@ -22,7 +23,7 @@
             <h1 class="test-title"><%= test.title %></h1>
             <p class="test-head-meta">
                 <%= t('test.questions', { n: test.total }) %>
-                <% if (test.timeLimitMin) { %> · ⏱ <%= t('test.minutes', { n: test.timeLimitMin }) %><% } %>
+                <% if (test.timeParts) { %> · ⏱ <%= t('test.minutes', { n: test.timeParts.map(function (p) { return p.min; }).join(' + ') }) %><% } else if (test.timeLimitMin) { %> · ⏱ <%= t('test.minutes', { n: test.timeLimitMin }) %><% } %>
                 · <% test.sections.forEach(function (s, i) { %><%= i ? ' + ' : '' %><span lang="ja"><%= s.titleJa || s.title %></span><% }); %>
             </p>
         </header>
@@ -48,6 +49,16 @@
                     <span class="test-mode-desc"><%= t('test.modePracticeDesc') %></span>
                 </button>
             </div>
+            <% if (test.timeParts) { %>
+            <label class="test-parts-opt" id="t-parts-opt">
+                <input type="checkbox" id="t-parts-on" checked>
+                <span>
+                    <strong><%= t('test.partsOpt') %></strong>
+                    <small><% test.timeParts.forEach(function (p, i) { %><%= i ? ' → ' : '' %><span lang="ja"><%= p.titleJa %></span> <%= t('test.minutes', { n: p.min }) %><% }); %>.
+                    <%= t('test.partsOptDesc') %></small>
+                </span>
+            </label>
+            <% } %>
             <div class="btn-group"><button type="button" class="btn btn-primary" id="t-begin"><%= t('test.begin') %></button></div>
             <section class="test-hist" id="t-hist" hidden></section>
         </section>
@@ -111,7 +122,17 @@
                 .replace(/\n/g, '<br>');
         }
         function byId(id) { for (var i = 0; i < questions.length; i++) if (questions[i].id === id) return questions[i]; return null; }
-        function inPlay(q) { return !state || !state.redo || state.redo.indexOf(q.id) >= 0; }
+        TEST.sections.forEach(function (s) { s.mondai.forEach(function (m) { m.questions.forEach(function (q) { q._sec = s.id; }); }); });
+        // Hẹn giờ theo từng tiết (N3–N5): state.part = tiết đang làm; chỉ hiện câu của tiết đó, tiết trước đã khoá
+        function partsOn() { return !!(state && TEST.timeParts && state.part !== undefined && state.part !== null); }
+        function curPart() { return partsOn() ? TEST.timeParts[state.part] : null; }
+        function isLastPart() { return !partsOn() || state.part >= TEST.timeParts.length - 1; }
+        function inPlay(q) {
+            if (!state) return true;
+            if (state.redo) return state.redo.indexOf(q.id) >= 0;
+            if (partsOn() && !result) return curPart().sections.indexOf(q._sec) >= 0;
+            return true;
+        }
         function activeQs() { return questions.filter(inPlay); }
 
         // ---------- Lịch sử điểm ----------
@@ -300,10 +321,20 @@
             if (blank) blank.classList.toggle('is-done', chosen !== null);
         }
         function paintAll() { questions.forEach(paintQuestion); paintProgress(); }
-        function answeredCount() { return state ? Object.keys(state.answers).length : 0; }
+        // Số câu đã chọn đáp án trong các câu đang làm (lượt làm lại / tiết thi hiện tại)
+        function answeredCount() {
+            return state ? activeQs().filter(function (q) { return state.answers[q.id] !== undefined; }).length : 0;
+        }
+        function partLabel() {
+            return partsOn() && !result ? T('test.partOf', { a: state.part + 1, b: TEST.timeParts.length }) + ' ' + curPart().titleJa + ' · ' : '';
+        }
         function paintProgress() {
-            $('t-progress').textContent = (state && state.redo ? T('test.redoTitle') + ' · ' : '') +
+            $('t-progress').textContent = (state && state.redo ? T('test.redoTitle') + ' · ' : '') + partLabel() +
                 T('test.answered', { a: answeredCount(), b: activeQs().length });
+        }
+        function paintSubmitBtn() {
+            $('t-submit').textContent = state.redo ? T('test.redoDone')
+                : (!isLastPart() ? T('test.partNext', { n: state.part + 2 }) : T('test.submit'));
         }
 
         // Thanh trạng thái dính ngay dưới menu trên cùng (menu cao khác nhau theo màn hình, có thể bị ẩn)
@@ -423,9 +454,14 @@
             var left = Math.max(0, Math.round((state.endAt - Date.now()) / 1000));
             var mm = Math.floor(left / 60), ss = left % 60;
             var el = $('t-timer');
-            el.textContent = '⏱ ' + mm + ':' + (ss < 10 ? '0' : '') + ss;
+            el.textContent = '⏱ ' + (partsOn() ? T('test.partOf', { a: state.part + 1, b: TEST.timeParts.length }) + ' · ' : '') +
+                mm + ':' + (ss < 10 ? '0' : '') + ss;
             el.classList.toggle('is-low', left <= 300);
-            if (left <= 0) { stopTimer(); alert(T('test.timeUp')); submit(true); }
+            if (left <= 0) {
+                stopTimer();
+                if (!isLastPart()) { alert(T('test.partTimeUp', { n: state.part + 2 })); nextPart(); }
+                else { alert(T('test.timeUp')); submit(true); }
+            }
         }
         function startTimer() { stopTimer(); if (state.endAt) { $('t-timer').hidden = false; tick(); timerId = setInterval(tick, 1000); } }
         function stopTimer() { if (timerId) clearInterval(timerId); timerId = null; }
@@ -438,6 +474,7 @@
                 Array.prototype.forEach.call(document.querySelectorAll('.test-mode'), function (x) {
                     var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-checked', on ? 'true' : 'false');
                 });
+                paintPartsOpt();
             });
         });
 
@@ -448,7 +485,7 @@
             $('t-bar').hidden = false;
             $('t-body').hidden = false;
             $('t-submit').hidden = false;
-            $('t-submit').textContent = state.redo ? T('test.redoDone') : T('test.submit');
+            paintSubmitBtn();
             $('t-timer').hidden = true;
             document.getElementById('test-app').classList.toggle('is-practice', state.mode === 'practice');
             window.scrollTo(0, 0);
@@ -457,20 +494,49 @@
         }
         function begin(mode) {
             state = { mode: mode, answers: {}, checked: {}, startedAt: Date.now(), endAt: (mode === 'exam' && TEST.timeLimitMin) ? Date.now() + TEST.timeLimitMin * 60000 : 0 };
+            if (mode === 'exam' && TEST.timeParts && $('t-parts-on').checked) {
+                state.part = 0;
+                state.usedSec = 0;   // thời gian đã dùng ở các tiết trước
+                state.endAt = Date.now() + TEST.timeParts[0].min * 60000;
+            }
             save();
             enterTest();
         }
+        // Sang tiết sau (bấm "Kết thúc tiết" hoặc hết giờ): tiết trước khoá lại như thi thật, giờ thừa không cộng dồn
+        function nextPart() {
+            var p = curPart();
+            state.usedSec = (state.usedSec || 0) + p.min * 60 - Math.max(0, Math.round((state.endAt - Date.now()) / 1000));
+            state.part++;
+            state.endAt = Date.now() + curPart().min * 60000;
+            save();
+            $('t-nav').hidden = true;
+            $('t-nav-toggle').setAttribute('aria-expanded', 'false');
+            paintSubmitBtn();
+            window.scrollTo(0, 0);
+            layoutBody(null);
+            startTimer();
+        }
+        // Lựa chọn hẹn giờ theo tiết: nhớ lựa chọn, chỉ hiện ở chế độ thi
+        if (TEST.timeParts) {
+            try { if (localStorage.getItem('testParts') === 'off') $('t-parts-on').checked = false; } catch (e) {}
+            $('t-parts-on').addEventListener('change', function () {
+                try { localStorage.setItem('testParts', this.checked ? 'on' : 'off'); } catch (e) {}
+            });
+        }
+        function paintPartsOpt() { if ($('t-parts-opt')) $('t-parts-opt').hidden = chosenMode !== 'exam'; }
         $('t-begin').addEventListener('click', function () { begin(chosenMode); });
 
         var saved = load();
         if (saved && saved.answers) {
             $('t-resume').hidden = false;
             $('t-resume-text').textContent = T('test.resume', { n: Object.keys(saved.answers).length }) +
-                ' (' + (saved.mode === 'practice' ? T('test.modePractice') : T('test.modeExam')) + ')';
+                ' (' + (saved.mode === 'practice' ? T('test.modePractice') : T('test.modeExam')) +
+                (TEST.timeParts && saved.part != null ? ' · ' + T('test.partOf', { a: saved.part + 1, b: TEST.timeParts.length }) : '') + ')';
             $('t-resume-btn').addEventListener('click', function () {
                 state = saved; state.checked = state.checked || {};
-                enterTest();
-                if (state.endAt && state.endAt <= Date.now()) submit(true);
+                if (!TEST.timeParts) delete state.part;   // đề đã đổi, không còn chia tiết
+                else if (state.part != null) state.part = Math.min(state.part, TEST.timeParts.length - 1);
+                enterTest();   // đồng hồ đã hết thì tick() tự sang tiết sau / nộp bài
             });
             $('t-restart-btn').addEventListener('click', function () { clearSaved(); $('t-resume').hidden = true; });
         }
@@ -537,12 +603,20 @@
             if (!force) {
                 var left = activeQs().length - answeredCount();
                 if (state.redo) { if (left <= 0 || confirm(T('test.confirmSubmit', { n: left }))) finishRedo(); return; }
+                if (!isLastPart()) {
+                    if (confirm(T('test.partConfirm', { n: state.part + 2 }) + (left > 0 ? '\n' + T('test.partLeft', { n: left }) : ''))) {
+                        stopTimer(); nextPart();
+                    }
+                    return;
+                }
                 if (!confirm(left > 0 ? T('test.confirmSubmit', { n: left }) : T('test.confirmSubmitAll'))) return;
             }
             submitting = true;
             $('t-submit').disabled = true;
             // Thời gian làm bài: thi thật tính theo đồng hồ đếm ngược, luyện tập tính từ lúc bắt đầu
-            var dur = state.endAt ? TEST.timeLimitMin * 60 - Math.max(0, Math.round((state.endAt - Date.now()) / 1000))
+            var leftSec = Math.max(0, Math.round((state.endAt - Date.now()) / 1000));
+            var dur = partsOn() ? (state.usedSec || 0) + curPart().min * 60 - leftSec
+                    : state.endAt ? TEST.timeLimitMin * 60 - leftSec
                     : (state.startedAt ? Math.round((Date.now() - state.startedAt) / 1000) : null);
             postJSON(API + '/submit', { answers: state.answers, mode: state.mode, durationSec: dur }).then(function (r) {
                 stopTimer();

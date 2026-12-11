@@ -30,6 +30,7 @@ Score history: logged-in users → Supabase table `user_test_results` (one row p
 ```
 - passScore without listening = real pass mark scaled to 120 (N1 100/180→67, N2 90→60, N3 95→63, N4 90/180→60, N5 80/180→53; N4/N5 real tests merge vocab+grammar+reading into one 0–120 section — adjust groups accordingly).
 - Real time limits (言語知識+読解): N1 110, N2 105, N3 30+70, N4 25+55, N5 20+40.
+- Per-part timing (exam mode, opt-out checkbox on the start screen): N3/N4/N5 tests whose first section is `moji-goi` and whose `timeLimitMin` equals the real total are split automatically into 文字・語彙 then 文法・読解 (`timeParts()` in `api/jlpt.js`); an ended part is locked, leftover time doesn't carry over. Override with `"timeParts": [{"sections":["moji-goi"],"min":30},{"sections":["bunpou","dokkai"],"min":70}]` (every section in exactly one part, else ignored).
 
 Mondai (normal): `{ "no": 1, "type": "kanji-reading", "instruction": "<exact text>", "questions": [...] }`
 Mondai with a shared passage blanks (文章の文法): add `"passage": "...{{q48}}..."` (paragraphs separated by `\n`), each blank question has `"prompt": ""`.
@@ -71,6 +72,10 @@ Comment attachments (max 1 per comment, body may then be empty): `attachment_typ
 4. Style used so far (keep consistent): short intro `<p>` → summary table → one `h2` per point (form table, `<ul>` examples with `<span lang="ja">日本語</span><br>Vietnamese translation`, `<blockquote>` with **Lưu ý**) → common mistakes (`<del>` → correct) → `h2` Luyện tập with 4–5 `<details><summary>question</summary><p>answer + why</p></details>`. Wrap every Japanese phrase in `<span lang="ja">` (gets the JP font). Tables: ≤ 3 columns where possible (4 is cramped on phones). Japanese must be natural and correct; for slang, mark dated words (*hơi cũ*) and warn it's casual-only.
 5. Save to the scratchpad as `post-<slug>.sql`, run `node scripts/check-post.js <file>` (must print OK: one `$html$` pair, sanitizer drops nothing), then give the owner the full SQL in a ```sql block + the URL `/bai-viet/<slug>`. Changes appear on the site within ~1 min (cache).
 6. Edit later: `update public.posts set body_html = $html$ … $html$ where slug = '<slug>';` Unpublish: `set published = false`.
+
+## PWA / offline
+
+`public/manifest.webmanifest`, icons in `public/icons/`, service worker `public/sw.js` (registered by `views/_pwa.ejs`, included in every page's `<head>`; `index.ejs` includes it only when `isHome`, since it is also the navbar partial). Pages: network-first, cached only for `/`, `/quizlet/`, `/quiz/`, `/thi-thu`, `/bai-viet`, `/dashboard`, fallback `public/offline.html`; never caches `/api`, auth or non-GET; `POST /logout` clears the pages cache. Bump `VERSION` in `sw.js` to drop all caches. Logged-in flashcard progress goes through a localStorage outbox (`progressOutbox:<user id>` in `views/quizlet.ejs`, last action per card) and syncs on `online` / next load. New page view → add `<%- include('_pwa.ejs') %>` after the stylesheet link.
 
 ## Dependencies / deploy
 
