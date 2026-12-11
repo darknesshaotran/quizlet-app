@@ -96,7 +96,7 @@
             });
         });
         // Điểm đã làm: đã đăng nhập -> tóm tắt từ tài khoản (server gửi sẵn); chưa -> localStorage (xem views/test.ejs)
-        var ACCOUNT =<%- JSON.stringify(typeof history !== 'undefined' && history ? history : null) %>;
+        var ACCOUNT =<%- jsonForScript(typeof history !== 'undefined' && history ? history : null) %>;
         var hist = {};
         if (!ACCOUNT) try { hist = JSON.parse(localStorage.getItem('jlptHistory') || '{}') || {}; } catch (e) {}
         Array.prototype.forEach.call(document.querySelectorAll('.test-card[data-test]'), function (card) {

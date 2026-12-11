@@ -2569,6 +2569,17 @@ h1, h2, h3 {
     .pf-levels .pf-level span { width: 100%; box-sizing: border-box; }
 }
 
+/* Trang 404 / lỗi (views/error.ejs) */
+.err-page { max-width: 560px; margin: 0 auto; padding: 64px 20px; min-height: calc(100vh - 66px); box-sizing: border-box; } /* cao bằng phần màn hình dưới thanh menu (trang ngắn không lộ nền khác màu) */
+@media (max-width: 600px) { .err-page { min-height: calc(100vh - 60px); } }
+.err-page { text-align: center; animation: riseIn 0.45s ease-out; }
+.err-mark { font-family: 'Noto Serif JP', serif; font-size: 88px; line-height: 1; color: color-mix(in srgb, var(--gold) 70%, transparent); letter-spacing: 6px; }
+.err-code { margin: 14px 0 0; font-size: 13px; font-weight: 800; letter-spacing: 3px; color: var(--ink-soft); }
+.err-page h1 { margin: 6px 0 10px; font-size: 1.8rem; }
+.err-text { margin: 0 0 24px; color: var(--ink-soft); line-height: 1.6; }
+.err-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.err-actions .pf-btn { text-decoration: none; }
+
 /* Nút tải giấy chứng nhận trên huy hiệu "Thuộc hết …" */
 .dash-badge-cert {
     margin-top: 8px; padding: 6px 12px; border-radius: 999px; cursor: pointer;

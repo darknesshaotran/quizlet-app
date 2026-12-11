@@ -65,7 +65,7 @@
 
     <script>
     (function () {
-        var SLUG = <%- JSON.stringify(post.slug) %>;
+        var SLUG = <%- jsonForScript(post.slug) %>;
         var LOGGED_IN = <%- user ? 'true' : 'false' %>;
         var GIF_ON = <%- (user && gifEnabled) ? 'true' : 'false' %>;
         var MAX = <%- commentMax %>;

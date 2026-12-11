@@ -19,6 +19,32 @@ const oauth = require('./oauth');
 
 const app = express();
 const upload = multer({ storage: multer.memoryStorage() });
+app.disable('x-powered-by');
+
+// Express 4 không tự bắt lỗi của handler async: bọc mọi handler để lỗi đi tới bộ xử lý lỗi chung ở cuối file
+['get', 'post', 'put', 'patch', 'delete'].forEach(method => {
+    const orig = app[method].bind(app);
+    app[method] = function (path, ...handlers) {
+        if (method === 'get' && handlers.length === 0) return orig(path); // app.get('setting')
+        return orig(path, ...handlers.map(h => typeof h !== 'function' || h.length > 3 ? h
+            : function (req, res, next) {
+                try { const r = h(req, res, next); if (r && typeof r.catch === 'function') r.catch(next); }
+                catch (e) { next(e); }
+            }));
+    };
+});
+
+// Header bảo mật cơ bản (trang HTML + API; file tĩnh trên Vercel lấy header từ vercel.json)
+app.use((req, res, next) => {
+    res.set({
+        'X-Content-Type-Options': 'nosniff',
+        'X-Frame-Options': 'SAMEORIGIN',                       // chống nhúng trang vào iframe của web khác (clickjacking)
+        'Content-Security-Policy': "frame-ancestors 'self'",
+        'Referrer-Policy': 'strict-origin-when-cross-origin',
+        'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()'
+    });
+    next();
+});
 
 // Middleware xử lý dữ liệu gửi lên
 app.use(express.json({ limit: '1mb' }));
@@ -74,6 +100,14 @@ function readDeckCached(type, level) {
         homeDeckCache[key] = Array.isArray(arr) ? arr : [];
     }
     return homeDeckCache[key];
+}
+
+// Bộ thẻ đã dịch theo ngôn ngữ (chỉ giữ trường của ngôn ngữ đang xem -> trang nhẹ hơn), cũng giữ trong bộ nhớ
+const localizedDeckCache = {};
+function localizedDeck(type, level, lang) {
+    const key = type + '/' + level + '/' + lang;
+    if (!localizedDeckCache[key]) localizedDeckCache[key] = localizeCards(readDeckCached(type, level), lang);
+    return localizedDeckCache[key];
 }
 
 // "Từ của ngày": cùng 1 từ cho mọi người trong cả ngày (theo giờ Việt Nam), sang ngày mới thì đổi
@@ -324,6 +358,12 @@ function deckCounts() {
     return result;
 }
 
+// Lỗi máy chủ cho API: ghi log đầy đủ, trình duyệt chỉ nhận câu chung (không lộ chi tiết DB)
+function serverError(req, res, where, err) {
+    console.error(where + ':', err && err.message ? err.message : err);
+    return res.status(500).json({ error: req.t('err.server') });
+}
+
 // JSON an toàn để nhúng vào <script> (không để chuỗi "</script>" trong dữ liệu đóng thẻ sớm)
 function jsonForScript(v) {
     return JSON.stringify(v === undefined ? null : v).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
@@ -341,21 +381,11 @@ function isValidDeck(type, level) {
 // Học flashcard KHÔNG cần đăng nhập (khách lưu tiến độ trên thiết bị; có tài khoản thì lưu lên DB)
 app.get('/quizlet/:type/:level', async (req, res) => {
     const { type, level } = req.params;
-    if (!isValidDeck(type, level)) return res.status(404).send(req.t('err.deckNotFound'));
+    if (!isValidDeck(type, level)) return notFound(req, res, req.t('err.deckNotFound'));
     const mode = req.query.mode;
     const isUnlearned = mode === 'unlearned'; // Chế độ xem từ CHƯA THUỘC
     const isLearned = mode === 'learned';     // Chế độ xem từ ĐÃ THUỘC
-    const filePath = path.join(__dirname, '../data', type, `${level}.json`);
-    let cards = [];
-
-    if (fs.existsSync(filePath)) {
-        try {
-            const fileData = fs.readFileSync(filePath, 'utf-8').trim();
-            cards = fileData ? JSON.parse(fileData) : [];
-        } catch (e) {
-            console.error("Lỗi đọc file JSON:", e);
-        }
-    }
+    const cards = localizedDeck(type, level, req.lang);
 
     // Đã đăng nhập: lấy sẵn tiến độ + vị trí đang học (song song) để trang vẽ thẻ ngay, không chờ thêm API.
     // Lỗi thì để null -> trang tự gọi API như trước.
@@ -370,27 +400,15 @@ app.get('/quizlet/:type/:level', async (req, res) => {
         initialSession = sess;
     }
 
-    res.render('quizlet', { type, level, cards: localizeCards(cards, req.lang), isUnlearned, isLearned, initialProgress, initialSession });
+    res.render('quizlet', { type, level, cards, isUnlearned, isLearned, initialProgress, initialSession });
 });
 
 // Trang Quiz trắc nghiệm (chọn nghĩa đúng trong 4 đáp án)
 // Quiz trắc nghiệm cũng không cần đăng nhập
 app.get('/quiz/:type/:level', (req, res) => {
     const { type, level } = req.params;
-    if (!isValidDeck(type, level)) return res.status(404).send(req.t('err.deckNotFound'));
-    const filePath = path.join(__dirname, '../data', type, `${level}.json`);
-    let cards = [];
-
-    if (fs.existsSync(filePath)) {
-        try {
-            const fileData = fs.readFileSync(filePath, 'utf-8').trim();
-            cards = fileData ? JSON.parse(fileData) : [];
-        } catch (e) {
-            console.error("Lỗi đọc file JSON:", e);
-        }
-    }
-
-    res.render('quiz', { type, level, cards: localizeCards(cards, req.lang) });
+    if (!isValidDeck(type, level)) return notFound(req, res, req.t('err.deckNotFound'));
+    res.render('quiz', { type, level, cards: localizedDeck(type, level, req.lang) });
 });
 
 // ===== Bài viết (bảng posts trên Supabase, xem api/posts.js) =====
@@ -476,7 +494,7 @@ app.get('/thi-thu', async (req, res) => {
 
 app.get('/thi-thu/:level/:slug', async (req, res) => {
     const test = jlpt.loadTest(req.params.level, req.params.slug);
-    if (!test) return res.status(404).send(req.t('test.notFound'));
+    if (!test) return notFound(req, res, req.t('test.notFound'));
     let history = null;
     if (req.user) {
         try { history = await testHistory.forTest(req.user.id, test.level, req.params.slug); }
@@ -518,7 +536,7 @@ app.delete('/api/thi-thu/:level/:slug/history', requireAuth, async (req, res) =>
         await testHistory.clear(req.user.id, test.level, req.params.slug);
         res.json({ ok: true });
     } catch (e) {
-        res.status(500).json({ error: e.message });
+        serverError(req, res, 'test history clear', e);
     }
 });
 
@@ -543,7 +561,7 @@ app.get('/dashboard', requireAuth, async (req, res) => {
 // cho 1 type+level. FE dùng để đồng bộ lại localStorage khi vào trang trên thiết bị khác.
 app.get('/api/progress/:type/:level', requireAuth, async (req, res) => {
     try { res.json(await loadProgressRows(req.user.id, req.params.type, req.params.level)); }
-    catch (e) { res.status(500).json({ error: e.message }); }
+    catch (e) { serverError(req, res, req.method + ' ' + req.path, e); }
 });
 
 // API: Lưu (upsert) trạng thái Đã thuộc/Chưa thuộc của 1 thẻ cho tài khoản đang đăng nhập.
@@ -566,7 +584,7 @@ app.post('/api/progress', requireAuth, async (req, res) => {
             updated_at: new Date().toISOString()
         }, { onConflict: 'user_id,type,level,card_id' });
 
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true });
 });
 
@@ -593,7 +611,7 @@ app.post('/api/progress/bulk', requireAuth, async (req, res) => {
         .from('user_progress')
         .upsert(rows, { onConflict: 'user_id,type,level,card_id' });
 
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true, count: rows.length });
 });
 
@@ -608,7 +626,7 @@ app.delete('/api/progress/:type/:level/:cardId', requireAuth, async (req, res) =
         .eq('level', level)
         .eq('card_id', String(cardId));
 
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true });
 });
 
@@ -617,7 +635,7 @@ app.delete('/api/progress/:type/:level/:cardId', requireAuth, async (req, res) =
 // ?detail=1 -> { 'tu-vung': { n1: { learned: 12, unlearned: 3 }, ... } } cho trang chủ.
 app.get('/api/progress-summary', requireAuth, async (req, res) => {
     try { res.json(await loadProgressSummary(req.user.id, req.query.detail === '1')); }
-    catch (e) { res.status(500).json({ error: e.message }); }
+    catch (e) { serverError(req, res, req.method + ' ' + req.path, e); }
 });
 
 // API: Xoá toàn bộ tiến độ (Đã thuộc/Chưa thuộc) của 1 type+level cho tài khoản đang đăng nhập.
@@ -630,7 +648,7 @@ app.delete('/api/progress/:type/:level', requireAuth, async (req, res) => {
         .eq('type', type)
         .eq('level', level);
 
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true });
 });
 
@@ -639,7 +657,7 @@ app.delete('/api/progress/:type/:level', requireAuth, async (req, res) => {
 app.get('/api/session/:type/:level/:mode', requireAuth, async (req, res) => {
     const { type, level, mode } = req.params;
     try { res.json(await loadSessionRow(req.user.id, type, level, mode)); }
-    catch (e) { res.status(500).json({ error: e.message }); }
+    catch (e) { serverError(req, res, req.method + ' ' + req.path, e); }
 });
 
 // API: Lưu (upsert) vị trí đang học hiện tại.
@@ -663,7 +681,7 @@ app.post('/api/session', requireAuth, async (req, res) => {
             updated_at: new Date().toISOString()
         }, { onConflict: 'user_id,type,level,mode' });
 
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true });
 });
 
@@ -697,7 +715,7 @@ app.post('/api/profile/password', requireAuth, profileAction(async req => {
 app.get('/api/study-log', requireAuth, async (req, res) => {
     const days = Math.min(Math.max(parseInt(req.query.days, 10) || 60, 1), 380);
     try { res.json(await loadStudyLog(req.user.id, days)); }
-    catch (e) { res.status(500).json({ error: e.message }); }
+    catch (e) { serverError(req, res, req.method + ' ' + req.path, e); }
 });
 // POST { day: 'YYYY-MM-DD' (giờ máy người học), add: số thẻ (âm khi Hoàn tác) }
 // Chỉ nhận ngày trong khoảng 40 ngày trước đến 1 ngày sau (giờ UTC): đủ cho múi giờ + dữ liệu gửi bù khi mất mạng.
@@ -710,7 +728,7 @@ app.post('/api/study-log', requireAuth, async (req, res) => {
     if (!Number.isInteger(add) || add < -500 || add > 2000) return res.status(400).json({ error: 'Số thẻ không hợp lệ' });
     if (!add) return res.json({ ok: true });
     const { error } = await supabaseAdmin.rpc('add_study_log', { p_user: req.user.id, p_day: day, p_n: add });
-    if (error) return res.status(500).json({ error: error.message });
+    if (error) return serverError(req, res, req.method + ' ' + req.path, error);
     res.json({ ok: true });
 });
 
@@ -768,6 +786,27 @@ app.post('/api/convert', upload.single('txtFile'), (req, res) => {
     res.setHeader('Content-disposition', 'attachment; filename=data_converted.json');
     res.setHeader('Content-type', 'application/json');
     res.send(JSON.stringify(resultJson, null, 2));
+});
+
+// ---- 404 + lỗi chung (phải nằm SAU mọi route) ----
+// API: JSON; trang: views/error.ejs có thanh menu để người dùng đi tiếp
+function notFound(req, res, message) {
+    if (req.path.startsWith('/api/')) return res.status(404).json({ error: 'notFound' });
+    res.status(404).render('error', { code: 404, title: req.t('err.404Title'), message: message || req.t('err.404Text') });
+}
+app.use((req, res) => notFound(req, res));
+// eslint-disable-next-line no-unused-vars
+app.use((err, req, res, next) => {
+    // Body JSON sai cú pháp / quá lớn: lỗi của request, không phải của server
+    const status = err && (err.status || err.statusCode) >= 400 && (err.status || err.statusCode) < 500 ? (err.status || err.statusCode) : 500;
+    if (status === 500) console.error('Unhandled error:', req.method, req.originalUrl, err && err.stack ? err.stack : err);
+    if (res.headersSent) return;
+    if (req.path.startsWith('/api/')) return res.status(status).json({ error: status === 500 ? req.t('err.server') : 'badRequest' });
+    try {
+        res.status(status).render('error', { code: status, title: req.t(status === 500 ? 'err.500Title' : 'err.400Title'), message: req.t(status === 500 ? 'err.500Text' : 'err.400Text') });
+    } catch (e) {
+        res.status(status).send(req.t('err.500Text'));
+    }
 });
 
 // const PORT = 3000;

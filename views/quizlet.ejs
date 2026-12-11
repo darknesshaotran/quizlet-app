@@ -139,7 +139,7 @@ const guestProgressKey = `guestProgress_${typeKey}_${levelKey}`;
 const guestSessionKey = `guestSession_${typeKey}_${levelKey}_${modeKey}`;
 
 // Lấy dữ liệu gốc từ Server
-const originalCards = <%- JSON.stringify(cards) %>;
+const originalCards = <%- jsonForScript(cards) %>;
 // Tiến độ + vị trí học server đã lấy sẵn (null = chưa có / lỗi -> tự gọi API như trước)
 let PRELOAD_PROGRESS = <%- jsonForScript(typeof initialProgress !== 'undefined' ? initialProgress : null) %>;
 let PRELOAD_SESSION = <%- jsonForScript(typeof initialSession !== 'undefined' ? initialSession : null) %>;

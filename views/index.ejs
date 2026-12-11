@@ -26,7 +26,7 @@
 <body>
     <script>
         // Từ điển giao diện cho script phía trình duyệt: T('key', { n: 1 }) (xem api/i18n.js)
-        window.LANG = <%- JSON.stringify(lang) %>;
+        window.LANG = <%- jsonForScript(lang) %>;
         window.I18N = <%- JSON.stringify(i18nDict).replace(/</g, '\\u003c') %>;
         window.T = function (key, vars) {
             var s = (window.I18N && window.I18N[key] !== undefined) ? window.I18N[key] : key;
@@ -490,7 +490,7 @@
         }
 
         // Tổng số thẻ đã có sẵn từ server; hàng nào đã render thì mới tô tiến độ
-        var COUNTS = <%- JSON.stringify(hc) %>;
+        var COUNTS = <%- jsonForScript(hc) %>;
         function paintLevels(summary) {
             Object.keys(TYPES).forEach(function (type) {
                 LEVELS.forEach(function (level) {

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+    </script>
+    <title><%= title %> - JLPT Quizlet</title>
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="<%= asset('style.css') %>">
+    <%- include('_pwa.ejs') %>
+</head>
+<body>
+    <%- include('index.ejs') %>
+    <main class="err-page">
+        <div class="err-mark" lang="ja" aria-hidden="true"><%= code === 404 ? '迷子' : '休憩' %></div>
+        <p class="err-code"><%= code %></p>
+        <h1><%= title %></h1>
+        <p class="err-text"><%= message %></p>
+        <div class="err-actions">
+            <a class="pf-btn pf-btn-primary" href="/"><%= t('err.home') %></a>
+            <button type="button" class="pf-btn pf-btn-ghost" onclick="history.length > 1 ? history.back() : (location.href = '/')"><%= t('err.back') %></button>
+        </div>
+    </main>
+</body>
+</html>

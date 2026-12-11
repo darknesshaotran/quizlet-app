@@ -138,7 +138,7 @@
         // ---------- Lịch sử điểm ----------
         // Đã đăng nhập: server gửi sẵn lịch sử trong tài khoản (bảng user_test_results), lần nộp mới do server tự lưu.
         // Chưa đăng nhập (ACCOUNT_HIST = null): chỉ lưu trong localStorage của trình duyệt.
-        var ACCOUNT_HIST =<%- JSON.stringify(typeof history !== 'undefined' && Array.isArray(history) ? history : null) %>;
+        var ACCOUNT_HIST =<%- jsonForScript(typeof history !== 'undefined' && Array.isArray(history) ? history : null) %>;
         var HIST_KEY = 'jlptHistory', HIST_ID = TEST.level + '/' + TEST.slug;
         function histAll() { try { var o = JSON.parse(localStorage.getItem(HIST_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
         function histGet() {

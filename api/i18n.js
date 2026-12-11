@@ -460,7 +460,16 @@ const DICT = {
         'test.type.sentence-order': 'Sắp xếp câu (★)',
         'test.type.text-grammar': 'Ngữ pháp trong đoạn văn',
 
-        'err.deckNotFound': 'Không tìm thấy bộ thẻ'
+        'err.deckNotFound': 'Không tìm thấy bộ thẻ',
+        'err.server': 'Máy chủ đang gặp lỗi, bạn thử lại sau nhé.',
+        'err.404Title': 'Không tìm thấy trang',
+        'err.404Text': 'Trang bạn mở không tồn tại hoặc đã được chuyển đi.',
+        'err.400Title': 'Yêu cầu không hợp lệ',
+        'err.400Text': 'Dữ liệu gửi lên không đúng. Bạn tải lại trang rồi thử lại nhé.',
+        'err.500Title': 'Có lỗi xảy ra',
+        'err.500Text': 'Máy chủ đang gặp sự cố. Bạn thử lại sau ít phút nhé.',
+        'err.home': 'Về trang chủ',
+        'err.back': 'Quay lại'
     },
 
     en: {
@@ -908,7 +917,16 @@ const DICT = {
         'test.type.sentence-order': 'Sentence order (★)',
         'test.type.text-grammar': 'Grammar in a passage',
 
-        'err.deckNotFound': 'Deck not found'
+        'err.deckNotFound': 'Deck not found',
+        'err.server': 'Server error, please try again later.',
+        'err.404Title': 'Page not found',
+        'err.404Text': "The page you opened doesn't exist or has moved.",
+        'err.400Title': 'Bad request',
+        'err.400Text': 'The data sent was invalid. Reload the page and try again.',
+        'err.500Title': 'Something went wrong',
+        'err.500Text': 'The server ran into a problem. Please try again in a few minutes.',
+        'err.home': 'Go to home page',
+        'err.back': 'Go back'
     }
 };
 

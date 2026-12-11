@@ -84,8 +84,14 @@ function sniff(buf) {
     if (buf.length > 8 && buf.readUInt32BE(0) === 0x89504e47) return { ext: 'png', type: 'image/png' };
     return null;
 }
-async function removeAvatarFile(path) {
-    if (!path || typeof path !== 'string') return;
+// user_metadata do chính người dùng sửa được (qua API của Supabase) -> KHÔNG tin đường dẫn lưu trong đó:
+// chỉ xoá file nằm trong thư mục của chính người này, đúng dạng tên file server tự đặt.
+function ownAvatarPath(user, path) {
+    return typeof path === 'string' && path.startsWith(user.id + '/')
+        && /^[0-9a-f-]{36}\/[a-z0-9]+-[0-9a-f]{12}\.(webp|jpg|png)$/.test(path);
+}
+async function removeAvatarFile(user, path) {
+    if (!ownAvatarPath(user, path)) return;
     const { error } = await supabaseAdmin.storage.from(BUCKET).remove([path]);
     if (error) console.error('avatar remove:', error.message);
 }
@@ -105,14 +111,14 @@ async function saveAvatar(user, dataUrl) {
     const url = supabaseAdmin.storage.from(BUCKET).getPublicUrl(path).data.publicUrl;
     const old = meta(user).profile_avatar_path;
     const updated = await updateMeta(user, { profile_avatar_url: url, profile_avatar_path: path });
-    if (old && old !== path) await removeAvatarFile(old);
+    if (old && old !== path) await removeAvatarFile(user, old);
     return updated;
 }
 
 async function deleteAvatar(user) {
     const old = meta(user).profile_avatar_path;
     const updated = await updateMeta(user, { profile_avatar_url: null, profile_avatar_path: null });
-    await removeAvatarFile(old);
+    await removeAvatarFile(user, old);
     return updated;
 }
 

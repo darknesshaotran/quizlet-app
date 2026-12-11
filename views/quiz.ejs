@@ -52,7 +52,7 @@
     </div>
 
     <script>
-    const cards = <%- JSON.stringify(cards || []) %>;
+    const cards = <%- jsonForScript(cards || []) %>;
     const typeKey = '<%= type %>';
     const levelKey = '<%= level %>';
 
