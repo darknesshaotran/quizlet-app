@@ -33,6 +33,133 @@
             return vars ? s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] !== undefined ? String(vars[k]) : m; }) : s;
         };
     </script>
+    <script>
+    // ==== Nhật ký học: số thẻ học mỗi ngày (vòng mục tiêu trên menu + lịch học ở Dashboard) ====
+    // Đếm: mỗi lần đánh dấu Đã thuộc / Chưa thuộc ở flashcard và mỗi câu trả lời ở quiz (Hoàn tác thì trừ lại).
+    // Lưu trên máy theo tài khoản: studyLog:<user id | guest> = { 'YYYY-MM-DD' (giờ máy): n }.
+    // Có tài khoản: phần chưa gửi nằm ở studyLogPending:<id>, gửi gộp lên /api/study-log; số trên server (mọi thiết bị) được gộp về bằng max.
+    window.StudyLog = (function () {
+        var UID = <%- jsonForScript((typeof user !== 'undefined' && user) ? user.id : '') %>;
+        var LOG_KEY = 'studyLog:' + (UID || 'guest'), PENDING_KEY = 'studyLogPending:' + UID, PULL_KEY = 'studyLogPulled:' + UID;
+        var GOAL_KEY = 'dailyGoal', GOALS = [10, 20, 30, 50, 100], KEEP_DAYS = 400;
+        function read(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v && typeof v === 'object' ? v : d; } catch (e) { return d; } }
+        function write(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+        function pad(n) { return (n < 10 ? '0' : '') + n; }
+        function dayKey(d) { d = d || new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+        function addDays(d, n) { var x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() + n); return x; }
+        function emit() { try { window.dispatchEvent(new CustomEvent('studylog:change')); } catch (e) {} }
+
+        function log() { return read(LOG_KEY, {}); }
+        function prune(l) {
+            var min = dayKey(addDays(new Date(), -KEEP_DAYS));
+            for (var k in l) if (k < min || !(l[k] > 0)) delete l[k];
+            return l;
+        }
+        // Ngày đã học kiểu cũ (trước khi có bộ đếm): chỉ biết là có học, không biết bao nhiêu thẻ
+        function legacyDays() {
+            var a; try { a = JSON.parse(localStorage.getItem('studyDates') || '[]'); } catch (e) { a = []; }
+            var set = {}; (Array.isArray(a) ? a : []).forEach(function (d) { if (typeof d === 'string') set[d] = true; });
+            return set;
+        }
+        function goal() {
+            var g = parseInt(localStorage.getItem(GOAL_KEY), 10);
+            return GOALS.indexOf(g) >= 0 ? g : 20;
+        }
+        function setGoal(g) {
+            if (GOALS.indexOf(g) < 0) return;
+            try { localStorage.setItem(GOAL_KEY, String(g)); } catch (e) {}
+            emit();
+        }
+        function today() { return log()[dayKey()] || 0; }
+        function studied(day, l, legacy) { return (l[day] || 0) > 0 || !!legacy[day]; }
+        // Chuỗi ngày học liên tiếp tính đến hôm nay (hôm nay chưa học thì tính đến hôm qua)
+        function streak() {
+            var l = log(), legacy = legacyDays(), d = new Date(), n = 0;
+            if (!studied(dayKey(d), l, legacy)) d = addDays(d, -1);
+            while (studied(dayKey(d), l, legacy)) { n++; d = addDays(d, -1); }
+            return n;
+        }
+
+        // ---- Gửi lên server (tài khoản) ----
+        var flushTimer = null, flushing = false;
+        function flush(keepalive) {
+            if (!UID || flushing) return;
+            clearTimeout(flushTimer); flushTimer = null;
+            var pending = read(PENDING_KEY, {});
+            var day = Object.keys(pending).filter(function (k) { return pending[k]; })[0];
+            if (!day) return;
+            var n = pending[day];
+            flushing = true;
+            fetch('/api/study-log', {
+                method: 'POST', credentials: 'same-origin', keepalive: !!keepalive,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ day: day, add: n })
+            }).then(function (r) {
+                // Thành công hoặc server từ chối (VD chưa tạo bảng): bỏ phần đã gửi. 401: giữ lại, đăng nhập lại rồi gửi.
+                if (r.status === 401) return false;
+                var p = read(PENDING_KEY, {});
+                p[day] = (p[day] || 0) - n;
+                if (!p[day]) delete p[day];
+                write(PENDING_KEY, p);
+                return true;
+            }, function () { return false; }) // mất mạng: giữ lại
+              .then(function (more) { flushing = false; if (more) flush(keepalive); });
+        }
+        function scheduleFlush() { if (UID && !flushTimer) flushTimer = setTimeout(function () { flush(false); }, 2500); }
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flush(true); });
+        window.addEventListener('pagehide', function () { flush(true); });
+        window.addEventListener('online', function () { flush(false); });
+
+        // Gộp số từ server: server đã có phần đã gửi của mọi thiết bị, cộng thêm phần máy này chưa gửi
+        function merge(server) {
+            if (!server || typeof server !== 'object') return;
+            var l = log(), pending = read(PENDING_KEY, {}), changed = false;
+            for (var d in server) {
+                var v = (server[d] || 0) + (pending[d] || 0);
+                if (DAY_OK.test(d) && v > (l[d] || 0)) { l[d] = v; changed = true; }
+            }
+            if (changed) { write(LOG_KEY, prune(l)); emit(); }
+        }
+        var DAY_OK = /^\d{4}-\d{2}-\d{2}$/;
+        function pull(force) {
+            if (!UID) return;
+            var last = parseInt(localStorage.getItem(PULL_KEY), 10) || 0;
+            if (!force && Date.now() - last < 5 * 60 * 1000) return;
+            try { localStorage.setItem(PULL_KEY, String(Date.now())); } catch (e) {}
+            fetch('/api/study-log?days=60', { credentials: 'same-origin' })
+                .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+                .then(merge)
+                .catch(function () { try { localStorage.removeItem(PULL_KEY); } catch (e) {} });
+        }
+
+        // Cộng n thẻ vào hôm nay (n âm khi Hoàn tác). Vượt mục tiêu -> sự kiện studylog:goal
+        function add(n) {
+            n = n || 1;
+            var l = log(), k = dayKey(), before = l[k] || 0, after = Math.max(0, before + n);
+            if (after === before) return;
+            l[k] = after;
+            write(LOG_KEY, prune(l));
+            if (UID) {
+                var p = read(PENDING_KEY, {});
+                p[k] = (p[k] || 0) + (after - before);
+                if (!p[k]) delete p[k];
+                write(PENDING_KEY, p);
+                scheduleFlush();
+            }
+            emit();
+            var g = goal();
+            if (before < g && after >= g) {
+                try { window.dispatchEvent(new CustomEvent('studylog:goal', { detail: { goal: g } })); } catch (e) {}
+            }
+        }
+
+        window.addEventListener('storage', function (e) { if (e.key === LOG_KEY || e.key === GOAL_KEY) emit(); });
+        if (UID) { setTimeout(function () { flush(false); pull(false); }, 800); }
+
+        return { dayKey: dayKey, addDays: addDays, log: log, legacyDays: legacyDays, today: today, goal: goal, setGoal: setGoal,
+                 goals: GOALS, streak: streak, add: add, merge: merge, loggedIn: !!UID };
+    })();
+    </script>
 
     <% var isLoggedIn = (typeof user !== 'undefined' && user) ? true : false; %>
     <% var loginHref = '/login' + ((typeof currentUrl !== 'undefined' && currentUrl && !/^\/(?:[?#]|$)/.test(currentUrl)) ? '?next=' + encodeURIComponent(currentUrl) : ''); /* từ trang chủ: không gửi next -> đăng nhập xong vào Dashboard */ %>
@@ -130,6 +257,29 @@
 
         <div class="nav-item<%= navActive === 'dash' ? ' is-active' : '' %>">
             <a href="/dashboard"<%- navActive === 'dash' ? ' aria-current="page"' : '' %>>Dashboard</a>
+        </div>
+
+        <!-- Mục tiêu hôm nay: vòng tiến độ số thẻ đã học hôm nay (window.StudyLog), bấm để đổi mục tiêu -->
+        <div class="nav-item nav-goal">
+            <button type="button" class="nav-btn goal-btn" aria-haspopup="true" aria-expanded="false">
+                <span class="goal-ring" aria-hidden="true"><span class="goal-ring-num">0</span></span>
+                <span class="goal-btn-text"><%= t('goal.title') %> <span class="goal-btn-count"></span></span>
+            </button>
+            <div class="dropdown-menu goal-menu">
+                <div class="goal-menu-head">
+                    <span><%= t('goal.title') %></span>
+                    <b class="goal-menu-count"></b>
+                </div>
+                <div class="goal-bar"><i></i></div>
+                <p class="goal-menu-msg"></p>
+                <div class="goal-menu-label"><%= t('goal.perDay') %></div>
+                <div class="goal-chips" role="group" aria-label="<%= t('goal.perDay') %>"></div>
+                <p class="goal-menu-how"><%= t('goal.how') %></p>
+                <div class="goal-menu-foot">
+                    <span class="goal-menu-streak"></span>
+                    <% if (isLoggedIn) { %><a href="/dashboard#study-cal"><%= t('goal.calendar') %></a><% } %>
+                </div>
+            </div>
         </div>
 
         <div class="nav-item nav-account">
@@ -518,6 +668,68 @@
         }
         var reviewNav = document.querySelector('.nav-review');
         if (reviewNav) reviewNav.addEventListener('click', refreshReview);
+    })();
+
+    // ==== Vòng mục tiêu hôm nay (navbar + nút ☰ nổi) ====
+    (function () {
+        var SL = window.StudyLog;
+        var box = document.querySelector('.nav-goal');
+        if (!SL || !box) return;
+        var restoreBtn = document.getElementById('btn-show-header');
+        var chips = box.querySelector('.goal-chips');
+        SL.goals.forEach(function (g) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'goal-chip'; b.textContent = g; b.setAttribute('data-goal', g);
+            chips.appendChild(b);
+        });
+        chips.addEventListener('click', function (e) {
+            var b = e.target.closest('[data-goal]');
+            if (b) SL.setGoal(parseInt(b.getAttribute('data-goal'), 10));
+        });
+        function paint() {
+            var n = SL.today(), g = SL.goal(), pct = Math.min(100, Math.round(n / g * 100)), done = n >= g;
+            var els = [box];
+            if (restoreBtn) els.push(restoreBtn);
+            els.forEach(function (el) {
+                el.style.setProperty('--goal-p', pct);
+                el.classList.toggle('goal-done', done);
+            });
+            if (restoreBtn) restoreBtn.classList.add('has-goal');
+            box.querySelector('.goal-ring-num').textContent = done ? '✓' : n;
+            box.querySelector('.goal-btn-count').textContent = '· ' + n + '/' + g;
+            box.querySelector('.goal-menu-count').textContent = T('goal.count', { n: n, g: g });
+            box.querySelector('.goal-menu-msg').textContent = done ? T('goal.done') : (n ? T('goal.left', { n: g - n }) : T('goal.zero'));
+            var s = SL.streak();
+            box.querySelector('.goal-menu-streak').textContent = s ? T('goal.streak', { n: s }) : '';
+            box.querySelector('.goal-btn').setAttribute('aria-label', T('goal.aria', { n: n, g: g }));
+            box.querySelector('.goal-btn').title = T('goal.aria', { n: n, g: g });
+            Array.prototype.forEach.call(chips.children, function (b) {
+                var on = parseInt(b.getAttribute('data-goal'), 10) === g;
+                b.classList.toggle('is-on', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+        }
+        paint();
+        window.addEventListener('studylog:change', paint);
+        // Qua nửa đêm khi tab vẫn mở: số hôm nay về 0
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') paint(); });
+
+        // Vừa đạt mục tiêu: thông báo + pháo giấy (nếu trang có canvas-confetti)
+        var toast = null, toastTimer = null;
+        window.addEventListener('studylog:goal', function (e) {
+            if (!toast) {
+                toast = document.createElement('div');
+                toast.className = 'goal-toast'; toast.setAttribute('role', 'status');
+                document.body.appendChild(toast);
+            }
+            toast.textContent = T('goal.reached', { g: e.detail.goal });
+            toast.classList.add('is-show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () { toast.classList.remove('is-show'); }, 3800);
+            if (typeof window.confetti === 'function') {
+                window.confetti({ particleCount: 120, spread: 75, origin: { y: 0.7 }, colors: ['#c9a24d', '#1f8a5e', '#ffffff'] });
+            }
+        });
     })();
     </script>
 

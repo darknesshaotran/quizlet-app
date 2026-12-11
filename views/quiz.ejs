@@ -129,6 +129,7 @@
     function selectAnswer(btn, isCorrect) {
         if (answered) return;
         answered = true;
+        if (window.StudyLog) window.StudyLog.add(1); // mỗi câu trả lời tính 1 thẻ cho mục tiêu hôm nay
         const buttons = document.querySelectorAll('.quiz-option-btn');
         buttons.forEach(b => b.disabled = true);
 

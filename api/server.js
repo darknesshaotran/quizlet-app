@@ -283,6 +283,24 @@ async function loadProgressSummary(userId, detail) {
     return result;
 }
 
+// Nhật ký học: số thẻ học mỗi ngày (ngày theo giờ máy người học) -> { 'YYYY-MM-DD': n }
+// Bảng user_study_log + hàm add_study_log (supabase/schema.sql mục 7). Chưa tạo bảng thì báo lỗi, trang vẫn chạy bằng dữ liệu trên máy.
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
+function utcDayOffset(days) { return new Date(Date.now() + days * 86400000).toISOString().slice(0, 10); }
+async function loadStudyLog(userId, days) {
+    const { data, error } = await supabaseAdmin
+        .from('user_study_log')
+        .select('day, cards')
+        .eq('user_id', userId)
+        .gte('day', utcDayOffset(-days))
+        .order('day')
+        .limit(1000);
+    if (error) throw error;
+    const out = {};
+    (data || []).forEach(r => { if (r.cards > 0) out[r.day] = r.cards; });
+    return out;
+}
+
 // Tổng số thẻ từng cấp (dữ liệu chỉ đổi khi deploy -> đọc từ cache)
 function deckCounts() {
     const result = {};
@@ -500,11 +518,12 @@ app.get('/dashboard', requireAuth, async (req, res) => {
                                                timeLimitMin: t.timeLimitMin, passScore: t.passScore }));
     });
     // Tóm tắt điểm + tiến độ đã thuộc lấy song song, nhúng sẵn vào trang (trình duyệt không phải gọi thêm API)
-    const [testSummary, initialProgress] = await Promise.all([
+    const [testSummary, initialProgress, studyLog] = await Promise.all([
         testHistory.summary(req.user.id).catch(e => { console.error('dashboard test summary:', e.message); return {}; }),
-        loadProgressSummary(req.user.id, true).catch(e => { console.error('dashboard progress:', e.message); return null; })
+        loadProgressSummary(req.user.id, true).catch(e => { console.error('dashboard progress:', e.message); return null; }),
+        loadStudyLog(req.user.id, 380).catch(e => { console.error('dashboard study log:', e.message); return null; })
     ]);
-    res.render('dashboard', { tests, testSummary, initialCounts: deckCounts(), initialProgress });
+    res.render('dashboard', { tests, testSummary, initialCounts: deckCounts(), initialProgress, studyLog });
 });
 
 // API: Lấy toàn bộ tiến trình (Đã thuộc/Chưa thuộc) của TÀI KHOẢN ĐANG ĐĂNG NHẬP
@@ -631,6 +650,27 @@ app.post('/api/session', requireAuth, async (req, res) => {
             updated_at: new Date().toISOString()
         }, { onConflict: 'user_id,type,level,mode' });
 
+    if (error) return res.status(500).json({ error: error.message });
+    res.json({ ok: true });
+});
+
+// API: Nhật ký học (mục tiêu hằng ngày + lịch học). GET ?days=60 -> { 'YYYY-MM-DD': n }
+app.get('/api/study-log', requireAuth, async (req, res) => {
+    const days = Math.min(Math.max(parseInt(req.query.days, 10) || 60, 1), 380);
+    try { res.json(await loadStudyLog(req.user.id, days)); }
+    catch (e) { res.status(500).json({ error: e.message }); }
+});
+// POST { day: 'YYYY-MM-DD' (giờ máy người học), add: số thẻ (âm khi Hoàn tác) }
+// Chỉ nhận ngày trong khoảng 40 ngày trước đến 1 ngày sau (giờ UTC): đủ cho múi giờ + dữ liệu gửi bù khi mất mạng.
+app.post('/api/study-log', requireAuth, async (req, res) => {
+    const day = String((req.body && req.body.day) || '');
+    const add = Number(req.body && req.body.add);
+    if (!DAY_RE.test(day) || day < utcDayOffset(-40) || day > utcDayOffset(1) || isNaN(Date.parse(day))) {
+        return res.status(400).json({ error: 'Ngày không hợp lệ' });
+    }
+    if (!Number.isInteger(add) || add < -500 || add > 2000) return res.status(400).json({ error: 'Số thẻ không hợp lệ' });
+    if (!add) return res.json({ ok: true });
+    const { error } = await supabaseAdmin.rpc('add_study_log', { p_user: req.user.id, p_day: day, p_n: add });
     if (error) return res.status(500).json({ error: error.message });
     res.json({ ok: true });
 });

@@ -64,6 +64,21 @@
             </div>
         </div>
 
+        <h2 class="dash-h" id="study-cal"><%= t('cal.title') %></h2>
+        <section class="cal-card">
+            <div class="cal-top">
+                <p class="cal-stats" id="cal-stats"></p>
+                <label class="cal-goal"><%= t('cal.goal') %>
+                    <select id="cal-goal"></select>
+                </label>
+            </div>
+            <div class="cal-scroll" id="cal-scroll"><div class="cal" id="cal"></div></div>
+            <div class="cal-bottom">
+                <p class="cal-tip" id="cal-tip" aria-live="polite"></p>
+                <div class="cal-legend" aria-hidden="true"><%= t('cal.less') %> <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> <%= t('cal.more') %></div>
+            </div>
+        </section>
+
         <h2 class="dash-h"><%= t('dash.badges') %> <small id="dash-badge-count"></small></h2>
         <div class="dash-badges" id="dash-badges"></div>
 
@@ -92,30 +107,74 @@
     const unlearnedOf = (type, level) => (progress[type] && progress[type][level] && progress[type][level].unlearned) || 0;
     const totalOf = (type, level) => (counts[type] && counts[type][level]) || 0;
 
-    function computeStreak() {
-        let dates;
-        try { dates = JSON.parse(localStorage.getItem('studyDates') || '[]'); } catch (e) { dates = []; }
-        const set = new Set(dates);
-        let streak = 0;
-        let cursor = new Date();
+    // ---------- Lịch học (heatmap 53 tuần) + chuỗi ngày: dữ liệu từ window.StudyLog (index.ejs) ----------
+    // Số trên server (mọi thiết bị) gộp vào số trên máy trước khi vẽ
+    const SL = window.StudyLog;
+    SL.merge(<%- jsonForScript(typeof studyLog !== 'undefined' ? studyLog : null) %>);
 
-        // Nếu hôm nay chưa học, vẫn cho phép tính streak tính đến hôm qua
-        const todayStr = cursor.toISOString().slice(0, 10);
-        if (!set.has(todayStr)) {
-            cursor.setDate(cursor.getDate() - 1);
-        }
-
-        while (true) {
-            const s = cursor.toISOString().slice(0, 10);
-            if (set.has(s)) {
-                streak++;
-                cursor.setDate(cursor.getDate() - 1);
-            } else {
-                break;
+    function calLevel(n, legacy, goal) {
+        if (!(n > 0)) return legacy ? 1 : 0;
+        if (n < goal / 2) return 1;
+        if (n < goal) return 2;
+        if (n < goal * 2) return 3;
+        return 4;
+    }
+    function renderCalendar() {
+        const log = SL.log(), legacy = SL.legacyDays(), goal = SL.goal();
+        const today = new Date(), todayKey = SL.dayKey(today);
+        const mon = SL.addDays(today, -((today.getDay() + 6) % 7));   // thứ Hai tuần này
+        const start = SL.addDays(mon, -52 * 7), WEEKS = 53;
+        const months = T('cal.months').split(','), wdays = T('cal.weekdays').split(',');
+        const fmt = d => d.toLocaleDateString(LOCALE, { weekday: 'short', day: 'numeric', month: 'numeric', year: 'numeric' });
+        let html = '', total = 0, days = 0, goalDays = 0, best = 0, run = 0, lastMonth = -1;
+        wdays.forEach((w, i) => { if (w) html += `<span class="cal-wd" style="grid-row:${i + 2}">${esc(w)}</span>`; });
+        for (let w = 0; w < WEEKS; w++) {
+            const first = SL.addDays(start, w * 7);
+            // Nhãn tháng ở tuần đầu tiên của tháng; tuần 0 chỉ ghi khi còn đủ chỗ trước nhãn tháng sau, bỏ nếu sát mép phải
+            const m = first.getMonth();
+            if (m !== lastMonth && w < WEEKS - 2 && !(w === 0 && first.getDate() > 17)) {
+                html += `<span class="cal-mo" style="grid-column:${w + 2} / span 3">${esc(months[m])}</span>`;
+            }
+            lastMonth = m;
+            for (let d = 0; d < 7; d++) {
+                const date = SL.addDays(first, d), key = SL.dayKey(date);
+                if (key > todayKey) break;
+                const n = log[key] || 0, lg = !n && !!legacy[key];
+                const lv = calLevel(n, lg, goal);
+                if (n > 0) { total += n; if (n >= goal) goalDays++; }
+                if (n > 0 || lg) { days++; run++; best = Math.max(best, run); } else if (key !== todayKey) run = 0;
+                const tip = n > 0 ? T('cal.tip', { n: num(n), d: fmt(date) }) : (lg ? T('cal.tipLegacy', { d: fmt(date) }) : T('cal.tipNone', { d: fmt(date) }));
+                html += `<i class="l${lv}${key === todayKey ? ' is-today' : ''}" style="grid-column:${w + 2};grid-row:${d + 2}" title="${esc(tip)}" data-tip="${esc(tip)}"></i>`;
             }
         }
-        return streak;
+        const cal = document.getElementById('cal');
+        cal.style.gridTemplateColumns = `auto repeat(${WEEKS}, var(--cal-cell))`;
+        cal.innerHTML = html;
+        document.getElementById('cal-stats').innerHTML = [
+            T('cal.total', { n: num(total) }), T('cal.days', { n: num(days) }),
+            T('cal.best', { n: num(best) }), T('cal.goalDays', { n: num(goalDays) })
+        ].join(' · ');
+        const todayCell = cal.querySelector('.is-today');
+        document.getElementById('cal-tip').textContent = todayCell ? todayCell.dataset.tip : '';
+        const sel = document.getElementById('cal-goal');
+        if (!sel.options.length) SL.goals.forEach(g => sel.add(new Option(T('cal.goalOpt', { n: g }), g)));
+        sel.value = String(goal);
+        document.getElementById('dash-streak').innerText = SL.streak();
     }
+    // Chạm / rê chuột vào ô: hiện ngày + số thẻ bên dưới (điện thoại không có tooltip)
+    document.getElementById('cal').addEventListener('click', e => {
+        const c = e.target.closest('i[data-tip]');
+        if (!c) return;
+        document.querySelectorAll('#cal .is-picked').forEach(x => x.classList.remove('is-picked'));
+        c.classList.add('is-picked');
+        document.getElementById('cal-tip').textContent = c.dataset.tip;
+    });
+    document.getElementById('cal-goal').addEventListener('change', e => SL.setGoal(parseInt(e.target.value, 10)));
+    window.addEventListener('studylog:change', renderCalendar);
+    renderCalendar();
+    // Tuần gần nhất nằm bên phải: trên màn hẹp cuộn sẵn tới cuối
+    const calScroll = document.getElementById('cal-scroll');
+    calScroll.scrollLeft = calScroll.scrollWidth;
 
     // ---------- Cấp mục tiêu (lưu trên máy) ----------
     const TARGET_KEY = 'jlptTarget';
@@ -365,7 +424,6 @@
         renderAll();
     }).catch(() => {});
 
-    document.getElementById('dash-streak').innerText = computeStreak();
     </script>
 </body>
 </html>

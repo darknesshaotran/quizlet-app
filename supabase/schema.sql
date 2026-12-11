@@ -159,3 +159,31 @@ insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_typ
 values ('comment-images', 'comment-images', true, 5242880,
         array['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
 on conflict (id) do nothing;
+
+
+-- ---------------------------------------------------------------------
+-- 7. Daily study log: cards studied per day (daily goal ring + study calendar on the Dashboard).
+--    `day` is the learner's local date. Written only by the server through add_study_log().
+-- ---------------------------------------------------------------------
+create table if not exists public.user_study_log (
+  user_id  uuid not null references auth.users(id) on delete cascade,
+  day      date not null,
+  cards    int  not null default 0 check (cards >= 0),
+  primary key (user_id, day)
+);
+
+alter table public.user_study_log enable row level security;
+create policy "Users read own study log" on public.user_study_log
+  for select using (auth.uid() = user_id);
+
+-- Atomic add (n may be negative after an undo; never below 0)
+create or replace function public.add_study_log(p_user uuid, p_day date, p_n int) returns void
+language sql as $$
+  insert into public.user_study_log (user_id, day, cards)
+  values (p_user, p_day, greatest(0, p_n))
+  on conflict (user_id, day) do update
+    set cards = greatest(0, public.user_study_log.cards + p_n);
+$$;
+-- Only the server (service role) may call it: otherwise anyone could write to another user's log
+revoke all on function public.add_study_log(uuid, date, int) from public, anon, authenticated;
+grant execute on function public.add_study_log(uuid, date, int) to service_role;

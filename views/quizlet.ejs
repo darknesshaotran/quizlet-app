@@ -349,18 +349,9 @@ async function migrateLocalToDb() {
     clearLocalProgress();
 }
 
-// ==== Ghi nhận ngày học (dùng cho streak ở trang Dashboard) ====
-function markStudyToday() {
-    try {
-        const today = new Date().toISOString().slice(0, 10);
-        let dates = JSON.parse(localStorage.getItem('studyDates') || '[]');
-        if (!dates.includes(today)) {
-            dates.push(today);
-            localStorage.setItem('studyDates', JSON.stringify(dates));
-        }
-    } catch (e) { /* ignore */ }
-}
-markStudyToday();
+// ==== Ghi nhận số thẻ học hôm nay (mục tiêu hằng ngày, chuỗi ngày, lịch học): window.StudyLog ở index.ejs ====
+// (key cũ 'studyDates' không ghi thêm nữa, chỉ còn được đọc như lịch sử)
+function countStudied(n) { if (window.StudyLog) window.StudyLog.add(n); }
 
 // ==== SRS (Spaced Repetition kiểu SM-2 đơn giản hoá) ====
 function getSrsData() {
@@ -909,6 +900,7 @@ function markCard(isKnown, opts = {}) {
     }
 
     actionHistory.push(entry);
+    countStudied(1);
     updateCounters();
     checkLevelCompleteConfetti();
 
@@ -948,6 +940,7 @@ function gradeCard(grade, opts = {}) {
     }
 
     actionHistory.push(entry);
+    countStudied(1);
     updateCounters();
     checkLevelCompleteConfetti();
 
@@ -959,6 +952,7 @@ function gradeCard(grade, opts = {}) {
 function undoLast() {
     const entry = actionHistory.pop();
     if (!entry) return;
+    countStudied(-1);
 
     if (entry.prevLearned) saveToLearned(entry.card); else removeFromLearned(entry.card.id);
     if (entry.prevUnlearned) saveToUnlearned(entry.card); else removeFromUnlearned(entry.card.id);

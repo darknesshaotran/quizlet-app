@@ -77,6 +77,10 @@ Comment attachments (max 1 per comment, body may then be empty): `attachment_typ
 
 `public/manifest.webmanifest`, icons in `public/icons/`, service worker `public/sw.js` (registered by `views/_pwa.ejs`, included in every page's `<head>`; `index.ejs` includes it only when `isHome`, since it is also the navbar partial). Pages: network-first, cached only for `/`, `/quizlet/`, `/quiz/`, `/thi-thu`, `/bai-viet`, `/dashboard`, fallback `public/offline.html`; never caches `/api`, auth or non-GET; `POST /logout` clears the pages cache. Bump `VERSION` in `sw.js` to drop all caches. Logged-in flashcard progress goes through a localStorage outbox (`progressOutbox:<user id>` in `views/quizlet.ejs`, last action per card) and syncs on `online` / next load. New page view → add `<%- include('_pwa.ejs') %>` after the stylesheet link.
 
+## Daily goal / study calendar
+
+`window.StudyLog` (script near the top of `views/index.ejs`, so every page has it) counts cards studied per local day: each flashcard verdict (`countStudied` in `views/quizlet.ejs`, undo = −1) and each quiz answer (`views/quiz.ejs`). localStorage `studyLog:<user id|guest>` = `{ 'YYYY-MM-DD': n }`, goal in `dailyGoal` (10/20/30/50/100, default 20). Logged in: unsent counts in `studyLogPending:<id>`, sent batched to `POST /api/study-log {day, add}` → Supabase RPC `add_study_log` on table `user_study_log` (schema.sql section 7, service role only); server counts are merged back with max (`GET /api/study-log`, and embedded in `/dashboard`). UI: goal ring + menu in the navbar (`.nav-goal`), ring around the floating ☰ on phones, toast + confetti on `studylog:goal`, 53-week heatmap `#study-cal` on the Dashboard; the streak there uses the same log (old `studyDates` key is read as history only).
+
 ## Dependencies / deploy
 
 Vercel turns **every file in `api/` into its own function** and serves it at `/api/<file name>` before the rewrite to `api/server.js`. A route whose path equals a module name (e.g. `/api/gifs` with `api/gifs.js`) crashes with 500 FUNCTION_INVOCATION_FAILED on Vercel but works locally. Never name a route `/api/<existing module>`; check with `ls api/`.
