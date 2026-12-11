@@ -187,3 +187,14 @@ $$;
 -- Only the server (service role) may call it: otherwise anyone could write to another user's log
 revoke all on function public.add_study_log(uuid, date, int) from public, anon, authenticated;
 grant execute on function public.add_study_log(uuid, date, int) to service_role;
+
+
+-- ---------------------------------------------------------------------
+-- 8. Storage bucket for profile photos (/ho-so): public read, written only by the server
+--    (service role) after it checks the image; the browser sends a 256px square WebP/JPEG.
+--    Profile fields live in auth user_metadata: display_name, target_level,
+--    profile_avatar_url, profile_avatar_path (own keys: Google sign-in overwrites avatar_url/full_name).
+-- ---------------------------------------------------------------------
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('avatars', 'avatars', true, 204800, array['image/webp', 'image/jpeg', 'image/png'])
+on conflict (id) do nothing;

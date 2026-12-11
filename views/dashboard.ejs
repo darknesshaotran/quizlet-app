@@ -177,8 +177,10 @@
     const calScroll = document.getElementById('cal-scroll');
     calScroll.scrollLeft = calScroll.scrollWidth;
 
-    // ---------- Cấp mục tiêu (lưu trên máy) ----------
+    // ---------- Cấp mục tiêu: lưu trên máy + trong hồ sơ tài khoản (/ho-so), hồ sơ được ưu tiên ----------
     const TARGET_KEY = 'jlptTarget';
+    const PROFILE_TARGET = <%- jsonForScript(typeof profileTarget !== 'undefined' ? profileTarget : null) %>;
+    if (PROFILE_TARGET) { try { localStorage.setItem(TARGET_KEY, PROFILE_TARGET); } catch (e) {} }
     function targetLevel() {
         try { const v = localStorage.getItem(TARGET_KEY); if (LEVELS.includes(v)) return v; } catch (e) {}
         // Mặc định: cấp đang học nhiều nhất; chưa học gì thì N2
@@ -192,6 +194,8 @@
     document.querySelectorAll('.dash-target-btn').forEach(b => b.addEventListener('click', () => {
         try { localStorage.setItem(TARGET_KEY, b.dataset.level); } catch (e) {}
         renderAll();
+        fetch('/api/profile', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({ target_level: b.dataset.level }) }).catch(() => {});
     }));
 
     // ---------- 1. Đếm ngược kỳ thi ----------

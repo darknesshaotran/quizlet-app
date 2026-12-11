@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (e) {}
+    </script>
+    <title><%= t('profile.title') %> - JLPT Quizlet</title>
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="<%= asset('style.css') %>">
+    <%- include('_pwa.ejs') %>
+</head>
+<body>
+    <%- include('index.ejs') %>
+    <%
+        var p = profile;
+        var initial = (Array.from(p.displayName || p.email || '?')[0] || '?').toUpperCase();
+        var joined = p.createdAt ? new Date(p.createdAt).toLocaleDateString(lang === 'en' ? 'en-GB' : 'vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' }) : '';
+        var via = p.providers.map(function (x) { return x === 'google' ? 'Google' : x === 'email' ? 'Email' : x; }).join(' + ');
+    %>
+    <main class="profile-page">
+        <section class="pf-hero">
+            <div class="pf-avatar-wrap">
+                <div class="pf-avatar" id="pf-avatar"><% if (p.avatarUrl) { %><img src="<%= p.avatarUrl %>" alt="" referrerpolicy="no-referrer"><% } else { %><span><%= initial %></span><% } %></div>
+                <button type="button" class="pf-avatar-cam" id="pf-avatar-cam" title="<%= t('profile.changeAvatar') %>" aria-label="<%= t('profile.changeAvatar') %>">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+                </button>
+            </div>
+            <div class="pf-hero-text">
+                <h1 class="pf-name" id="pf-name"><%= p.displayName %></h1>
+                <p class="pf-email"><%= p.email %></p>
+                <p class="pf-meta">
+                    <% if (joined) { %><span><%= t('profile.joined', { d: joined }) %></span><% } %>
+                    <% if (via) { %><span><%= t('profile.via', { p: via }) %></span><% } %>
+                </p>
+                <div class="pf-avatar-actions">
+                    <button type="button" class="pf-btn pf-btn-ghost" id="pf-avatar-change"><%= t('profile.changeAvatar') %></button>
+                    <button type="button" class="pf-btn pf-btn-ghost pf-btn-danger" id="pf-avatar-remove"<%- p.hasCustomAvatar ? '' : ' hidden' %>><%= t('profile.removeAvatar') %></button>
+                </div>
+                <p class="pf-status" id="pf-avatar-status" role="status"></p>
+                <input type="file" id="pf-file" accept="image/png,image/jpeg,image/webp,image/gif,image/heic" hidden>
+            </div>
+        </section>
+
+        <section class="pf-card">
+            <h2><%= t('profile.infoTitle') %></h2>
+            <form id="pf-info" novalidate>
+                <label class="pf-field">
+                    <span class="pf-label"><%= t('profile.nameLabel') %></span>
+                    <input class="pf-input" name="display_name" type="text" maxlength="<%= nameMax %>" autocomplete="nickname" value="<%= p.customName || p.displayName %>" required>
+                    <span class="pf-hint"><%= t('profile.nameHint') %></span>
+                </label>
+                <div class="pf-field">
+                    <span class="pf-label" id="pf-target-label"><%= t('profile.targetLabel') %></span>
+                    <div class="pf-levels" role="radiogroup" aria-labelledby="pf-target-label">
+                        <% ['n5','n4','n3','n2','n1'].forEach(function (lv) { %>
+                        <label class="pf-level"><input type="radio" name="target_level" value="<%= lv %>"<%- p.targetLevel === lv ? ' checked' : '' %>><span><%= lv.toUpperCase() %></span></label>
+                        <% }); %>
+                    </div>
+                    <span class="pf-hint"><%= t('profile.targetHint') %></span>
+                </div>
+                <label class="pf-field">
+                    <span class="pf-label">Email</span>
+                    <input class="pf-input" type="email" value="<%= p.email %>" readonly>
+                    <span class="pf-hint"><%= t('profile.emailHint') %></span>
+                </label>
+                <div class="pf-actions">
+                    <button type="submit" class="pf-btn pf-btn-primary"><%= t('profile.save') %></button>
+                    <p class="pf-status" role="status"></p>
+                </div>
+            </form>
+        </section>
+
+        <section class="pf-card">
+            <h2><%= t('profile.pwTitle') %></h2>
+            <% if (p.hasPassword) { %>
+            <form id="pf-password" novalidate>
+                <input type="email" name="username" value="<%= p.email %>" autocomplete="username" hidden>
+                <label class="pf-field">
+                    <span class="pf-label"><%= t('profile.pwCurrent') %></span>
+                    <input class="pf-input" name="current" type="password" autocomplete="current-password" required>
+                </label>
+                <label class="pf-field">
+                    <span class="pf-label"><%= t('profile.pwNew') %></span>
+                    <input class="pf-input" name="password" type="password" autocomplete="new-password" minlength="<%= passwordMin %>" required>
+                    <span class="pf-hint"><%= t('profile.pwHint', { n: passwordMin }) %></span>
+                </label>
+                <label class="pf-field">
+                    <span class="pf-label"><%= t('profile.pwConfirm') %></span>
+                    <input class="pf-input" name="confirm" type="password" autocomplete="new-password" required>
+                </label>
+                <label class="pf-show"><input type="checkbox" id="pf-show-pw"> <%= t('profile.pwShow') %></label>
+                <div class="pf-actions">
+                    <button type="submit" class="pf-btn pf-btn-primary"><%= t('profile.pwSave') %></button>
+                    <p class="pf-status" role="status"></p>
+                </div>
+            </form>
+            <% } else { %>
+            <p class="pf-note"><%= t('profile.pwGoogle') %></p>
+            <% } %>
+        </section>
+
+        <section class="pf-card pf-links">
+            <a href="/dashboard" class="pf-link"><%= t('nav.myProgress') %> <span aria-hidden="true">→</span></a>
+            <form action="/logout" method="POST"><button type="submit" class="pf-link pf-link-danger"><%= t('nav.logout') %></button></form>
+        </section>
+    </main>
+
+    <script>
+    (function () {
+        const NAME_MAX = <%= nameMax %>, PW_MIN = <%= passwordMin %>;
+
+        function setStatus(el, msg, kind) {
+            el.textContent = msg || '';
+            el.className = 'pf-status' + (kind ? ' is-' + kind : '');
+        }
+        async function call(method, url, body) {
+            const res = await fetch(url, {
+                method, credentials: 'same-origin',
+                headers: body ? { 'Content-Type': 'application/json' } : {},
+                body: body ? JSON.stringify(body) : undefined
+            });
+            let data = null;
+            try { data = await res.json(); } catch (e) {}
+            if (res.status === 401) throw new Error(T('profile.err.session'));
+            if (!res.ok) throw new Error((data && data.error) || T('profile.err.server'));
+            return data.profile;
+        }
+        // Cập nhật tên + ảnh ở mọi chỗ trên trang (hero + navbar) sau khi lưu
+        function applyProfile(p) {
+            document.getElementById('pf-name').textContent = p.displayName;
+            document.querySelectorAll('.nav-avatar-email, .nav-account-name').forEach(el => { el.textContent = p.displayName; });
+            const initial = (Array.from(p.displayName || p.email || '?')[0] || '?').toUpperCase();
+            document.querySelectorAll('#pf-avatar, .nav-avatar').forEach(el => {
+                el.textContent = '';
+                if (p.avatarUrl) {
+                    const img = document.createElement('img');
+                    img.src = p.avatarUrl; img.alt = ''; img.referrerPolicy = 'no-referrer';
+                    el.appendChild(img);
+                } else if (el.id === 'pf-avatar') {
+                    const s = document.createElement('span'); s.textContent = initial; el.appendChild(s);
+                } else {
+                    el.textContent = initial;
+                }
+            });
+            document.getElementById('pf-avatar-remove').hidden = !p.hasCustomAvatar;
+            window.USER_NAME = p.displayName;
+        }
+
+        // ---------- Thông tin cá nhân ----------
+        const info = document.getElementById('pf-info');
+        info.addEventListener('submit', async e => {
+            e.preventDefault();
+            const st = info.querySelector('.pf-status'), btn = info.querySelector('button[type=submit]');
+            const name = info.display_name.value.replace(/\s+/g, ' ').trim();
+            if (!name) { setStatus(st, T('profile.err.nameEmpty'), 'err'); info.display_name.focus(); return; }
+            if (name.length > NAME_MAX) { setStatus(st, T('profile.err.nameLong'), 'err'); return; }
+            const lv = (info.querySelector('input[name=target_level]:checked') || {}).value || null;
+            btn.disabled = true; setStatus(st, T('profile.saving'));
+            try {
+                const p = await call('POST', '/api/profile', { display_name: name, target_level: lv });
+                if (lv) { try { localStorage.setItem('jlptTarget', lv); } catch (e) {} }
+                applyProfile(p);
+                setStatus(st, T('profile.saved'), 'ok');
+            } catch (err) { setStatus(st, err.message, 'err'); }
+            btn.disabled = false;
+        });
+
+        // ---------- Mật khẩu ----------
+        const pw = document.getElementById('pf-password');
+        if (pw) {
+            document.getElementById('pf-show-pw').addEventListener('change', e => {
+                pw.querySelectorAll('input[name=current], input[name=password], input[name=confirm]').forEach(i => { i.type = e.target.checked ? 'text' : 'password'; });
+            });
+            pw.addEventListener('submit', async e => {
+                e.preventDefault();
+                const st = pw.querySelector('.pf-status'), btn = pw.querySelector('button[type=submit]');
+                const cur = pw.current.value, next = pw.password.value;
+                if (!cur) { setStatus(st, T('profile.err.wrongPassword'), 'err'); pw.current.focus(); return; }
+                if (next.length < PW_MIN) { setStatus(st, T('profile.err.passwordShort'), 'err'); pw.password.focus(); return; }
+                if (next !== pw.confirm.value) { setStatus(st, T('profile.pwMismatch'), 'err'); pw.confirm.focus(); return; }
+                btn.disabled = true; setStatus(st, T('profile.saving'));
+                try {
+                    await call('POST', '/api/profile/password', { current: cur, password: next });
+                    pw.reset();
+                    setStatus(st, T('profile.pwDone'), 'ok');
+                } catch (err) { setStatus(st, err.message, 'err'); }
+                btn.disabled = false;
+            });
+        }
+
+        // ---------- Ảnh đại diện: cắt vuông giữa ảnh, 256px, WebP (Safari cũ: JPEG) ----------
+        const file = document.getElementById('pf-file'), avSt = document.getElementById('pf-avatar-status');
+        const pick = () => file.click();
+        document.getElementById('pf-avatar-cam').addEventListener('click', pick);
+        document.getElementById('pf-avatar-change').addEventListener('click', pick);
+        function loadImage(f) {
+            return new Promise((resolve, reject) => {
+                const url = URL.createObjectURL(f), img = new Image();
+                img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+                img.onerror = () => { URL.revokeObjectURL(url); reject(new Error(T('profile.err.badImage'))); };
+                img.src = url;
+            });
+        }
+        function toSquare(img, size) {
+            const c = document.createElement('canvas');
+            c.width = c.height = size;
+            const ctx = c.getContext('2d');
+            const s = Math.min(img.naturalWidth, img.naturalHeight);
+            ctx.imageSmoothingQuality = 'high';
+            ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, size, size); // ảnh PNG trong suốt -> nền trắng (JPEG không có alpha)
+            ctx.drawImage(img, (img.naturalWidth - s) / 2, (img.naturalHeight - s) / 2, s, s, 0, 0, size, size);
+            let url = c.toDataURL('image/webp', 0.86);
+            if (!url.startsWith('data:image/webp')) url = c.toDataURL('image/jpeg', 0.86);
+            return url;
+        }
+        file.addEventListener('change', async () => {
+            const f = file.files && file.files[0];
+            file.value = '';
+            if (!f) return;
+            if (f.size > 20 * 1024 * 1024) { setStatus(avSt, T('profile.err.imageTooBig'), 'err'); return; }
+            setStatus(avSt, T('profile.uploading'));
+            try {
+                const img = await loadImage(f);
+                const p = await call('POST', '/api/profile/avatar', { image: toSquare(img, 256) });
+                applyProfile(p);
+                setStatus(avSt, T('profile.avatarDone'), 'ok');
+            } catch (err) { setStatus(avSt, err.message, 'err'); }
+        });
+        document.getElementById('pf-avatar-remove').addEventListener('click', async () => {
+            if (!confirm(T('profile.removeConfirm'))) return;
+            setStatus(avSt, T('profile.saving'));
+            try { applyProfile(await call('DELETE', '/api/profile/avatar')); setStatus(avSt, T('profile.avatarRemoved'), 'ok'); }
+            catch (err) { setStatus(avSt, err.message, 'err'); }
+        });
+    })();
+    </script>
+</body>
+</html>

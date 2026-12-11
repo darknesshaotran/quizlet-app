@@ -13,6 +13,7 @@ const jlpt = require('./jlpt');
 const testHistory = require('./testHistory');
 const posts = require('./posts');
 const comments = require('./comments');
+const account = require('./account');
 const gifs = require('./gifs');
 const oauth = require('./oauth');
 
@@ -48,6 +49,9 @@ const ASSET_V = {};
     try { ASSET_V[f] = require('crypto').createHash('md5').update(fs.readFileSync(path.join(__dirname, '../public', f))).digest('hex').slice(0, 10); }
     catch (e) { ASSET_V[f] = (process.env.VERCEL_GIT_COMMIT_SHA || String(Date.now())).slice(0, 10); } // không đọc được file: đổi theo mỗi lần deploy
 });
+// Tên + ảnh đại diện cho navbar / trang (xem api/account.js)
+app.locals.displayName = account.displayName;
+app.locals.avatarUrl = account.avatarUrl;
 app.locals.asset = f => '/' + f + '?v=' + (ASSET_V[f] || '0');
 // Đổi ngôn ngữ: lưu cookie 1 năm rồi quay về đúng trang đang xem
 app.get('/lang/:code', (req, res) => {
@@ -532,7 +536,7 @@ app.get('/dashboard', requireAuth, async (req, res) => {
         loadProgressSummary(req.user.id, true).catch(e => { console.error('dashboard progress:', e.message); return null; }),
         loadStudyLog(req.user.id, 380).catch(e => { console.error('dashboard study log:', e.message); return null; })
     ]);
-    res.render('dashboard', { tests, testSummary, initialCounts: deckCounts(), initialProgress, studyLog });
+    res.render('dashboard', { tests, testSummary, initialCounts: deckCounts(), initialProgress, studyLog, profileTarget: account.targetLevel(req.user) });
 });
 
 // API: Lấy toàn bộ tiến trình (Đã thuộc/Chưa thuộc) của TÀI KHOẢN ĐANG ĐĂNG NHẬP
@@ -662,6 +666,32 @@ app.post('/api/session', requireAuth, async (req, res) => {
     if (error) return res.status(500).json({ error: error.message });
     res.json({ ok: true });
 });
+
+// ---- Hồ sơ (/ho-so): tên hiển thị, cấp mục tiêu, avatar, mật khẩu — api/account.js ----
+app.get('/ho-so', requireAuth, (req, res) => {
+    res.render('profile', { profile: account.publicProfile(req.user), nameMax: account.NAME_MAX, passwordMin: account.PASSWORD_MIN });
+});
+// Chạy 1 thao tác hồ sơ: xong thì bỏ user đã nhớ tạm (trang sau thấy ngay tên/ảnh mới), lỗi thì trả thông báo đã dịch
+function profileAction(fn) {
+    return async (req, res) => {
+        try {
+            const updated = await fn(req);
+            forgetUser(req.cookies.sb_access_token);
+            res.json({ ok: true, profile: account.publicProfile(updated || req.user) });
+        } catch (e) {
+            if (e instanceof account.AccountError) return res.status(e.status).json({ error: req.t('profile.err.' + e.code), code: e.code });
+            console.error('profile:', e.message);
+            res.status(500).json({ error: req.t('profile.err.server') });
+        }
+    };
+}
+app.post('/api/profile', requireAuth, profileAction(req => account.saveInfo(req.user, req.body || {})));
+app.post('/api/profile/avatar', requireAuth, profileAction(req => account.saveAvatar(req.user, req.body && req.body.image)));
+app.delete('/api/profile/avatar', requireAuth, profileAction(req => account.deleteAvatar(req.user)));
+app.post('/api/profile/password', requireAuth, profileAction(async req => {
+    await account.changePassword(req.user, req.body && req.body.current, req.body && req.body.password);
+    return req.user;
+}));
 
 // API: Nhật ký học (mục tiêu hằng ngày + lịch học). GET ?days=60 -> { 'YYYY-MM-DD': n }
 app.get('/api/study-log', requireAuth, async (req, res) => {

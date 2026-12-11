@@ -24,7 +24,7 @@ class CommentError extends Error {
 // Tên hiển thị: tên từ Google (nếu đăng nhập bằng Google), không thì phần trước @ của email. Không bao giờ lộ cả email.
 function authorName(user) {
     const meta = (user && user.user_metadata) || {};
-    let name = String(meta.full_name || meta.name || meta.user_name || '').trim();
+    let name = String(meta.display_name || meta.full_name || meta.name || meta.user_name || '').trim(); // display_name: tên tự đặt ở /ho-so
     if (!name) name = String((user && user.email) || '').split('@')[0];
     name = name.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
     return name || 'user';

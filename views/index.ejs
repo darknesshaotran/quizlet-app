@@ -38,7 +38,7 @@
     // Đếm: mỗi lần đánh dấu Đã thuộc / Chưa thuộc ở flashcard và mỗi câu trả lời ở quiz (Hoàn tác thì trừ lại).
     // Lưu trên máy theo tài khoản: studyLog:<user id | guest> = { 'YYYY-MM-DD' (giờ máy): n }.
     // Có tài khoản: phần chưa gửi nằm ở studyLogPending:<id>, gửi gộp lên /api/study-log; số trên server (mọi thiết bị) được gộp về bằng max.
-    window.USER_NAME = <%- jsonForScript((typeof user !== 'undefined' && user) ? (function (m) { return String(m.full_name || m.name || '').trim() || String(user.email || '').split('@')[0]; })(user.user_metadata || {}) : '') %>;
+    window.USER_NAME = <%- jsonForScript((typeof user !== 'undefined' && user) ? displayName(user) : '') %>;
     window.StudyLog = (function () {
         var UID = <%- jsonForScript((typeof user !== 'undefined' && user) ? user.id : '') %>;
         var LOG_KEY = 'studyLog:' + (UID || 'guest'), PENDING_KEY = 'studyLogPending:' + UID, PULL_KEY = 'studyLogPulled:' + UID;
@@ -171,7 +171,9 @@
             : /^\/thi-thu(\/|\?|$)/.test(navPath) ? 'tests'
             : /^\/bai-viet(\/|\?|$)/.test(navPath) ? 'posts'
             : /^\/dashboard(\/|\?|$)/.test(navPath) ? 'dash' : '';
-        var userInitial = isLoggedIn && user.email ? user.email.trim().charAt(0).toUpperCase() : '';
+        var userName = isLoggedIn ? displayName(user) : '';
+        var userAvatar = isLoggedIn ? avatarUrl(user) : null;
+        var userInitial = isLoggedIn ? (Array.from(userName || user.email || '?')[0] || '?').toUpperCase() : '';
     %>
     <nav class="navbar">
         <a class="nav-brand" href="/" aria-label="<%= t('nav.home') %>">
@@ -281,15 +283,19 @@
 
         <div class="nav-item nav-account">
             <% if (isLoggedIn) { %>
-                <button type="button" class="nav-btn nav-avatar-btn" aria-haspopup="true" aria-expanded="false" title="<%= user.email %>" aria-label="<%= t('nav.account') %>">
-                    <span class="nav-avatar" aria-hidden="true"><%= userInitial %></span>
-                    <span class="nav-avatar-email"><%= user.email %></span>
+                <button type="button" class="nav-btn nav-avatar-btn" aria-haspopup="true" aria-expanded="false" title="<%= userName %> · <%= user.email %>" aria-label="<%= t('nav.account') %>">
+                    <span class="nav-avatar" aria-hidden="true"><% if (userAvatar) { %><img src="<%= userAvatar %>" alt="" referrerpolicy="no-referrer"><% } else { %><%= userInitial %><% } %></span>
+                    <span class="nav-avatar-email"><%= userName %></span>
                 </button>
                 <div class="dropdown-menu nav-account-menu">
                     <div class="nav-account-head">
-                        <span class="nav-avatar nav-avatar-lg" aria-hidden="true"><%= userInitial %></span>
-                        <span class="nav-account-email" title="<%= user.email %>"><%= user.email %></span>
+                        <span class="nav-avatar nav-avatar-lg" aria-hidden="true"><% if (userAvatar) { %><img src="<%= userAvatar %>" alt="" referrerpolicy="no-referrer"><% } else { %><%= userInitial %><% } %></span>
+                        <span class="nav-account-who">
+                            <span class="nav-account-name" title="<%= userName %>"><%= userName %></span>
+                            <span class="nav-account-email" title="<%= user.email %>"><%= user.email %></span>
+                        </span>
                     </div>
+                    <a class="nav-account-link" href="/ho-so"><%= t('nav.profile') %></a>
                     <a class="nav-account-link" href="/dashboard"><%= t('nav.myProgress') %></a>
                     <form action="/logout" method="POST" class="nav-logout-form">
                         <button type="submit" class="nav-logout-btn"><%= t('nav.logout') %></button>

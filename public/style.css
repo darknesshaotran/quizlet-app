@@ -2487,6 +2487,88 @@ h1, h2, h3 {
 .dashboard-container .dash-h { margin: 30px 0 12px; display: flex; align-items: baseline; gap: 10px; }
 .dash-h small { font-size: 13px; font-weight: 700; color: var(--ink-soft); font-family: var(--font-body); }
 
+/* =========================================================
+   HỒ SƠ (/ho-so) — views/profile.ejs
+   ========================================================= */
+.profile-page { max-width: 720px; margin: 32px auto 56px; padding: 0 16px; display: flex; flex-direction: column; gap: 18px; animation: riseIn 0.45s ease-out; }
+.pf-hero, .pf-card {
+    background: var(--paper-alt); border: 1px solid var(--border); border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm); padding: 24px;
+}
+.pf-hero {
+    display: flex; align-items: center; gap: 24px;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--gold) 12%, var(--paper-alt)), var(--paper-alt) 60%);
+}
+.pf-avatar-wrap { position: relative; flex: none; }
+.pf-avatar {
+    width: 112px; height: 112px; border-radius: 50%; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif; font-size: 46px; font-weight: 700; color: #fff;
+    background: linear-gradient(135deg, var(--gold), #b88a2e);
+    box-shadow: 0 0 0 4px var(--paper-alt), 0 0 0 6px color-mix(in srgb, var(--gold) 55%, transparent), var(--shadow-md);
+}
+.pf-avatar-cam {
+    position: absolute; right: -2px; bottom: -2px; width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #fff;
+    background: var(--ink, #0d1424); border: 3px solid var(--paper-alt); transition: transform 0.15s ease;
+}
+:root[data-theme="dark"] .pf-avatar-cam { background: var(--gold); color: #0d1424; }
+.pf-avatar-cam:hover { transform: scale(1.08); }
+.pf-hero-text { min-width: 0; }
+.pf-name { margin: 0; font-size: 1.7rem; line-height: 1.2; overflow-wrap: anywhere; }
+.pf-email { margin: 4px 0 0; color: var(--ink-soft); font-weight: 600; overflow-wrap: anywhere; }
+.pf-meta { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pf-meta span { font-size: 12.5px; font-weight: 700; color: var(--ink-soft); background: color-mix(in srgb, var(--ink-soft) 10%, transparent); padding: 3px 10px; border-radius: 999px; }
+.pf-avatar-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.pf-card h2 { margin: 0 0 18px; font-size: 1.2rem; }
+.pf-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+.pf-label { font-size: 13px; font-weight: 800; color: var(--ink); }
+.pf-hint { font-size: 12.5px; color: var(--ink-soft); }
+.pf-input {
+    width: 100%; box-sizing: border-box; padding: 11px 14px; border-radius: 10px;
+    font: inherit; font-size: 15px; font-weight: 600; color: var(--ink);
+    background: var(--paper); border: 1px solid var(--border); transition: border-color 0.15s, box-shadow 0.15s;
+}
+.pf-input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 25%, transparent); }
+.pf-input[readonly] { color: var(--ink-soft); background: transparent; cursor: default; }
+.pf-levels { display: flex; gap: 8px; flex-wrap: wrap; }
+.pf-level input { position: absolute; opacity: 0; pointer-events: none; }
+.pf-level span {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 56px; padding: 9px 14px; border-radius: 999px; cursor: pointer;
+    font-weight: 800; color: var(--ink); border: 1px solid var(--border); background: var(--paper); transition: all 0.15s;
+}
+.pf-level span:hover { border-color: var(--gold); }
+.pf-level input:checked + span { background: var(--gold); border-color: var(--gold); color: #fff; box-shadow: 0 4px 12px rgba(201,162,77,0.35); }
+.pf-level input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+.pf-show { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); margin: -4px 0 16px; cursor: pointer; }
+.pf-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pf-btn { padding: 10px 20px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14.5px; font-weight: 800; border: 1px solid var(--border); background: transparent; color: var(--ink); transition: all 0.15s; }
+.pf-btn:disabled { opacity: 0.6; cursor: progress; }
+.pf-btn-primary { color: #fff; border-color: transparent; background: linear-gradient(135deg, var(--gold), #b88a2e); box-shadow: 0 4px 14px rgba(201,162,77,0.35); }
+.pf-btn-primary:hover:not(:disabled) { transform: translateY(-1px); }
+.pf-btn-ghost { padding: 7px 14px; font-size: 13.5px; background: var(--paper-alt); }
+.pf-btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+.pf-btn-danger { color: #c0414f; }
+.pf-btn-danger:hover { border-color: #c0414f; color: #c0414f; }
+.pf-status { margin: 0; font-size: 13.5px; font-weight: 700; color: var(--ink-soft); min-height: 1.2em; }
+.pf-hero .pf-status { margin-top: 8px; }
+.pf-status.is-ok { color: var(--emerald-soft); }
+.pf-status.is-err { color: #c0414f; }
+.pf-note { margin: 0; color: var(--ink-soft); line-height: 1.6; }
+.pf-links { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 24px; }
+.pf-links form { margin: 0; }
+.pf-link { font: inherit; font-weight: 800; font-size: 14.5px; color: var(--gold); text-decoration: none; background: none; border: none; cursor: pointer; padding: 6px 0; }
+.pf-link-danger { color: #c0414f; }
+@media (max-width: 600px) {
+    .profile-page { margin-top: 8px; }
+    .pf-hero { flex-direction: column; text-align: center; padding: 28px 18px 20px; }
+    .pf-meta, .pf-avatar-actions { justify-content: center; }
+    .pf-hero, .pf-card { padding: 20px 16px; }
+    .pf-level span { min-width: 0; flex: 1; }
+    .pf-levels .pf-level { flex: 1; }
+    .pf-levels .pf-level span { width: 100%; box-sizing: border-box; }
+}
+
 /* Nút tải giấy chứng nhận trên huy hiệu "Thuộc hết …" */
 .dash-badge-cert {
     margin-top: 8px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
@@ -2739,6 +2821,11 @@ h1, h2, h3 {
 .nav-avatar-btn:hover .nav-avatar,
 .nav-account.is-open .nav-avatar { box-shadow: 0 0 0 2px var(--nav-bg-1), 0 0 0 4px var(--gold); transform: translateY(-1px); }
 .nav-avatar-email { display: none; }
+.nav-avatar { overflow: hidden; }
+.nav-avatar img, .pf-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.nav-account-who { display: flex; flex-direction: column; min-width: 0; }
+.nav-account-name { font-size: 14.5px; font-weight: 800; color: var(--nav-hover); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nav-account-who .nav-account-email { font-size: 12.5px; font-weight: 600; opacity: 0.7; }
 .nav-avatar-lg { width: 40px; height: 40px; font-size: 17px; }
 
 .nav-account-menu { left: auto; right: 0; min-width: 250px; padding: 8px; border-radius: 0 0 14px 14px; }
