@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="<%= asset('style.css') %>">
     <%- include('_pwa.ejs') %>
 </head>
 <body class="page-test">
@@ -80,7 +80,7 @@
         <div class="test-body" id="t-body" hidden></div>
     </main>
 
-    <script src="/test-book.js"></script>
+    <script src="<%= asset('test-book.js') %>"></script>
     <script>
     (function () {
         var TEST =<%- JSON.stringify(test).replace(/</g, '\\u003c') %>;

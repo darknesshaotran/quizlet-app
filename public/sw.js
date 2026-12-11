@@ -2,14 +2,15 @@
  *
  * - Trang HTML: luôn lấy mạng trước (để thấy nội dung mới nhất); mất mạng thì mở bản đã xem gần nhất,
  *   chưa từng xem thì hiện /offline.html. Chỉ lưu các trang học/đọc (danh sách PAGE_PREFIXES).
- * - CSS/JS/font: dùng bản đã lưu ngay, đồng thời tải bản mới về cho lần sau.
+ * - CSS/JS có ?v=<hash> (link do server tạo, đổi khi file đổi): lưu lần đầu rồi dùng lại, xoá các bản cũ cùng đường dẫn.
+ * - CSS/JS/font khác: dùng bản đã lưu ngay, đồng thời tải bản mới về cho lần sau.
  * - Ảnh đề thi / bài viết: lưu lần đầu rồi dùng lại (file không đổi nội dung).
  * - KHÔNG bao giờ lưu /api/*, đăng nhập / đăng xuất, request không phải GET.
  * - Đăng xuất (POST /logout): xoá các trang đã lưu (có tên tài khoản, tiến độ...).
  *
  * Đổi VERSION khi muốn bỏ toàn bộ cache cũ.
  */
-var VERSION = 'v1';
+var VERSION = 'v2';
 var STATIC = 'static-' + VERSION;
 var PAGES = 'pages-' + VERSION;
 var IMAGES = 'images-' + VERSION;
@@ -18,7 +19,7 @@ var MAX_PAGES = 80;
 var MAX_IMAGES = 300;
 var MAX_CDN = 400;
 
-var PRECACHE = ['/offline.html', '/style.css', '/test-book.js', '/icons/icon-192.png', '/icons/favicon-48.png'];
+var PRECACHE = ['/offline.html', '/icons/icon-192.png', '/icons/favicon-48.png'];
 var PAGE_PREFIXES = ['/quizlet/', '/quiz/', '/thi-thu', '/bai-viet', '/dashboard'];
 var NEVER = /^\/(api|auth|login|register|logout|lang|import)(\/|$)/;
 var CDN_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net'];
@@ -84,6 +85,28 @@ function staleWhileRevalidate(e, cacheName, max) {
     });
 }
 
+// CSS/JS có mã phiên bản: nội dung của một link không bao giờ đổi -> có rồi thì dùng luôn.
+// Tải bản mới thì xoá các bản cũ cùng đường dẫn (khác ?v=) cho cache khỏi phình.
+function cacheFirstVersioned(e, url) {
+    return caches.open(STATIC).then(function (c) {
+        return c.match(e.request).then(function (hit) {
+            if (hit) return hit;
+            return fetch(e.request).then(function (res) {
+                if (res.ok) {
+                    var copy = res.clone();
+                    e.waitUntil(c.keys().then(function (keys) {
+                        return Promise.all(keys.filter(function (k) {
+                            var u = new URL(k.url);
+                            return u.pathname === url.pathname && u.search !== url.search;
+                        }).map(function (k) { return c.delete(k); }));
+                    }).then(function () { return c.put(e.request, copy); }));
+                }
+                return res;
+            });
+        });
+    });
+}
+
 // Ảnh: có rồi thì dùng luôn
 function cacheFirstImage(e) {
     return caches.open(IMAGES).then(function (c) {
@@ -112,6 +135,7 @@ self.addEventListener('fetch', function (e) {
     if (same) {
         if (NEVER.test(url.pathname) || url.pathname === '/sw.js') return;
         if (req.mode === 'navigate') { e.respondWith(networkFirstPage(e, url)); return; }
+        if (/\.(css|js)$/.test(url.pathname) && url.searchParams.has('v')) { e.respondWith(cacheFirstVersioned(e, url)); return; }
         if (/\.(css|js|webmanifest)$/.test(url.pathname)) { e.respondWith(staleWhileRevalidate(e, STATIC)); return; }
         if (/^\/(de-thi|posts|icons)\//.test(url.pathname) && /\.(png|jpe?g|webp|gif|svg)$/i.test(url.pathname)) {
             e.respondWith(cacheFirstImage(e)); return;

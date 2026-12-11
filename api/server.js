@@ -40,6 +40,15 @@ app.set('views', path.join(__dirname, '../views'));
 
 // Cấu hình thư mục chứa file tĩnh (CSS, Images, JS Client)
 app.use(express.static(path.join(__dirname, '../public')));
+
+// Mã phiên bản (hash nội dung) cho CSS/JS của web: link dạng /style.css?v=<hash>.
+// Mỗi lần file đổi, link đổi theo -> trình duyệt / service worker không thể dùng nhầm bản cũ với HTML mới.
+const ASSET_V = {};
+['style.css', 'test-book.js'].forEach(f => {
+    try { ASSET_V[f] = require('crypto').createHash('md5').update(fs.readFileSync(path.join(__dirname, '../public', f))).digest('hex').slice(0, 10); }
+    catch (e) { ASSET_V[f] = (process.env.VERCEL_GIT_COMMIT_SHA || String(Date.now())).slice(0, 10); } // không đọc được file: đổi theo mỗi lần deploy
+});
+app.locals.asset = f => '/' + f + '?v=' + (ASSET_V[f] || '0');
 // Đổi ngôn ngữ: lưu cookie 1 năm rồi quay về đúng trang đang xem
 app.get('/lang/:code', (req, res) => {
     const code = SUPPORTED.includes(req.params.code) ? req.params.code : 'vi';
