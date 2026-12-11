@@ -129,13 +129,13 @@
     function selectAnswer(btn, isCorrect) {
         if (answered) return;
         answered = true;
-        if (window.StudyLog) window.StudyLog.add(1); // mỗi câu trả lời tính 1 thẻ cho mục tiêu hôm nay
         const buttons = document.querySelectorAll('.quiz-option-btn');
         buttons.forEach(b => b.disabled = true);
 
         if (isCorrect) {
             btn.classList.add('quiz-option-correct');
             correctCount++;
+            if (window.StudyLog) window.StudyLog.add(1); // mỗi câu trả lời ĐÚNG tính 1 thẻ cho mục tiêu hôm nay
             document.getElementById('quiz-feedback').innerText = T('quiz.correct');
             document.getElementById('quiz-feedback').className = 'quiz-feedback quiz-feedback-correct';
         } else {
