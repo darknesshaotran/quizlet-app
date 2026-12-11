@@ -1,1 +1,972 @@
-[]
+[
+  {
+    "id": "1",
+    "kanji": "~が早いか",
+    "furigana": "V辞書形 ＋ が早いか",
+    "example": "1. 海外旅行に出発の日、山田さんは空港に着くが早いか、コンビニに駆け込んだ。(Ngày xuất phát đi du lịch nước ngoài, anh 山田 sau khi đến sân bay ngay lập tức chạy vào cửa hàng tiện lợi.)\n2. 今朝、寝坊した夫は、朝ご飯を口に押し込むが早いか、玄関を出て行った。(Sáng nay, chồng tôi ngủ dậy trễ, ngay sau khi cho bữa sáng vào miệng lập tức đi ra khỏi cửa.)",
+    "meaning": "Ý nghĩa: Ngay sau khi hành động trước xảy ra thì hành động sau cũng xảy ra. Vế sau chủ thể thường không phải bản thân, thể hiện phản ứng cực kì nhanh của chủ thể tương ứng, đối ứng với trạng thái, sự việc của vế trước.\nCách dùng: Kết hợp với những động từ thể hiện biến đổi sự việc trong thời gian ngắn. Vế sau là câu thể hiện sự vật hiện tượng thay đổi ngoài suy nghĩ của tác giả. Câu văn không thể hiện ý chí, nguyện vọng của tác giả.",
+    "meaning_en": "Meaning: As soon as the first action happens, the second one happens too. The subject of the second clause is usually not the speaker; it shows an extremely quick reaction of that subject in response to the situation or event in the first clause.\nUsage: Used with verbs expressing a change that takes place in a short time. The second clause describes something happening or changing beyond the writer's expectations. The sentence does not express the writer's will or wishes.",
+    "example_en": "1. 海外旅行に出発の日、山田さんは空港に着くが早いか、コンビニに駆け込んだ。(On the day we left for our trip abroad, the moment Mr. Yamada arrived at the airport he dashed into a convenience store.)\n2. 今朝、寝坊した夫は、朝ご飯を口に押し込むが早いか、玄関を出て行った。(This morning my husband overslept; no sooner had he stuffed his breakfast into his mouth than he was out the front door.)",
+    "furigana_en": "V dictionary form ＋ が早いか"
+  },
+  {
+    "id": "2",
+    "kanji": "~や・~や否や",
+    "furigana": "V辞書形 ＋ や・や否や",
+    "example": "1. 私はその人の顔を一目見るや、３０年前に別れた恋人だと気が付いた。(Sau khi tôi thoáng nhìn thấy gương mặt của người đó thì đã nhận ra chính là người yêu đã chia tay 30 năm trước.)\n2. 選挙戦が始まるや否や、あちこちからにぎやかな声が聞こえてきた。(Ngay sau khi bắt đầu tranh cử, tôi đã nghe thấy âm thanh náo nhiệt từ nhiều nơi.)",
+    "meaning": "Ý nghĩa: Sự việc sau xảy ra gần như đồng thời với sự việc trước. Không phân biệt chủ thể.\nCách dùng: Đi cùng với động từ thể hiện sự thay đổi sự việc trong thời gian ngắn. Vế sau là câu văn thể hiện sự vật hiện tượng xảy ra. Câu văn không thể hiện ý chí, nguyện vọng của tác giả.",
+    "meaning_en": "Meaning: The second event happens almost at the same time as the first. The subjects may be the same or different.\nUsage: Used with verbs expressing a change that takes place in a short time. The second clause describes something that happens. The sentence does not express the writer's will or wishes.",
+    "example_en": "1. 私はその人の顔を一目見るや、３０年前に別れた恋人だと気が付いた。(The instant I caught a glimpse of that person's face, I realized it was the lover I had parted from 30 years earlier.)\n2. 選挙戦が始まるや否や、あちこちからにぎやかな声が聞こえてきた。(As soon as the election campaign began, lively voices could be heard from all over.)",
+    "furigana_en": "V dictionary form ＋ や・や否や"
+  },
+  {
+    "id": "3",
+    "kanji": "~なり",
+    "furigana": "V辞書形 ＋ なり",
+    "example": "1. 彼はコーヒーを一口飲むなり、吐き出してしまった。(Anh ấy sau khi uống một ngụm café thì đã phun ra.)\n2. 課長は部屋に入ってくるなり、大声でどなった。(Tổ trưởng sau khi vào phòng thì đã la bằng giọng rất to.)",
+    "meaning": "Ý nghĩa: Ngay sau một hành động thì tiếp tục làm một hành động khác.\nCách dùng: Câu văn phía sau thể hiện hành động có ý chí nhưng thể hiện những sự việc đặc biệt gây ngạc nhiên của người viết. Chủ ngữ thông thường là ngôi thứ 3 và cả 2 vế đều cùng chủ ngữ.",
+    "meaning_en": "Meaning: Immediately after one action, the person goes on to do another action.\nUsage: The second clause describes a volitional action, but one that is unusual and surprises the writer. The subject is normally a third person, and both clauses share the same subject.",
+    "example_en": "1. 彼はコーヒーを一口飲むなり、吐き出してしまった。(He had no sooner taken a sip of the coffee than he spat it out.)\n2. 課長は部屋に入ってくるなり、大声でどなった。(The section chief had barely come into the room when he started shouting at the top of his voice.)",
+    "furigana_en": "V dictionary form ＋ なり"
+  },
+  {
+    "id": "4",
+    "kanji": "~そばから",
+    "furigana": "V辞書形・Vた形 ＋ そばから",
+    "example": "1. 毎日返事を書くそばから次々に新しいメールが来る。(Mỗi ngày ngay sau khi viết xong hồi âm thì các mail mới cứ đến liên tiếp.)\n2. このテキストは漢字が多くて大変だ。調べたそばから新しい漢字が出てくる。(Đoạn văn bản này thì chữ kanji nhiều nên rất vất vả. Ngay sau khi tra xong thì có từ kanji mới xuất hiện.)",
+    "meaning": "Ý nghĩa: Cho dù làm việc đó thì ngay lập tức lại có một việc khác xảy ra giống như muốn chống đối lại việc đó, những việc như thế cứ xảy ra lặp đi lặp lại nhiều lần.\nCách dùng: Thường dùng cho những việc không tốt, người viết không mong muốn.",
+    "meaning_en": "Meaning: Even though you do something, right away something else happens as if to undo it, and this keeps repeating over and over.\nUsage: Usually used for bad things the writer does not want.",
+    "example_en": "1. 毎日返事を書くそばから次々に新しいメールが来る。(Every day, no sooner do I write replies than new emails keep arriving one after another.)\n2. このテキストは漢字が多くて大変だ。調べたそばから新しい漢字が出てくる。(This textbook has so many kanji that it's hard going. As soon as I look one up, another new kanji appears.)",
+    "furigana_en": "V dictionary form・V ta-form ＋ そばから"
+  },
+  {
+    "id": "5",
+    "kanji": "~てからというもの(は)",
+    "furigana": "Vて形 ＋ からというもの（は）",
+    "example": "1. 娘は大学に入り家を出て行ってからというもの、家の中は寂しくなった。(Sau khi con gái rời khỏi nhà vào đại học thì trong nhà trở nên buồn tẻ.)\n2. 子供が生まれてからというものは子供のおもちゃばかり見て歩いています。(Sau khi sinh con thì đi đâu cũng chỉ ngắm đồ chơi trẻ con.)",
+    "meaning": "Ý nghĩa: Sau khi thực hiện một hành động, có sự biến đổi bắt đầu, sau đó trạng thái như thế cứ mãi tiếp diễn. Toàn câu văn thường không dùng để đề cập đến những việc xảy ra thường ngày, diễn tả những trường hợp cụ thể.\nCách dùng: Khoảng thời gian trong quá khứ gần thì không sử dụng. Vế sau là câu văn diễn tả trạng thái sau khi biến đổi cứ tiếp tục diễn ra mãi.",
+    "meaning_en": "Meaning: After an action, a change begins and that new state continues from then on. The sentence as a whole is not used for everyday occurrences; it describes a specific case.\nUsage: Not used for a time span in the recent past. The second clause describes the changed state continuing on and on.",
+    "example_en": "1. 娘は大学に入り家を出て行ってからというもの、家の中は寂しくなった。(Ever since my daughter started university and moved out, the house has felt lonely.)\n2. 子供が生まれてからというものは子供のおもちゃばかり見て歩いています。(Ever since our child was born, all I do when I go out is look at children's toys.)",
+    "furigana_en": "V te-form ＋ からというもの（は）"
+  },
+  {
+    "id": "6",
+    "kanji": "~にあって",
+    "furigana": "N ＋ にあって",
+    "example": "1. らくだは乾燥地にあって、こぶに栄養を蓄えることによって生き延びているのである。(Lạc đà thì chính vì ở vùng đất khô hạn nên nhờ vào dự trữ dinh dưỡng vào trong cục bướu mới có thể kéo dài sự sống.)\n2. 最近の不況下にあっても、この会社の製品は売れ行きが落ちていない。(Bất chấp sự suy thoái trong thời gian gần đây, sản phẩm của công ty thì tình hình kinh doanh vẫn không suy giảm.)",
+    "meaning": "Ý nghĩa: Chính vì trạng thái đặc biệt của vế 1 mà việc của vế 2 mới xảy ra.\nCách dùng: Đi kèm với danh từ thể hiện sự đặc biệt của trạng thái, thời kì, địa điểm. Vế sau là câu văn nói đến việc nếu không có vế 1 thì vế 2 không xảy ra, hoặc là câu văn phản ánh trạng thái ngược lại của vế trước. Trong trường hợp này sẽ trở thành mẫu 「～にあっても」.",
+    "meaning_en": "Meaning: It is precisely because of the special situation in the first part that the event in the second part happens.\nUsage: Attaches to nouns expressing a special situation, period or place. The second clause says something that would not happen without the first part, or describes a state contrary to what the first part would suggest; in that case the pattern becomes 「～にあっても」.",
+    "example_en": "1. らくだは乾燥地にあって、こぶに栄養を蓄えることによって生き延びているのである。(Living in arid lands, camels survive by storing nutrients in their humps.)\n2. 最近の不況下にあっても、この会社の製品は売れ行きが落ちていない。(Even in the current recession, sales of this company's products have not dropped.)",
+    "furigana_en": "N ＋ にあって"
+  },
+  {
+    "id": "7",
+    "kanji": "~を皮切りに(して)・~を皮切りとして",
+    "furigana": "N ＋ を皮切りに（して）・を皮切りとして",
+    "example": "1. この作家は自分の父親のことを書いた小説を皮切りに、次々に話題作を発表している。(Tác giả này kể từ khi bắt đầu tiểu thuyết viết về người bố của mình thì liên tiếp công bố tác phẩm bom tấn.)\n2. 私たちのバンドは来月3日の東京公演を皮切りにして、全国ツアーを予定しています。(Nhóm nhạc của chúng tôi thì kể từ khi bắt đầu công diễn ở Tokyo vào ngày 3 tháng sau thì có kế hoạch lưu diễn toàn quốc.)",
+    "meaning": "Ý nghĩa: Kể từ khi N bắt đầu thực hiện sự việc có phạm vi cụ thể, xác định, số ít thì liên tiếp làm những cái gì đó tiếp theo.\nCách dùng: Vế sau là câu văn mang ý nghĩa những sự việc hoặc hành động giống như thế liên tiếp xảy ra, phát triển, lan rộng ra theo số nhiều. Dùng trong trường hợp những việc xảy ra cụ thể. Hiện tượng tự nhiên hoặc những việc không tốt thì hầu như không sử dụng.",
+    "meaning_en": "Meaning: Starting with N (a specific, limited, single thing), one thing after another follows.\nUsage: The second clause means that similar events or actions happen one after another, develop and spread widely. Used for specific events. Hardly ever used for natural phenomena or bad things.",
+    "example_en": "1. この作家は自分の父親のことを書いた小説を皮切りに、次々に話題作を発表している。(Starting with a novel about his own father, this author has published one much-talked-about work after another.)\n2. 私たちのバンドは来月3日の東京公演を皮切りにして、全国ツアーを予定しています。(Our band is planning a nationwide tour, kicking off with a concert in Tokyo on the 3rd of next month.)",
+    "furigana_en": "N ＋ を皮切りに（して）・を皮切りとして"
+  },
+  {
+    "id": "8",
+    "kanji": "~に至るまで",
+    "furigana": "N ＋ に至るまで",
+    "example": "1. 私の学校は服装に厳しい。制服の着方はもちろん、ヘアスタイルやスカートの長さに至るまで注意される。(Trường của tôi về trang phục rất nghiêm khắc. Việc mặc đồng phục là đương nhiên, đến cả kiểu tóc và chiều dài của váy cũng bị nhắc nhở.)\n2. 今度の旅行のスケジュール表は綿密だ。起床時間から飛行機内の食事開始時間に至るまで書いてある。(Bảng kế hoạch du lịch lần này thì rất chi tiết. Từ thời gian thức dậy cho đến mức thời gian bắt đầu bữa ăn trên máy bay cũng được ghi.)",
+    "meaning": "Ý nghĩa: Thể hiện sự lan rộng phạm vi của sự việc đến mức nằm ngoài suy nghĩ của người nói. Thường đưa ra 2 ví dụ: ví dụ đầu là tổng quát, bình thường, vế 2 là chi li, nhỏ nhặt quá mức.\nCách dùng: Gắn với những từ ngữ thể hiện những việc nằm ngoài suy nghĩ, nếu là bình thường thì sẽ không có, mang tính nhấn mạnh phạm vi lan rộng của sự việc. Vì thể hiện mức độ rộng của phạm vi nên giống như câu ① ví dụ đầu tiên mà tác giả nêu lên thể hiện bằng 「～はもちろん」, giống như câu 2 đưa ra ví dụ hoàn toàn khác bằng mẫu câu 「～だが」.",
+    "meaning_en": "Meaning: Shows that the scope of something extends further than the speaker would expect. Usually two examples are given: the first is general and ordinary, the second is excessively detailed and trivial.\nUsage: Attaches to words for things beyond expectation that normally would not be included, emphasizing how far the scope extends. Because it shows how wide the scope is, the first example the writer mentions is often expressed with 「～はもちろん」, as in sentence ①, or a completely different example is given with 「～だが」, as in sentence 2.",
+    "example_en": "1. 私の学校は服装に厳しい。制服の着方はもちろん、ヘアスタイルやスカートの長さに至るまで注意される。(My school is strict about appearance. Not only how you wear your uniform, but even your hairstyle and the length of your skirt get checked.)\n2. 今度の旅行のスケジュール表は綿密だ。起床時間から飛行機内の食事開始時間に至るまで書いてある。(The schedule for this trip is meticulous. Everything is written down, from the wake-up time right down to when the in-flight meal starts.)",
+    "furigana_en": "N ＋ に至るまで"
+  },
+  {
+    "id": "9",
+    "kanji": "~を限りに",
+    "furigana": "N ＋ を限りに",
+    "example": "1. 今日を限りにタバコをやめるぞ！(Kể từ hôm nay tôi sẽ bỏ thuốc lá. (Đến hôm nay là kết thúc, từ bây giờ sẽ bỏ thuốc))\n2. これを限りにお前と親子の縁を切る。以降親でもなく、子でもない。(Duyên nợ cha con với mày đến đây là cắt đứt. Từ nay về sau, không có cha con gì nữa.)",
+    "meaning": "Ý nghĩa: Diễn tả ý muốn chấm dứt những việc đã kéo dài cho đến tận bây giờ. Thường dùng trong tuyên ngôn, lời hứa.\nCách dùng: Thường đi kèm với từ diễn tả thời gian (今日、今回、本年度、...).",
+    "meaning_en": "Meaning: Expresses the intention to put an end to something that has continued until now. Often used in declarations and promises.\nUsage: Usually attaches to words expressing time (今日、今回、本年度、...).",
+    "example_en": "1. 今日を限りにタバコをやめるぞ！(As of today, I'm quitting smoking! (Today is the last day; from now on I won't smoke.))\n2. これを限りにお前と親子の縁を切る。以降親でもなく、子でもない。(With this, I'm cutting all ties with you as father and son. From now on I'm not your father and you're not my son.)",
+    "furigana_en": "N ＋ を限りに"
+  },
+  {
+    "id": "10",
+    "kanji": "~をもって",
+    "furigana": "N ＋ をもって",
+    "example": "1. ２月20日をもって願書受け付けを締め切ります。遅れないように出してください。(Kết thúc tiếp nhận đơn xin nhập học vào ngày 20 tháng 2. Xin hãy gửi sớm.)\n2. 当店は9月末日をもちまして閉店させていただきました。長い間のご利用ありがとうございました。(Cửa tiệm này đã ngừng kinh doanh vào ngày cuối tháng 9. Nhận được sự ủng hộ của quý vị trong thời gian dài chúng tôi thành thật cảm ơn.)",
+    "meaning": "Ý nghĩa: Thông báo sẽ chấm dứt, kết thúc những sự kiện, những việc đang kéo dài cho đến thời gian xác định.\nCách dùng: Đi kèm với những từ chỉ thời gian, kì hạn. Là cách nói cứng dùng cho các thông báo chính thức (ngừng kinh doanh, hạn tiếp nhận hồ sơ, ...), không dùng cho những việc thường ngày.",
+    "meaning_en": "Meaning: Announces that an ongoing event or activity will end or close at a specified time.\nUsage: Attaches to words for points in time or deadlines. A stiff expression used in official announcements (closing a business, application deadlines, ...), not for everyday matters.",
+    "example_en": "1. ２月20日をもって願書受け付けを締め切ります。遅れないように出してください。(Applications will close on February 20. Please make sure to submit yours on time.)\n2. 当店は9月末日をもちまして閉店させていただきました。長い間のご利用ありがとうございました。(This store closed as of the last day of September. Thank you for your patronage over the years.)",
+    "furigana_en": "N ＋ をもって"
+  },
+  {
+    "id": "11",
+    "kanji": "~といったところだ",
+    "furigana": "N・V辞書形 ＋ といったところだ",
+    "example": "1. 当地は夏もそれほど暑くありません。最高に暑い日でも26, 7度といったところです。(Vùng này thì dù là mùa hè cũng không nóng lắm. Ngày nóng nhất thì cũng chỉ 26, 27 độ.)\n2. 夏休みがあってもほとんど遠出はしません。せいぜい１泊で温泉に行くといったところでしょうか。(Dù là có ngày nghỉ hè nhưng hầu như không đi đâu xa. Tối đa thì cũng chỉ đi onsen trọ lại một đêm.)",
+    "meaning": "Ý nghĩa: Cho dù mức độ cao nhất thì cũng không cao lắm.\nCách dùng: Thường kết hợp trực tiếp với từ chỉ số lượng, giá trị nhỏ hoặc kết hợp với động từ thể hiện mức độ hoạt động ít. Câu văn kết hợp với mẫu câu này thể hiện sự đánh giá của người viết là “mức độ thấp, không có cao, không nhiều đâu”.",
+    "meaning_en": "Meaning: Even at the highest level, it is not very high.\nUsage: Usually attaches directly to words for a small quantity or value, or to verbs expressing a small amount of activity. A sentence with this pattern shows the writer's evaluation that \"it's a low level, not high, not much at all\".",
+    "example_en": "1. 当地は夏もそれほど暑くありません。最高に暑い日でも26, 7度といったところです。(It doesn't get that hot here even in summer. Even on the hottest days it's only about 26 or 27 degrees.)\n2. 夏休みがあってもほとんど遠出はしません。せいぜい１泊で温泉に行くといったところでしょうか。(Even when I have summer holidays I hardly ever travel far. At most I might go to a hot spring for one night, I suppose.)",
+    "furigana_en": "N・V dictionary form ＋ といったところだ"
+  },
+  {
+    "id": "12",
+    "kanji": "~をおいて",
+    "furigana": "N ＋ をおいて",
+    "example": "1. 今、こんな素晴らしい色使いの染色ができる人は、彼をおいてほかにはいない。(Người mà có thể sử dụng thuốc nhuộm phối màu tuyệt vời như thế này thì ngoài anh ấy ra không có ai.)\n2. 日本で世界的な平和会議を行うなら、広島か長崎をおいてほかに候補地は考えられない。(Nếu hội nghị hòa bình thế giới được tiến hành ở Nhật thì ngoài 広島 và 長崎 thì tôi không thể nghĩ đến một địa điểm nào khác.)",
+    "meaning": "Ý nghĩa: Ngoài cái đó ra, không có cái nào khác được đánh giá cao giống như vậy.\nCách dùng: Người viết thường kết hợp với những từ ngữ thể hiện sự vật, sự việc được đánh giá cao. Câu sau là những từ ngữ thể hiện sự “không có, không ～”.",
+    "meaning_en": "Meaning: Apart from that, there is nothing else that is rated as highly.\nUsage: The writer usually attaches it to words for things or matters that are highly valued. The second clause contains expressions meaning \"there is no ...\" / \"not ～\".",
+    "example_en": "1. 今、こんな素晴らしい色使いの染色ができる人は、彼をおいてほかにはいない。(Today, there is no one but him who can dye with such wonderful use of color.)\n2. 日本で世界的な平和会議を行うなら、広島か長崎をおいてほかに候補地は考えられない。(If a world peace conference is to be held in Japan, I can't think of any candidate site other than Hiroshima or Nagasaki.)",
+    "furigana_en": "N ＋ をおいて"
+  },
+  {
+    "id": "13",
+    "kanji": "~ならでは",
+    "furigana": "N ＋ ならでは",
+    "example": "1. さすが歌舞伎俳優の一之輔さんならではの演技だ。ほれぼれするほどリアリティーがある。(Quả thực sự là buổi biểu diễn của diễn viên ca vũ kịch Ichinosuke. Có được sự hiện thực quá sức quyến rũ.)\n2. ぜひ一度ヨットに乗ってみてはいかがですか。この体験はハワイならではですよ。(Nhất định phải thử lên thuyền buồm 1 lần, thấy được không? Trải nghiệm này chỉ có ở Hawaii thôi đó.)",
+    "meaning": "Ý nghĩa: Chỉ có N mới có thể thực hiện được điều tuyệt vời như thế.\nCách dùng: Người viết thường kết hợp với những từ ngữ thể hiện sự vật, sự việc được đánh giá cao. Thường sử dụng để thể hiện ý muốn nói 「～でなければ実現できない。」. Thông thường, sử dụng mẫu câu 「～ならではの…だ・～ならではだ」.",
+    "meaning_en": "Meaning: Only N could achieve something this wonderful.\nUsage: The writer usually attaches it to words for things or matters that are highly valued. Often used to mean 「～でなければ実現できない。」 (it could not be achieved without ～). Usually appears as 「～ならではの…だ・～ならではだ」.",
+    "example_en": "1. さすが歌舞伎俳優の一之輔さんならではの演技だ。ほれぼれするほどリアリティーがある。(That's a performance only a kabuki actor like Ichinosuke could give. It's so realistic it's captivating.)\n2. ぜひ一度ヨットに乗ってみてはいかがですか。この体験はハワイならではですよ。(Why not try sailing on a yacht at least once? It's an experience you can only have in Hawaii.)",
+    "furigana_en": "N ＋ ならでは"
+  },
+  {
+    "id": "14",
+    "kanji": "~にとどまらず",
+    "furigana": "N・V辞書形 ＋ にとどまらず",
+    "example": "1. マスメディアによる情報というものは、今や一国にとどまらず、世界中に伝わる。(Bằng các phương tiện thông tin đại chúng, những thông tin thì hiện tại không chỉ dừng lại trong một quốc gia mà còn lan ra trên toàn thế giới.)\n2. 農作物は、台風に襲われた直後にとどまらず、一年中その影響を受ける。(Nông sản thì bị ảnh hưởng không chỉ trong phạm vi thời điểm ngay sau cơn bão tấn công mà vẫn bị ảnh hưởng đó trong cả năm.)",
+    "meaning": "Ý nghĩa: Không chỉ thuộc phạm vi N mà còn lan rộng ra hơn nhiều. (とどまる 止まる: dừng lại)\nCách dùng: Đi kèm với từ ngữ biểu hiện hiện tượng, phạm vi có giới hạn. Vế sau là câu văn thể hiện phạm vi rộng lớn hơn, bao trùm luôn cả phạm vi của vế đầu.",
+    "meaning_en": "Meaning: Not limited to the scope of N, but spreading much further. (とどまる 止まる: to stop, stay)\nUsage: Attaches to words for phenomena or limited scopes. The second clause expresses a wider scope that also includes the scope of the first part.",
+    "example_en": "1. マスメディアによる情報というものは、今や一国にとどまらず、世界中に伝わる。(Information carried by the mass media now spreads not just within one country but all around the world.)\n2. 農作物は、台風に襲われた直後にとどまらず、一年中その影響を受ける。(Crops are affected not only right after a typhoon strikes but throughout the whole year.)",
+    "furigana_en": "N・V dictionary form ＋ にとどまらず"
+  },
+  {
+    "id": "15",
+    "kanji": "~はおろか",
+    "furigana": "N（＋trợ từ）＋ はおろか",
+    "example": "1. 手間がかかる料理はおろか、日常の簡単な料理を作るのさえ面倒だ。(Những món ăn tốn công thì đương nhiên, cỡ như việc làm những món ăn đơn giản bình thường thì cũng phiền phức.)\n2. 私は花粉症がひどくて、外ではおろか、家の中でさえマスクが外せない。(Tôi thì dị ứng phấn hoa nặng, bên ngoài thì đương nhiên rồi, ngay cả trong nhà cũng không thể tháo khẩu trang.)",
+    "meaning": "Ý nghĩa: N là đương nhiên, sự vật, sự việc có mức độ khác cũng có thể nói, đánh giá giống như N.\nCách dùng: Đưa ra ví dụ N để thể hiện điều đương nhiên, so với N trong trường hợp mức độ cao hơn thì dùng mẫu câu này để nhấn mạnh trạng thái. Toàn bộ câu văn thể hiện ấn tượng, cảm nghĩ không tốt của tác giả. Câu văn sau thường dùng những từ như も、さえ、まで để nhấn mạnh mức độ cao hơn so với vế trước.",
+    "meaning_en": "Meaning: N goes without saying, and the same can be said of something at a different level.\nUsage: N is given as the obvious case, and the pattern emphasizes a situation at a higher degree than N. The whole sentence expresses the writer's negative impression or feelings. The second clause often uses words like も、さえ、まで to stress that it is a higher degree than the first part.",
+    "example_en": "1. 手間がかかる料理はおろか、日常の簡単な料理を作るのさえ面倒だ。(Never mind elaborate dishes, even making simple everyday meals is a bother.)\n2. 私は花粉症がひどくて、外ではおろか、家の中でさえマスクが外せない。(My hay fever is so bad that I can't take off my mask even indoors, let alone outside.)",
+    "furigana_en": "N (+ particle) ＋ はおろか"
+  },
+  {
+    "id": "16",
+    "kanji": "~もさることながら",
+    "furigana": "N ＋ もさることながら",
+    "example": "1. この作家が書くものは、鋭い感性もさることながら、注意深く選ばれた語彙と文の運び方が素晴らしい。(Những cuốn sách mà tác giả này viết thì ngoài cảm giác nhạy bén thì cách vận dụng từ ngữ, câu cú đã được tuyển chọn kĩ lưỡng cũng rất tuyệt vời.)\n2. 彼は人柄もさることながら、その頭の働きの良さで周囲の人をぐいぐい引っ張っていく。(Anh ấy thì ngoài nhân cách thì bằng sự vận dụng đầu óc linh hoạt cũng thúc đẩy, lôi kéo những người xung quanh.)",
+    "meaning": "Ý nghĩa: N thì đúng là như thế nhưng muốn thêm vào, nhấn mạnh hơn như thế nữa.\nCách dùng: So với N, câu văn sau thể hiện ý muốn nhấn mạnh hơn.",
+    "meaning_en": "Meaning: N is certainly so, but the speaker wants to add something and emphasize it even more.\nUsage: The second clause expresses what the speaker wants to emphasize more than N.",
+    "example_en": "1. この作家が書くものは、鋭い感性もさることながら、注意深く選ばれた語彙と文の運び方が素晴らしい。(What this author writes is remarkable not only for its keen sensibility but above all for its carefully chosen vocabulary and the flow of its sentences.)\n2. 彼は人柄もさることながら、その頭の働きの良さで周囲の人をぐいぐい引っ張っていく。(Not only does he have a fine character, but with his quick mind he really pulls the people around him along.)",
+    "furigana_en": "N ＋ もさることながら"
+  },
+  {
+    "id": "17",
+    "kanji": "~なり…なり",
+    "furigana": "N（trợ từ）・V辞書形 ＋ なり",
+    "example": "1. 昼休みは４０分しかないんだから、おにぎりなり、サンドイッチなり何か買って早く食べたほうがいい。(Bởi vì nghỉ trưa có 40 phút thôi nên cơm nắm hay bánh mì sandwich mua cái nào rồi ăn nhanh thì tốt hơn.)\n2. この魚、僕が釣ったんだ。焼くなり煮るなりして食べてみて。(Con cá này, tôi đã câu được. Nướng hay hầm rồi ăn thử xem.)",
+    "meaning": "Ý nghĩa: Bởi vì A cũng được, B cũng được nên chọn cái nào đó đi.\nCách dùng: Đưa ra những ví dụ đặt trong nhóm có ý nghĩa giống nhau. Đây là cách nói thể hiện đưa ra đề xuất “cái nào cũng được” nhằm tránh việc quyết định cái nào. Câu phía sau không có dạng quá khứ. Câu văn thể hiện ý hướng, kì vọng hoặc thể hiện sự tác động của tác giả.",
+    "meaning_en": "Meaning: A is fine and B is fine too, so pick one of them.\nUsage: Gives examples from the same group of meaning. It is a way of making a suggestion (\"either one is fine\") while avoiding deciding on one. The second clause is never in the past tense. The sentence expresses the writer's intention, hope or a push to act.",
+    "example_en": "1. 昼休みは４０分しかないんだから、おにぎりなり、サンドイッチなり何か買って早く食べたほうがいい。(Lunch break is only 40 minutes, so you'd better buy something, a rice ball or a sandwich or whatever, and eat it quickly.)\n2. この魚、僕が釣ったんだ。焼くなり煮るなりして食べてみて。(I caught this fish myself. Grill it or simmer it, whichever, and give it a try.)",
+    "furigana_en": "N (particle)・V dictionary form ＋ なり"
+  },
+  {
+    "id": "18",
+    "kanji": "~であれ…であれ・~であろうと…であろうと",
+    "furigana": "N ＋ であれ",
+    "example": "1. 地震であれ火事であれ、緊急の場合に冷静になれる人は少ないだろう。(Động đất hay hỏa hoạn, những người mà có thể bình tĩnh trong những trường hợp khẩn cấp thì ít.)\n2. ビールであろうとワインであろうと、酒は酒だ。運転前に絶対飲んではいけません。(Dù là bia hay rượu vang, chất có cồn là chất có cồn. Trước khi lái xe tuyệt đối không được uống.)",
+    "meaning": "Ý nghĩa: Không liên quan là A hay B, có thể đánh giá giống nhau đối với những thứ cùng chủng loại.\nCách dùng: Không phải là những ví dụ linh tinh, không liên quan đến nhau mà là đưa ra những ví dụ thuộc nhóm ý nghĩa tương tự nhau.",
+    "meaning_en": "Meaning: Whether it is A or B, things of the same kind can be judged in the same way.\nUsage: The examples are not random, unrelated things; they belong to a group of similar meaning.",
+    "example_en": "1. 地震であれ火事であれ、緊急の場合に冷静になれる人は少ないだろう。(Whether it's an earthquake or a fire, few people can stay calm in an emergency.)\n2. ビールであろうとワインであろうと、酒は酒だ。運転前に絶対飲んではいけません。(Whether it's beer or wine, alcohol is alcohol. You must never drink before driving.)",
+    "furigana_en": "N ＋ であれ"
+  },
+  {
+    "id": "19",
+    "kanji": "~といい…～といい",
+    "furigana": "N ＋ といい",
+    "example": "1. この映画は映像の美しさといい音楽の素晴らしさといい、最高の作品だ。(Bộ phim này nói về vẻ đẹp của hình ảnh hay nói về sự tuyệt vời của âm nhạc thì thực sự là một tác phẩm hoàn hảo.)\n2. この虫は色といい形といい、木の葉にそっくりだ。(Con côn trùng này nói về màu sắc hay hình dạng thì thực sự quá giống lá cây.)",
+    "meaning": "Ý nghĩa: Nhìn ở khía cạnh này hay khía cạnh khác thì trạng thái cũng giống nhau.\nCách dùng: Đưa ra những ví dụ mà cùng thuộc một nhóm ý nghĩa giống nhau. Vế sau là câu văn nêu lên trạng thái (câu văn có kèm những tính từ thể hiện sự đánh giá cao của tác giả). Câu văn không thể hiện ý chí, ý hướng của tác giả.",
+    "meaning_en": "Meaning: Whether you look at it from this angle or that one, the state is the same.\nUsage: Gives examples belonging to the same group of meaning. The second clause describes a state (often with adjectives showing the writer's high evaluation). The sentence does not express the writer's will or intention.",
+    "example_en": "1. この映画は映像の美しさといい音楽の素晴らしさといい、最高の作品だ。(Both in the beauty of its images and the brilliance of its music, this film is a masterpiece.)\n2. この虫は色といい形といい、木の葉にそっくりだ。(In both color and shape, this insect looks exactly like a leaf.)",
+    "furigana_en": "N ＋ といい"
+  },
+  {
+    "id": "20",
+    "kanji": "~といわず…～といわず",
+    "furigana": "N ＋ といわず",
+    "example": "1. 砂浜で遊んでいた子供たちは、手といわず足といわず全身砂だらけだ。(Bọn trẻ mà đã chơi ở ngoài bãi cát thì bất kể tay hay chân toàn thân đều là cát.)\n2. 室内で犬を飼っているので、廊下といわず部屋といわず家中犬の毛が落ちている。(Bởi vì nuôi chó trong nhà cho nên bất kể hành lang hay trong phòng lông chó rơi khắp trong nhà.)\n3. 営業マンの島田さんは平日といわず週末といわず休む暇なく社外に出て働いている。(Là nhân viên kinh doanh như anh Shimada thì bất kể ngày thường hay cuối tuần giờ rảnh rỗi nghỉ ngơi không có luôn luôn phải ra ngoài làm việc.)",
+    "meaning": "Ý nghĩa: Không phân biệt A hay B, tất cả đều như nhau.\nCách dùng: Đưa ra những ví dụ mà cùng thuộc một nhóm ý nghĩa giống nhau. Thường phối hợp những từ ngữ có sự liên kết về mặt không gian, thời gian, bộ phận (sáng và trưa, tay và chân,…). Câu sau không chỉ là câu văn thể hiện trạng thái mà có sử dụng động từ như ví dụ ③. Thường thể hiện ý nghĩa không tốt. Không sử dụng với câu phủ định.",
+    "meaning_en": "Meaning: No distinction between A and B; everything is the same.\nUsage: Gives examples belonging to the same group of meaning, often words linked in space, time or as parts of a whole (morning and noon, hands and feet, …). The second clause is not only a description of a state; it can also use a verb, as in example ③. Usually has a negative meaning. Not used with negative sentences.",
+    "example_en": "1. 砂浜で遊んでいた子供たちは、手といわず足といわず全身砂だらけだ。(The children who were playing on the beach are covered in sand all over, hands, feet, everywhere.)\n2. 室内で犬を飼っているので、廊下といわず部屋といわず家中犬の毛が落ちている。(Because we keep a dog indoors, there is dog hair all over the house, in the hallway, in the rooms, everywhere.)\n3. 営業マンの島田さんは平日といわず週末といわず休む暇なく社外に出て働いている。(Mr. Shimada, a salesman, is out of the office working without a break, weekdays and weekends alike.)",
+    "furigana_en": "N ＋ といわず"
+  },
+  {
+    "id": "21",
+    "kanji": "~いかんだ",
+    "furigana": "N ＋ いかんだ",
+    "example": "1. 世界選手権大会をこの国で開催できるかどうかは、国民の協力いかんだ。(Giải vô địch thế giới có thể được tổ chức ở quốc gia này hay không là tùy thuộc vào sự hợp lực của nhân dân.)\n2. 筆記試験はパスした。明日の面接の結果いかんで採用が決まるそうだ。(Đã vượt qua bài kiểm tra viết. Việc tuyển dụng có vẻ được quyết định tùy thuộc vào kết quả của buổi phỏng vấn ngày mai.)",
+    "meaning": "Ý nghĩa: Tùy thuộc vào Vế 1 như thế nào mà tình hình của Vế 2 sẽ thay đổi hoặc được quyết định.\nCách dùng: Thường kết hợp với các từ mang ý nghĩa kèm theo khoảng dao động, thay đổi hoặc có nhiều sự chuyển biến khác nhau như 考え、成績、態度,... Vế sau là câu văn mang ý nghĩa có nhiều khả năng thay đổi hoặc quyết định vấn đề. Vế sau có khả năng dễ thay đổi, chuyển biến lớn.",
+    "meaning_en": "Meaning: Depending on how the first part turns out, the situation in the second part changes or is decided.\nUsage: Usually attaches to words that imply a range of variation or many possible outcomes, such as 考え、成績、態度,... The second clause expresses something that may change or be decided. The second part is something likely to change greatly.",
+    "example_en": "1. 世界選手権大会をこの国で開催できるかどうかは、国民の協力いかんだ。(Whether the world championships can be held in this country depends on the cooperation of its people.)\n2. 筆記試験はパスした。明日の面接の結果いかんで採用が決まるそうだ。(I passed the written exam. Apparently whether I'm hired will be decided depending on the result of tomorrow's interview.)",
+    "furigana_en": "N ＋ いかんだ"
+  },
+  {
+    "id": "22",
+    "kanji": "~いかんにかかわらず・~いかんによらず・~いかんをとわず",
+    "furigana": "N（の）＋ いかんにかかわらず・いかんによらず / Nの ＋ いかんを問わず",
+    "example": "1. 内容のいかんにかかわらず、個人情報の問い合わせにはお答えしておりません。(Bất kể nội dung gì, những câu hỏi liên quan đến thông tin cá nhân thì không trả lời.)\n2. 明日の試合の結果いかんによらず、優勝できないことは決まってしまった。(Bất chấp kết quả trận đấu ngày mai, việc không thể giành chức vô địch đã được quyết định rồi.)",
+    "meaning": "Ý nghĩa: Việc gì đó được thành lập mà không phụ thuộc, ảnh hưởng bởi N.\nCách dùng: Thường kết hợp với các từ mang ý nghĩa kèm theo khoảng dao động, thay đổi hoặc có nhiều sự chuyển biến khác nhau. Câu sau thể hiện sự việc không bị ảnh hưởng bởi vế trước.",
+    "meaning_en": "Meaning: Something holds true without depending on or being affected by N.\nUsage: Usually attaches to words that imply a range of variation or many possible outcomes. The second clause expresses something that is not affected by the first part.",
+    "example_en": "1. 内容のいかんにかかわらず、個人情報の問い合わせにはお答えしておりません。(Regardless of the content, we do not respond to inquiries concerning personal information.)\n2. 明日の試合の結果いかんによらず、優勝できないことは決まってしまった。(Regardless of the result of tomorrow's match, it has already been decided that we can't win the championship.)",
+    "furigana_en": "N (の) ＋ いかんにかかわらず・いかんによらず / Nの ＋ いかんを問わず"
+  },
+  {
+    "id": "23",
+    "kanji": "~をものともせず(に)",
+    "furigana": "N ＋ をものともせず（に）",
+    "example": "1. 彼は体の障害をものともせずに、精力的に活動している。(Anh ấy đã vượt qua khuyết tật của cơ thể, hành động hết sức mình.)\n2. 母は強かった。がんの宣告をものともせず、最期まで明るくふるまった。(Mẹ đã thật mạnh mẽ. Không đầu hàng với bản án căn bệnh ung thư mà có những hành động tươi sáng cho đến cuối đời.)",
+    "meaning": "Ý nghĩa: Nếu là bình thường gặp trở ngại như thế sẽ bị đánh bại vậy mà đã hành động vượt qua trở ngại đó.\nCách dùng: Đi kèm với những từ ngữ thể hiện tình trạng tồi tệ (bão, bệnh, nguy hiểm). Toàn bộ câu văn thể hiện sự khen ngợi sự dũng cảm, can đảm của người nào đó. Không dùng để nói về chính bản thân mình.",
+    "meaning_en": "Meaning: An obstacle that would normally defeat someone is overcome, and the person acts in spite of it.\nUsage: Attaches to words for bad conditions (storms, illness, danger). The whole sentence praises someone's courage and bravery. Not used about oneself.",
+    "example_en": "1. 彼は体の障害をものともせずに、精力的に活動している。(Undeterred by his physical disability, he is energetically active.)\n2. 母は強かった。がんの宣告をものともせず、最期まで明るくふるまった。(My mother was strong. Undaunted by her cancer diagnosis, she stayed cheerful to the very end.)",
+    "furigana_en": "N ＋ をものともせず（に）"
+  },
+  {
+    "id": "24",
+    "kanji": "~をよそに",
+    "furigana": "N ＋ をよそに",
+    "example": "1. 家族の心配をよそに、子供は退院したその日から友達と遊びに出かけた。(Hoàn toàn không bận tâm đến sự lo lắng của gia đình, đứa trẻ từ ngày xuất viện đã ra ngoài đi chơi với bạn.)\n2. 住民たちの抗議行動をよそに、ダムの建設計画が進められている。(Hoàn toàn không bận tâm đến hành động phản đối của người dân, kế hoạch xây dựng con đập vẫn được tiến hành.)",
+    "meaning": "Ý nghĩa: Giống như hoàn toàn không liên quan đến mình mà hành động không có một chút gì bận tâm.\nCách dùng: Kết hợp với những từ thể hiện trạng thái xung quanh. Vế sau là câu văn thể hiện hành động phớt lờ tình trạng đó. Toàn bộ câu văn thể hiện cảm giác ngạc nhiên, shock hoặc thán phục.",
+    "meaning_en": "Meaning: Acting without the slightest concern, as if it had nothing to do with oneself.\nUsage: Attaches to words describing the surrounding situation. The second clause describes an action that ignores that situation. The whole sentence expresses surprise, shock or admiration.",
+    "example_en": "1. 家族の心配をよそに、子供は退院したその日から友達と遊びに出かけた。(Paying no heed to his family's worries, the child went out to play with friends from the very day he left the hospital.)\n2. 住民たちの抗議行動をよそに、ダムの建設計画が進められている。(Ignoring the residents' protests, the dam construction plan is being pushed ahead.)",
+    "furigana_en": "N ＋ をよそに"
+  },
+  {
+    "id": "25",
+    "kanji": "~ならいざしらず",
+    "furigana": "N・V普通形 ＋ の（Aな-なの・N-なの）＋ ならいざしらず",
+    "example": "1. 安いホテルならいざしらず、一流ホテルでこんなにサービスが悪いなんて許せない。(Nếu là khách sạn rẻ tiền thì không nói làm gì, đằng này khách sạn hạng nhất như thế này mà dịch vụ quá tệ không thể chấp nhận được.)\n2. 祖父母の代ならいざしらず、今の時代に「手ぬぐい」なんてあまり使わないよ。(Nếu là thời của ông bà thì không nói làm gì, thời buổi bây giờ chẳng ai dùng những thứ như “khăn mặt kiểu xưa” nữa đâu.)",
+    "meaning": "Ý nghĩa: Nếu mà như Vế 1 thì có lẽ đúng như thế nhưng bởi vì tình trạng hoàn toàn khác nên kết quả cũng khác.\nCách dùng: Thường kết hợp với những từ ngữ thể hiện những ví dụ cực đoan (神、赤ん坊、大昔). Vế sau là câu văn đưa ra những ví dụ trái ngược hoàn toàn để bày tỏ một cách rõ ràng quan điểm bất mãn.",
+    "meaning_en": "Meaning: If it were the case in the first part, that might be so, but since the situation is completely different, the result is different too.\nUsage: Usually attaches to words giving extreme examples (神、赤ん坊、大昔). The second clause gives a completely contrasting case to clearly express dissatisfaction.",
+    "example_en": "1. 安いホテルならいざしらず、一流ホテルでこんなにサービスが悪いなんて許せない。(It might be one thing at a cheap hotel, but such bad service at a first-class hotel is unacceptable.)\n2. 祖父母の代ならいざしらず、今の時代に「手ぬぐい」なんてあまり使わないよ。(Back in our grandparents' day maybe, but nowadays hardly anyone uses a tenugui.)",
+    "furigana_en": "N・V plain form ＋ の（Aな-なの・N-なの）＋ ならいざしらず"
+  },
+  {
+    "id": "26",
+    "kanji": "~んばかりだ",
+    "furigana": "Vない ＋ んばかりだ（例外：する→せん）",
+    "example": "1. 頭を畳につけんばかりにしてわびたのに、父は許してくれなかった。(Tôi đã xin lỗi giống như là cắm đầu xuống chiếu vậy mà bố vẫn không tha thứ.)\n2. 演奏が終わったとき、会場には割れんばかりの拍手が起こった。(Khi biểu diễn kết thúc thì tràng pháo tay vang lên giống như là vỡ cả hội trường.)",
+    "meaning": "Ý nghĩa: Thể hiện trạng thái giống như là đạt đến mức độ thái quá.\nCách dùng: Thực tế thì không đến mức như thế nhưng là cách nói cường điệu thể hiện mức độ gần như là như thế. Mức độ xét về mặt tổng thể thì không đến mức như thế.",
+    "meaning_en": "Meaning: Describes a state that seems to reach an extreme degree.\nUsage: In reality it does not go that far; it is an exaggerated expression showing that it almost does. Overall, the degree does not actually reach that point.",
+    "example_en": "1. 頭を畳につけんばかりにしてわびたのに、父は許してくれなかった。(I apologized so deeply my head almost touched the tatami, yet my father wouldn't forgive me.)\n2. 演奏が終わったとき、会場には割れんばかりの拍手が起こった。(When the performance ended, thunderous applause broke out that seemed to shake the hall apart.)",
+    "furigana_en": "V nai-form ＋ んばかりだ (exception: する→せん)"
+  },
+  {
+    "id": "27",
+    "kanji": "~とばかりに",
+    "furigana": "Câu giao tiếp ＋ とばかり",
+    "example": "1. ケーキを買って帰ったら、「待ってました」とばかり、みんながテーブルに集まった。(Sau khi mua bánh xong trở về nhà thì mọi người đã tập trung ở bàn ăn giống như là muốn nói “Chờ nãy giờ”.)\n2. 子供はもう歩けないとばかりに、その場にしゃがみ込んでしまった。(Đứa trẻ đã ngồi bệt xuống chỗ đó giống như là muốn nói “Không thể nào đi bộ thêm nữa”.)\n3. 開発計画について意見交換会が行われた。住民たちはこの時とばかり、いろいろな意見を言った。(Cuộc họp trao đổi ý kiến về kế hoạch khai thác, xây dựng đã được tổ chức. Người dân đã đưa ra rất nhiều ý kiến giống như muốn nói là “thật đúng lúc”.)",
+    "meaning": "Ý nghĩa: Thực tế thì tiếng động không phát ra nhưng hành động, thái độ giống như là đã nói như thế.\nCách dùng: Gắn vào nguyên mẫu vào những mẫu câu hội thoại như 「かえれ」「だめだ」(có trường hợp không dùng ngoặc 「」). Sử dụng trong trường hợp nói về bộ dạng, trạng thái của người khác, không sử dụng cho chính bản thân mình. 「この時とばかり」 ở ví dụ ③ thì đã trở thành một cách nói trong giao tiếp, do được sử dụng nhiều.",
+    "meaning_en": "Meaning: Nothing is actually said aloud, but the person's actions or attitude look as if they had said it.\nUsage: Attaches directly to spoken phrases such as 「かえれ」「だめだ」 (sometimes without the 「」 brackets). Used to describe how someone else looks or behaves, not about oneself. 「この時とばかり」 in example ③ has become a set expression through frequent use.",
+    "example_en": "1. ケーキを買って帰ったら、「待ってました」とばかり、みんながテーブルに集まった。(When I came home with a cake, everyone gathered at the table as if to say, \"We've been waiting for this!\")\n2. 子供はもう歩けないとばかりに、その場にしゃがみ込んでしまった。(The child squatted down right there as if to say he couldn't walk any further.)\n3. 開発計画について意見交換会が行われた。住民たちはこの時とばかり、いろいろな意見を言った。(A meeting was held to exchange views on the development plan. Seizing the moment, the residents voiced all sorts of opinions.)",
+    "furigana_en": "Spoken phrase ＋ とばかり"
+  },
+  {
+    "id": "28",
+    "kanji": "~ともなく・~ともなしに",
+    "furigana": "V辞書形 ＋ ともなく・ともなしに / 疑問詞 ＋ ともなく・ともなしに",
+    "example": "1. テレビを見るともなく見ていたら、友達がテレビに出ていてびっくりした。(Không định xem ti vi nhưng khi vô tình xem thì rất bất ngờ khi thấy người bạn xuất hiện trên tivi.)\n2. 朝起きて、何をするともなくしばらくぼんやりしていた。(Sáng ngủ dậy không có ý định làm gì, ngồi thẫn thờ một lúc lâu.)\n3. どこからともなく、おいしそうなカレーのにおいがしている。(Không biết là từ chỗ nào nhưng nghe được mùi cà ri có vẻ rất ngon.)\n4. だれともなく、熊田さんのことをクマちゃんとあだ名で呼び始めた。(Không biết là do ai nhưng mọi người đã bắt đầu gọi chị Kumada với biệt danh là con gấu.)",
+    "meaning": "Ý nghĩa: (1) Bản thân thực hiện hành động mà không có ý định cụ thể, chỉ là thực hiện một cách vô thức. (2) Không thể đưa ra nhận định một cách cụ thể rõ ràng.\nCách dùng: (1) Kết hợp với các động từ có ý chí trong giới hạn như 見る、聞く、待つ, tuy nhiên biểu hiện cho sự việc là tiến hành hành động đó một cách vô thức, không có mục đích cụ thể, rõ ràng. Vế sau thường sử dụng động từ giống như vế 1 (ví dụ 1, 2). (2) Thường phối hợp với những trợ từ, nghi vấn từ thể hiện người, địa điểm, thời gian (ví dụ 3, 4).",
+    "meaning_en": "Meaning: (1) Doing something without any particular intention, just absent-mindedly. (2) Something cannot be identified clearly or specifically.\nUsage: (1) Used with a limited set of volitional verbs such as 見る、聞く、待つ, but expresses doing the action unconsciously, without a clear purpose. The second clause usually repeats the same verb as the first part (examples 1, 2). (2) Usually combined with particles and question words referring to people, places or time (examples 3, 4).",
+    "example_en": "1. テレビを見るともなく見ていたら、友達がテレビに出ていてびっくりした。(I was idly watching TV without really paying attention when, to my surprise, a friend of mine appeared on it.)\n2. 朝起きて、何をするともなくしばらくぼんやりしていた。(After getting up in the morning, I sat around in a daze for a while without doing anything in particular.)\n3. どこからともなく、おいしそうなカレーのにおいがしている。(From somewhere or other comes a delicious smell of curry.)\n4. だれともなく、熊田さんのことをクマちゃんとあだ名で呼び始めた。(Nobody knows who started it, but people began calling Ms. Kumada by the nickname \"Kuma-chan\" (little bear).)",
+    "furigana_en": "V dictionary form ＋ ともなく・ともなしに / question word ＋ ともなく・ともなしに"
+  },
+  {
+    "id": "29",
+    "kanji": "~ながらに(して)",
+    "furigana": "Vます・N ＋ ながらに（して）",
+    "example": "1. この子は生まれながらに優れた音感を持っていた。(Đứa bé này thì ngay từ lúc sinh ra đã có sẵn khả năng cảm thụ âm nhạc xuất sắc.)\n2. その女性は母親との死別を涙ながらに語った。(Cô gái đó thì vừa khóc vừa kể về sự ly biệt với người mẹ đã qua đời.)",
+    "meaning": "Ý nghĩa: Trạng thái giữ nguyên, không thay đổi.\nCách dùng: Chỉ có thể đi kèm với một số từ giới hạn. Với cách nói mang tính thường sử dụng thì 「涙ながらに」 có nghĩa là 「泣きながら」.",
+    "meaning_en": "Meaning: A state stays as it is, without changing.\nUsage: Can only be used with a limited number of words. In the common expression 「涙ながらに」, it means 「泣きながら」 (while crying).",
+    "example_en": "1. この子は生まれながらに優れた音感を持っていた。(This child was born with an excellent sense of pitch.)\n2. その女性は母親との死別を涙ながらに語った。(The woman told, in tears, of losing her mother.)",
+    "furigana_en": "V masu-stem・N ＋ ながらに（して）"
+  },
+  {
+    "id": "30",
+    "kanji": "~きらいがある",
+    "furigana": "V辞書形・Vない形・Nの ＋ きらいがある",
+    "example": "1. 彼はどうも物事を悲観的に考えるきらいがある。(Anh ấy có tật là luôn suy nghĩ bi quan về mọi thứ.)\n2. うちの部長は自分と違う考え方を認めようとしないきらいがある。(Ông trưởng phòng của tôi có tật là không bao giờ chấp nhận cách suy nghĩ khác với ổng.)",
+    "meaning": "Ý nghĩa: Có tật xấu, tính cách, khuynh hướng không tốt.\nCách dùng: Mẫu câu này dùng để phê phán nhân vật chủ thể. Thông thường không dùng để nói về chính bản thân mình. Xét tổng thể thì đây không phải là cách nói phê phán mạnh mẽ và thường đi kèm với những phó từ làm giảm cường độ như どうも、少し、ともすれば,...",
+    "meaning_en": "Meaning: Having a bad habit, trait or undesirable tendency.\nUsage: Used to criticize the subject. Normally not used about oneself. Overall it is not a strong criticism, and it is often used with softening adverbs such as どうも、少し、ともすれば,...",
+    "example_en": "1. 彼はどうも物事を悲観的に考えるきらいがある。(He somehow tends to look at things pessimistically.)\n2. うちの部長は自分と違う考え方を認めようとしないきらいがある。(Our department manager has a tendency to refuse to accept ways of thinking different from his own.)",
+    "furigana_en": "V dictionary form・V nai-form・Nの ＋ きらいがある"
+  },
+  {
+    "id": "31",
+    "kanji": "~がてら",
+    "furigana": "N（danh động từ する）・Vます ＋ がてら",
+    "example": "1. 散歩がてらちょっとパンを買いに行ってきます。(Nhân tiện đi tản bộ đi mua bánh mì luôn.)\n2. 花火見物がてら一度うちへもおいでください。(Nhân tiện đi xem pháo hoa hãy ghé nhà chúng tôi một lần.)",
+    "meaning": "Ý nghĩa: Đối với một hành động trước thì sẽ nhân tiện thực hiện một hành động khác.\nCách dùng: Chủ yếu đi kèm với danh động từ thể hiện động tác bao gồm cả sự chuyển động như 散歩、買い物、...",
+    "meaning_en": "Meaning: While doing the first action, one takes the opportunity to do another action as well.\nUsage: Mainly used with verbal nouns for actions that involve moving around, such as 散歩、買い物、...",
+    "example_en": "1. 散歩がてらちょっとパンを買いに行ってきます。(I'll go for a walk and pick up some bread while I'm at it.)\n2. 花火見物がてら一度うちへもおいでください。(Please drop by our place sometime when you come to see the fireworks.)",
+    "furigana_en": "N (suru-verb noun)・V masu-stem ＋ がてら"
+  },
+  {
+    "id": "32",
+    "kanji": "~かたがた",
+    "furigana": "N（danh động từ する）＋ かたがた",
+    "example": "1. 部長のお宅へお礼かたがたごあいさつに行こうと思っています。(Tôi định đi đến nhà ông trưởng phòng để cảm ơn nhân tiện chào hỏi luôn.)\n2. ご報告かたがた一度伺いたいのですが……。(Tôi định báo cáo nhân tiện hỏi thăm cùng một lúc luôn.)",
+    "meaning": "Ý nghĩa: Tiến hành làm một việc có kèm thêm mục tiêu khác.\nCách dùng: Câu sau thì thường sử dụng những động từ liên quan đến sự di chuyển như 行く, 訪ねる.",
+    "meaning_en": "Meaning: Doing one thing with another purpose attached to it.\nUsage: The second clause usually uses verbs of movement such as 行く, 訪ねる.",
+    "example_en": "1. 部長のお宅へお礼かたがたごあいさつに行こうと思っています。(I'm thinking of visiting the department manager's home to pay my respects and thank him at the same time.)\n2. ご報告かたがた一度伺いたいのですが……。(I'd like to call on you once, partly to give you a report...)",
+    "furigana_en": "N (suru-verb noun) ＋ かたがた"
+  },
+  {
+    "id": "33",
+    "kanji": "~かたわら",
+    "furigana": "Nの・V辞書形 ＋ かたわら",
+    "example": "1. 彼は教師の仕事をするかたわら小説を書いている。(Anh ấy vừa làm công việc giáo viên vừa viết tiểu thuyết.)\n2. 私は会社勤務のかたわら子供たちにサッカーを教えています。(Tôi vừa làm việc tại công ty vừa dạy bóng đá cho bọn trẻ.)",
+    "meaning": "Ý nghĩa: Vừa làm công việc chính này vừa làm hoạt động khác. (傍ら: trong khi, bên cạnh)\nCách dùng: Đi với những từ ngữ thể hiện công việc, nghề nghiệp chính. Câu sau thì thể hiện những hoạt động xã hội khác với nghề nghiệp chính.",
+    "meaning_en": "Meaning: Doing another activity alongside one's main job. (傍ら: while, beside)\nUsage: Used with words for one's main work or profession. The second clause expresses other social activities besides the main job.",
+    "example_en": "1. 彼は教師の仕事をするかたわら小説を書いている。(He writes novels alongside his work as a teacher.)\n2. 私は会社勤務のかたわら子供たちにサッカーを教えています。(Besides working at a company, I teach soccer to children.)",
+    "furigana_en": "Nの・V dictionary form ＋ かたわら"
+  },
+  {
+    "id": "34",
+    "kanji": "~ところを",
+    "furigana": "普通形（Aな だ→な・N だ→の） ＋ ところを",
+    "example": "1. すぐにご報告しなければならないところを遅くなってしまって申し訳ありません。(Phải báo cáo ngay lập tức vậy mà đã để trễ thành thật xin lỗi.)\n2. お急ぎのところをすみません。ちょっと伺ってもよろしいでしょうか。(Xin lỗi vì làm phiền khi anh đang vội. Tôi có thể hỏi anh một chút được không?)",
+    "meaning": "Ý nghĩa: Mặc dù có sự tình như thế hoặc mặc dù trong lúc như thế mà lại làm phiền, xin bỏ qua cho.\nCách dùng: Đi kèm với những từ ngữ thể hiện trạng thái có tính kế tục. Cách nói lễ nghĩa thể hiện sự quan tâm, lo lắng cho việc mà mình đã làm phiền đối phương.",
+    "meaning_en": "Meaning: Even though the situation is like this, or even though it is such a moment, I am troubling you – please excuse me.\nUsage: Used with words expressing an ongoing state. A polite expression showing consideration and concern for the trouble one has caused the other person.",
+    "example_en": "1. すぐにご報告しなければならないところを遅くなってしまって申し訳ありません。(I should have reported to you right away, and I am truly sorry for the delay.)\n2. お急ぎのところをすみません。ちょっと伺ってもよろしいでしょうか。(Sorry to bother you when you're in a hurry. May I ask you something?)",
+    "furigana_en": "plain form (Aな: だ→な, N: だ→の) ＋ ところを"
+  },
+  {
+    "id": "35",
+    "kanji": "~ものを",
+    "furigana": "V・Aい 普通形（Aな だ→な） ＋ ものを",
+    "example": "1. 冷静にしていれば誤解されないものを、彼の強引なやり方がいつも誤解を招く。(Nếu bình tĩnh thì không bị hiểu lầm rồi, đằng này cách làm áp đặt của anh ấy lúc nào cũng gây ra sự hiểu lầm.)\n2. 一言声をかけてくれれば手伝ったものを。(Nếu nói với tôi một tiếng thì đã giúp rồi đằng này…)",
+    "meaning": "Ý nghĩa: Nếu sự việc xảy ra phù hợp thì tốt rồi vậy mà thực tế đã không như vậy.\nCách dùng: Toàn bộ câu văn thể hiện cảm giác tiếc nuối hoặc bất mãn của người nói. Câu văn giả định sự việc khác với hiện thực. Câu sau là câu giải thích sự thực. Cũng có trường hợp lược bớt vế sau như ví dụ 2.",
+    "meaning_en": "Meaning: It would have been fine if things had gone as they should, but in reality they did not.\nUsage: The whole sentence expresses the speaker's regret or dissatisfaction. The sentence supposes a situation different from reality, and the following clause explains what actually happened. Sometimes the second clause is left out, as in example 2.",
+    "example_en": "1. 冷静にしていれば誤解されないものを、彼の強引なやり方がいつも誤解を招く。(If he just kept calm he wouldn't be misunderstood, but his pushy way of doing things always invites misunderstanding.)\n2. 一言声をかけてくれれば手伝ったものを。(If you had just said a word to me, I would have helped, but…)",
+    "furigana_en": "V・Aい plain form (Aな: だ→な) ＋ ものを"
+  },
+  {
+    "id": "36",
+    "kanji": "~とはいえ",
+    "furigana": "N・V普通形 ＋ とはいえ",
+    "example": "1. ダイエット中とはいえ、出されたごちそうに手をつけないなんて失礼だと思う。(Mặc dù là đang ăn kiêng nhưng món ăn đã mang ra rồi mà không chạm tay vào thì tôi nghĩ thật là thất lễ.)\n2. まだ締め切りまで時間があるとはいえ、早めに完成させておいたほうがいい。(Mặc dù là đến hạn chót thì vẫn còn thời gian nhưng hoàn thành sớm vẫn tốt hơn.)",
+    "meaning": "Ý nghĩa: Có thể điều đó là sự thật nhưng cho dù như thế thì tình trạng cũng giống nhau.\nCách dùng: Đi kèm với những câu văn thể hiện sự thật hoặc thể hiện suy nghĩ của tác giả rằng điều đó là sự thật. Vế sau là câu văn thể hiện điều đó không phải là sự thật đơn giản mà thể hiện sự đánh giá của tác giả hoặc có ý nghĩa ngược lại với sự thật đã nêu ở vế đầu.",
+    "meaning_en": "Meaning: That may be true, but even so, the situation is the same.\nUsage: Used with sentences stating a fact or the writer's belief that something is a fact. The second clause does not simply state a fact but expresses the writer's judgment, or something contrary to the fact stated in the first clause.",
+    "example_en": "1. ダイエット中とはいえ、出されたごちそうに手をつけないなんて失礼だと思う。(Even if you're on a diet, I think it's rude not to touch the food that has been served.)\n2. まだ締め切りまで時間があるとはいえ、早めに完成させておいたほうがいい。(Although there is still time before the deadline, it's better to finish it early.)",
+    "furigana_en": "N・V plain form ＋ とはいえ"
+  },
+  {
+    "id": "37",
+    "kanji": "~といえども",
+    "furigana": "N・V普通形 ＋ といえども",
+    "example": "1. 未成年者といえども、公共の場で勝手なことをしてはならない。(Dù là trẻ vị thành niên nhưng cũng không được làm những việc một cách tùy ý ở nơi công cộng.)\n2. いかに困難な状況にあったといえども、罪を犯したことは許されない。(Cho dù ở trong hoàn cảnh khó khăn đến thế nào đi chăng nữa thì cũng không thể tha thứ cho hành vi phạm tội.)\n3. どんな大富豪といえども、この有名な絵を買うことはできない。(Cho dù giàu có đến thế nào đi chăng nữa thì cũng không thể mua được bức tranh nổi tiếng này.)",
+    "meaning": "Ý nghĩa: Cho dù đó là sự thật・Cho dù trong hoàn cảnh của người đó đi chăng nữa thực tế thì thường sẽ khác với những điều dự đoán.\nCách dùng: Thường kết hợp với sự thật như ví dụ như ở ví dụ ①、② hay kết hợp với những điều giả định như ví dụ ③. Vế sau là câu văn thể hiện nghĩa vụ của chủ thể, sự giác ngộ, chủ trương của tác giả. Thường đi kèm với các từ như たとえ、いかに、どんな.",
+    "meaning_en": "Meaning: Even if that is true / even in that person's position, reality usually differs from what one would expect.\nUsage: Often used with facts, as in examples ① and ②, or with hypothetical situations, as in example ③. The second clause expresses the subject's obligation, or the writer's resolve or assertion. Often used together with words like たとえ, いかに, どんな.",
+    "example_en": "1. 未成年者といえども、公共の場で勝手なことをしてはならない。(Even minors must not do as they please in public places.)\n2. いかに困難な状況にあったといえども、罪を犯したことは許されない。(No matter how difficult the situation was, committing a crime cannot be forgiven.)\n3. どんな大富豪といえども、この有名な絵を買うことはできない。(No matter how rich someone is, they cannot buy this famous painting.)",
+    "furigana_en": "N・V plain form ＋ といえども"
+  },
+  {
+    "id": "38",
+    "kanji": "~と思いきや",
+    "furigana": "V普通形 ＋ と思いきや",
+    "example": "1. 試験問題は簡単だったので、満点を取れたと思いきや、名前を書くのを忘れて０点にされてしまった。(Bởi vì bài kiểm tra dễ nên tôi đã nghĩ rằng mình được điểm tối đa vậy mà quên ghi tên nên bị điểm 0.)\n2. あの政党は選挙で圧勝したので、長く政権が続くかと思いきや、たちまち支持率が落ち、一年ともたなかった。(Chính đảng đó thì đã giành chiến thắng áp đảo trong cuộc bầu cử nên tôi nghĩ sẽ nắm quyền trong thời gian dài, vậy mà chẳng mấy chốc tỉ lệ ủng hộ đã giảm xuống và không trụ nổi một năm.)",
+    "meaning": "Ý nghĩa: Đã nghĩ rằng như thế mà thực tế lại không như vậy.\nCách dùng: Thể hiện sự bất ngờ, nằm ngoài suy nghĩ của tác giả đối với sự thật trái ngược với điều tác giả dự tưởng. Vế sau là câu văn thể hiện kết quả khác với điều tác giả dự tưởng.",
+    "meaning_en": "Meaning: I thought it would be so, but in reality it was not.\nUsage: Expresses the writer's surprise at a fact that runs contrary to what they had expected. The second clause expresses a result different from what the writer expected.",
+    "example_en": "1. 試験問題は簡単だったので、満点を取れたと思いきや、名前を書くのを忘れて０点にされてしまった。(The exam questions were easy, so I thought I'd got full marks, but I forgot to write my name and was given zero.)\n2. あの政党は選挙で圧勝したので、長く政権が続くかと思いきや、たちまち支持率が落ち、一年ともたなかった。(That party won the election by a landslide, so I thought it would stay in power for a long time, but its approval rating soon dropped and it didn't even last a year.)",
+    "furigana_en": "V plain form ＋ と思いきや"
+  },
+  {
+    "id": "39",
+    "kanji": "~とあれば",
+    "furigana": "N・V普通形 ＋ とあれば",
+    "example": "1. 子供のためとあれば、わたしはどんなことでも我慢しますよ。(Nếu là vì con thì tôi sẽ chịu đựng bất cứ việc gì.)\n2. 小さい島での一人暮らしとあれば、不自由なことも多いだろう。(Nếu sống một mình trên hòn đảo nhỏ thì có nhiều điều bất tiện.)",
+    "meaning": "Ý nghĩa: Nếu có điều kiện đặc biệt này thì sẽ có trạng thái hoặc hành động tương ứng như thế.\nCách dùng: Vế sau là câu văn thể hiện phán đoán, ý hướng, kì vọng của tác giả.",
+    "meaning_en": "Meaning: If this special condition exists, a corresponding state or action will follow.\nUsage: The second clause expresses the writer's judgment, intention or hope.",
+    "example_en": "1. 子供のためとあれば、わたしはどんなことでも我慢しますよ。(If it's for my child, I'll put up with anything.)\n2. 小さい島での一人暮らしとあれば、不自由なことも多いだろう。(If you live alone on a small island, there will probably be many inconveniences.)",
+    "furigana_en": "N・V plain form ＋ とあれば"
+  },
+  {
+    "id": "40",
+    "kanji": "~たら最後・~たが最後",
+    "furigana": "Vた ＋ ら最後・が最後",
+    "example": "1. 兄は大酒飲みだから、飲み始めたら最後、酔いつぶれるまで飲んでしまう。(Bởi vì anh của tôi là người nghiện rượu nên nếu mà bắt đầu uống là sẽ uống cho đến lúc say mèm.)\n2. 彼にお金を持たせたら最後、何に使われるかわからない。(Nếu mà đưa tiền cho anh ấy giữ thì xài vào cái gì cũng không biết.)",
+    "meaning": "Ý nghĩa: Nếu mà việc đó xảy ra thì chắc chắn sẽ trở nên rất kinh khủng.\nCách dùng: Có trường hợp đi kèm với nội dung hiểu được những điều thực tế sẽ xảy ra như ví dụ ① hoặc có trường hợp đi kèm với nội dung giả định như ví dụ ②. Vế sau là câu văn thể hiện tình hình tồi tệ.",
+    "meaning_en": "Meaning: Once that happens, things will certainly turn out terribly.\nUsage: It can be used with things one knows will actually happen, as in example ①, or with hypothetical situations, as in example ②. The second clause expresses a bad outcome.",
+    "example_en": "1. 兄は大酒飲みだから、飲み始めたら最後、酔いつぶれるまで飲んでしまう。(My older brother is a heavy drinker, so once he starts drinking, he keeps going until he passes out drunk.)\n2. 彼にお金を持たせたら最後、何に使われるかわからない。(Once you let him hold money, there's no telling what he'll spend it on.)",
+    "furigana_en": "V ta-form ＋ ら最後・が最後"
+  },
+  {
+    "id": "41",
+    "kanji": "~ようでは",
+    "furigana": "普通形（Aな な/である・N である） ＋ ようでは",
+    "example": "1. 小さな失敗をいちいち気にするようでは、この会社ではやっていけないよ。(Nếu quá chú ý, quá tiểu tiết vào những sai lầm nhỏ nhặt thì không thể làm ở công ty này.)\n2. ああ、僕は忘れっぽくて困る。こんなにすぐ忘れるようでは、この先のことが心配だ。(Chà, tôi là người hay quên, gay quá. Nếu cứ hay quên như thế này thì tương lai phía trước thật là đáng lo.)",
+    "meaning": "Ý nghĩa: Với thái độ không tốt như thế thì kết quả chắc là cũng không tốt.\nCách dùng: Kết hợp với câu văn thể hiện tình trạng thực tế không như tác giả kì vọng. Vế sau là câu văn thể hiện suy đoán là sự việc sẽ trở nên không như ý muốn của tác giả.",
+    "meaning_en": "Meaning: With such a poor attitude, the result will probably not be good either.\nUsage: Used with sentences describing an actual situation that is not what the writer hopes for. The second clause expresses the writer's guess that things will not turn out as they would like.",
+    "example_en": "1. 小さな失敗をいちいち気にするようでは、この会社ではやっていけないよ。(If you worry about every little mistake, you won't make it at this company.)\n2. ああ、僕は忘れっぽくて困る。こんなにすぐ忘れるようでは、この先のことが心配だ。(Oh, I'm so forgetful, it's a problem. If I forget things this quickly, I'm worried about the future.)",
+    "furigana_en": "plain form (Aな: な/である, N: である) ＋ ようでは"
+  },
+  {
+    "id": "42",
+    "kanji": "~なしに(は)・~なしでは・~なくして(は)",
+    "furigana": "N・V辞書形 ＋ なしに（は）・なしでは・なくして（は）",
+    "example": "1. 資金を確保することなしには、どんな計画も実行できない。(Nếu không bảo đảm được tiền vốn thì bất cứ kế hoạch gì cũng không thể thực hiện được.)\n2. 祖母はもう高齢で、周りの人たちの助けなしでは暮らせない。(Vì bà đã cao tuổi nên nếu không có sự giúp đỡ của những người xung quanh thì không sinh hoạt được.)",
+    "meaning": "Ý nghĩa: Nếu mà không có A thì B cũng không thực hiện được.\nCách dùng: Để thực hiện được B thì tuyệt đối phải có A. Câu văn thường đi kèm với những từ ngữ thể hiện suy nghĩ tuyệt đối là cần thiết. Vế phía sau thường là phủ định.",
+    "meaning_en": "Meaning: Without A, B cannot be achieved either.\nUsage: A is absolutely necessary in order to achieve B. Often used with words expressing that something is considered absolutely necessary. The second clause is usually negative.",
+    "example_en": "1. 資金を確保することなしには、どんな計画も実行できない。(Without securing funds, no plan can be carried out.)\n2. 祖母はもう高齢で、周りの人たちの助けなしでは暮らせない。(My grandmother is already very old and can't live without the help of the people around her.)",
+    "furigana_en": "N・V dictionary form ＋ なしに（は）・なしでは・なくして（は）"
+  },
+  {
+    "id": "43",
+    "kanji": "~くらいなら",
+    "furigana": "V辞書形 ＋ くらいなら",
+    "example": "1. 満員のバスに乗るくらいなら、駅まで25分歩く方がいい。(So với việc phải lên xe buýt chật ních người thì thà đi bộ 25 phút đến nhà ga còn tốt hơn.)\n2. その服、捨てるんですか。捨てるくらいなら、私にください。私が着ます。(Cái áo đó, bỏ hả. Thay vì bỏ hãy cho tôi. Tôi mặc.)",
+    "meaning": "Ý nghĩa: So với tình trạng không mong đợi đó thì làm cách này còn tốt hơn.\nCách dùng: Kết hợp với câu văn thể hiện trạng thái mà tác giả cho là quá tồi tệ. Vế sau là câu văn thể hiện có cách khác còn tốt hơn.",
+    "meaning_en": "Meaning: Compared with that undesirable situation, doing it this way is better.\nUsage: Used with sentences describing a state the writer considers very bad. The second clause expresses that another way would be better.",
+    "example_en": "1. 満員のバスに乗るくらいなら、駅まで25分歩く方がいい。(Rather than ride a packed bus, I'd prefer to walk 25 minutes to the station.)\n2. その服、捨てるんですか。捨てるくらいなら、私にください。私が着ます。(Are you throwing those clothes away? Rather than throw them away, give them to me. I'll wear them.)",
+    "furigana_en": "V dictionary form ＋ くらいなら"
+  },
+  {
+    "id": "44",
+    "kanji": "~(よ)うと(も)・~(よ)うが",
+    "furigana": "Vう・よう形・Aいかろう・Aな/N だろう・であろう ＋ と（も）・が",
+    "example": "1. たとえ地震が起ころうと、このビルは安全なはずだ。(Cho dù có động đất thì tòa nhà này chắc chắn sẽ an toàn.)\n2. 目標までどんなに遠かろうと、僕の夢を捨てないぞ。(Dù mục tiêu có xa đến đâu đi chăng nữa thì cũng sẽ không từ bỏ ước mơ.)",
+    "meaning": "Ý nghĩa: Cho dù như thế thì cũng không liên quan, cũng không ảnh hưởng.\nCách dùng: Vế sau là câu văn thể hiện việc không bị ảnh hưởng bởi điều kiện phía trước. Thường là câu văn thể hiện phán đoán, quyết định của tác giả. Hoặc thường kết hợp với các từ như: たとえ、いかに biết bao, どんなに.",
+    "meaning_en": "Meaning: Even if that is so, it doesn't matter and has no effect.\nUsage: The second clause expresses that something is not affected by the preceding condition. It is usually the writer's judgment or decision. Often used with words like たとえ, いかに (however much), どんなに.",
+    "example_en": "1. たとえ地震が起ころうと、このビルは安全なはずだ。(Even if an earthquake happens, this building should be safe.)\n2. 目標までどんなに遠かろうと、僕の夢を捨てないぞ。(No matter how far away my goal is, I won't give up my dream!)",
+    "furigana_en": "V volitional form・Aい → かろう・Aな/N だろう・であろう ＋ と（も）・が"
+  },
+  {
+    "id": "45",
+    "kanji": "~(よ)うと～まいと・~(よ)うが～まいが",
+    "furigana": "Vう・よう形 ＋ と・が ＋ V辞書形 ＋ まい ＋ と・が / Ⅱ・Ⅲグループ: V辞書形・Vます ＋ まい / する → するまい・すまい",
+    "example": "1. 田中先生は、学生たちが理解しようとするまいと、どんどん難しい話を続けた。(Thầy Tanaka thì không cần biết học sinh có hiểu hay không, tiếp tục đưa ra bài giảng càng ngày càng khó.)\n2. 雨が降ろうが降るまいが、サッカーの練習に休みはない。(Không cần biết trời có mưa hay không nhưng buổi luyện tập bóng đá không nghỉ.)",
+    "meaning": "Ý nghĩa: Dù làm hay không làm thì cũng không liên quan, không ảnh hưởng.\nCách dùng: Sử dụng lặp lại cùng động từ. Vế sau là câu văn thể hiện cho dù điều kiện vế đầu như thế nào đi chăng nữa thì cũng không bị ảnh hưởng. Thường là câu văn thể hiện quyết ý, phán đoán của tác giả.",
+    "meaning_en": "Meaning: Whether one does it or not, it doesn't matter and has no effect.\nUsage: The same verb is repeated. The second clause expresses that, whatever the condition in the first clause, it has no effect. It usually expresses the writer's determination or judgment.",
+    "example_en": "1. 田中先生は、学生たちが理解しようとするまいと、どんどん難しい話を続けた。(Whether the students understood or not, Professor Tanaka kept going on with more and more difficult talk.)\n2. 雨が降ろうが降るまいが、サッカーの練習に休みはない。(Whether it rains or not, there's no break from soccer practice.)",
+    "furigana_en": "V volitional form ＋ と・が ＋ V dictionary form ＋ まい ＋ と・が / Group II・III: V dictionary form・V masu-stem ＋ まい / する → するまい・すまい"
+  },
+  {
+    "id": "46",
+    "kanji": "~であれ・~であろうと",
+    "furigana": "N・疑問詞 ＋ であれ・であろうと",
+    "example": "1. たとえあらしの夜であれ、私は仕事のためなら外出する。(Cho dù nếu là buổi tối giông bão, nếu là công việc thì tôi cũng sẽ ra ngoài.)\n2. どんな権力者であれ、いつかは命の終わりが来る。(Cho dù là người quyền lực đến thế nào đi chăng nữa thì đến một lúc nào đó cái chết cũng sẽ đến.)",
+    "meaning": "Ý nghĩa: Ví dụ như thế đi chăng nữa cũng không liên quan, không ảnh hưởng.\nCách dùng: Vế sau là câu văn thể hiện việc không bị ảnh hưởng bởi điều kiện phía trước. Thường là câu văn thể hiện phán đoán, quyết ý của tác giả. Hoặc thường đi cùng với các từ như たとえ、どんな.",
+    "meaning_en": "Meaning: Even if it were so, it doesn't matter and has no effect.\nUsage: The second clause expresses that something is not affected by the preceding condition. It is usually the writer's judgment or determination. Often used with words like たとえ, どんな.",
+    "example_en": "1. たとえあらしの夜であれ、私は仕事のためなら外出する。(Even if it's a stormy night, I'll go out if it's for work.)\n2. どんな権力者であれ、いつかは命の終わりが来る。(No matter how powerful a person is, the end of their life will come someday.)",
+    "furigana_en": "N・question word ＋ であれ・であろうと"
+  },
+  {
+    "id": "47",
+    "kanji": "~たところで",
+    "furigana": "Vた ＋ ところで",
+    "example": "1. 今さら駆けつけたところで、もう会議は終わっているだろう。(Ngay lúc này dù có lao vào thì chắc là hội nghị cũng kết thúc.)\n2. どんなに説明したところで、私の気持ちは分かってもらえないだろう。(Cho dù có giải thích như thế nào đi chăng nữa thì chắc là em cũng không chịu hiểu cảm giác của tôi.)",
+    "meaning": "Ý nghĩa: Cho dù thử làm・Cho dù trạng thái trở nên thế nào đi nữa thì cũng vô ích, vô nghĩa.\nCách dùng: Vế sau là câu văn thể hiện sự phán đoán mang tính phủ định. Câu văn không thể hiện ý chí, kì vọng của tác giả hoặc sự ảnh hưởng, những sự việc trong quá khứ. Thường đi cùng với các từ như いくら、どんなに、いまさら.",
+    "meaning_en": "Meaning: Even if you try / no matter what state things reach, it is useless and pointless.\nUsage: The second clause expresses a negative judgment. It does not express the writer's will or hopes, nor an influence or events in the past. Often used with words like いくら, どんなに, いまさら.",
+    "example_en": "1. 今さら駆けつけたところで、もう会議は終わっているだろう。(Even if I rush there now, the meeting will probably already be over.)\n2. どんなに説明したところで、私の気持ちは分かってもらえないだろう。(No matter how much I explain, you probably won't understand how I feel.)",
+    "furigana_en": "V ta-form ＋ ところで"
+  },
+  {
+    "id": "48",
+    "kanji": "~ば～で、~なら～で・~たら～たで",
+    "furigana": "Vば・Vたら ＋ Vた ＋ で / Aいければ ＋ Aい ＋ で / Aいかったら ＋ Aいかった ＋ で / Aななら ＋ Aな ＋ で",
+    "example": "1. 家は広い方がいいが、広ければ広いで、掃除が大変だろう。(Nhà rộng thì tốt nhưng nếu mà rộng thì vệ sinh rất vất vả.)\n2. 食材がなかったらなかったで、簡単な料理で済ませましょう。(Nếu không có nguyên liệu nấu ăn thì hãy làm những món đơn giản thôi.)",
+    "meaning": "Ý nghĩa: Cho dù trạng thái có như thế đi chăng nữa thì điều dự tưởng cũng không tốt・cũng không tồi.\nCách dùng: Sử dụng cùng một từ. Vế sau là câu văn có ý nghĩa nêu lên vấn đề như ví dụ ① hoặc không thành vấn đề như ví dụ ②.",
+    "meaning_en": "Meaning: Even if the situation turns out that way, it is not as good as expected / not so bad either.\nUsage: The same word is repeated. The second clause either raises a problem, as in example ①, or says it is not a problem, as in example ②.",
+    "example_en": "1. 家は広い方がいいが、広ければ広いで、掃除が大変だろう。(A big house is nice, but if it's big, cleaning it will be hard work.)\n2. 食材がなかったらなかったで、簡単な料理で済ませましょう。(If there are no ingredients, then so be it – let's make do with a simple dish.)",
+    "furigana_en": "V ba-form・V tara-form ＋ V ta-form ＋ で / Aいければ ＋ Aい ＋ で / Aいかったら ＋ Aいかった ＋ で / Aななら ＋ Aな ＋ で"
+  },
+  {
+    "id": "49",
+    "kanji": "~べく",
+    "furigana": "V辞書形 ＋ べく / する → するべく・すべく",
+    "example": "1. 彼はサッカー選手になるべく、毎日厳しい練習をしている。(Anh ấy thì muốn trở thành cầu thủ bóng đá nên mỗi ngày luyện tập rất khắc nghiệt.)\n2. 新型の機械を購入するべく、社長はいろいろ調べている。(Muốn mua máy móc có kiểu dáng mới nên giám đốc đang nghiên cứu rất nhiều.)\n3. 介護ロボットを開発すべく、私たちは今日も実験を続ける。(Muốn phát triển robot chăm sóc con người nên hôm nay chúng tôi cũng phải tiếp tục thực nghiệm.)",
+    "meaning": "Ý nghĩa: Hành vi, hành động dựa trên suy nghĩ định sẵn, mong muốn.\nCách dùng: Đi kèm với động từ ý chí. Vế sau là câu văn cũng thể hiện hành vi mang tính ý chí. Không dùng với câu văn thể hiện sự yêu cầu, kêu gọi. Cả 2 vế có cùng chủ ngữ.",
+    "meaning_en": "Meaning: An action taken based on a predetermined intention or wish.\nUsage: Used with volitional verbs. The second clause also expresses a volitional action. Not used with sentences expressing requests or appeals. Both clauses have the same subject.",
+    "example_en": "1. 彼はサッカー選手になるべく、毎日厳しい練習をしている。(In order to become a soccer player, he trains hard every day.)\n2. 新型の機械を購入するべく、社長はいろいろ調べている。(With a view to buying a new model of machine, the company president is researching all sorts of things.)\n3. 介護ロボットを開発すべく、私たちは今日も実験を続ける。(In order to develop a care robot, we are continuing our experiments today as well.)",
+    "furigana_en": "V dictionary form ＋ べく / する → するべく・すべく"
+  },
+  {
+    "id": "50",
+    "kanji": "~んがため(に)",
+    "furigana": "Vない ＋ んがため（に） / する → せんがため（に）",
+    "example": "1. 彼女は歌手になりたいという夢を実現させんがため、上京した。(Cô ấy vì muốn biến ước mơ trở thành ca sĩ thành hiện thực nên đã lên Tokyo.)\n2. ライオンがシマウマを食べるのは残酷に見えるが、ライオンは生きんがために、そうするのである。(Nhìn thấy sư tử ăn thịt ngựa vằn thì thật tàn bạo nhưng vì sự sống nên sư tử phải làm như thế.)\n3. 自分の利益を得んがための発言では、人の心を動かせない。(Những lời nói mà vì lợi ích của bản thân sẽ không làm lay động trái tim người khác.)",
+    "meaning": "Ý nghĩa: Hành vi, hành động dựa trên mục tiêu.\nCách dùng: Đi kèm với những từ ngữ thể hiện mục tiêu to lớn, trọng đại. Vế sau là câu văn cũng thể hiện hành vi mang tính ý chí. Cả 2 vế có cùng chủ ngữ. Không dùng với câu văn thể hiện mục tiêu thông thường.",
+    "meaning_en": "Meaning: An action taken for the sake of a goal.\nUsage: Used with words expressing a great, important goal. The second clause also expresses a volitional action. Both clauses have the same subject. Not used for ordinary goals.",
+    "example_en": "1. 彼女は歌手になりたいという夢を実現させんがため、上京した。(She moved to Tokyo in order to realize her dream of becoming a singer.)\n2. ライオンがシマウマを食べるのは残酷に見えるが、ライオンは生きんがために、そうするのである。(A lion eating a zebra looks cruel, but the lion does it in order to survive.)\n3. 自分の利益を得んがための発言では、人の心を動かせない。(Remarks made only to gain profit for oneself cannot move people's hearts.)",
+    "furigana_en": "V nai-form ＋ んがため（に） / する → せんがため（に）"
+  },
+  {
+    "id": "51",
+    "kanji": "~をもって",
+    "furigana": "N ＋ をもって",
+    "example": "1. 本日の採用試験の結果は後日書面をもってご連絡いたします。(Kết quả thi tuyển dụng hôm nay thì chúng tôi sẽ liên lạc bằng thư vào những ngày sau.)\n2. 何をもって人の価値を評価するかは難しい問題だ。(Dựa vào cái gì để đánh giá giá trị con người là vấn đề rất khó khăn.)\n3. 最新の医療技術をもってすれば、人はさらに寿命を延ばせるだろう。(Nếu sử dụng các kĩ thuật trị liệu tiên tiến thì tuổi thọ của con người sẽ được kéo dài hơn nữa.)",
+    "meaning": "Ý nghĩa: Hành vi dựa trên thủ đoạn, cách thức, phương tiện.\nCách dùng: Không sử dụng với những phương pháp, phương tiện cụ thể, thông thường. Ví dụ ③ là cách nói quán dụng ngữ 「～をもってすれば」 thể hiện sự đánh giá cao khả năng, năng lực.",
+    "meaning_en": "Meaning: An action carried out by some means, method or tool.\nUsage: Not used with concrete, everyday methods or tools. Example ③ is the set expression 「～をもってすれば」, which expresses high regard for someone's or something's ability.",
+    "example_en": "1. 本日の採用試験の結果は後日書面をもってご連絡いたします。(We will inform you of the results of today's recruitment exam in writing at a later date.)\n2. 何をもって人の価値を評価するかは難しい問題だ。(By what measure to judge a person's worth is a difficult question.)\n3. 最新の医療技術をもってすれば、人はさらに寿命を延ばせるだろう。(With the latest medical technology, people will probably be able to extend their lifespans even further.)",
+    "furigana_en": "N ＋ をもって"
+  },
+  {
+    "id": "52",
+    "kanji": "~ばこそ",
+    "furigana": "ば形 ＋ こそ",
+    "example": "1. 心身健康であればこそ、大きな仕事に挑戦できるのだ。まずは健康に注意しなさい。(Chính vì có sức khỏe thì mới có thể thách thức với mọi việc lớn. Trước tiên thì hãy chú ý sức khỏe.)\n2. 愛していればこそ、別れるのです。私の気持ち、わかってください。(Chính vì yêu nên mới chia tay. Hãy hiểu cho tâm trạng của anh.)",
+    "meaning": "Ý nghĩa: Chính vì điều đó nên mới trở nên như thế này.\nCách dùng: Dùng để nhấn mạnh lý do. Vế sau thường có 「のだ」.",
+    "meaning_en": "Meaning: It is precisely because of that that things are like this.\nUsage: Used to emphasize a reason. The second clause often contains 「のだ」.",
+    "example_en": "1. 心身健康であればこそ、大きな仕事に挑戦できるのだ。まずは健康に注意しなさい。(It's precisely because you are healthy in body and mind that you can take on big tasks. First of all, take care of your health.)\n2. 愛していればこそ、別れるのです。私の気持ち、わかってください。(It's precisely because I love you that I'm leaving you. Please understand how I feel.)",
+    "furigana_en": "conditional ba-form ＋ こそ"
+  },
+  {
+    "id": "53",
+    "kanji": "~とあって",
+    "furigana": "N・普通形 ＋ とあって",
+    "example": "1. 久しぶりの快晴の連休とあって、行楽地はどこも人でいっぱいだった。(Chính vì ngày nghỉ dài thời tiết đẹp nên những chỗ vui chơi chỗ nào cũng đông người.)\n2. その女優は初めて映画の主役を務めるとあって、とても緊張している様子だ。(Nữ diễn viên đó thì do lần đầu tiên đảm nhận vai chính của bộ phim nên bộ dạng rất căng thẳng.)",
+    "meaning": "Ý nghĩa: Vì trạng thái đặc biệt như thế nên đương nhiên kết quả cũng đặc biệt.\nCách dùng: Thường đi với những từ ngữ thể hiện trạng thái đặc biệt khác với bình thường. Vế phía sau thì từ sự đặc biệt đó nên kết quả đương nhiên cũng đặc biệt. Không sử dụng cho chính bản thân mình.",
+    "meaning_en": "Meaning: Because of such a special situation, the result is naturally special too.\nUsage: Usually used with words expressing a special situation different from normal. The second clause expresses that, because of that special situation, the result is naturally special as well. Not used about oneself.",
+    "example_en": "1. 久しぶりの快晴の連休とあって、行楽地はどこも人でいっぱいだった。(Since it was a long weekend with clear skies for the first time in a while, every holiday spot was packed with people.)\n2. その女優は初めて映画の主役を務めるとあって、とても緊張している様子だ。(Since it's her first time playing the lead role in a film, that actress looks very nervous.)",
+    "furigana_en": "N・plain form ＋ とあって"
+  },
+  {
+    "id": "54",
+    "kanji": "~ではあるまいし",
+    "furigana": "N ＋ ではあるまいし",
+    "example": "1. 子供ではあるまいし、眠かったり空腹だったりするだけでそんなに不機嫌な顔をするものではない。(Bởi vì không phải là trẻ con nên đừng chỉ vì buồn ngủ hay đói bụng mà thể hiện sắc mặt không tốt như thế.)\n2. あなたが悪かったわけではあるまいし、そんなに自分を責めることはないよ。(Bởi vì không phải là lỗi của anh nên đừng có tự trách bản thân mình như thế.)",
+    "meaning": "Ý nghĩa: Nếu là như thế thì có lẽ sự việc như thế này nhưng mà vì không phải như thế nên...\nCách dùng: Vế sau là câu văn thể hiện sắc thái phủ định trạng thái hoặc là câu văn nêu lên phán đoán, chủ trương, lời khuyên của tác giả.",
+    "meaning_en": "Meaning: If it were so, things might be like this, but since it isn't…\nUsage: The second clause expresses a negative attitude toward a situation, or states the writer's judgment, assertion or advice.",
+    "example_en": "1. 子供ではあるまいし、眠かったり空腹だったりするだけでそんなに不機嫌な顔をするものではない。(You're not a child, so you shouldn't make such a sulky face just because you're sleepy or hungry.)\n2. あなたが悪かったわけではあるまいし、そんなに自分を責めることはないよ。(It's not as if it was your fault, so there's no need to blame yourself so much.)",
+    "furigana_en": "N ＋ ではあるまいし"
+  },
+  {
+    "id": "55",
+    "kanji": "~手前",
+    "furigana": "Nの・V辞書形／た形／ている形 ＋ 手前",
+    "example": "1. 5月末までに問題を解決すると約束した手前、どうしても頑張らなければなりません。(Chính vì đã hẹn là giải quyết vấn đề này vào cuối tháng 5 nên bằng mọi giá phải cố gắng hết sức.)\n2. いつも手伝ってもらっている手前、今回はこちらから手伝いを申し出なければ…(Chính vì lúc nào cũng nhận được sự giúp đỡ nên lần này phải để tôi giúp.)",
+    "meaning": "Ý nghĩa: Vì suy nghĩ đến lập trường, hoàn cảnh nhân vật đó nên đã đưa ra đánh giá là không làm như thế, không để mất thể diện của bản thân.\nCách dùng: Dùng khi muốn đề cập đến cảm giác phản kháng, kháng cự lại điều gì đó khi nghĩ đến sự đánh giá không tốt của người khác hoặc của xã hội. Vế sau thường là câu văn thể hiện sự hạn chế trong hành động của tác giả. (～わけにはいかない、～なければならない、～ざるをえない)",
+    "meaning_en": "Meaning: Considering one's position or circumstances in front of that person, one judges that one must not act that way, so as not to lose face.\nUsage: Used to express reluctance or resistance to something when thinking of being judged badly by others or by society. The second clause usually expresses a restriction on the writer's actions (～わけにはいかない, ～なければならない, ～ざるをえない).",
+    "example_en": "1. 5月末までに問題を解決すると約束した手前、どうしても頑張らなければなりません。(Having promised to solve the problem by the end of May, I absolutely have to do my best.)\n2. いつも手伝ってもらっている手前、今回はこちらから手伝いを申し出なければ…(Since they always help me, this time I should offer to help them…)",
+    "furigana_en": "Nの・V dictionary form / ta-form / te-iru form ＋ 手前"
+  },
+  {
+    "id": "56",
+    "kanji": "~ゆえ(に)",
+    "furigana": "N（の）・普通形（Aな な/である・N である） ＋ ゆえ（に）",
+    "example": "1. 慣れないことゆえ、数々の不手際、どうぞお許しください。(Bởi vì chưa quen nên có nhiều cái còn vụng về xin thứ lỗi.)\n2. 理想ばかり申し上げたゆえ、実践が伴わないと思われたかもしれません。(Bởi vì nói toàn những điều lý tưởng nên có lẽ đã bị cho rằng không đi kèm với thực tiễn.)",
+    "meaning": "Ý nghĩa: Vì.\nCách dùng: Dùng trong trường hợp trang trọng chính thức hoặc thư từ.",
+    "meaning_en": "Meaning: Because.\nUsage: Used in formal, official situations or in letters.",
+    "example_en": "1. 慣れないことゆえ、数々の不手際、どうぞお許しください。(As this is something I'm not used to, please forgive my many blunders.)\n2. 理想ばかり申し上げたゆえ、実践が伴わないと思われたかもしれません。(Because I spoke only of ideals, you may have thought that I can't back them up in practice.)",
+    "furigana_en": "N（の）・plain form (Aな: な/である, N: である) ＋ ゆえ（に）"
+  },
+  {
+    "id": "57",
+    "kanji": "~にかたくない(難くない)",
+    "furigana": "N（動作性名詞）・V辞書形 ＋ にかたくない",
+    "example": "1. でき上がった作品を見れば、彼のこれまでの努力は想像にかたくない。(Nếu nhìn vào tác phẩm đã hoàn thành thì dễ dàng suy đoán được rằng sự nỗ lực của anh đã đến mức như thế này.)\n2. 愛する人を失った彼女の悲しみは察するにかたくない。(Không khó để cảm nhận được sự đau khổ của cô gái mà mất đi người mình yêu.)",
+    "meaning": "Ý nghĩa: Khi xem xét tình trạng đó thì cho dù không nhìn vào thực tế cũng có thể đánh giá là việc thực hiện không khó, có thể làm được.\nCách dùng: Đi kèm với một số từ có giới hạn, thể hiện cảm nhận của trái tim như tưởng tượng, cảm giác, lý giải, ...",
+    "meaning_en": "Meaning: Considering the situation, even without seeing the reality, one can judge that it is not hard to do – it can easily be done.\nUsage: Used with a limited number of words expressing feelings of the heart, such as imagining, sensing, understanding, etc.",
+    "example_en": "1. でき上がった作品を見れば、彼のこれまでの努力は想像にかたくない。(Looking at the finished work, it is not hard to imagine the effort he has put in so far.)\n2. 愛する人を失った彼女の悲しみは察するにかたくない。(It is not hard to imagine the sorrow of the woman who lost the person she loved.)",
+    "furigana_en": "N (action noun)・V dictionary form ＋ にかたくない"
+  },
+  {
+    "id": "58",
+    "kanji": "~に～ない・~(よ)うにも～ない",
+    "furigana": "V辞書形 ＋ に ＋ V可能形のない形 / Vう・よう形 ＋ にも ＋ V可能形のない形",
+    "example": "1. 野菜をたくさんもらったが、食べきれない。捨てるに捨てられず困っている。(Đã nhận được rất nhiều rau nhưng không thể ăn hết. Vứt thì không thể vứt nên rất khó xử.)\n2. 連絡先が分からなくて、連絡しようにも連絡できなかった。(Vì không biết địa chỉ liên lạc nên muốn liên lạc cũng không thể liên lạc được.)",
+    "meaning": "Ý nghĩa: Muốn làm nhưng vì sự tình gì đó nên không làm được.\nCách dùng: Trước và sau dùng cùng động từ. Động từ phía sau chia thể khả năng. 「～に～ない」 thì thường thể hiện sự tình mang tính tâm lý, 「（よ）うにも～ない」 thì thường thể hiện sự tình mang tính sự vật, sự việc.",
+    "meaning_en": "Meaning: One wants to do something but cannot because of some circumstance.\nUsage: The same verb is used before and after; the second verb is in the potential form. 「～に～ない」 usually expresses psychological circumstances, while 「（よ）うにも～ない」 usually expresses physical or practical circumstances.",
+    "example_en": "1. 野菜をたくさんもらったが、食べきれない。捨てるに捨てられず困っている。(I was given lots of vegetables, but I can't eat them all. I can't bring myself to throw them away, so I'm at a loss.)\n2. 連絡先が分からなくて、連絡しようにも連絡できなかった。(I didn't know their contact details, so even though I wanted to get in touch, I couldn't.)",
+    "furigana_en": "V dictionary form ＋ に ＋ negative potential form of V / V volitional form ＋ にも ＋ negative potential form of V"
+  },
+  {
+    "id": "59",
+    "kanji": "~て(は)いられない",
+    "furigana": "Vて ＋ はいられない",
+    "example": "1. やると決めたら、のんびりしてはいられない。今すぐ準備を始めよう。(Nếu đã quyết định làm rồi thì không thể thong dong như thế. Bây giờ phải ngay lập tức bắt đầu chuẩn bị thôi.)\n2. あれだけひどいことを言われて、私も黙っていられなかった。(Chỉ có vậy thôi mà bị mắng té tát như thế thì tôi cũng không thể im lặng được.)",
+    "meaning": "Ý nghĩa: Vì không có dư dả thời gian, tâm trí nên cứ trạng thái như thế thì sự việc sẽ không thực hiện được.\nCách dùng: Thể hiện tâm trạng phải có những hành động tiếp theo ngay lập tức. Chủ ngữ thường là ngôi thứ nhất (chính người nói).",
+    "meaning_en": "Meaning: Because there is no spare time or peace of mind, one cannot stay in that state.\nUsage: Expresses the feeling that one must take the next action immediately. The subject is usually the first person (the speaker).",
+    "example_en": "1. やると決めたら、のんびりしてはいられない。今すぐ準備を始めよう。(Once I've decided to do it, I can't just take it easy. Let's start preparing right now.)\n2. あれだけひどいことを言われて、私も黙っていられなかった。(After being told such horrible things, even I couldn't stay silent.)",
+    "furigana_en": "V te-form ＋ はいられない"
+  },
+  {
+    "id": "60",
+    "kanji": "~べくもない",
+    "furigana": "V辞書形 ＋ べくもない / する → するべくもない・すべくもない",
+    "example": "1. その絵が偽物であることなど、素人の私は知るべくもなかった。(Việc bức tranh đó là đồ giả thì người nghiệp dư như tôi không thể biết được.)\n2. 状況から見て、この男が犯人であることは否定すべくもない事実であろう。(Nhìn vào tình trạng thì sự thật không thể phủ nhận người đàn ông đó chính là thủ phạm.)",
+    "meaning": "Ý nghĩa: Với tình trạng như thế thì đương nhiên không thể làm được.\nCách dùng: Thường đi kèm với những động từ thể hiện sự suy nghĩ, phán đoán, hiểu biết, ...",
+    "meaning_en": "Meaning: In such a situation, it naturally cannot be done.\nUsage: Usually used with verbs expressing thinking, judging, knowing, etc.",
+    "example_en": "1. その絵が偽物であることなど、素人の私は知るべくもなかった。(As an amateur, I had no way of knowing that the painting was a fake.)\n2. 状況から見て、この男が犯人であることは否定すべくもない事実であろう。(Judging from the situation, it is probably an undeniable fact that this man is the culprit.)",
+    "furigana_en": "V dictionary form ＋ べくもない / する → するべくもない・すべくもない"
+  },
+  {
+    "id": "61",
+    "kanji": "~べからず・~べからざる",
+    "furigana": "V辞書形 ＋ べからず / V辞書形 ＋ べからざる ＋ N",
+    "example": "1. 「工事現場の張り紙」危険。立ち入るべからず。(「Trên tờ giấy dán ở công trường đang thi công」Nguy hiểm. Cấm vào.)\n2. 経営者にとって決断力は欠くべからざるものである。(Sự quyết đoán thì không thể thiếu đối với người kinh doanh.)",
+    "meaning": "Ý nghĩa: Không được làm, cấm.\nCách dùng: ～べからず: thông báo, biển báo. ～べからざる: văn nói cứng.",
+    "meaning_en": "Meaning: Must not do; prohibited.\nUsage: ～べからず: used in notices and signs. ～べからざる: stiff, formal language.",
+    "example_en": "1. 「工事現場の張り紙」危険。立ち入るべからず。(「Notice at a construction site」 Danger. Keep out.)\n2. 経営者にとって決断力は欠くべからざるものである。(For a business manager, decisiveness is indispensable.)",
+    "furigana_en": "V dictionary form ＋ べからず / V dictionary form ＋ べからざる ＋ N"
+  },
+  {
+    "id": "62",
+    "kanji": "~まじき",
+    "furigana": "V辞書形 ＋ まじき ＋ N",
+    "example": "1. その大臣は政治家にあるまじき発言で、辞任に追い込まれた。(Vị bộ trưởng đó với những phát ngôn không thể có đối với các nhà chính trị đã bị ép buộc từ chức.)\n2. これは、子を持つ親として許すまじき犯罪である。(Đây là hành vi phạm tội không thể tha thứ được đối với những người cha mẹ đã có con cái.)",
+    "meaning": "Ý nghĩa: Từ lập trường, hoàn cảnh đó thì suy nghĩ về mặt đạo đức không được phép làm hành động gì đó.\nCách dùng: Vế sau phải là danh từ.",
+    "meaning_en": "Meaning: Given that position or circumstance, it is morally unacceptable to do something.\nUsage: Must be followed by a noun.",
+    "example_en": "1. その大臣は政治家にあるまじき発言で、辞任に追い込まれた。(That minister was forced to resign over remarks unbecoming of a politician.)\n2. これは、子を持つ親として許すまじき犯罪である。(As a parent with children, this is an unforgivable crime.)",
+    "furigana_en": "V dictionary form ＋ まじき ＋ N"
+  },
+  {
+    "id": "63",
+    "kanji": "~ときたら",
+    "furigana": "N ＋ ときたら",
+    "example": "1. 最近の若い人ときたら、言葉の使い方を知らない。(Nếu mà nhắc đến những người trẻ tuổi dạo gần đây thì không biết cách sử dụng từ ngữ.)\n2. うちの父ときたら、何でも母にやってもらっていて、だらしない。(Nếu mà nhắc đến bố thì cái gì mẹ cũng làm cho, thật là người không biết lo.)",
+    "meaning": "Ý nghĩa: Không tốt.\nCách dùng: Thường dùng để nói lên sự bất mãn của bản thân đối với chủ đề hoặc đối với người xung quanh mình. Vế phía sau thường là câu văn thể hiện những chỉ trích, bất mãn. Không dùng với những câu văn thể hiện sự tác động hoặc ý hướng, kì vọng của tác giả.",
+    "meaning_en": "Meaning: (Talking about something) not good.\nUsage: Usually used to voice one's dissatisfaction with a topic or with people close to oneself. The second clause usually expresses criticism or dissatisfaction. Not used with sentences that try to influence others or express the writer's intention or hopes.",
+    "example_en": "1. 最近の若い人ときたら、言葉の使い方を知らない。(Young people these days – they don't know how to use language.)\n2. うちの父ときたら、何でも母にやってもらっていて、だらしない。(As for my father, he has my mother do everything for him – he's hopeless.)",
+    "furigana_en": "N ＋ ときたら"
+  },
+  {
+    "id": "64",
+    "kanji": "~ともなると・~ともなれば",
+    "furigana": "N ＋ ともなると・ともなれば",
+    "example": "1. 子供も小さいときは素直だが、中学生ともなると、親の言うことを聞かなくなる。(Trẻ em thì khi còn nhỏ cũng ngoan ngoãn nhưng khi lên trung học thì trở nên không nghe lời bố mẹ.)\n2. 人間50歳ともなれば、親の介護や自分の老後のことを考え始める。(Con người khi mà đến 50 tuổi thì bắt đầu nghĩ đến việc chăm sóc cho bố mẹ hoặc nghĩ về bản thân lúc về già.)",
+    "meaning": "Ý nghĩa: Nếu mà mức độ, lập trường trở nên cao như thế thì trạng thái sẽ trở nên như thế này.\nCách dùng: Đi kèm với những từ thể hiện giai đoạn tiến triển (中学生、部長) hoặc thể hiện trường hợp đặc biệt (祭り、正月). Chủ ngữ thường đi kèm với 「も」 để thể hiện cảm giác thay đổi như ví dụ ①. Vế sau thể hiện khi đạt đến một giai đoạn nhất định thì trạng thái đương nhiên sẽ trở nên như thế. Không dùng với những câu văn thể hiện sự tác động hoặc ý hướng, kì vọng của tác giả.",
+    "meaning_en": "Meaning: When the level or position becomes that high, the situation becomes like this.\nUsage: Used with words expressing a stage of progress (中学生, 部長) or a special occasion (祭り, 正月). The subject is often followed by 「も」 to convey a sense of change, as in example ①. The second clause expresses that once a certain stage is reached, the situation naturally becomes so. Not used with sentences that try to influence others or express the writer's intention or hopes.",
+    "example_en": "1. 子供も小さいときは素直だが、中学生ともなると、親の言うことを聞かなくなる。(Children are obedient when they're small, but once they reach junior high school, they stop listening to their parents.)\n2. 人間50歳ともなれば、親の介護や自分の老後のことを考え始める。(Once people reach 50, they start thinking about caring for their parents and about their own old age.)",
+    "furigana_en": "N ＋ ともなると・ともなれば"
+  },
+  {
+    "id": "65",
+    "kanji": "~ともあろう",
+    "furigana": "N ＋ ともあろう ＋ N",
+    "example": "1. 国会議員ともあろう人が、差別的な発言をするなんて信じられない。(Người với cương vị nghị viên quốc hội nhưng mà lại phát ngôn mang tính phân biệt đối xử, thật là không thể tin được.)\n2. 学会の会長ともあろう人は、最近の研究テーマについてしっかり把握しておくべきだ。(Người với cương vị hội trưởng hội nghiên cứu thì cũng nên hiểu rõ những đề tài nghiên cứu gần đây.)",
+    "meaning": "Ý nghĩa: Có năng lực tuyệt vời hoặc mang trọng trách vậy mà có những hành động không phù hợp như thế.\nCách dùng: Thể hiện sự bất mãn hoặc ngạc nhiên trước hành động không nên có, không phù hợp với lẽ thường của người khác. Hoặc nói ra suy nghĩ của tác giả mong muốn người đó có những hành động sao cho phù hợp với địa vị của người đó. Đi kèm với những danh từ thể hiện người mà đang được đánh giá cao.",
+    "meaning_en": "Meaning: Someone with outstanding ability or a heavy responsibility, and yet they act in such an inappropriate way.\nUsage: Expresses dissatisfaction or surprise at someone's behavior that should not happen and goes against common sense. It can also express the writer's wish that the person act in a way befitting their position. Used with nouns referring to people who are highly regarded.",
+    "example_en": "1. 国会議員ともあろう人が、差別的な発言をするなんて信じられない。(It is unbelievable that someone who is a member of the Diet, of all people, would make discriminatory remarks.)\n2. 学会の会長ともあろう人は、最近の研究テーマについてしっかり把握しておくべきだ。(Someone in the position of president of an academic society ought to have a firm grasp of recent research topics.)",
+    "furigana_en": "N ＋ ともあろう ＋ N"
+  },
+  {
+    "id": "66",
+    "kanji": "~たるもの(は)",
+    "furigana": "N ＋ たるもの",
+    "example": "1. 経営者たるものは、一般的な法律や年金制度について知っておかなければならない。(Với vai trò là người kinh doanh thì phải nắm được chế độ bảo hiểm xã hội và pháp luật cơ bản.)\n2. 社会人たるもの、あいさつや時間を守ることなど、できて当然だろう。(Là người trong xã hội thì việc biết chào hỏi hoặc giữ đúng giờ chẳng phải là điều đương nhiên hay sao.)",
+    "meaning": "Ý nghĩa: Ở địa vị ưu tú hoặc ở địa vị mang trọng trách như thế thì việc làm đó là phù hợp.\nCách dùng: Đi kèm với những từ thể hiện địa vị ưu tú hoặc ở địa vị mang trọng trách lớn. Vế sau là câu văn thể hiện tư thế, phong thái phù hợp với địa vị của người đó.",
+    "meaning_en": "Meaning: For someone in such an elite or responsible position, that is the proper way to act.\nUsage: Used with words expressing an elite position or a position of great responsibility. The second clause describes the attitude or bearing befitting that person's position.",
+    "example_en": "1. 経営者たるものは、一般的な法律や年金制度について知っておかなければならない。(Anyone who runs a business must know about general laws and the pension system.)\n2. 社会人たるもの、あいさつや時間を守ることなど、できて当然だろう。(As a working adult, being able to greet people properly and be on time should go without saying.)",
+    "furigana_en": "N ＋ たるもの"
+  },
+  {
+    "id": "67",
+    "kanji": "~なりに",
+    "furigana": "N・普通形（Aな bỏ だ）＋ なりに",
+    "example": "1. あの子も子供なりに親のことを心配して気を遣っているのだ。(Đứa bé đó thì lo lắng cho bố mẹ nó theo cách của một đứa trẻ.)\n2. 少し傷があっても、この作家の作った皿ならそれなりの価値は十分ある。(Mặc dù có trầy xước một chút nhưng nếu là cái đĩa mà tác giả đó làm thì vẫn có đủ giá trị tương ứng.)",
+    "meaning": "Ý nghĩa: Làm hết sức mình trong khoảng giới hạn.\nCách dùng: Đi kèm với những từ ngữ thể hiện việc tác giả cảm nhận mức độ đó không cao lắm. Vế sau là câu văn có ý nghĩa thể hiện hành động, thái độ ứng với trạng thái đó. Ví dụ ②「それなり」thường được sử dụng.",
+    "meaning_en": "Meaning: Doing one's best within certain limits; in one's own way.\nUsage: Used with words showing that the writer feels the level is not very high. The second clause expresses an action or attitude appropriate to that state. 「それなり」 as in example ② is commonly used.",
+    "example_en": "1. あの子も子供なりに親のことを心配して気を遣っているのだ。(That child, too, worries about his parents and is considerate of them in his own childlike way.)\n2. 少し傷があっても、この作家の作った皿ならそれなりの価値は十分ある。(Even with a few scratches, a plate made by this artist still has plenty of value in its own right.)",
+    "furigana_en": "N・plain form (Aな drop だ) ＋ なりに"
+  },
+  {
+    "id": "68",
+    "kanji": "~にひきかえ",
+    "furigana": "N ＋ にひきかえ / 普通形（Aなだ→な/である・Nだ→な/である）＋ の ＋ にひきかえ",
+    "example": "1. 大変な時代の中でも一生懸命に生きているその主人公に引きかえ、今の私は何とだらしないのだろう。(Mặc dù trong thời kì khó khăn thì so với nhân vật chính cố gắng để sống thì có vẻ như tôi bây giờ lại sống bất cần thứ gì.)\n2. 姉がきれい好きなのにひきかえ、妹はいつも散らかしている。困ったものだ。(So với người chị luôn gọn gàng sạch sẽ người em thì lúc nào cũng bừa bãi. Thật là đau đầu.)",
+    "meaning": "Ý nghĩa: Đó là sự khác biệt lớn, điều đó thì tương phản với. Dùng để đánh giá một việc là tốt hay xấu.\nCách dùng: Không chỉ là so sánh với một sự thật đơn thuần mà còn là thể hiện sự so sánh giữa 2 người bằng sự đánh giá mang tính chủ quan là tốt hay xấu. Không sử dụng để so sánh những việc được phỏng đoán.",
+    "meaning_en": "Meaning: There is a big difference; this is in contrast to that. Used to judge one thing as good or bad.\nUsage: Not just a comparison of plain facts, but a comparison of two people with a subjective judgment of good or bad. Not used to compare things that are only conjectured.",
+    "example_en": "1. 大変な時代の中でも一生懸命に生きているその主人公に引きかえ、今の私は何とだらしないのだろう。(In contrast to that protagonist, who lives with all his might even in hard times, how sloppy I am now.)\n2. 姉がきれい好きなのにひきかえ、妹はいつも散らかしている。困ったものだ。(Unlike the older sister, who loves tidiness, the younger sister always makes a mess. It's a real headache.)",
+    "furigana_en": "N ＋ にひきかえ / plain form (Aなだ→な/である・Nだ→な/である) ＋ の ＋ にひきかえ"
+  },
+  {
+    "id": "69",
+    "kanji": "~にもまして",
+    "furigana": "N・từ hỏi ＋ にもまして",
+    "example": "1. 去年は猛暑で連日気温が33度を超えたが、今年は去年にもまして暑さが厳しい。(Năm ngoái nóng khắc nghiệt, nhiệt độ vượt qua 33 độ trong mấy ngày liên tục nhưng mà cái nóng năm nay còn khắc nghiệt hơn cả năm ngoái.)\n2. 結婚式の日の彼女は、いつにもまして美しかった。(Cô ấy vào ngày cưới thì đẹp hơn bao giờ hết.)",
+    "meaning": "Ý nghĩa: So với những việc thông thường・so với những việc trước đây thì những việc khác・những việc bây giờ có mức độ cao hơn.\nCách dùng: Đi kèm với những từ thể hiện những việc thông thường, những việc trong quá khứ. Cũng có những ví dụ thể hiện cấp cao nhất khi đi kèm với từ hỏi như ví dụ ②. Vế sau không dùng với thể phủ định.",
+    "meaning_en": "Meaning: Compared with the usual・with the past, something else・the present is of a higher degree.\nUsage: Used with words expressing usual things or things in the past. With a question word, as in example ②, it can express the highest degree. The second clause is not used in the negative.",
+    "example_en": "1. 去年は猛暑で連日気温が33度を超えたが、今年は去年にもまして暑さが厳しい。(Last year there was a heat wave and the temperature went over 33 degrees day after day, but this year the heat is even more severe than last year.)\n2. 結婚式の日の彼女は、いつにもまして美しかった。(On her wedding day she was more beautiful than ever.)",
+    "furigana_en": "N・question word ＋ にもまして"
+  },
+  {
+    "id": "70",
+    "kanji": "~ないまでも",
+    "furigana": "Vない形 ＋ までも",
+    "example": "1. プロにはなれないまでも、演技はずっと続けていくつもりだ。(Cho dù không thể trở thành chuyên nghiệp nhưng tôi dự định sẽ tiếp tục mãi trình diễn.)\n2. 明日はハイキングだ。快晴とはいかないまでも、雨は降らないでほしい。(Ngày mai sẽ đi leo núi. Thời tiết cho dù không đẹp thì cũng mong rằng trời đừng mưa.)",
+    "meaning": "Ý nghĩa: Tuy chưa đạt đến mức độ như thế nhưng cũng ở trạng thái thấp hơn một chút thôi.\nCách dùng: Đi kèm với những từ ngữ thể hiện trạng thái cực đoan hoặc trạng thái quá lý tưởng. Vế sau là câu văn thể hiện mức độ thấp hơn một chút so với điểm đạt được cuối cùng・mức độ 100%. Khi sử dụng 「～とはいかないまでも・とは言わないまでも」thì kết hợp với danh từ như ví dụ ②.",
+    "meaning_en": "Meaning: Even if it does not reach that level, it is at a state just slightly below it.\nUsage: Used with words expressing an extreme or overly ideal state. The second clause expresses a level slightly lower than the ultimate goal・100%. When using 「～とはいかないまでも・とは言わないまでも」, it is combined with a noun as in example ②.",
+    "example_en": "1. プロにはなれないまでも、演技はずっと続けていくつもりだ。(Even if I can't become a professional, I intend to keep on acting.)\n2. 明日はハイキングだ。快晴とはいかないまでも、雨は降らないでほしい。(Tomorrow we're going hiking. It may not be perfectly clear, but I hope at least it won't rain.)",
+    "furigana_en": "V nai-form ＋ までも"
+  },
+  {
+    "id": "71",
+    "kanji": "~に至って・~に至っても",
+    "furigana": "N・V辞書形 ＋ に至って・に至っても",
+    "example": "1. 死者が出るに至って、国は初めて病気の感染拡大の深刻さに気が付いたのだ。(Cho đến khi có người chết thì quốc gia mới bắt đầu nhận ra sự nghiêm trọng của sự bùng phát lây nhiễm của căn bệnh.)\n2. ひどい症状が出るに至っても、彼は病院へ行こうとしなかった。(Ngay cả đến mức bệnh tình trầm trọng thì anh ấy vẫn không đi đến bệnh viện.)",
+    "meaning": "Ý nghĩa: Sự việc tiến triển cuối cùng thì cũng đạt được・không đạt được trạng thái nào đó.\nCách dùng: Đi kèm với những từ ngữ thể hiện trạng thái thông thường sẽ không thể nghĩ đến mức độ đó. Sau 「～に至って」thể hiện sự tình với sự tiến triển đó thì sẽ trở nên như thế nào, sau 「～に至っても」thể hiện sự tình cho dù với sự tiến triển đó thì cũng sẽ không trở nên như thế nào.",
+    "meaning_en": "Meaning: Things progress and finally reach・still do not reach a certain state.\nUsage: Used with words expressing a state whose degree one would not normally imagine. After 「～に至って」 comes what happens once things have progressed that far; after 「～に至っても」 comes what still does not happen even though things have progressed that far.",
+    "example_en": "1. 死者が出るに至って、国は初めて病気の感染拡大の深刻さに気が付いたのだ。(Only when people started dying did the government finally realize how serious the spread of the disease was.)\n2. ひどい症状が出るに至っても、彼は病院へ行こうとしなかった。(Even when severe symptoms appeared, he would not go to the hospital.)",
+    "furigana_en": "N・V dictionary form ＋ に至って・に至っても"
+  },
+  {
+    "id": "72",
+    "kanji": "~に至っては",
+    "furigana": "N ＋ に至っては",
+    "example": "1. デパートの閉店が相次いでいる。Aデパートに至ってはすぐに三つの支店が閉店した。(Các trung tâm thương mại liên tiếp đóng cửa. Ví dụ như đến trung tâm thương mại A thì ngay sau lập tức 3 chi nhánh đã đóng cửa.)\n2. 毎年この地方は洪水の被害を受ける。長崎県に至っては今年もう３回目だ。(Mỗi năm, các tỉnh này đều phải chịu thiệt hại do lũ lụt. Ví dụ như 長崎県 thì năm nay cũng đã bị lần thứ 3.)",
+    "meaning": "Ý nghĩa: Ví dụ cực đoan như thế này thì có trạng thái đó.\nCách dùng: Thể hiện sự đánh giá khủng khiếp, ngạc nhiên, sốc của toàn bộ vấn đề. Đi kèm với những từ ngữ có mức độ cực đoan. Phía sau là câu văn nói lên ví dụ đó ở trạng thái như thế nào đó.",
+    "meaning_en": "Meaning: Taking such an extreme example, it is in that state.\nUsage: Expresses a judgment of the whole matter as terrible, surprising or shocking. Used with words of an extreme degree. The following clause tells what state that example is in.",
+    "example_en": "1. デパートの閉店が相次いでいる。Aデパートに至ってはすぐに三つの支店が閉店した。(Department stores are closing one after another. As for Department Store A, three of its branches closed right away.)\n2. 毎年この地方は洪水の被害を受ける。長崎県に至っては今年もう３回目だ。(Every year this region suffers flood damage. Nagasaki Prefecture has already been hit for the third time this year.)",
+    "furigana_en": "N ＋ に至っては"
+  },
+  {
+    "id": "73",
+    "kanji": "~始末だ",
+    "furigana": "V辞書形 ＋ 始末だ",
+    "example": "1. おいは遊んでばかりいてまじめに働きもせず、とうとう会社を辞めてしまう始末だ。(Cháu trai thì suốt ngày đi chơi, không tập trung làm việc, cuối cùng đã nghỉ việc công ty.)\n2. 田中さんはお酒を飲んで大きな声でしゃべり続けた後で、ついに泣き出す始末だった。(Anh 田中 thì sau khi liên tục uống rượu, nói chuyện lớn tiếng cuối cùng đã bật khóc.)",
+    "meaning": "Ý nghĩa: Trải qua trạng thái xấu, cuối cùng kết cục xấu cũng tới.\nCách dùng: Kết hợp với câu thể hiện kết cục xấu. Thông thường dùng để giải thích việc trạng thái không tốt từ trước cứ tiếp tục kéo dài. Hoặc kết hợp với những từ nhấn mạnh kết cục (ついに、とうとう、～まで).",
+    "meaning_en": "Meaning: After going through a bad state, a bad outcome finally comes.\nUsage: Combined with sentences expressing a bad outcome. Usually used to explain that a bad state has continued from before. Also combined with words emphasizing the outcome (ついに, とうとう, ～まで).",
+    "example_en": "1. おいは遊んでばかりいてまじめに働きもせず、とうとう会社を辞めてしまう始末だ。(My nephew does nothing but play and never works seriously, and in the end he has gone and quit his company.)\n2. 田中さんはお酒を飲んで大きな声でしゃべり続けた後で、ついに泣き出す始末だった。(Mr. Tanaka drank and kept talking loudly, and in the end he even burst into tears.)",
+    "furigana_en": "V dictionary form ＋ 始末だ"
+  },
+  {
+    "id": "74",
+    "kanji": "~っぱなしだ",
+    "furigana": "Vます(bỏ ます) ＋ っぱなしだ",
+    "example": "1. 昨日は電気をつけっぱなしで寝てしまった。(Hôm qua đã để nguyên đèn mà đi ngủ.)\n2. 友達に半年も本を借りっぱなしになっている。(Tôi đã mượn cuốn sách của bạn tôi nửa năm rồi mà vẫn chưa trả.)",
+    "meaning": "Ý nghĩa: Trạng thái cứ tiếp tục, không phù hợp với bình thường.\nCách dùng: Chủ yếu thể hiện trạng thái không tốt. Thường thể hiện sự khó khăn hay bất mãn.",
+    "meaning_en": "Meaning: A state that is not normal just keeps going on (left as it is).\nUsage: Mainly expresses a bad state. Often expresses trouble or dissatisfaction.",
+    "example_en": "1. 昨日は電気をつけっぱなしで寝てしまった。(Yesterday I fell asleep with the lights left on.)\n2. 友達に半年も本を借りっぱなしになっている。(I borrowed a book from a friend half a year ago and still haven't returned it.)",
+    "furigana_en": "V masu-stem ＋ っぱなしだ"
+  },
+  {
+    "id": "75",
+    "kanji": "~たりとも…ない",
+    "furigana": "1 ＋ từ chỉ đơn vị ＋ たりとも…ない",
+    "example": "1. あなたのことは１日たりとも忘れたことはありません。(Những chuyện của bạn thì 1 ngày tôi cũng không quên.)\n2. 何人たりともこの神聖な場所に立ち入ることは許されていない。(Dù bất cứ ai cũng không được phép đi vào khu vực linh thiêng này.)",
+    "meaning": "Ý nghĩa: 1 cũng không có, hoàn toàn không có.\nCách dùng: Đưa ra ví dụ đơn vị nhỏ nhất để cường điệu rằng hoàn toàn không có. Thường kết hợp với đơn vị nhỏ nhất 「1」, nhưng không kết hợp với những đơn vị lớn như năm, tấn. Cách nói thường sử dụng như ví dụ ②「何人たりとも」.",
+    "meaning_en": "Meaning: Not even one; none at all.\nUsage: Gives the smallest unit as an example to emphasize that there is none at all. Usually combined with the smallest unit 「1」, but not with large units such as years or tons. 「何人たりとも」 as in example ② is a common expression.",
+    "example_en": "1. あなたのことは１日たりとも忘れたことはありません。(I have never forgotten you, not even for a single day.)\n2. 何人たりともこの神聖な場所に立ち入ることは許されていない。(No one whatsoever is permitted to enter this sacred place.)",
+    "furigana_en": "1 ＋ counter ＋ たりとも…ない"
+  },
+  {
+    "id": "76",
+    "kanji": "~すら",
+    "furigana": "N（trợ từ）＋ すら",
+    "example": "1. 彼のうそには、怒りだけではなく悲しみすら覚えた。(Đối với lời nói dối của anh ấy thì không chỉ nổi giận mà còn cảm thấy đau khổ.)\n2. これは専門家ですら直すのが難しい故障だ。素人の私には手がつけられない。(Cái này là hư hỏng mà thậm chí chuyên gia thì việc sửa cũng rất khó khăn. Người nghiệp dư như tôi thì không thể nhúng tay vào.)",
+    "meaning": "Ý nghĩa: Những ví dụ cực đoan mà còn như thế thì những cái khác đương nhiên cũng giống như thế.\nCách dùng: Có cách sử dụng kiểu 「ですら」như ví dụ ②.",
+    "meaning_en": "Meaning: If even an extreme example is like that, then of course everything else is the same.\nUsage: Can also be used in the form 「ですら」 as in example ②.",
+    "example_en": "1. 彼のうそには、怒りだけではなく悲しみすら覚えた。(His lies made me not only angry but even sad.)\n2. これは専門家ですら直すのが難しい故障だ。素人の私には手がつけられない。(This is a breakdown that even an expert would find hard to fix. An amateur like me can't even touch it.)",
+    "furigana_en": "N (particle) ＋ すら"
+  },
+  {
+    "id": "77",
+    "kanji": "~だに",
+    "furigana": "N（trợ từ）・V辞書形 ＋ だに",
+    "example": "1. 病気が広まって１００万人もの人が死ぬなど、想像するだに恐ろしい。(Căn bệnh lan rộng, có 1 triệu người chết. Thậm chí mới chỉ tưởng tượng thôi cũng đã rất sợ rồi.)\n2. まさか私が歌手としてステージに立つなんて、夢にだに思わなかった。(Tôi đứng trên sân khấu với vai trò là ca sĩ, thậm chí trong mơ tôi cũng không nghĩ đến.)",
+    "meaning": "Ý nghĩa: Bởi vì mới chỉ là trạng thái như thế thôi chứ thực tế rất là cực đoan.\nCách dùng: Đi kèm với một số từ giới hạn như 想像する、考える、聞く,...",
+    "meaning_en": "Meaning: Even just that much (merely imagining, hearing, etc.) is extreme, let alone the reality.\nUsage: Used with a limited number of words such as 想像する, 考える, 聞く, etc.",
+    "example_en": "1. 病気が広まって１００万人もの人が死ぬなど、想像するだに恐ろしい。(A disease spreading and as many as a million people dying — it is frightening even to imagine.)\n2. まさか私が歌手としてステージに立つなんて、夢にだに思わなかった。(Me standing on stage as a singer — I never even dreamed of it.)",
+    "furigana_en": "N (particle)・V dictionary form ＋ だに"
+  },
+  {
+    "id": "78",
+    "kanji": "~にして",
+    "furigana": "N ＋ にして",
+    "example": "1. 結婚してすぐに子供が欲しかったが、８年目にしてようやく授かった。(Sau khi kết hôn đã muốn có con liền nhưng phải đến năm thứ 8 thì cuối cùng mới được ban cho.)\n2. プロの職人にして失敗をするのだ。君がうまくいかなくてもしょうがないだろう。(Cho đến người chuyên nghiệp còn thất bại. Cậu không làm tốt được thì cũng đúng thôi.)",
+    "meaning": "Ý nghĩa: Phù hợp・không phù hợp với điều kiện đặc biệt, giai đoạn cuối.\nCách dùng: Đi kèm với những từ ngữ thể hiện sự việc đặc biệt hoặc đạt đến giai đoạn cuối. Vế sau là câu văn thể hiện ý nghĩa hợp・không phù hợp.",
+    "meaning_en": "Meaning: Fitting・not fitting for a special condition or a final stage.\nUsage: Used with words expressing something special or reaching a final stage. The second clause expresses that something is fitting・not fitting.",
+    "example_en": "1. 結婚してすぐに子供が欲しかったが、８年目にしてようやく授かった。(We wanted a child right after getting married, but it was only in our eighth year that we were finally blessed with one.)\n2. プロの職人にして失敗をするのだ。君がうまくいかなくてもしょうがないだろう。(Even a professional craftsman makes mistakes. It can't be helped if it doesn't go well for you.)",
+    "furigana_en": "N ＋ にして"
+  },
+  {
+    "id": "79",
+    "kanji": "~あっての",
+    "furigana": "N ＋ あっての ＋ N",
+    "example": "1. 結婚は、相手あってのことだから、相手がいなければどうしようもない。(Việc kết hôn cũng nhờ có đối phương, nếu mà không có đối phương thì không thể làm được gì cả.)\n2. 海あっての漁業なのだから、海を汚してはいけない。(Vì nghề đánh bắt cá chính là nhờ biển cả nên không được làm ô nhiễm biển.)",
+    "meaning": "Ý nghĩa: Chính vì có điều đó nên cái này mới được thành lập.\nCách dùng: Dùng để nhấn mạnh ân huệ hoặc vai trò của đối tượng phía trước. Đi kèm với những từ thể hiện việc tác giả cho rằng không thể thiếu.",
+    "meaning_en": "Meaning: It is precisely because that exists that this can exist.\nUsage: Used to emphasize the benefit or role of the preceding thing. Used with words the writer considers indispensable.",
+    "example_en": "1. 結婚は、相手あってのことだから、相手がいなければどうしようもない。(Marriage is only possible when there is a partner, so without a partner there's nothing you can do.)\n2. 海あっての漁業なのだから、海を汚してはいけない。(Fishing exists only because of the sea, so we must not pollute it.)",
+    "furigana_en": "N ＋ あっての ＋ N"
+  },
+  {
+    "id": "80",
+    "kanji": "~からある・~からする・~からの",
+    "furigana": "Từ chỉ số lượng ＋ からある・からする・からの ＋ N",
+    "example": "1. ２トンからあるこの岩を、昔の人はどうやって運んだんだろう。(Ngày xưa, không biết bằng cách nào mà người ta có thể vận chuyển được tảng đá lên đến hơn 2 tấn.)\n2. 彼女は１０万円からする服を、値段を見ないで何着も買った。(Cô ấy thì chẳng cần nhìn giá, đã mua mấy bộ đồ giá lên đến hơn 10 man.)\n3. そのデモには１０万人からの人々が参加したそうだ。(Cuộc biểu tình đó thì hình như lên đến hơn 100 nghìn người đã tham gia.)",
+    "meaning": "Ý nghĩa: Khối lượng・số lượng lên đến trên.\nCách dùng: Nhấn mạnh mức độ lớn của khối lượng, số lượng. Vế sau là danh từ phù hợp với số từ đó. Không dùng với thời gian hoặc số lượng nhỏ. 「～からある・からの」dùng với trọng lượng, cự ly, độ to lớn, lượng. 「～からする」dùng với giá cả, 「～からの」dùng với người.",
+    "meaning_en": "Meaning: A weight・quantity of as much as … or more.\nUsage: Emphasizes how large a weight or quantity is. It is followed by a noun matching that number. Not used with time or small quantities. 「～からある・からの」 are used with weight, distance, size and amount; 「～からする」 with prices; 「～からの」 with people.",
+    "example_en": "1. ２トンからあるこの岩を、昔の人はどうやって運んだんだろう。(I wonder how people long ago moved this rock, which weighs over two tons.)\n2. 彼女は１０万円からする服を、値段を見ないで何着も買った。(Without even looking at the price, she bought several outfits costing 100,000 yen or more.)\n3. そのデモには１０万人からの人々が参加したそうだ。(I hear that as many as 100,000 people took part in that demonstration.)",
+    "furigana_en": "Quantity ＋ からある・からする・からの ＋ N"
+  },
+  {
+    "id": "81",
+    "kanji": "~までもない",
+    "furigana": "V辞書形 ＋ までもない",
+    "example": "1. このぐらいの雨なら、傘をさすまでもない。(Nếu mà mưa cỡ này thì không cần thiết phải mở dù.)\n2. 確認するまでもないことですが、明日の集合場所は駅前の広場です。(Không cần thiết phải xác nhận đâu, chỗ tập trung ngày mai là quảng trường phía trước nhà ga.)",
+    "meaning": "Ý nghĩa: Mức độ nhẹ cỡ như không cần làm gì đó cũng đã gần như đủ rồi, thể hiện sự không cần thiết tốn công làm gì đó.\nCách dùng: Đi kèm với câu văn có động từ thể hiện hành vi có ý chí.",
+    "meaning_en": "Meaning: The matter is so minor that it is fine without doing something; expresses that there is no need to go to the trouble of doing it.\nUsage: Used in sentences with verbs expressing volitional actions.",
+    "example_en": "1. このぐらいの雨なら、傘をさすまでもない。(With rain this light, there's no need to put up an umbrella.)\n2. 確認するまでもないことですが、明日の集合場所は駅前の広場です。(This hardly needs confirming, but tomorrow's meeting place is the square in front of the station.)",
+    "furigana_en": "V dictionary form ＋ までもない"
+  },
+  {
+    "id": "82",
+    "kanji": "~までだ・~までのことだ",
+    "furigana": "(1) V辞書形 ＋ までだ・までのことだ / (2) Vた形 ＋ までだ・までのことだ",
+    "example": "1. その日に全部作業が終わらなければ、次の日に続きをやるまでだ。(Nếu ngày hôm đó toàn bộ công việc không hoàn tất thì phải tiếp tục vào ngày hôm sau.)\n2. だれも協力してくれないのなら、一人でやってみるまでだ。(Nếu ai cũng không chịu hợp tác thì tôi sẽ thử làm một mình.)\n3. お褒めの言葉をいただきましたが、私はただ自分のするべきことをしたまでです。(Nhận được những lời khen ngợi nhưng thật sự tôi chỉ làm những điều mình nên làm mà thôi.)\n4. 先日のメールは、あなたの発言が気になったから一言書き添えたまでで、他意はありません。(Mail hôm trước thì vì tôi bận tâm đến lời nói của anh nên tôi chỉ viết thêm vào một vài từ mà thôi chứ không có ý gì khác.)",
+    "meaning": "Ý nghĩa: Chỉ...mà thôi. (1) (ví dụ 1, 2) Bởi vì không còn cách nào khác nên hiểu được là phải làm gì đó. (2) (ví dụ 3, 4) Nhấn mạnh rằng việc làm mà bản thân mình làm thì chỉ là việc nhỏ thôi, không có gì to tát lắm.\nCách dùng: (1) Thể hiện sự thấu hiểu của tác giả rằng việc làm đó không phải là vấn đề to lớn lắm. Thường sử dụng cùng với câu văn thể điều kiện. Không sử dụng với quá khứ, chỉ dùng để nói về hiện tại hoặc tương lai. (2) Thể hiện việc bản thân mình tự đánh giá là việc mình làm không có ý nghĩa to lớn đâu.",
+    "meaning_en": "Meaning: Just…, that's all. (1) (examples 1, 2) Since there is no other way, one accepts that one simply has to do something. (2) (examples 3, 4) Emphasizes that what one did oneself is only a small thing, nothing special.\nUsage: (1) Expresses the writer's view that doing so is not a big problem. Often used with a conditional clause. Not used for the past; only for the present or future. (2) Expresses one's own assessment that what one did has no great significance.",
+    "example_en": "1. その日に全部作業が終わらなければ、次の日に続きをやるまでだ。(If all the work isn't finished that day, I'll simply continue it the next day.)\n2. だれも協力してくれないのなら、一人でやってみるまでだ。(If nobody will help me, I'll just try doing it by myself.)\n3. お褒めの言葉をいただきましたが、私はただ自分のするべきことをしたまでです。(Thank you for your kind words, but I merely did what I was supposed to do.)\n4. 先日のメールは、あなたの発言が気になったから一言書き添えたまでで、他意はありません。(In my email the other day, I only added a word because your remark was on my mind; I meant nothing else by it.)",
+    "furigana_en": "(1) V dictionary form ＋ までだ・までのことだ / (2) V ta-form ＋ までだ・までのことだ"
+  },
+  {
+    "id": "83",
+    "kanji": "~ばそれまでだ",
+    "furigana": "V条件形（ば）＋ それまでだ",
+    "example": "1. 人間、死んでしまえばそれまでだ。生きているうちにやりたいことをやろう。(Con người nếu mà chết đi thì sẽ chấm dứt. Trong lúc còn sống thì muốn làm gì hãy làm đi.)\n2. 好みの問題と言われればそれまでだが、私はこのレストランの内装はなんとなく好きになれない。(Nếu bị nói rằng đó là vấn đề sở thích thì chịu nhưng tôi thì không thể thích nội thất bên trong của nhà hàng này.)",
+    "meaning": "Ý nghĩa: Nếu tình trạng trở nên như thế thì sẽ không còn ý nghĩa gì hết.\nCách dùng: Thường sử dụng dưới dạng 「～でも...ばそれまでだ」. Như ví dụ ②「と言われればそれまでだ」là cách nói thường được sử dụng.",
+    "meaning_en": "Meaning: If things turn out that way, everything becomes meaningless; that is the end of it.\nUsage: Often used in the form 「～でも...ばそれまでだ」. 「と言われればそれまでだ」 as in example ② is a common expression.",
+    "example_en": "1. 人間、死んでしまえばそれまでだ。生きているうちにやりたいことをやろう。(Once a person dies, that's the end. Let's do what we want while we're alive.)\n2. 好みの問題と言われればそれまでだが、私はこのレストランの内装はなんとなく好きになれない。(If you call it a matter of taste, there's nothing more to say, but somehow I just can't like this restaurant's interior.)",
+    "furigana_en": "V conditional (ば-form) ＋ それまでだ"
+  },
+  {
+    "id": "84",
+    "kanji": "~には当たらない",
+    "furigana": "V辞書形・N(する) ＋ には当たらない",
+    "example": "1. 山田さんは通勤に１時間半かかるそうだが、驚くにはあたらない。それは日本では珍しくない。(Anh Yamada thì đi làm mất 1 tiếng rưỡi nhưng cũng không có gì phải ngạc nhiên. Điều đó thì ở Nhật không có gì là lạ.)\n2. 今度の大会での成績を悲観するには当たりません。これから先、チャンスはまだたくさんあります。(Ở kì đại hội lần này không có gì phải bi quan về thành tích. Phía trước vẫn còn rất nhiều cơ hội.)",
+    "meaning": "Ý nghĩa: Vì đó không phải là chuyện gì to tát lắm nên có hành động như thế là không phù hợp.\nCách dùng: Bằng cách nói thể hiện sự kiềm hãm đối phương để không có những sự đánh giá, phản ứng đồng cảm một cách quá mức, đi kèm với động từ thể hiện sự bình phẩm, đồng cảm (驚く、悲観する、非難する).",
+    "meaning_en": "Meaning: Since it is nothing serious, reacting that way is not appropriate; there is no need to….\nUsage: A way of restraining the other person from excessive judgment or sympathetic reactions; used with verbs of criticism or sympathy (驚く, 悲観する, 非難する).",
+    "example_en": "1. 山田さんは通勤に１時間半かかるそうだが、驚くにはあたらない。それは日本では珍しくない。(I hear Mr. Yamada's commute takes an hour and a half, but that's nothing to be surprised at. It isn't unusual in Japan.)\n2. 今度の大会での成績を悲観するには当たりません。これから先、チャンスはまだたくさんあります。(There's no need to be pessimistic about your results at this tournament. There are still many chances ahead.)",
+    "furigana_en": "V dictionary form・N (suru-noun) ＋ には当たらない"
+  },
+  {
+    "id": "85",
+    "kanji": "~でなくてなんだろう(か)",
+    "furigana": "N ＋ でなくてなんだろう（か）",
+    "example": "1. 毎日仕事が楽しくて仕方がない。これこそ天職でなくてなんだろう。(Mỗi ngày, chỉ biết vui vẻ với công việc. Nếu đây không phải là công việc phù hợp nhất vậy thì là cái gì bây giờ.)\n2. 一度聞いただけの曲を完璧に演奏できるなんて、彼は天才でなくてなんだろうか。(Có thể trình diễn hoàn hảo được ca khúc mà chỉ nghe qua một lần, anh ấy mà không phải thiên tài nữa thì là gì.)",
+    "meaning": "Ý nghĩa: Ngoài cái đó ra thì tôi không thể nghĩ ra cái gì khác.\nCách dùng: Thể hiện cảm xúc như: 感動 cảm động, 嘆き nỗi đau buồn, 称賛 sự hâm mộ,... Đi kèm với những từ ngữ thể hiện ý nghĩa hơi quá một chút.",
+    "meaning_en": "Meaning: I can think of nothing other than that; if this isn't …, what is?\nUsage: Expresses feelings such as 感動 (being moved), 嘆き (grief), 称賛 (admiration), etc. Used with words whose meaning is a little exaggerated.",
+    "example_en": "1. 毎日仕事が楽しくて仕方がない。これこそ天職でなくてなんだろう。(I enjoy my work so much every day. If this isn't my true calling, what is?)\n2. 一度聞いただけの曲を完璧に演奏できるなんて、彼は天才でなくてなんだろうか。(He can play a piece perfectly after hearing it only once — if he isn't a genius, what is he?)",
+    "furigana_en": "N ＋ でなくてなんだろう（か）"
+  },
+  {
+    "id": "86",
+    "kanji": "~に足る",
+    "furigana": "V辞書形・N(する) ＋ に足る",
+    "example": "1. 次の首相は国民の代表と言うに足る人物であってほしい。(Thủ tướng tiếp theo thì tôi hy vọng rằng là người xứng đáng để gọi là đại biểu của nhân dân.)\n2. インターネットで得たその情報は、信頼に足るものとは思えない。(Thông tin có được từ internet thì tôi không nghĩ rằng đủ sự tin cậy.)\n3. 誰かが離婚したとかしないとかなど、取るに足らないニュースだ。(Đó là tin tức không có giá trị đánh giá rằng một người nào đó đã ly hôn hay không.)",
+    "meaning": "Ý nghĩa: Điều đó thì đủ để có thể...\nCách dùng: Thường được sử dụng để nhấn mạnh cho danh từ. Trong câu phủ định thì 「～にたらない」không chỉ đứng sau danh từ mà còn thể hiện thể phủ định ở cuối câu như ví dụ ②. Cụm từ 「取るに足らない」trong ví dụ ③ là cách nói thường được sử dụng, có ý nghĩa là 「取り上げる価値がない」.",
+    "meaning_en": "Meaning: It is enough to be able to…; worthy of….\nUsage: Often used to modify a noun. In negative sentences, rather than putting 「～にたらない」 after the noun, the negative is often expressed at the end of the sentence, as in example ②. 「取るに足らない」 in example ③ is a common expression meaning 「取り上げる価値がない」 (not worth taking up).",
+    "example_en": "1. 次の首相は国民の代表と言うに足る人物であってほしい。(I hope the next prime minister will be someone worthy of being called the representative of the people.)\n2. インターネットで得たその情報は、信頼に足るものとは思えない。(I don't think that information obtained from the internet is trustworthy.)\n3. 誰かが離婚したとかしないとかなど、取るに足らないニュースだ。(Whether someone got divorced or not is trivial news.)",
+    "furigana_en": "V dictionary form・N (suru-noun) ＋ に足る"
+  },
+  {
+    "id": "87",
+    "kanji": "~に耐える・~に耐えない",
+    "furigana": "V辞書形・N(する) ＋ に耐える",
+    "example": "1. 優れた児童文学は、大人の鑑賞にも耐えるものだ。(Văn học nhi đồng xuất sắc thì cũng có thể nhận được sự thưởng thức của người lớn.)\n2. 人の悪口は聞くに堪えない。(Lời nói xấu xa thì rất khó nghe.)",
+    "meaning": "Ý nghĩa: Được・Không được đánh giá tốt khi mà chỉ dựa vào điều đó. Không thể chịu được tình trạng tồi tệ.\nCách dùng: Đi kèm với một số từ giới hạn như: 見る, 聞く, 鑑賞, 批判.",
+    "meaning_en": "Meaning: Worth・not worth something (stands up to being judged by it). / Too awful to bear.\nUsage: Used with a limited number of words such as 見る, 聞く, 鑑賞 and 批判.",
+    "example_en": "1. 優れた児童文学は、大人の鑑賞にも耐えるものだ。(Excellent children's literature is worth reading even for adults.)\n2. 人の悪口は聞くに堪えない。(Hearing people speak ill of others is unbearable.)",
+    "furigana_en": "V dictionary form・N (suru-noun) ＋ に耐える"
+  },
+  {
+    "id": "88",
+    "kanji": "~といったらない",
+    "furigana": "Aい・Aな（だ）・N ＋ といったらない",
+    "example": "1. あいつはだらしないといったらない。物はよくなくすし、時間にルーズだし…(Gã đó lôi thôi không diễn tả nổi. Đồ đạc thì hay làm mất, thời gian thì chậm trễ,...)\n2. 富士山の頂上から見た景色のすばらしさといったら…いつかきっとまた行きたい。(Cảnh sắc nhìn từ đỉnh núi Phú Sĩ thì đẹp không nói nên lời. Lúc nào đó nhất định muốn đi nữa.)",
+    "meaning": "Ý nghĩa: Sự tuyệt vời không thể diễn tả bằng lời.\nCách dùng: Thể hiện sự kinh ngạc về mức độ cực hạn của sự vật, sự việc. Cũng có nhiều trường hợp dùng với danh từ dưới dạng danh từ hóa tính từ bằng cách thêm 「さ」vào tính từ. Có trường hợp lược bỏ 「ない」giống như ví dụ ②.",
+    "meaning_en": "Meaning: So extreme it cannot be put into words.\nUsage: Expresses astonishment at the extreme degree of something. It is often used with a noun made from an adjective by adding 「さ」. 「ない」 is sometimes omitted, as in example ②.",
+    "example_en": "1. あいつはだらしないといったらない。物はよくなくすし、時間にルーズだし…(That guy is sloppy beyond words. He often loses things, and he's never on time…)\n2. 富士山の頂上から見た景色のすばらしさといったら…いつかきっとまた行きたい。(The view from the top of Mt. Fuji was so wonderful… I definitely want to go again someday.)",
+    "furigana_en": "Aい・Aな (だ)・N ＋ といったらない"
+  },
+  {
+    "id": "89",
+    "kanji": "~かぎりだ",
+    "furigana": "Aい・Aな ＋ かぎりだ",
+    "example": "1. 最近友達はみんな忙しいのか、だれからも連絡がなく、寂しい限りだ。(Bạn bè thì gần đây, mọi người bận hay sao đó, chẳng có ai liên lạc, rất là buồn.)\n2. この近所で強盗事件があったらしい。恐ろしい限りだ。(Khu vực này hình như có trộm cướp. Rất là lo sợ.)",
+    "meaning": "Ý nghĩa: Cực kì, cỡ như không có gì sánh bằng.\nCách dùng: Không chỉ trình bày tính chất của sự vật đó mà còn cảm nhận của tác giả. Đi kèm với những tính từ thể hiện cảm giác.",
+    "meaning_en": "Meaning: Extremely; to an incomparable degree.\nUsage: Expresses not just the nature of the thing but the writer's own feelings. Used with adjectives expressing feelings.",
+    "example_en": "1. 最近友達はみんな忙しいのか、だれからも連絡がなく、寂しい限りだ。(Maybe all my friends are busy lately — no one has contacted me, and I feel terribly lonely.)\n2. この近所で強盗事件があったらしい。恐ろしい限りだ。(Apparently there was a robbery in this neighborhood. It's utterly frightening.)",
+    "furigana_en": "Aい・Aな ＋ かぎりだ"
+  },
+  {
+    "id": "90",
+    "kanji": "~極まる・~極まりない",
+    "furigana": "Aな(bỏ な) ＋ 極まる / Aな（なこと）・Aい（いこと）＋ 極まりない",
+    "example": "1. このような不当な判決が出たことは、残念極まる。(Việc đưa ra phán quyết không đúng đắn như thế thì rất là đáng tiếc.)\n2. 退屈極まる日常から抜け出したいと、彼は一人旅に出た。(Vì mà muốn thoát khỏi những ngày quá nhàm chán nên anh ấy đã đi du lịch 1 mình.)\n3. ついに初優勝を決めたその選手は、インタビュー中、感極まって、涙を流した。(Tuyển thủ đó cuối cùng đã giành được chức vô địch lần đầu tiên, quá xúc động nên đã chảy nước mắt.)",
+    "meaning": "Ý nghĩa: Trạng thái của sự vật, sự việc đạt đến độ cực hạn.\nCách dùng: Thường dùng chung với những tính từ な (dạng Hán tự, không phải ひらがな) có ý nghĩa đánh giá xấu, không tốt. Bằng cách nói thường hay dùng như ví dụ ③「感極まる」thể hiện sự cảm động mạnh một cách nhất thời.",
+    "meaning_en": "Meaning: The state of something reaches its extreme.\nUsage: Usually used with な-adjectives (written in kanji, not hiragana) that carry a negative evaluation. The common expression 「感極まる」 in example ③ expresses being momentarily overcome with emotion.",
+    "example_en": "1. このような不当な判決が出たことは、残念極まる。(It is extremely regrettable that such an unjust verdict was handed down.)\n2. 退屈極まる日常から抜け出したいと、彼は一人旅に出た。(Wanting to escape his utterly boring daily life, he set off on a trip alone.)\n3. ついに初優勝を決めたその選手は、インタビュー中、感極まって、涙を流した。(The athlete who finally clinched his first championship was overcome with emotion during the interview and shed tears.)",
+    "furigana_en": "Aな (drop な) ＋ 極まる / Aな (なこと)・Aい (いこと) ＋ 極まりない"
+  },
+  {
+    "id": "91",
+    "kanji": "~とは",
+    "furigana": "普通形（Aな（だ）・N（だ））＋ とは",
+    "example": "1. 鳥の足が２本であることさえ知らない子供がいるとは驚きだ。(Việc có những đứa trẻ không biết những việc cỡ như chim có 2 chân thì làm cho tôi rất ngạc nhiên.)\n2. この先に滝があると聞いたので、こんなに歩いてきたのに、ここで行き止まりとは…(Vì nghe là phía trước có con thác nên đã đi bộ đến như thế này rồi vậy mà đến đây dừng lại thì thật là...)",
+    "meaning": "Ý nghĩa: ~ thì kinh khủng, sửng sốt, ghê.\nCách dùng: Nhấn mạnh cảm giác kinh ngạc, thán phục, ngạc nhiên của tác giả đối với sự thực nào đó. Thường đi kèm với câu văn thể hiện sự thật mà tác giả đã ngạc nhiên. Vế sau là câu văn thể hiện cảm xúc của tác giả nhưng cũng có thể lược bỏ vế sau giống như ví dụ ②. Thường thì không sử dụng cho chính bản thân mình.",
+    "meaning_en": "Meaning: That … is shocking, astonishing, amazing.\nUsage: Emphasizes the writer's astonishment, admiration or surprise at some fact. Usually used with a sentence stating the fact that surprised the writer. The second clause expresses the writer's feelings, but it can be omitted as in example ②. Usually not used about oneself.",
+    "example_en": "1. 鳥の足が２本であることさえ知らない子供がいるとは驚きだ。(It's astonishing that there are children who don't even know that birds have two legs.)\n2. この先に滝があると聞いたので、こんなに歩いてきたのに、ここで行き止まりとは…(I heard there was a waterfall ahead, so I walked all this way, and now it's a dead end here…)",
+    "furigana_en": "plain form (Aな (だ)・N (だ)) ＋ とは"
+  },
+  {
+    "id": "92",
+    "kanji": "~てやまない",
+    "furigana": "Vて形 ＋ やまない",
+    "example": "1. この写真に写っているのは私が愛してやまないふるさとの風景だ。(Những hình ảnh được chụp trong bức ảnh này là phong cảnh ở quê nhà nơi tôi lúc nào cũng yêu mến.)\n2. 卒業生の皆さんの幸せを願ってやみません。(Lúc nào cũng cầu mong hạnh phúc cho những sinh viên tốt nghiệp.)\n3. 親は子供の将来を期待してやまないものだ。(Bố mẹ thì lúc nào cũng kì vọng vào tương lai của những đứa con.)",
+    "meaning": "Ý nghĩa: Cảm xúc mạnh cứ tiếp diễn.\nCách dùng: Đi với những động từ giới hạn diễn tả trạng thái trong lòng như 願う、期待する、愛する... Không sử dụng đối với những động từ thể hiện cảm xúc nhất thời như 失望する、腹を立てる,... Chủ ngữ thì thường là ngôi thứ nhất nhưng không có nêu ra trong câu.",
+    "meaning_en": "Meaning: A strong feeling continues unceasingly.\nUsage: Used with a limited set of verbs expressing inner feelings, such as 願う, 期待する, 愛する… Not used with verbs of momentary emotion such as 失望する or 腹を立てる. The subject is usually the first person but is not stated in the sentence.",
+    "example_en": "1. この写真に写っているのは私が愛してやまないふるさとの風景だ。(What this photo shows is the scenery of my hometown, which I love dearly.)\n2. 卒業生の皆さんの幸せを願ってやみません。(I sincerely wish all of you graduates happiness.)\n3. 親は子供の将来を期待してやまないものだ。(Parents never stop having high hopes for their children's future.)",
+    "furigana_en": "V te-form ＋ やまない"
+  },
+  {
+    "id": "93",
+    "kanji": "~に耐えない",
+    "furigana": "N ＋ に耐えない",
+    "example": "1. お忙しいところを多くの方にお集まりいただき、感激に耐えません。(Nhận được sự tập trung của quý vị trong lúc quý vị bận rộn như thế này, thật là cảm động.)\n2. 田中君がこのような賞を受けたことは、友達である私も喜びに耐えません。(Việc anh Tanaka nhận được phần thưởng này thì đến cả người bạn như tôi cũng vui không chịu nổi.)",
+    "meaning": "Ý nghĩa: Cảm xúc quá mạnh đến mức không thể kiềm nén được.\nCách dùng: Đi kèm với một số danh từ hạn chế thể hiện cảm xúc như 感謝、感激、同情,... Chủ ngữ thì thường là ngôi thứ nhất nhưng không có nêu ra trong câu.",
+    "meaning_en": "Meaning: A feeling so strong it cannot be held back.\nUsage: Used with a limited set of nouns expressing feelings, such as 感謝, 感激, 同情… The subject is usually the first person but is not stated in the sentence.",
+    "example_en": "1. お忙しいところを多くの方にお集まりいただき、感激に耐えません。(I am deeply moved that so many of you have gathered here despite your busy schedules.)\n2. 田中君がこのような賞を受けたことは、友達である私も喜びに耐えません。(As his friend, I too am overjoyed that Tanaka has received such an award.)",
+    "furigana_en": "N ＋ に耐えない"
+  },
+  {
+    "id": "94",
+    "kanji": "~ないではすまない・~ずにはすまない",
+    "furigana": "Vない形 ＋ ではすまない / Vない(bỏ ない) ＋ ずにはすまない（する→せず）",
+    "example": "1. 人の心を傷つけてしまったなら、謝らないではすまない。(Nếu lỡ gây tổn thương cho người khác thì không xin lỗi là không xong.)\n2. 家のお金を黙って持ち出したなんて、親に知られたらしかられないではすまないぞ。(Lén mang tiền trong nhà đi như thế, nếu bố mẹ biết được thì không bị mắng là không xong đâu.)",
+    "meaning": "Ý nghĩa: Nếu nghĩ về thường thức xã hội hay tình trạng trong trường hợp đó thì đây nhất định là việc không thể tránh khỏi.\nCách dùng: Khó dùng với trường hợp từ cảm giác của cá nhân mà suy nghĩ rằng đây là việc phải làm.",
+    "meaning_en": "Meaning: Considering social common sense or the circumstances, this is something that definitely cannot be avoided; one will have to….\nUsage: Hard to use when it is only one's personal feeling that something must be done.",
+    "example_en": "1. 人の心を傷つけてしまったなら、謝らないではすまない。(If you have hurt someone's feelings, you can't get away without apologizing.)\n2. 家のお金を黙って持ち出したなんて、親に知られたらしかられないではすまないぞ。(You secretly took money from home? If your parents find out, you won't get away without a scolding.)",
+    "furigana_en": "V nai-form ＋ ではすまない / V nai-form (drop ない) ＋ ずにはすまない (する→せず)"
+  },
+  {
+    "id": "95",
+    "kanji": "~ないではおかない・~ずにはおかない",
+    "furigana": "Vない形 ＋ ではおかない / Vない(bỏ ない) ＋ ずにはおかない（ngoại lệ: する→せず）",
+    "example": "1. あの話はやはり嘘だったと、絶対に白状させないではおかないぞ。(Quả nhiên câu chuyện đó là bịa đặt, tuyệt đối nếu không bắt hắn thú nhận là không xong đâu.)\n2. 警察署長の話から、必ず犯人を捕らえずにはおかないという意気込みを感じた。(Từ lời nói của cảnh sát trưởng, tôi cảm nhận được quyết tâm nhất định phải bắt bằng được tên tội phạm.)",
+    "meaning": "Ý nghĩa: Nếu mà cứ không làm như thế thì không được tha thứ. Nhất định phải làm một cách tự nhiên.\nCách dùng: Thể hiện sự quyết ý mạnh mẽ của tác giả đối với việc nhất định phải thực hiện, hoặc tính quyết liệt đối với trạng thái của sự vật, sự việc một cách tự nhiên. Chủ ngữ trong câu văn thể hiện tính quyết ý mạnh mẽ là ngôi thứ nhất. Câu văn mà có nghĩa là nhất định phải làm thì chủ ngữ là không phải sinh vật hoặc không phải ngôi thứ nhất.",
+    "meaning_en": "Meaning: Not doing it will not be tolerated; will definitely do it. / Something will inevitably happen naturally.\nUsage: Expresses the writer's strong determination to definitely carry something out, or the inevitability with which something naturally happens. In sentences expressing strong determination, the subject is the first person. In sentences meaning that something inevitably happens, the subject is a non-living thing or not the first person.",
+    "example_en": "1. あの話はやはり嘘だったと、絶対に白状させないではおかないぞ。(I will absolutely make him confess that the story was a lie after all.)\n2. 警察署長の話から、必ず犯人を捕らえずにはおかないという意気込みを感じた。(From the police chief's words, I sensed his determination to catch the culprit no matter what.)",
+    "furigana_en": "V nai-form ＋ ではおかない / V nai-form (drop ない) ＋ ずにはおかない (exception: する→せず)"
+  },
+  {
+    "id": "96",
+    "kanji": "~禁じ得ない",
+    "furigana": "N ＋ を禁じ得ない",
+    "example": "1. 生々しい戦争の傷跡を目の当たりにし、涙を禁じ得なかった。(Trực tiếp thấy được vết thương chiến tranh một cách chân thực nhất nên đã không cầm được nước mắt.)\n2. 犯人の供述を聞き、犯行動機の身勝手さに怒りを禁じ得なかった。(Khi nghe lời khai của tên tội phạm, không thể kiềm chế được sự tức giận đối với tính ích kỉ cá nhân trong động cơ gây án.)",
+    "meaning": "Ý nghĩa: Chính vì trạng thái đó cho nên không thể kiềm chế được cảm xúc dâng trào.\nCách dùng: Đi với danh từ có ý nghĩa bao hàm cảm xúc. Chủ ngữ thường là ngôi thứ nhất nhưng không được thể hiện trong câu.",
+    "meaning_en": "Meaning: Because of that situation, one cannot hold back the welling emotion.\nUsage: Used with nouns that carry an emotional meaning. The subject is usually the first person but is not expressed in the sentence.",
+    "example_en": "1. 生々しい戦争の傷跡を目の当たりにし、涙を禁じ得なかった。(Seeing the raw scars of war with my own eyes, I could not hold back my tears.)\n2. 犯人の供述を聞き、犯行動機の身勝手さに怒りを禁じ得なかった。(Hearing the culprit's statement, I could not suppress my anger at the selfishness of his motive.)",
+    "furigana_en": "N ＋ を禁じ得ない"
+  },
+  {
+    "id": "97",
+    "kanji": "~を余儀なくされる・~を余儀なくさせる",
+    "furigana": "N ＋ を余儀なくされる・を余儀なくさせる",
+    "example": "1. 中川選手はまだ若いが、度重なるけがにより引退を余儀なくされた。(Tuyển thủ 中川 tuy còn trẻ nhưng những chấn thương liên tiếp khiến cho anh ấy buộc phải giải nghệ.)\n2. 彼は病気で入院を余儀なくされている間に、この小説を執筆した。(Anh ấy trong thời gian buộc phải nhập viện vì bệnh tình thì đã viết nên cuốn tiểu thuyết này.)",
+    "meaning": "Ý nghĩa: Vì sự tình như thế nên phải làm bằng bất cứ giá nào. / Vì sự tình như thế đã dồn ép vào tình trạng như thế.\nCách dùng: Chủ ngữ của 「〜を余儀なくされる」là người, chủ ngữ của 「～を余儀なくさせる」là sự tình, không phải con người.",
+    "meaning_en": "Meaning: Because of the circumstances, one is forced to do it no matter what. / The circumstances forced someone into that situation.\nUsage: The subject of 「〜を余儀なくされる」 is a person; the subject of 「～を余儀なくさせる」 is a circumstance, not a person.",
+    "example_en": "1. 中川選手はまだ若いが、度重なるけがにより引退を余儀なくされた。(Nakagawa is still young, but repeated injuries forced him to retire.)\n2. 彼は病気で入院を余儀なくされている間に、この小説を執筆した。(He wrote this novel while he was forced to stay in hospital because of illness.)",
+    "furigana_en": "N ＋ を余儀なくされる・を余儀なくさせる"
+  }
+]

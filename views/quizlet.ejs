@@ -690,8 +690,8 @@ function mostlyJapanese(s) {
 function parseExampleItem(raw) {
     const item = raw.replace(/^\s*[-–]\s*/, '').trim();
     if (!item) return null;
-    // Kiểu ngữ pháp: "1. 日本語の文。(Bản dịch)"
-    const m = item.match(/^(?:\d+[.)．]\s*)?([\s\S]*[\u3040-\u30ff\u3400-\u9fff\u3005。、！？」』）〜~])\s*[（(]([\s\S]+)[)）]\s*$/);
+    // Kiểu ngữ pháp: "1. 日本語の文。(Bản dịch)" (câu có thể kết thúc bằng "…")
+    const m = item.match(/^(?:\d+[.)．]\s*)?([\s\S]*[\u3040-\u30ff\u3400-\u9fff\u3005。、！？」』）〜~…‥])\s*[（(]([\s\S]+)[)）]\s*$/);
     if (m && mostlyJapanese(m[1])) return { jp: m[1].trim(), tr: m[2].trim() };
     // Kiểu "romaji - 日本語 - dịch" / "日本語 - dịch" / "日本語 : dịch"
     // Ưu tiên tách theo " - "; chỉ khi không có mới tách theo ":" (tránh cắt nhầm dấu ":" trong câu giải thích)
