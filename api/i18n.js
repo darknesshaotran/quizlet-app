@@ -16,7 +16,6 @@ const DICT = {
         'type.ngu-phap': 'Ngữ pháp',
 
         // Navbar
-        'nav.textbook': 'textBook',
         'nav.unlearned': 'Chưa thuộc',
         'nav.learned': 'Đã thuộc',
         'nav.home': 'Trang chủ',
@@ -408,7 +407,6 @@ const DICT = {
         'type.tu-vung': 'Vocabulary',
         'type.ngu-phap': 'Grammar',
 
-        'nav.textbook': 'Textbooks',
         'nav.unlearned': 'Not learned',
         'nav.learned': 'Learned',
         'nav.home': 'Home',
