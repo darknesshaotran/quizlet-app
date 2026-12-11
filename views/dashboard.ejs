@@ -17,6 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<%= asset('style.css') %>">
+    <script src="<%= asset('certificate.js') %>" defer></script>
     <%- include('_pwa.ejs') %>
 </head>
 <body>
@@ -340,6 +341,10 @@
             ...testBadges
         ].map(b => Object.assign(b, { done: b.cur >= b.max, ratio: Math.min(1, b.cur / b.max) }));
     }
+    document.getElementById('dash-badges').addEventListener('click', e => {
+        const btn = e.target.closest('.dash-badge-cert');
+        if (btn && window.Certificate) window.Certificate.offer({ type: btn.dataset.type, level: btn.dataset.lv, count: +btn.dataset.n, celebrate: false });
+    });
     function renderBadges() {
         if (!loaded) return;
         const list = badgeList();
@@ -358,7 +363,12 @@
                 '<b class="dash-badge-name">' + esc(T('dash.badge.' + b.id, vars)) + '</b>' +
                 '<span class="dash-badge-desc">' + esc(T('dash.badge.' + b.id + (b.max === 1 && b.showCount ? 'DescOne' : 'Desc'), vars)) + '</span>' +
                 (b.done ? '' : '<span class="dash-badge-bar"><span style="width:' + (b.ratio * 100).toFixed(1) + '%"></span></span>') +
-                '<span class="dash-badge-foot">' + esc(foot) + '</span></div>';
+                '<span class="dash-badge-foot">' + esc(foot) + '</span>' +
+                // Thuộc hết 1 bộ thẻ: tải lại giấy chứng nhận bất cứ lúc nào
+                (b.done && (b.id === 'vocabLevel' || b.id === 'grammarLevel')
+                    ? '<button type="button" class="dash-badge-cert" data-type="' + (b.id === 'vocabLevel' ? 'tu-vung' : 'ngu-phap') + '" data-lv="' + b.lv + '" data-n="' + b.max + '">' + esc(T('cert.btn')) + '</button>'
+                    : '') +
+                '</div>';
         }).join('');
     }
 

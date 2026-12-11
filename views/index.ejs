@@ -38,6 +38,7 @@
     // Đếm: mỗi lần đánh dấu Đã thuộc / Chưa thuộc ở flashcard và mỗi câu trả lời ở quiz (Hoàn tác thì trừ lại).
     // Lưu trên máy theo tài khoản: studyLog:<user id | guest> = { 'YYYY-MM-DD' (giờ máy): n }.
     // Có tài khoản: phần chưa gửi nằm ở studyLogPending:<id>, gửi gộp lên /api/study-log; số trên server (mọi thiết bị) được gộp về bằng max.
+    window.USER_NAME = <%- jsonForScript((typeof user !== 'undefined' && user) ? (function (m) { return String(m.full_name || m.name || '').trim() || String(user.email || '').split('@')[0]; })(user.user_metadata || {}) : '') %>;
     window.StudyLog = (function () {
         var UID = <%- jsonForScript((typeof user !== 'undefined' && user) ? user.id : '') %>;
         var LOG_KEY = 'studyLog:' + (UID || 'guest'), PENDING_KEY = 'studyLogPending:' + UID, PULL_KEY = 'studyLogPulled:' + UID;

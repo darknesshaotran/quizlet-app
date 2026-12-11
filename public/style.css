@@ -2487,6 +2487,53 @@ h1, h2, h3 {
 .dashboard-container .dash-h { margin: 30px 0 12px; display: flex; align-items: baseline; gap: 10px; }
 .dash-h small { font-size: 13px; font-weight: 700; color: var(--ink-soft); font-family: var(--font-body); }
 
+/* Nút tải giấy chứng nhận trên huy hiệu "Thuộc hết …" */
+.dash-badge-cert {
+    margin-top: 8px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+    font: inherit; font-size: 12.5px; font-weight: 800; color: #fff;
+    background: linear-gradient(135deg, var(--gold), #b88a2e); border: none;
+    box-shadow: 0 3px 10px rgba(201,162,77,0.35); transition: transform 0.15s ease;
+}
+.dash-badge-cert:hover { transform: translateY(-1px); }
+
+/* Hộp thoại chúc mừng + giấy chứng nhận (public/certificate.js) */
+.cert-overlay {
+    position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; padding: 16px;
+    background: rgba(13,20,36,0.55); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+    animation: certFade 0.25s ease-out;
+}
+.cert-dialog {
+    width: 100%; max-width: 420px; text-align: center; color: var(--ink);
+    background: var(--paper-alt); border: 1px solid var(--border); border-radius: 20px;
+    padding: 30px 26px 22px; box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    animation: certPop 0.35s cubic-bezier(.2,1.4,.4,1);
+}
+.cert-seal {
+    width: 88px; height: 88px; margin: -4px auto 14px; border-radius: 50%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff;
+    background: linear-gradient(135deg, #e2c27a, var(--gold) 50%, #9c7428);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--gold) 22%, transparent), 0 8px 20px rgba(201,162,77,0.4);
+}
+.cert-seal b { font-family: 'Playfair Display', serif; font-size: 32px; line-height: 1; }
+.cert-seal span { font-family: 'Noto Serif JP', serif; font-size: 13px; margin-top: 3px; letter-spacing: 2px; }
+.cert-dialog h2 { margin: 0 0 8px; font-size: 1.5rem; }
+.cert-text { margin: 0 0 6px; color: var(--ink); line-height: 1.55; }
+.cert-ask { margin: 0 0 18px; color: var(--ink-soft); font-size: 14px; }
+.cert-label { display: block; text-align: left; font-size: 12px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 6px; }
+.cert-input {
+    width: 100%; box-sizing: border-box; padding: 11px 14px; border-radius: 10px;
+    font: inherit; font-size: 16px; font-weight: 600; color: var(--ink);
+    background: var(--paper); border: 1px solid var(--border);
+}
+.cert-input:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: var(--gold); }
+.cert-err { min-height: 1.2em; margin: 6px 0 8px; font-size: 13px; color: #c0414f; text-align: left; }
+.cert-actions { display: flex; gap: 10px; }
+.cert-btn { flex: 1; padding: 12px 10px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 15px; font-weight: 800; border: 1px solid var(--border); background: transparent; color: var(--ink); }
+.cert-btn.cert-yes { color: #fff; border-color: transparent; background: linear-gradient(135deg, var(--gold), #b88a2e); box-shadow: 0 4px 14px rgba(201,162,77,0.4); }
+.cert-btn:disabled { opacity: 0.7; cursor: progress; }
+@keyframes certFade { from { opacity: 0; } }
+@keyframes certPop { from { opacity: 0; transform: scale(0.9) translateY(10px); } }
+
 /* Lịch học (heatmap 53 tuần, cột = tuần, hàng = thứ Hai → Chủ nhật) */
 .cal-card {
     --cal-0: color-mix(in srgb, var(--ink-soft) 14%, transparent);

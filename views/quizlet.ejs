@@ -17,6 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<%= asset('style.css') %>">
+    <script src="<%= asset('certificate.js') %>" defer></script>
     <%- include('_pwa.ejs') %>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1/dist/confetti.browser.min.js"></script>
 </head>
@@ -849,6 +850,8 @@ function checkLevelCompleteConfetti() {
                     confetti({ particleCount: 160, spread: 80, origin: { y: 0.6 } });
                     setTimeout(() => confetti({ particleCount: 100, spread: 120, origin: { y: 0.4 } }), 300);
                 }
+                // Chúc mừng + hỏi tải giấy chứng nhận PDF (public/certificate.js)
+                if (window.Certificate) setTimeout(() => window.Certificate.offer({ type: typeKey, level: levelKey, count: total, celebrate: true }), 1300);
             }
         } else {
             localStorage.removeItem(confettiFlagKey);
