@@ -2604,6 +2604,39 @@ h1, h2, h3 {
 .sub-dropdown .sub-label-unl { color: var(--nav-unl); }
 .sub-dropdown .sub-label-lrn { color: var(--nav-lrn); margin-top: 6px; border-top: 1px solid var(--nav-line); padding-top: 12px; }
 
+/* Ôn tập: 2 khối Chưa thuộc / Đã thuộc cạnh nhau, mỗi dòng có số thẻ */
+.sub-dropdown.review-sub { min-width: 340px; padding: 10px; }
+.review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.review-col {
+    --rc: var(--nav-unl);
+    display: flex; flex-direction: column; gap: 2px;
+    padding: 10px 6px 6px; border-radius: 12px;
+    background: color-mix(in srgb, var(--rc) 6%, var(--paper-alt));
+    border: 1px solid color-mix(in srgb, var(--rc) 22%, transparent);
+}
+.review-col.review-lrn { --rc: var(--nav-lrn); }
+.review-head {
+    display: flex; align-items: center; gap: 7px; padding: 0 8px 6px;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: var(--rc);
+}
+.review-head::before {
+    content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--rc);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--rc) 20%, transparent);
+}
+.sub-dropdown .review-col a {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 9px 8px; border-radius: 8px; font-size: 14px; font-weight: 600;
+    transition: background 0.15s, color 0.15s;
+}
+.sub-dropdown .review-col a:hover { background: color-mix(in srgb, var(--rc) 12%, transparent); color: var(--nav-hover); }
+.review-count {
+    min-width: 24px; padding: 1px 8px; border-radius: 999px; box-sizing: border-box;
+    font-size: 12px; font-weight: 800; line-height: 18px; text-align: center;
+    color: var(--rc); background: color-mix(in srgb, var(--rc) 15%, transparent);
+}
+.review-count.is-zero { opacity: 0.5; }
+.review-count[hidden] { display: none; }
+
 /* Tài khoản: avatar tròn chữ cái đầu, bấm mở menu */
 .navbar > .nav-account > .nav-avatar-btn { padding: 9px 4px; display: flex; align-items: center; gap: 10px; }
 .navbar > .nav-account > .nav-avatar-btn::after { display: none; }
@@ -2666,6 +2699,9 @@ h1, h2, h3 {
     .sub-dropdown li a, .sub-dropdown .sub-label { padding-left: 48px; padding-right: 20px; }
     .sub-dropdown .progress-item { padding-left: 48px; }
     .sub-dropdown .progress-item a { padding-left: 0; }
+    /* Ôn tập: khối 2 cột thẳng hàng với chữ N1–N5 */
+    .sub-dropdown.review-sub { min-width: 0; padding: 4px 20px 14px 32px; }
+    .sub-dropdown .review-col a { padding: 11px 8px; font-size: 0.95rem; }
     .navbar > .nav-account > .nav-login-btn { width: auto; margin: 14px 20px; justify-content: center; }
     .navbar > .nav-item.is-active > a,
     .navbar > .nav-item.is-active > .nav-btn { box-shadow: inset 3px 0 0 var(--gold); }

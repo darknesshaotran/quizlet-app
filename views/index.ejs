@@ -94,19 +94,26 @@
         </div>
 
         <!-- Ôn tập: thẻ chưa thuộc / đã thuộc của từng cấp -->
-        <div class="nav-item<%= navActive === 'review' ? ' is-active' : '' %>">
+        <div class="nav-item nav-review<%= navActive === 'review' ? ' is-active' : '' %>">
             <button type="button" class="nav-btn" aria-haspopup="true" aria-expanded="false"><%= t('nav.review') %> ▾</button>
             <ul class="dropdown-menu">
                 <% ['n1','n2','n3','n4','n5'].forEach(level => { %>
                     <li class="dropdown-item">
                         <a href="#" aria-haspopup="true" aria-expanded="false"><%= level.toUpperCase() %> ▸</a>
-                        <ul class="sub-dropdown">
-                            <li class="sub-label sub-label-unl"><%= t('nav.unlearned') %></li>
-                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=unlearned"><%= t('type.tu-vung') %></a></li>
-                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=unlearned"><%= t('type.ngu-phap') %></a></li>
-                            <li class="sub-label sub-label-lrn"><%= t('nav.learned') %></li>
-                            <li><a href="/quizlet/tu-vung/<%= level %>?mode=learned"><%= t('type.tu-vung') %></a></li>
-                            <li><a href="/quizlet/ngu-phap/<%= level %>?mode=learned"><%= t('type.ngu-phap') %></a></li>
+                        <ul class="sub-dropdown review-sub">
+                            <li class="review-grid">
+                                <% [['unlearned', 'unl', 'nav.unlearned'], ['learned', 'lrn', 'nav.learned']].forEach(function (g) { %>
+                                <div class="review-col review-<%= g[1] %>">
+                                    <span class="review-head"><%= t(g[2]) %></span>
+                                    <% ['tu-vung', 'ngu-phap'].forEach(function (type) { %>
+                                    <a href="/quizlet/<%= type %>/<%= level %>?mode=<%= g[0] %>">
+                                        <span><%= t('type.' + type) %></span>
+                                        <span class="review-count" data-rc="<%= g[0] %>|<%= type %>|<%= level %>" hidden></span>
+                                    </a>
+                                    <% }); %>
+                                </div>
+                                <% }); %>
+                            </li>
                         </ul>
                     </li>
                 <% }); %>
@@ -468,6 +475,49 @@
         document.addEventListener('visibilitychange', function () {
             if (document.visibilityState === 'visible') refreshProgress();
         });
+
+        // ---- Ôn tập: số thẻ chưa thuộc / đã thuộc trên từng dòng menu ----
+        // Chỉ tải khi mở menu Ôn tập (không tốn request ở mọi trang). Tài khoản: DB; khách: localStorage (guestProgress_*).
+        var reviewLast = 0;
+        function guestCounts() {
+            var out = {};
+            TYPES.forEach(function (type) {
+                out[type] = {};
+                LEVELS.forEach(function (level) {
+                    var map = {};
+                    try {
+                        JSON.parse(localStorage.getItem('unlearned_' + type + '_' + level) || '[]').forEach(function (c) { if (c && c.id != null) map[c.id] = 'unlearned'; });
+                        JSON.parse(localStorage.getItem('learned_' + type + '_' + level) || '[]').forEach(function (c) { if (c && c.id != null) map[c.id] = 'learned'; });
+                        var g = JSON.parse(localStorage.getItem('guestProgress_' + type + '_' + level) || '{}');
+                        for (var k in g) map[k] = g[k];
+                    } catch (e) {}
+                    var c = { learned: 0, unlearned: 0 };
+                    for (var id in map) if (c[map[id]] !== undefined) c[map[id]]++;
+                    out[type][level] = c;
+                });
+            });
+            return Promise.resolve(out);
+        }
+        function paintReview(summary) {
+            Array.prototype.forEach.call(document.querySelectorAll('.review-count'), function (el) {
+                var k = el.getAttribute('data-rc').split('|');   // status|type|level
+                var n = summary && summary[k[1]] && summary[k[1]][k[2]] ? summary[k[1]][k[2]][k[0]] || 0 : 0;
+                el.textContent = n;
+                el.classList.toggle('is-zero', !n);
+                el.hidden = false;
+            });
+        }
+        function refreshReview() {
+            if (Date.now() - reviewLast < 5000) return;
+            reviewLast = Date.now();
+            (LOGGED_IN
+                ? fetch('/api/progress-summary?detail=1', { credentials: 'same-origin' })
+                    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+                : guestCounts()
+            ).then(paintReview).catch(function () { reviewLast = 0; });
+        }
+        var reviewNav = document.querySelector('.nav-review');
+        if (reviewNav) reviewNav.addEventListener('click', refreshReview);
     })();
     </script>
 
